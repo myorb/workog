@@ -251,25 +251,6 @@
     "source": "ashby"
   },
   {
-    "id": "ashby:5bbbd83b-2299-4a5e-9f49-d260fd9ca02e",
-    "slug": "cursor-software-engineer-enterprise-platform-5bbbd83b-2299-4a5e-9f49-d260fd9ca02e",
-    "company": "cursor",
-    "title": "Software Engineer, Enterprise Platform",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, ENTERPRISE PLATFORM</strong></p><p>We're hiring an Enterprise Platform Engineer to build the foundational systems that make Cursor ready for the world's largest engineering organizations. Today we have basic organizations, simple IAM primitives, early audit logs, analytics APIs, and admin APIs, but enterprise customers need much more. You will design and build the platform layer that powers organization management, access control, compliance, and administrative tooling across Cursor's product surface. This is a deeply technical IC role focused on building correct, secure, and scalable enterprise infrastructure, not gluing together vendor SDKs.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Build and evolve our organization management system, multi-level org structures, groups, roles, lifecycle, and provisioning via SCIM, so admins can manage thousands of seats without friction</p></li><li><p>Design and implement RBAC with fine-grained roles, permissions, and resource scopes that cover organizations, teams, agents, and other resources, balancing security with developer ergonomics</p></li><li><p>Extend enterprise settings and policies, org-wide defaults, security policies (allowed models, MCPs, Tools, network restrictions), and configuration inheritance across different products; deepen our audit logging infrastructure, comprehensive, queryable, tamper-evident audit trails that satisfy customer-specific compliance requirements</p></li><li><p>Build admin APIs and internal tooling that enterprise admins, customer success, and sales engineering depend on to manage organizations, investigate access issues, and onboard large accounts</p></li><li><p>Ship compliance features end-to-end, SSO enforcement, session management, allowlisting, data analytics, and the controls that procurement and security teams require before signing</p></li><li><p>Partner with product, security, and infrastructure teams to define enterprise platform abstractions that scale across the product without slowing down feature development</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><p>Experience designing and building scalable systems or shared platform infrastructure.</p><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Opinions on permission models, role inheritance, and policy evaluation</p></li><li><p>Experience building multi-tenant organization or IAM systems in production and opinions on permission models, role inheritance, and policy evaluation</p></li><li><p>Experience shipping RBAC or ABAC systems and understand the tradeoffs between flexibility and complexity</p></li><li><p>Care deeply about correctness in authorization and understand why \"fail closed\" matters</p></li><li><p>Able to hold the tension between \"ship enterprise features fast\" and \"do not create security gaps or break existing access patterns.\"</p></li><li><p>Feel comfortable shipping features end-to-end, from database schema and API design to admin UI and documentation</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>Onsite role: must be able to work in person at the San Francisco office</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/5bbbd83b-2299-4a5e-9f49-d260fd9ca02e",
-    "postedAt": "2026-11-10T02:11:59.262Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
-    "source": "ashby"
-  },
-  {
     "id": "ashby:5df283dc-d53e-4769-9b30-1190a06a9adc",
     "slug": "cursor-strategic-account-executive-federal-sales-dow-5df283dc-d53e-4769-9b30-1190a06a9adc",
     "company": "cursor",
@@ -284,26 +265,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/5df283dc-d53e-4769-9b30-1190a06a9adc",
     "postedAt": "2026-11-09T20:02:37.749Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:5eca4fb7-1ae0-4eb2-8f87-fa470b3c1d17",
-    "slug": "cursor-software-engineer-model-lifecycle-and-signals-5eca4fb7-1ae0-4eb2-8f87-fa470b3c1d17",
-    "company": "cursor",
-    "title": "Software Engineer, Model Lifecycle and Signals",
-    "locations": [
-      "New York, NY",
-      "San Francisco, CA"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, MODEL LIFECYCLE AND SIGNALS</strong></p><p>As a Software Engineer on the Model Lifecycle and Signals team at SpaceXSI, you'll own the bridge between frontier models and every user-facing Cursor product, used at a scale few teams ever see. You'll decide when we use which model, spot where models go off track and build the guardrails to keep them on it, and shape what the next generation of models should learn. This role sits at the intersection of infrastructure, data, and product: you'll bring models from preview to production, dig into real-world data to find out what's actually working, and partner with research, inference, product, and data science teams to turn that evidence into better products and better models. Every improvement you make compounds across our products and every model we ship.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Get new frontier models into users' hands the day they're ready, and retire old ones without anyone noticing</p></li><li><p>Evaluate internal and external preview models before launch and give meaningful feedback to the teams building them</p></li><li><p>Build Cursor Router (https://cursor.com/docs/cursor-router): decide which model handles each request, balancing quality, speed, and cost at massive scale</p></li><li><p>Build the eyes and ears of the product, and the experimentation platform that puts them to work: signals that show where each model shines, where it goes off track, and what \"better\" actually means</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Track record of shipping production systems people rely on, owning problems end to end, and automating painful processes rather than repeating them</p></li><li><p>Experience building and operating evaluation, measurement, or model serving systems, such as AI evals, experimentation, ranking/relevance, or routers</p></li><li><p>Ability to turn ambiguous \"quality\" questions into concrete metrics, pipelines, and decisions</p></li><li><p>Fluency with data and the ability to collaborate effectively with data scientists and researchers</p></li><li><p>Taste and real curiosity about model and agent behavior, including trying new models the day they come out and forming opinions about where each one shine</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>Onsite role: must be able to work in person at the New York or San Francisco office</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/5eca4fb7-1ae0-4eb2-8f87-fa470b3c1d17",
-    "postedAt": "2026-11-10T00:20:00.182Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
@@ -375,26 +336,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/6f6ca11a-6fba-4c16-8633-a8b15cb81d1d",
     "postedAt": "2026-11-09T19:55:39.501Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:6f67c0c9-717c-4eb2-919b-5ab7d54e9a8b",
-    "slug": "cursor-software-engineer-security-6f67c0c9-717c-4eb2-919b-5ab7d54e9a8b",
-    "company": "cursor",
-    "title": "Software Engineer, Security",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, SECURITY</strong></p><p>You form hypotheses about why data is helping or misleading the model, build the systems to test them, run ablations, and read the rollouts to find the bug, shortcut or mismatch behind a result. Every flaw you catch, or miss, shows up in what the next Grok models learn.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Build AI augmented code review to get involved in important systems at the right time</p></li><li><p>Build a least-privilege and JIT system for cloud access that enables engineers and enforces least privileges</p></li><li><p>Implement a safe environment for agents to engage with code</p></li><li><p>Implement a framework for securely handling agent manipulation of user systems (e.g., MCP tool calls and command execution)</p></li><li><p>Implement a paved road for preventing inappropriate data from being logged</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience building or scaling secure systems in fast-moving environments</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>A strong software engineer first, with security as your superpower</p></li><li><p>Think like both a builder and an attacker: you anticipate vulnerabilities before they become issues</p></li><li><p>Care about developer experience, building solutions that are secure and frictionless</p></li><li><p>Comfortable moving quickly, owning problems end to end, and iterating with limited guidance</p></li><li><p>Strong opinions on secure defaults, but can balance pragmatism with rigor</p></li><li><p>Enjoy working on small, high-talent teams where impact is magnified</p></li><li><p>Motivated by protecting developers and users, and you see security as an enabler</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/6f67c0c9-717c-4eb2-919b-5ab7d54e9a8b",
-    "postedAt": "2026-11-10T00:24:39.244Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
@@ -543,26 +484,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/9b897011-11bc-4d8f-beb4-d2155d36e941",
     "postedAt": "2026-09-23T15:41:05.246Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:9d756f3e-ec33-4820-9971-f803de7b2d63",
-    "slug": "cursor-software-engineer-core-services-9d756f3e-ec33-4820-9971-f803de7b2d63",
-    "company": "cursor",
-    "title": "Software Engineer, Core Services",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, CORE SERVICES</strong></p><p>As a Software Engineer on the Core Services team at SpaceXSI, you'll own the critical shared services that sit between our product surfaces and the infrastructure layer: auth, webhooks, and the backend systems that power agent workflows. SpaceXSI is redefining how developers write code, and your work is what makes that possible at scale. You'll build the systems that every product team depends on, ensuring they are reliable, well-abstracted, and ready for whatever comes next.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Own authentication: designing and implementing a scalable auth architecture that secures one of the most widely-used developer tools in the world</p></li><li><p>Powering the agent backend: owning the infrastructure behind Cursor's agent workflows, optimizing for end-to-end performance and reliability as agents become central to the developer experience</p></li><li><p>Build a robust webhook server: handling high-throughput event delivery with proper retry semantics, dead-letter queues, and observability so external integrations just work</p></li><li><p>Harden SCM integrations: building resilient abstractions over source control providers so Cursor stays rock-solid regardless of third-party conditions</p></li><li><p>Drive end-to-end agent reliability: partnering with the client and inference teams to improve the full path from user action to agent response, closing the loop on one of the hardest problems in AI-powered development</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience building and operating backend services in production. Experience working with APIs and third-party integrations.</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Experience with auth systems, API gateways, or webhook infrastructure</p></li><li><p>Experience working on agentic products or infrastructure and strong opinions on reliability and performance of complex multi-step systems</p></li><li><p>Care deeply about clean abstractions, well-defined service contracts, and making it easy for other engineers to build on top of your work</p></li><li><p>Strong software engineering fundamentals and enjoying owning the full lifecycle of production services</p></li><li><p>Experience with authentication/authorization frameworks (OAuth, JWTs, RBAC), event-driven architectures, or building developer-facing platform services is a plus</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/9d756f3e-ec33-4820-9971-f803de7b2d63",
-    "postedAt": "2026-11-10T00:12:19.414Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
@@ -917,27 +838,6 @@
     "source": "ashby"
   },
   {
-    "id": "ashby:164e27cd-289e-4bcd-8aaf-5280e75c5ed6",
-    "slug": "cursor-software-engineer-new-grad-2027-164e27cd-289e-4bcd-8aaf-5280e75c5ed6",
-    "company": "cursor",
-    "title": "Software Engineer, New Grad 2027",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY",
-      "Palo Alto, CA"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, NEW GRAD 2027</strong></p><p>We're hiring new grad engineers to join SpaceXSI software engineering teams. You'll own real product work on the surfaces our users live in every day: Grok Bot, Cloud Agents, Cursor and the systems underneath. You will design, build, and ship delightful and bulletproof products and systems that engineers love to use every day. This role values a strong attention to detail, first principles reasoning, and great taste.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Add a small UI improvement so AI-generated code or PRs are easier to read and review</p></li><li><p>Turn a teammate's rough idea into a working prototype over a few days, then iterate based on feedback</p></li><li><p>Ship a contained feature (frontend + a bit of backend), then fix bugs and make it feel smoother after people use it</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Expected graduation in 2027 in CS, software engineering, computer engineering, or a related technical field</p></li><li><p>Has built an app, open-source project, or shipped product that can be shared for review</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Blend strong engineering and AI tools as leverage without giving up correctness</p></li><li><p>Learn fast, take ownership, and have already done something meaningfully hard early (internships or equivalent industry experience welcome)</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$185,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/164e27cd-289e-4bcd-8aaf-5280e75c5ed6",
-    "postedAt": "2026-11-10T00:20:41.676Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
-    "source": "ashby"
-  },
-  {
     "id": "ashby:204c679c-d56a-4496-b868-b0b7399d0174",
     "slug": "cursor-deal-desk-analyst-americas-204c679c-d56a-4496-b868-b0b7399d0174",
     "company": "cursor",
@@ -992,26 +892,6 @@
     "source": "ashby"
   },
   {
-    "id": "ashby:359cb8e6-77e8-4a77-be67-a39eb46d2c10",
-    "slug": "cursor-software-engineer-infrastructure-359cb8e6-77e8-4a77-be67-a39eb46d2c10",
-    "company": "cursor",
-    "title": "Software Engineer, Infrastructure",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, INFRASTRUCTURE</strong></p><p>As a Software Engineer on the Infrastructure team at SpaceXSI, you'll own the foundational cloud and networking layer that every service runs on: network foundations, container orchestration, edge and security infrastructure, and the compute runtimes that power production. SpaceXSI is one of the fastest-growing developer tools in the world, and you'll drive the cost management, regional deployment strategy, and infrastructure unification that make that growth possible. When your systems work well, every team is more productive, every product surface is more reliable, and Cursor can expand to serve developers everywhere.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Own Kubernetes and cluster foundations: building and operating production clusters with proper service mesh, scaling, and ingress that teams can confidently deploy to</p></li><li><p>Design the geo-deployment architecture: building a replicable, robust process for deploying geo-replicated services across cloud regions and providers</p></li><li><p>Build edge and security infrastructure: designing the networking and security layer at the edge to protect against abuse, manage rate limiting, and optimize traffic routing</p></li><li><p>Own cost management and optimization: building attribution systems, identifying waste, and ensuring we're making smart tradeoffs between cost and reliability across all cloud spend</p></li><li><p>Unify the compute platform: defining a single, opinionated container orchestration strategy so every team gets consistent, reliable deployments out of the box</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><p>Experience building and operating infrastructure on AWS, GCP, or similar cloud platforms.</p><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Kubernetes experience at scale, including service mesh, autoscaling, and multi-region deployments</p></li><li><p>Experience building and operating production Kubernetes clusters at scale, including service mesh, autoscaling, and multi-region deployments</p></li><li><p>Understand edge networking, CDN/WAF architectures, and traffic management at the infrastructure level</p></li><li><p>Care about infrastructure-as-code, reproducibility, and making it easy for other teams to self-serve reliable infrastructure</p></li><li><p>Experience with cost optimization at scale or infrastructure migration/unification is a plus</p></li><li><p>Strong software engineering fundamentals and enjoying building the platform that makes every other team faster</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/359cb8e6-77e8-4a77-be67-a39eb46d2c10",
-    "postedAt": "2026-11-10T00:12:31.175Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
-    "source": "ashby"
-  },
-  {
     "id": "ashby:438ff4ff-2bdc-4e43-97bb-98e289694f8c",
     "slug": "cursor-model-engineer-438ff4ff-2bdc-4e43-97bb-98e289694f8c",
     "company": "cursor",
@@ -1026,26 +906,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/438ff4ff-2bdc-4e43-97bb-98e289694f8c",
     "postedAt": "2026-11-10T00:05:24.239Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:875d2445-b01b-49cd-935f-19ffb6fe04e3",
-    "slug": "cursor-engineering-manager-agent-and-product-security-875d2445-b01b-49cd-935f-19ffb6fe04e3",
-    "company": "cursor",
-    "title": "Engineering Manager, Agent & Product Security",
-    "locations": [
-      "New York, NY",
-      "Palo Alto, CA"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "management",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>ENGINEERING MANAGER, AGENT &amp; PRODUCT SECURITY</strong></p><p>Cursor's agents work inside the codebases of some of the most security-conscious engineering organizations in the world, holding credentials, reading untrusted content, running tools, and shipping changes. Today they act on authority delegated per task. Where we're headed, they'll work more like coworkers: autonomous over long horizons, holding standing responsibilities, initiating work, and collaborating with people and other agents. The security models that the future needs, identity and accountability for autonomous workers, standing authority rather than per-task permission, agent-to-agent trust, oversight that scales with always-on autonomy, mostly don't exist yet.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Chart the path from supervised agents to trusted autonomous ones: define the security primitives that enable agent autonomy, and lead the team that builds them</p></li><li><p>Engineer the isolation that makes Cursor safe to run inside customers' most valuable codebases: tenancy, workspace, secret, and data protections designed for real adversaries</p></li><li><p>Build the authority infrastructure autonomous agents need: identity, scoped permissions, policy enforcement, and secure tool execution, so an agent can hold real responsibility with verifiable limits and full accountability</p></li><li><p>Build customer-facing security controls that are understandable, usable, and strong enough for Cursor's most security-sensitive customers, with crisp success metrics for security outcomes</p></li><li><p>Hire, coach, and grow a high-performing security engineering team while staying technically close to the work: write and review code where useful, and keep execution fast and technically grounded</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience leading engineering teams that ship production systems with high security, reliability, or platform stakes</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Wants a problem space where much of the answer isn't written down yet</p></li><li><p>Experience leading engineering teams shipping production systems with high security, reliability, or platform stakes, and you want a problem space where much of the answer isn't written down yet</p></li><li><p>Strong product and systems judgment: you can reason from user workflows to architecture, threat models, enforcement points, and operational tradeoffs, and you see security as something that enables product capability, rather than only restricting it</p></li><li><p>Understand modern application security, authorization, tenancy, identity, secrets, data isolation, and secure-by-default platform design</p></li><li><p>Good instincts about AI agents: how they use tools, where authority should come from, how prompt injection and exfiltration show up in practice, and how to build mitigations that hold up against creative adversaries</p></li><li><p>Comfortable operating in ambiguity: you can set strategy where precedent is thin, commit to a direction, and stay close enough to the implementation to know when to change it</p></li><li><p>Able to partner well across product, infrastructure, ML, and customer-facing teams</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>Onsite role based in New York or Palo Alto</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$220,000 - $357,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/875d2445-b01b-49cd-935f-19ffb6fe04e3",
-    "postedAt": "2026-11-10T00:07:15.707Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
@@ -1274,45 +1134,6 @@
     "source": "ashby"
   },
   {
-    "id": "ashby:39386c17-568f-4f9c-b8de-e641c092deaa",
-    "slug": "cursor-software-engineer-client-infrastructure-39386c17-568f-4f9c-b8de-e641c092deaa",
-    "company": "cursor",
-    "title": "Software Engineer, Client Infrastructure",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, CLIENT INFRASTRUCTURE</strong></p><p>As an Engineer on the Client Infrastructure team at SpaceXSI, you'll design and build the systems that make our desktop experience performant and stable for millions of developers. You'll work across the core architecture of the Cursor client, from build and distribution systems to performance instrumentation and shared abstractions that other teams rely on. The work is deeply technical and central to the company's success. Developers expect near-perfect performance and reliability from their trusted tools; your work will make that possible.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Build core client infrastructure: shared abstractions, build systems, and observability foundations</p></li><li><p>Improve reliability and performance: eliminating memory leaks, crashes, and frame-time inconsistencies</p></li><li><p>Design instrumentation and telemetry systems for profiling, structured logging, and performance measurement</p></li><li><p>Partner with product teams to unlock faster release velocity, shipping updates to users daily</p></li><li><p>Evaluate Electron vs. native approaches for critical code paths, guiding architectural tradeoffs</p></li><li><p>Build internal tooling that enables other engineers to ship safely and quickly on the client platform</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience building or contributing to high-performance desktop applications (Electron-based or native)</p></li><li><p>Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Deep experience in client infrastructure, build systems, performance, distribution, or observability</p></li><li><p>Experience building or contributing to high-performance desktop applications, whether Electron-based or native</p></li><li><p>Care deeply about performance, reliability, and developer experience, and have an eye for elegant systems design</p></li><li><p>Thrive in environments that are fast-moving, collaborative, and product-focused</p></li><li><p>Excited to push the limits of what's possible in AI-driven developer tools</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/39386c17-568f-4f9c-b8de-e641c092deaa",
-    "postedAt": "2026-11-10T00:10:43.762Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:39928fa7-8acc-41b9-9143-97b760774f05",
-    "slug": "cursor-software-engineer-enterprise-39928fa7-8acc-41b9-9143-97b760774f05",
-    "company": "cursor",
-    "title": "Software Engineer, Enterprise",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, ENTERPRISE</strong></p><p>As an Enterprise Product Engineer at SpaceXSI, you'll architect, implement, and deploy projects end-to-end to build enterprise-grade features that help large organizations adopt and scale with Cursor.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Architect, implement, and deploy projects end-to-end to build enterprise-grade features that help large organizations adopt and scale with Cursor</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Software engineering experience building products. Experience building and shipping software features end-to-end.</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>An entrepreneurial spirit and a love of creating outsized business impact</p></li><li><p>Want to be at the frontier of AI transformation with the best companies in the world</p></li><li><p>Passionate about building great products that blend excellent engineering with a taste for models and design</p></li><li><p>A propensity for creative ideas and a knack for making powerful tools without compromising their ease-of-use</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/39928fa7-8acc-41b9-9143-97b760774f05",
-    "postedAt": "2026-11-10T00:13:58.327Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
-    "source": "ashby"
-  },
-  {
     "id": "ashby:73276c7b-2e2a-4891-9d33-3739c9053baf",
     "slug": "cursor-strategic-account-executive-enterprise-indonesia-73276c7b-2e2a-4891-9d33-3739c9053baf",
     "company": "cursor",
@@ -1345,26 +1166,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/220925c5-5eb3-467b-b4ff-31ec31df6a71",
     "postedAt": "2026-11-09T23:47:45.728Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:378409f3-a9d9-4b5e-bc91-8112a582d24c",
-    "slug": "cursor-software-engineer-model-routing-and-inference-378409f3-a9d9-4b5e-bc91-8112a582d24c",
-    "company": "cursor",
-    "title": "Software Engineer, Model Routing & Inference",
-    "locations": [
-      "New York, NY",
-      "San Francisco, CA"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, MODEL ROUTING &amp; INFERENCE</strong></p><p>As a Software Engineer on the Model Routing &amp; Inference team at SpaceXSI, you'll build the inference platform that powers every AI interaction in the product. This team owns the full inference path: making Cursor's AI faster, more reliable, and more cost-effective at a scale few teams in the world get to operate at. Every agent session, every tab completion, and every chat message flows through your stack.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Build and evolve our inference gateway, a single abstraction over every provider's API semantics, so model onboarding becomes a config change</p></li><li><p>Design intelligent cross-provider failover so no single provider outage causes user-visible degradation</p></li><li><p>Design routing backpressure and admission control so traffic spikes don't cascade into providers</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience building high-throughput, low-latency distributed systems (e.g., inference serving, traffic routing, or real-time data pipelines)</p></li><li><p>Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Comfortable reasoning about cost/performance tradeoffs at scale (GPU utilization, provider economics, capacity planning)</p></li><li><p>Strong software engineering fundamentals and enjoying shipping production systems that handle millions of requests</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/378409f3-a9d9-4b5e-bc91-8112a582d24c",
-    "postedAt": "2026-11-10T06:34:45.313Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
@@ -1416,26 +1217,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/978087b5-59fa-442f-8b58-97950d7169f7",
     "postedAt": "2026-11-09T21:19:07.841Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:6222602a-f0ca-4558-8364-06970723e917",
-    "slug": "cursor-software-engineer-billing-6222602a-f0ca-4558-8364-06970723e917",
-    "company": "cursor",
-    "title": "Software Engineer, Billing",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, BILLING</strong></p><p>We're hiring a Software Engineer, Billing to evolve the systems that power how Cursor charges and reconciles revenue across millions of developers and enterprise teams. You will work across the billing stack, usage metering pipelines, subscription and entitlement systems, payment integrations, and the ledger layer, to make billing accurate, scalable, and transparent. This is a deeply technical IC role. It is not a finance ops role, and it is not a backend generalist role wearing a billing hat.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Implement usage and billing systems changes end-to-end, from updates in the UI and raw usage events at the edge to invoiced amounts in Stripe, including the metering pipeline, aggregation logic, entitlement enforcement, and ledger</p></li><li><p>Evolve our ledger system that serves as the source of truth for customer balances, credits, overages, and adjustments, with the correctness guarantees that financial systems require</p></li><li><p>Integrate deeply with Stripe including subscriptions, usage records, invoices, webhooks, and edge cases like mid-cycle plan changes, prorations, and failed payment recovery</p></li><li><p>Build billing APIs and internal tooling that product, finance, and customer success teams depend on to query customer state, issue credits, and investigate billing anomalies</p></li><li><p>Improve observability across the billing pipeline, metering lag, reconciliation discrepancies, invoice accuracy, so the team can quickly detect and debug billing regressions</p></li><li><p>Partner with product, infrastructure, and finance teams to ship new pricing models with confidence and minimal operational risk</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience shipping a usage-based billing system in production or working on billing systems in general.</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Opinions on metering architecture, idempotency, and exactly-once semantics</p></li><li><p>Experience shipping a usage-based billing system in production and opinions on metering architecture, idempotency, and exactly-once semantics</p></li><li><p>Experience integrating deeply with Stripe, understanding its data model, and dealing with erroring webhooks</p></li><li><p>Experience building or maintaining a financial ledger and understanding why it's required</p></li><li><p>Care about correctness and making sure customers don't have to manually review their invoices</p></li><li><p>Able to hold the tension between \"move fast\" and \"do not lose revenue or trust.\"</p></li><li><p>Feel comfortable shipping features end-to-end, from scaling up infrastructure to tweaking a UI component</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>Onsite role: must be able to work in person at the San Francisco or New York office</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/6222602a-f0ca-4558-8364-06970723e917",
-    "postedAt": "2026-11-10T00:09:12.078Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
@@ -1580,46 +1361,6 @@
     "source": "ashby"
   },
   {
-    "id": "ashby:b236a81e-6c5b-45ce-8b4a-0810ae82ca82",
-    "slug": "cursor-software-engineer-storage-b236a81e-6c5b-45ce-8b4a-0810ae82ca82",
-    "company": "cursor",
-    "title": "Software Engineer, Storage",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, STORAGE</strong></p><p>As a Software Engineer on the Storage team at SpaceXSI, you'll own the data layer that underpins every product surface: the databases, caches, and the strategy for how teams provision, query, and scale their data stores. Millions of developers depend on Cursor every day, and the future of our storage architecture is one of the highest-leverage problems at the company: get it right, and every team ships faster, every product surface gets more reliable, and SpaceXSI can scale to meet explosive demand. You'll design and execute the path to a robust, multi-database topology built for that growth.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Design the next-generation data architecture: evolving our storage layer into a partitioned, resilient topology that keeps pace with SpaceXSI's rapid growth</p></li><li><p>Build query attribution and guardrails: instrumenting every database query by service, catching bad patterns before they hit production, and making it impossible to ship problematic queries without review</p></li><li><p>Define the \"when to use what\" strategy for data stores: creating clear guidance and golden pathways so every team picks the right engine for their workload without second-guessing</p></li><li><p>Own cache infrastructure end-to-end: reliability, capacity planning, and patterns that let product teams move fast without worrying about cache correctness</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience with relational databases at scale (e.g., Postgres, MySQL, or similar OLTP systems). Experience building and scaling databases or data infrastructure. Understanding of database performance, reliability, and caching.</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Experience tackling database sharding, migration, or decomposition problems in production environments</p></li><li><p>Understand the tradeoffs between different storage engines and can help teams make the right choices for their workloads</p></li><li><p>Care about operational excellence: backups, monitoring, query performance, and capacity planning are things you think about proactively</p></li><li><p>Strong software engineering fundamentals and enjoying building systems that other engineers depend on</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/b236a81e-6c5b-45ce-8b4a-0810ae82ca82",
-    "postedAt": "2026-11-10T00:25:34.486Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:b810bd30-f3b8-45b4-8afd-d2916ce5ee93",
-    "slug": "cursor-software-engineer-bugbot-b810bd30-f3b8-45b4-8afd-d2916ce5ee93",
-    "company": "cursor",
-    "title": "Software Engineer, Bugbot",
-    "locations": [
-      "New York, NY",
-      "San Francisco, CA"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, BUGBOT</strong></p><p>We're hiring a Software Engineer to work on Bugbot. Bugbot reviews pull requests, catches bugs, suggests improvements, and is becoming a critical part of how engineering teams ship software. As LLMs rapidly mature, the surface area of what Bugbot can do is expanding just as fast. From the model integration and agent harness improvement to the product UI, integrations, and onboarding experience, you'll maintain Bugbot as the industry's best AI code reviewer.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Launch new Bugbot features end-to-end from defining the feature and building the UI to wiring up the backend and iterating on model behavior so that each release meaningfully improves code review quality. You can check out the Bugbot blog post for some examples of how Bugbot was improved in the past: https://cursor.com/blog/building-bugbot</p></li><li><p>Evolve the review pipeline adapting prompting strategies, model routing, context selection, and agent orchestration to take advantage of new capabilities while managing cost and latency</p></li><li><p>Build integrations that embed Bugbot into every engineer's workflow making AI-assisted review a seamless, default part of the development loop</p></li><li><p>Own product quality and reliability monitor precision and recall, triage false positives, improve observability across the review pipeline, and ensure Bugbot earns trust with every review it posts</p></li><li><p>Design onboarding and adoption flows that help teams go from first install to daily active usage</p></li><li><p>Partner with ML, infrastructure, and product teams to inform model improvements with real-world review data, shape the Bugbot roadmap, and scale the system as adoption grows</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience building or working on agents.</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Experience building or working on agents that integrate into the code review or CI/CD workflow</p></li><li><p>Experience shipping full-stack product features end-to-end and enjoying moving between frontend, backend, and model integration</p></li><li><p>Care deeply about developer experience and collecting new evals from customers and internal team members</p></li><li><p>Able to hold the tension between \"ship fast to learn\" and \"don't erode trust with bad suggestions.\"</p></li><li><p>Experience launching a product or feature to external users and owning the full loop: onboarding, documentation, feedback, and iteration</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>Onsite role: must be able to work in person at the San Francisco or New York office</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/b810bd30-f3b8-45b4-8afd-d2916ce5ee93",
-    "postedAt": "2026-11-10T00:10:02.546Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
-    "source": "ashby"
-  },
-  {
     "id": "ashby:b958e1bd-9e49-48cd-a7f5-b42c63f527fa",
     "slug": "cursor-customer-success-strategy-and-operations-manager-b958e1bd-9e49-48cd-a7f5-b42c63f527fa",
     "company": "cursor",
@@ -1655,26 +1396,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/b32330b1-deb0-49fb-bcce-9fc339c34fd0",
     "postedAt": "2026-11-09T20:00:16.493Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:bb1e7f02-d30c-49fa-8d67-9a35ecc59462",
-    "slug": "cursor-software-engineer-compute-infra-bb1e7f02-d30c-49fa-8d67-9a35ecc59462",
-    "company": "cursor",
-    "title": "Software Engineer, Compute Infra",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, COMPUTE INFRA</strong></p><p>As a Software Engineer on Compute Infra at SpaceXSI, you'll build the sandbox infrastructure that gives every agent its own VM. These VMs power coding agents, Grok Bot, reinforcement learning, and more. We operate one of the largest sets of sandbox clusters in the world, at millions of CPU cores, across third- and first-party datacenters. You'll own developing a cloud for agents, including the virtualization layer (Firecracker and Cloud Hypervisor microVMs), control plane scaling, and the networking/connectivity layer on top.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Rearchitect the control plane and scheduler to support 1 million concurrent VMs per cluster</p></li><li><p>Build a ublk block device that can dedupe, lazy load, and efficiently snapshot VM data</p></li><li><p>Design an egress proxy and network isolation to securely filter, monitor, and route agent traffic</p></li><li><p>Design resilient systems that can operate across a mixture of cloud and on-premise datacenters</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Experience building compute orchestration (e.g. Kubernetes, Mesos)</p></li><li><p>Experience building and operating large fleets of VMs or isolated sandboxes</p></li><li><p>Experience with the Linux kernel and virtualization technologies</p></li><li><p>Interest in the infrastructure primitives that future agents will require</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>Onsite role: must be able to work in person at the San Francisco or New York office</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/bb1e7f02-d30c-49fa-8d67-9a35ecc59462",
-    "postedAt": "2026-11-10T00:11:17.199Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
@@ -1854,26 +1575,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/cddb7c29-39e2-431d-af11-029edd4207c4",
     "postedAt": "2026-11-09T21:28:18.460Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:cebcf532-f723-4b14-a366-765d04b80d4c",
-    "slug": "cursor-software-engineer-services-platform-cebcf532-f723-4b14-a366-765d04b80d4c",
-    "company": "cursor",
-    "title": "Software Engineer, Services Platform",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, SERVICES PLATFORM</strong></p><p>As a Software Engineer, Services Platform at SpaceXSI, you'll build the platform-level primitives that make it hard for product teams to build brittle systems and easy to build resilient ones. SpaceXSI is scaling fast, hundreds of engineers shipping to millions of developers, and your core focus will be the abstractions that make that sustainable: service provisioning, deploy tooling, workflow orchestration, and defining what it means to own and operate a service at SpaceXSI. You'll work at the intersection of developer experience and production reliability, building the golden pathways that every engineering team runs on.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Establish durable workflow orchestration as a first-class platform: defining best practices, building shared abstractions, and creating the standard that every team uses for reliable, long-running workflows</p></li><li><p>Design a declarative service configuration framework that makes it trivial to provision, deploy, and operate new services, so spinning up a new backend goes from days to minutes</p></li><li><p>Define the contract for service ownership: what it means to own a service, how services integrate with SpaceXSI's infrastructure abstractions, and how the service catalogue is built so incidents get resolved in minutes, not hours</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience building internal developer platforms, service frameworks, or infrastructure abstractions that other engineers depend on</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Experience working extensively with Temporal, durable workflow engines, or similar orchestration systems and strong opinions on best practices</p></li><li><p>Care deeply about developer experience. You think about how other engineers interact with your systems and design for simplicity and correctness by default</p></li><li><p>Experience with deployment tooling, CI/CD pipelines, or service mesh architectures</p></li><li><p>Understand the tradeoffs in microservice vs. monolith architectures and can help teams navigate service decomposition pragmatically</p></li><li><p>Strong software engineering fundamentals and enjoying shipping production systems that make the entire organization more productive</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/cebcf532-f723-4b14-a366-765d04b80d4c",
-    "postedAt": "2026-11-10T00:25:39.853Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
@@ -2088,26 +1789,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/cursor/eaae04b3-3212-4f41-bc1b-4c70424e74d0",
     "postedAt": "2026-11-09T23:46:13.587Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:f7dd8f73-e204-4e34-bb4a-2e7fccc4f3f8",
-    "slug": "cursor-software-engineer-developer-productivity-f7dd8f73-e204-4e34-bb4a-2e7fccc4f3f8",
-    "company": "cursor",
-    "title": "Software Engineer, Developer Productivity",
-    "locations": [
-      "San Francisco, CA",
-      "New York, NY"
-    ],
-    "remote": false,
-    "department": "Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.<br /><br />SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p><p><strong>SOFTWARE ENGINEER, DEVELOPER PRODUCTIVITY</strong></p><p>You will be a core contributor on the Developer Productivity team, designing and building the systems, tools, and workflows that make every SpaceXSI developer incredibly productive. Your mission is to create a world-class developer experience inside SpaceXSI: fast builds, intuitive tooling, reliable environments, and seamless CI/CD. You'll architect, implement, and operate the foundations that power our engineering organization, from local development to global deployments. You'll set technical direction within the team, write and review code, and collaborate across engineering to make it effortless for developers to build, test, and ship quickly.</p><p><strong>RESPONSIBILITIES:</strong></p><ul><li><p>Build a multi-platform development environment that works seamlessly across macOS, Windows, and Linux</p></li><li><p>Design and maintain CI/CD systems, merge queues, build caching, flaky test quarantine, observability, and safe rollout pipelines</p></li><li><p>Automate developer machine provisioning, from laptop setup and reset automation to interview and onboarding workflows</p></li><li><p>Partner with backend and infrastructure teams to ensure local testing and debugging just work, with near-perfect parity between development and CI environments</p></li></ul><p><strong>BASIC QUALIFICATIONS:</strong></p><ul><li><p>Experience working on developer productivity, internal platform, infrastructure, or build/test systems</p></li></ul><p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p><ul><li><p>Experience building or maintaining tooling or infrastructure for large-scale or multi-language codebases</p></li><li><p>Regularly write and review code, and enjoy improving build systems, scripting CI pipelines, and refining developer tooling</p></li><li><p>Care deeply about developer velocity, reliability, and maintainability, and apply sound technical judgment to improve them</p></li><li><p>Are energized by tightening feedback loops and making development feel effortless, fast, and enjoyable</p></li></ul><p><strong>ADDITIONAL REQUIREMENTS:</strong></p><ul><li><p>If there appears to be a fit, we'll reach out to schedule 2-3 short technicals. After, we'll schedule an onsite in our office, where you'll work on a small project, discuss ideas, and meet the team</p></li></ul><p><strong>COMPENSATION AND BENEFITS:</strong></p><p>The annual compensation range for this role is listed below.</p><p><strong>Annual Salary:</strong></p><p>$140,000 - $225,000 USD</p><p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p><p>Base salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/cursor/f7dd8f73-e204-4e34-bb4a-2e7fccc4f3f8",
-    "postedAt": "2026-11-10T00:13:20.725Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-15T05:03:03.938Z",
     "source": "ashby"
   },
   {
