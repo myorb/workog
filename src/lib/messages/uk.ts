@@ -260,6 +260,8 @@ export const uk = {
     employment: "Тип зайнятості",
     any: "Усі",
     anywhere: "Будь-де",
+    searchPlaces: "Пошук місця",
+    noPlaces: "Немає відповідних місць",
     allOf: (country: string) => `${country}: усі міста`,
     submit: "Показати вакансії",
     clear: "Скинути",

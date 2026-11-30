@@ -263,6 +263,8 @@ export const es = {
     employment: "Tipo de empleo",
     any: "Cualquiera",
     anywhere: "Cualquier lugar",
+    searchPlaces: "Buscar ubicación",
+    noPlaces: "Ningún lugar coincide",
     allOf: (country: string) => `Todo ${country}`,
     submit: "Ver empleos",
     clear: "Borrar",

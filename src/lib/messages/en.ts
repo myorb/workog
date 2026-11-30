@@ -265,6 +265,8 @@ export const en = {
     employment: "Employment",
     any: "Any",
     anywhere: "Anywhere",
+    searchPlaces: "Search locations",
+    noPlaces: "No matching places",
     allOf: (country: string) => `All of ${country}`,
     submit: "Show jobs",
     clear: "Clear",

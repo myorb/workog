@@ -111,7 +111,7 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
           </div>
 
           <label class="field-label" for="filter-location">{mf.location}</label>
-          <div class="select">
+          <div class="select combo" data-search={f.searchPlaces} data-none={f.noPlaces}>
             <select id="filter-location" name="place">
               <option value="">{f.anywhere}</option>
               {placeGroups.map((g) => (
@@ -144,7 +144,7 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
           </div>
 
           <label class="field-label" for="filter-location">{f.location}</label>
-          <div class="select">
+          <div class="select combo" data-search={f.searchPlaces} data-none={f.noPlaces}>
             <select id="filter-location" name="place">
               <option value="">{f.anywhere}</option>
               {
@@ -343,6 +343,158 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
     });
     update();
 
+    // The location list is long, so it gets a search box. A native select can't hold one, so the
+    // select stays (hidden) as the form's value and a button + filterable list stand in for it.
+    for (const wrap of form.querySelectorAll(".combo")) {
+      const select = wrap.querySelector("select");
+      const id = select.id;
+      const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "combo-toggle";
+      toggle.id = id + "-toggle";
+      toggle.setAttribute("aria-haspopup", "listbox");
+      toggle.setAttribute("aria-expanded", "false");
+      const panel = document.createElement("div");
+      panel.className = "combo-panel";
+      panel.hidden = true;
+      const search = document.createElement("input");
+      search.type = "search";
+      search.className = "combo-search";
+      search.placeholder = search.ariaLabel = wrap.dataset.search;
+      search.autocomplete = "off";
+      search.setAttribute("role", "combobox");
+      search.setAttribute("aria-expanded", "true");
+      search.setAttribute("aria-controls", id + "-list");
+      const list = document.createElement("ul");
+      list.className = "combo-list";
+      list.id = id + "-list";
+      list.setAttribute("role", "listbox");
+      const empty = document.createElement("li");
+      empty.className = "combo-empty";
+      empty.textContent = wrap.dataset.none;
+      empty.hidden = true;
+
+      // one entry per option; group headers hide when none of their options match
+      const items = [];
+      let n = 0;
+      const addOption = (opt, group) => {
+        const li = document.createElement("li");
+        li.id = `${id}-opt-${n++}`;
+        li.setAttribute("role", "option");
+        li.textContent = opt.textContent;
+        li.dataset.value = opt.value;
+        list.append(li);
+        items.push({ li, value: opt.value, text: fold(opt.textContent + " " + (group?.label ?? "")), group });
+      };
+      const groups = [];
+      for (const child of select.children) {
+        if (child instanceof HTMLOptGroupElement) {
+          const head = document.createElement("li");
+          head.className = "combo-group";
+          head.setAttribute("role", "presentation");
+          head.textContent = child.label;
+          list.append(head);
+          const group = { label: child.label, head };
+          groups.push(group);
+          for (const opt of child.children) addOption(opt, group);
+        } else addOption(child);
+      }
+      list.append(empty);
+      panel.append(search, list);
+      select.hidden = true;
+      select.tabIndex = -1;
+      wrap.prepend(toggle);
+      wrap.append(panel);
+      // the field label now points at the button
+      form.querySelector(`label[for="${id}"]`)?.setAttribute("for", toggle.id);
+
+      let active = null;
+      const visible = () => items.filter((i) => !i.li.hidden);
+      const setActive = (item) => {
+        active?.li.classList.remove("active");
+        active = item;
+        if (!item) return search.removeAttribute("aria-activedescendant");
+        item.li.classList.add("active");
+        search.setAttribute("aria-activedescendant", item.li.id);
+        item.li.scrollIntoView({ block: "nearest" });
+      };
+      const filter = () => {
+        const q = fold(search.value.trim());
+        for (const i of items) i.li.hidden = !!q && !i.text.includes(q);
+        for (const g of groups) g.head.hidden = items.every((i) => i.group !== g || i.li.hidden);
+        const shown = visible();
+        empty.hidden = shown.length > 0;
+        setActive(q ? shown[0] ?? null : shown.find((i) => i.value === select.value) ?? null);
+      };
+      const sync = () => {
+        toggle.textContent = select.selectedOptions[0]?.textContent ?? "";
+        for (const i of items) i.li.setAttribute("aria-selected", String(i.value === select.value));
+      };
+      const open = () => {
+        panel.hidden = false;
+        toggle.setAttribute("aria-expanded", "true");
+        search.value = "";
+        filter();
+        search.focus();
+      };
+      const close = (refocus) => {
+        if (panel.hidden) return;
+        panel.hidden = true;
+        toggle.setAttribute("aria-expanded", "false");
+        if (refocus) toggle.focus();
+      };
+      const pick = (item) => {
+        if (item.value !== select.value) {
+          select.value = item.value;
+          select.dispatchEvent(new Event("change", { bubbles: true }));
+        }
+        close(true);
+      };
+
+      toggle.addEventListener("click", () => (panel.hidden ? open() : close(true)));
+      toggle.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          e.preventDefault();
+          open();
+        }
+      });
+      search.addEventListener("input", filter);
+      search.addEventListener("keydown", (e) => {
+        const shown = visible();
+        const at = shown.indexOf(active);
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          e.preventDefault();
+          const next = e.key === "ArrowDown" ? Math.min(at + 1, shown.length - 1) : Math.max(at - 1, 0);
+          setActive(shown[next] ?? null);
+        } else if (e.key === "Enter") {
+          e.preventDefault(); // don't submit the form
+          if (active) pick(active);
+        } else if (e.key === "Escape") {
+          e.preventDefault();
+          close(true);
+        } else if (e.key === "Tab") close(false);
+      });
+      // mousedown so the search keeps focus until the pick
+      list.addEventListener("mousedown", (e) => {
+        e.preventDefault();
+        const item = items.find((i) => i.li === e.target.closest("[role=option]"));
+        if (item) pick(item);
+      });
+      list.addEventListener("mousemove", (e) => {
+        const item = items.find((i) => i.li === e.target.closest("[role=option]"));
+        if (item && item !== active) setActive(item);
+      });
+      document.addEventListener("pointerdown", (e) => {
+        if (!wrap.contains(e.target)) close(false);
+      });
+      // keep the button in step with the select: picks, form reset, restored back-navigation values
+      select.addEventListener("change", sync);
+      form.addEventListener("reset", () => setTimeout(sync));
+      addEventListener("pageshow", sync);
+      sync();
+    }
+
     // Collapsed by default on phones so the jobs stay above the fold; always open on wider screens
     const narrow = matchMedia("(max-width: 640px)");
     const sync = () => (details.open = !narrow.matches);
@@ -411,6 +563,34 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
     }
   }
 
+  /* Searchable location list: the button looks like the selects, the panel like their open list */
+  .combo :global(.combo-toggle) {
+    display: block; width: 100%; height: 38px; padding: 0 32px 0 11px; font: inherit; font-size: 15px; text-align: left;
+    color: var(--text); background: var(--control-bg); border: 1px solid var(--control-border); border-radius: 8px;
+    cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .combo :global(.combo-toggle:hover) { border-color: var(--control-hover); }
+  .combo :global(.combo-toggle:focus-visible) { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--ring); }
+  .combo :global(.combo-panel) {
+    position: absolute; z-index: 20; left: 0; right: 0; top: 100%; margin-top: 4px; padding: 4px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 12px 32px rgb(0 0 0 / 0.18);
+  }
+  .combo :global(.combo-panel[hidden]) { display: none; }
+  .combo select[hidden] { display: none; }
+  .combo :global(.combo-search) {
+    display: block; width: 100%; box-sizing: border-box; height: 34px; margin-bottom: 4px; padding: 0 10px; font: inherit; font-size: 14px;
+    color: var(--text); background: var(--control-bg); border: 1px solid var(--control-border); border-radius: 7px;
+  }
+  .combo :global(.combo-search:focus) { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--ring); }
+  .combo :global(.combo-list) { margin: 0; padding: 0; list-style: none; max-height: min(320px, 55vh); overflow-y: auto; }
+  .combo :global(.combo-list li[hidden]) { display: none; }
+  .combo :global(.combo-list [role="option"]) { padding: 5px 10px; border-radius: 6px; font-size: 14px; line-height: 1.4; cursor: pointer; }
+  .combo :global(.combo-list [role="option"].active) { background: var(--tag); }
+  .combo :global(.combo-list [aria-selected="true"]) { color: var(--accent); font-weight: 600; }
+  .combo :global(.combo-group) { padding: 8px 10px 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+  .combo :global(.combo-empty) { padding: 8px 10px; font-size: 14px; color: var(--muted); }
+
   /* Radio groups drawn as buttons; the inputs stay in the tab order */
   input[type="radio"] { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
   .segmented, .chips { margin-bottom: 14px; }
@@ -463,7 +643,9 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
     /* the button above already says "Filters" */
     .title { visibility: hidden; }
     .filters[open] > summary::after { margin-top: 3px; transform: rotate(-135deg); }
-    select { height: 44px; font-size: 16px; }
+    select, .combo :global(.combo-toggle) { height: 44px; font-size: 16px; }
+    /* 16px keeps iOS from zooming in on focus */
+    .combo :global(.combo-search) { height: 40px; font-size: 16px; }
     .segmented span { padding: 9px 8px; font-size: 15px; }
     .chips span { padding: 9px 8px; font-size: 15px; }
     .submit { height: 46px; }
