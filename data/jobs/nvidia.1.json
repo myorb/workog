@@ -629,6 +629,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Silicon-Security-Architect_JR2005598-1",
     "postedAt": "2025-10-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -2936,6 +2938,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Network-Modeling-Architect---Networking_JR2018013",
     "postedAt": "2026-05-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -4639,6 +4643,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-High-Performance-System-Architect_JR2021493",
     "postedAt": "2026-07-20T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -4982,6 +4988,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Security-Architect_JR2021941-1",
     "postedAt": "2026-08-31T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -5863,24 +5871,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:nvidia:JR2023143",
-    "slug": "nvidia-senior-security-engineer-infrastructure-security-engineering-dgx-cloud-jr2023143",
-    "company": "nvidia",
-    "title": "Senior Security Engineer, Infrastructure Security Engineering - DGX Cloud",
-    "locations": [
-      "Canada, Remote"
-    ],
-    "remote": true,
-    "category": "engineering",
-    "descriptionHtml": "<p>NVIDIA DGX Cloud is the AI supercomputing-as-a-service substrate designed to power the next generation of AI and industrial-scale breakthroughs. As a Security Engineer within our Infrastructure Security Engineering organization, you will not just help \"secure\" our platform—you will architect and build the foundational security primitives that protect massive-scale GPU clusters. You will design automated, resilient security systems that help ensure the integrity of our omni-cloud and on-premise AI infrastructure.</p><p><b>What You Will Be Doing: </b></p><ul><li><p>Security Engineering: Design, build, and integrate production-grade security services. You will focus on the engineering of security products—transforming third-party and open-source tools into seamless, API-driven components of the DGX Cloud security stack.</p></li><li><p>Automated Policy Enforcement: Shift security \"left\" by developing Infrastructure as Code and Policy as Code to automate security enforcement and compliance at the speed of cloud-scale deployment.</p></li><li><p>Orchestration Security &amp; Guardrails: Architect and implement the security control plane. You will engineer automated guardrails, controllers, and runtime security policies that validate and enforce the integrity of tenant boundaries.</p></li><li><p>Security-as-a-Service Approach: Designing and operating security services as a scalable platform. Building \"self-service\" security primitives (e.g., Identity-as-a-Service, automated secrets management, and real-time scanning APIs) that allow developer teams to move fast.</p></li><li><p>Security Tooling &amp; Lifecycle: Develop internal security frameworks and automated response systems. Responsible for the full software development lifecycle (SDLC) of the security tools, including testing, deployment, and maintenance.</p></li><li><p>Threat Modeling &amp; System Design: Conduct deep-dive threat models on complex distributed systems and the DGX Cloud stack, identifying architectural gaps in security and engineering the solutions to close them.</p></li><li><p>Multi-Functional Collaboration: Partner with DGX Cloud platform teams, broader NVIDIA security teams, and product engineering to understand their needs and build paved paths that seamlessly embed security into the CI/CD pipeline and the hardware lifecycle.</p></li></ul><p><b>What We Need to See: </b></p><p>We are looking for high-caliber engineers with deep spikes of expertise in a few of these areas and the intellectual curiosity to dive into the rest. If your experience aligns with the core of this role—building resilient security systems—and you can show us how, we want to hear from you!</p><ul><li><p>Infrastructure Engineering: Experience (typically 8+ years) in SRE, Software Engineering, and Infrastructure Security. You focus on building systemic solutions rather than performing manual operations or \"tool administration.\"</p></li><li><p>Production-Grade Coding: A strong software engineering background with the ability to write clean, maintainable, and well-tested code. You should be comfortable building and maintaining production service at scale.</p></li><li><p>Distributed Systems Expertise: Understanding of cloud-native architecture, container orchestration (Kubernetes), and the security challenges inherent in high-throughput, low-latency environments.</p></li><li><p>Platformizing Security: Transform complex security requirements into consumable internal services. You will focus on the \"Developer Experience\" of security, ensuring that our infrastructure security controls are delivered as robust, API-first platforms that integrate seamlessly with NVIDIA’s internal engineering workflows.</p></li><li><p>Security Product Integration: Proven track record of taking complex security products (AuthN/AuthZ, Vaulting, Scanning, IDS) and integrating them into an automated infrastructure via APIs and custom glue-code.</p></li><li><p>Linux Internals: Strong hands-on experience with Linux systems security, including kernel-level primitives (eBPF, AppArmor, or SELinux).</p></li><li><p>Foundation: Bachelor’s degree in Computer Science, Engineering, or a related technical field (or equivalent experience).</p></li></ul><p><b>Ways To Stand Out from the Crowd:</b></p><ul><li><p>HPC/AI Security: Experience securing high-performance computing environments, RDMA-based networks, or GPU-specific security challenges.</p></li><li><p>Cloud-Native Identity: Expertise in workload identity frameworks (e.g., SPIFFE/SPIRE) and hardware-root-of-trust (TPM/HSM) integration.</p></li><li><p>Open Source Impact: Notable contributions to security-focused open-source projects or a track record of engineering-focused security research. How have you represented and helped advance the industry?</p></li></ul>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />170,000 CAD – 220,000 CAD for Level 4; and 225,000 CAD – 275,000 CAD for Level 5.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until November 8, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Remote/Senior-Security-Engineer--Infrastructure-Security-Engineering---DGX-Cloud_JR2023143-1",
-    "postedAt": "2026-11-04T00:00:00.000Z",
-    "firstSeenAt": "2026-11-04T22:28:01.524Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-16T05:03:35.318Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:nvidia:JR2023172",
     "slug": "nvidia-developer-relations-manager-higher-education-and-research-foundational-ai-jr2023172",
     "company": "nvidia",
@@ -6645,25 +6635,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Cybersecurity-Risk-Program-Manager--Ops-Supply-Chain_JR2024195",
     "postedAt": "2026-11-20T00:00:00.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2024199",
-    "slug": "nvidia-senior-product-manager-kubernetes-accelerated-runtime-jr2024199",
-    "company": "nvidia",
-    "title": "Senior Product Manager, Kubernetes Accelerated Runtime",
-    "locations": [
-      "US, CA, Santa Clara",
-      "US, WA, Seattle"
-    ],
-    "remote": false,
-    "category": "product",
-    "descriptionHtml": "<p>Running GPU-accelerated Kubernetes reliably is deceptively hard. A small change to a driver, kernel, operator, or Kubernetes version can break a cluster in ways that are painful to diagnose and expensive to reproduce. AI Cluster Runtime (AICR) is NVIDIA's open source project to define a validated, reproducible software stack that can go into every AI cluster, published as version-locked recipes customers can trust through end-to-end supply-chain provenance.</p><p>NVIDIA is hiring a product manager to lead the accelerated runtime that defines every GPU Kubernetes cluster. You'll set the direction for the NVIDIA AICR project and grow it into how the industry runs NVIDIA's software stack on Kubernetes, growing its coverage across accelerators, clouds, and workloads. The role also represents AICR to customers, partners, and the open-source community. Want to bring GPU infrastructure to life and power NVIDIA innovation? We'd love to hear from you!</p><p><b>What we need to see:</b></p><p>The mission is ambitious: make NVIDIA's accelerated software stack the runtime that powers every GPU Kubernetes cluster! This role will:</p><ul><li><p>Own AICR and related technologies, set product direction, and standardize how customers and partners run NVIDIA's GPU software stack on Kubernetes.</p></li><li><p>Expand coverage across accelerators, clouds, and workloads, from training and inference to agentic AI.</p></li><li><p>Keep the stack current and trustworthy, turning NVIDIA's validation into recipes that customers can deploy with supply-chain confidence.</p></li><li><p>Represent AICR and other NVIDIA projects to customers and partners, and lead their growth in the open-source community.</p></li></ul><p><b>What We Need to See:</b></p><p>We're looking for an experienced product manager who can go deep on GPU infrastructure and lead an open-source project in the open.</p><ul><li><p>12+ years in technical product management across cloud infrastructure, Kubernetes, or developer and platform tooling.</p></li><li><p>A bachelor's or master's degree in a relevant field, or equivalent experience.</p></li><li><p>Depth in the Kubernetes GPU stack: cluster provisioning and lifecycle, operators and drivers, scheduling, and the compatibility failure modes across kernel, driver, OS, and Kubernetes versions.</p></li><li><p>Experience with GitOps and cluster configuration delivery (Helm, Argo CD, Flux, or equivalent tools) and the realities of shipping configuration that has to be reproducible.</p></li><li><p>A track record of contributing to open-source projects, including community strategy and external presence such as conference talks or technical writing.</p></li></ul><p><b>Ways to Stand Out from the crowd:</b></p><p>We're especially interested in candidates who also bring experience:</p><ul><li><p>Hands-on work with NVIDIA GPU infrastructure, DGX systems, the GPU Operator, or GPU-aware Kubernetes scheduling.</p></li><li><p>Software supply-chain security: SLSA, SBOMs, Sigstore or Cosign, or reproducible builds.</p></li><li><p>Packaging and distributing a sophisticated software stack (operators, drivers, platform components) across clouds and hardware.</p></li><li><p>Owning or contributing to a widely adopted cloud-native or CNCF open-source project.</p></li></ul><p>Widely considered to be one of the technology world's most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, explore the opportunities available to you and your family at <a href=\"http://www.nvidiabenefits.com\">www.nvidiabenefits.com</a> </p><p>#LI-Hybrid</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />208,000 USD – 327,750 USD for Level 5; and 240,000 USD – 379,500 USD for Level 6.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until November 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager--Kubernetes-Accelerated-Runtime_JR2024199",
-    "postedAt": "2026-10-30T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-11-13T15:50:24.900Z",
-    "closedAt": "2026-11-16T05:03:35.318Z",
     "source": "workday"
   },
   {
@@ -8915,6 +8886,22 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2026579",
+    "slug": "nvidia-senior-product-development-engineer-jr2026579",
+    "company": "nvidia",
+    "title": "Senior Product Development Engineer",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>NVIDIA is a leading provider of cutting-edge technology solutions in the semiconductor industry! We specialize in the development and enhancement of integrated circuits (ICs) for a wide range of applications, including consumer electronics, automotive, and telecommunications. Our team is dedicated to innovation, quality, and pushing the boundaries of what is possible in the world of microelectronics. We are seeking a highly skilled and motivated Product Development engineer to drive bring up of innovative SOCs through collaboration with external vendors, design and production teams.</p><br /><p><b>What you'll be doing:</b></p><ul><li>Serve as the primary technical interface between ATE and internal partners for test strategy, ATE bring-up, and silicon qualification, driving alignment on PDE char plan, DFT coverage &amp; engineering FA for root-cause &amp; preventive action.</li><li>Define &amp; drive PDE Silicon characterization plans covering key tests (scan, mbist, IObist, functional) &amp; features covering analog mixed-signal designs.</li><li>Ensure robust test yields are achieved going from NPI to high volume manufacturing. Test yield distractors are debugged &amp; resolved systematically to achieve the target yields.</li><li>Finalize overall reliability QUAL stress conditions based on product usage covering embedded, commercial, industrial &amp; automotive needs.</li><li>Drive all aspects of stress testing of silicon from wafer-level to pkg. level covering silicon+pkg level reliability qualification &amp; testing associated with it.</li><li>Ensure Burn-in needs for the product are evaluated, supported &amp; deployed in NPI &amp; MP phase.</li><li>Analyze &amp; automate aging data from HTOL/pkg. qual/DVS testing &amp; guide the team on further debug steps for further failure analysis.</li><li>Drive true failures from reliability evaluation to closure w/ final FA report, working with FA &amp; foundry teams.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>Bachelor's degree in Electrical Engineering (or equivalent experience) and 5+ years of relevant experience</li><li>Analytical and problem-solving skills, especially in solving ATE test failures with root-cause analysis.</li><li>Hands on experience of debugging chip level failures on ATE platform &amp; drive FA to closure.</li><li>Good understanding &amp; experience of SOC / Silicon qualifications covering exposure to HTOL, ESD/LU, HTS, TC, HAST etc.</li><li>Exposure to both Teradyne and Advantest platforms is a plus</li></ul><br /><p>With highly competitive salaries and a comprehensive benefits package, NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most brilliant and talented people in the world working for us. Are you creative and autonomous, with a genuine passion for technology? We want to hear from you.</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />138,750 USD – 266,500 USD for Level 3; and 172,500 USD – 325,000 USD for Level 4.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Development-Engineer_JR2026579",
+    "postedAt": "2026-11-29T00:00:00.000Z",
+    "firstSeenAt": "2026-11-30T05:03:38.998Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2026580",
     "slug": "nvidia-business-development-management-intern-2027-jr2026580",
     "company": "nvidia",
@@ -10232,6 +10219,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Manager--Firmware-Engineering_JR2028142",
     "postedAt": "2026-11-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -12447,6 +12436,22 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2030028",
+    "slug": "nvidia-senior-capacity-planner-repair-operations-jr2030028",
+    "company": "nvidia",
+    "title": "Senior Capacity Planner - Repair Operations",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": false,
+    "category": "operations",
+    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.</p><br /><p>Are you ready to drive the future of global repair operations? At NVIDIA, we are seeking an ambitious Senior Capacity Manager to develop world-class capacity models and expand our repair operations. Our team handles exponential growth across nine locations worldwide, and this role is pivotal in ensuring our continued scalability and success. Join us in Santa Clara, CA, and be part of a collaborative environment where your contributions will make a significant impact!</p><br /><p><b>What you'll be doing:</b></p><ul><li>Develop and maintain detailed capacity models that convert repair forecasts into requirements for test equipment, labor, tooling, and floor space across global repair sites.</li><li>Model end-to-end repair processes to determine available capacity, incorporating key factors such as test times, process cycle times, yields, rework, equipment utilization, and efficiency.</li><li>Identify bottlenecks and capacity constraints, quantify their impact, and recommend improvements to optimize efficiency and utilization.</li><li>Build scenario-based models to evaluate demand growth, product mix changes, shift patterns, equipment availability, and process improvements for both short- and long-term capacity planning.</li><li>Collaborate with Industrial Engineering, Manufacturing Engineering, Repair Operations, and contract manufacturers to validate capacity assumptions, monitor performance, and identify future capacity gaps.</li><li>Support equipment investment and facility expansion decisions through data-driven capacity analysis, dashboards, and actionable recommendations.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>More than 12 years of experience in manufacturing capacity planning, industrial engineering, operations research, or manufacturing analytics.</li><li>Bachelor's degree in Engineering, Industrial Engineering, Operations Research, Supply Chain, or equivalent experience</li><li>Demonstrated hands-on experience in developing complex, data-driven capacity models for manufacturing, assembly, test, or repair operations.</li><li>Strong understanding of manufacturing capacity concepts, including cycle times, efficiency, equipment utilization, yields, bottleneck analysis, and overall equipment efficiency (OEE).</li><li>Advanced analytical and quantitative skills, with expert-level Excel modeling capabilities and Anaplan, or comparable analytical tools.</li><li>Experience in converting demand forecasts and product mix into equipment, labor, tooling, and facility capacity needs.</li><li>Proven ability to analyze large operational datasets, develop scenario and sensitivity models, and translate complex analysis into actionable repair network design recommendations.</li><li>Strong cross-functional collaboration, problem-solving, and communication skills, with the ability to drive projects independently and influence internal teams and external manufacturing partners.</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>Experience in semiconductor, GPU, server, high-performance computing, electronics manufacturing, or complex hardware repair and remanufacturing operations.</li><li>Direct experience in modeling test station capacity, test cycle times, shared equipment constraints, and product-specific test requirements.</li><li>Proficiency in developing discrete-event simulations, optimization models, or advanced factory capacity planning tools.</li><li>Advanced skills in Python, SQL, Power BI, Tableau, or simulation tools such as Arena, AnyLogic, or FlexSim.</li><li>Experience in supporting capital equipment planning, factory layout optimization, facility footprint planning, and multi-site capacity expansion and knowledge of Lean manufacturing, Theory of Constraints, Six Sigma, or other industrial engineering methodologies.</li></ul><br /><p>Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family <a href=\"http://www.nvidiabenefits.com/\"><u>www.nvidiabenefits.com/</u></a></p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 165,000 USD – 312,000 USD.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Capacity-Planner---Repair-Operations_JR2030028",
+    "postedAt": "2026-11-29T00:00:00.000Z",
+    "firstSeenAt": "2026-11-30T05:03:38.998Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2030051",
     "slug": "nvidia-developer-relations-manager-federal-cybersecurity-jr2030051",
     "company": "nvidia",
@@ -12579,6 +12584,21 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Collective-Communication-and-Network-Performance_JR2030158",
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2030183",
+    "slug": "nvidia-senior-manager-service-planning-jr2030183",
+    "company": "nvidia",
+    "title": "Senior Manager, Service Planning",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": false,
+    "descriptionHtml": "<p>We are looking for a Senior Manager, Service Planning to join our Service Supply Planning team. The service planning team at Nvidia is responsible for defining the supply process flows, tools, vendor requirements and providing supply commits for product repairs. An individual in this role will drive a world class supply chain for our growing business, mentor and provide direction to employees, monitor work quality and coaching on performance. This individual should also apply a continuous improvement/growth mindset and use industry best practices to optimize overall performance.</p><br /><p><b>What You'll Be Doing:</b></p><ul><li>Work with business leaders to develop weekly, monthly, and quarterly supply plans and provide guidance on supply shortfalls and/or excess inventory position</li><li>Own business operations for all repair activities. This entails managing repair build plans, working closely with business unit and demand planning team to provide repair product supply based on demand priorities</li><li>Lead, coach and develop a team of high caliber service planning professionals capable of solving day to day operational issues and reach long term performance goals</li><li>Effectively distribute workload of team and monitor performance against established objectives and key results</li><li>You will work with the program managers &amp; engineers to develop repair ramp plans for products from production to end of life.</li><li>Manage supply plans across multiple CMs and ODMs.</li><li>Develop and utilize advanced analytics to understand the impact of changes to repair planning assumptions and provide alternatives to business leaders</li><li>Partner with cross-functional teams like materials, engineering, and capacity planning to understand constraints and identify process and system improvement opportunities</li><li>Identify and measure key performance indicators</li></ul><br /><p><b>What We Need To See:</b></p><ul><li>Progressive experience with supply chain management fields and capacity planning</li><li>MBA combined with undergraduate degree in industrial engineering, science, or business (or equivalent experience).</li><li>10+ overall years of related experience, 5+ years of experience leading a team</li><li>Experience in ERP System (SAP preferably) along with a high proficiency in MS Office Software</li><li>Experience in a fast-paced production environment with various constraints</li><li>Be able to work and communicate with senior executive level staff</li><li>Ability to deliver results in a multifaceted and matrix work environment</li></ul><br /><p><b>Ways to stand Out from the crowd:</b></p><ul><li>Proactive and results driven with high attention to detail and be flexible</li><li>Extensive experience on boards and servers in the datacenter space</li><li>Self-starter with a demeanor for growth and continuous learning</li><li>Can find creative, out-of-the-box solutions and approaches to complex problems</li><li>Understand theoretical frameworks from APICS and likes to apply them to real-world problems</li></ul><br /><p>NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most hard-working and passionate people in the world working for us. If you're creative and passionate about developing cloud services we want to hear from you!.</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 183,750 USD – 364,000 USD.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Service-Planning_JR2030183",
+    "postedAt": "2026-11-29T00:00:00.000Z",
+    "firstSeenAt": "2026-11-30T05:03:38.998Z",
     "source": "workday"
   },
   {
@@ -12794,6 +12814,22 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Senior-Mask-Layout-Design-Engineer_JR2030301",
     "postedAt": "2026-11-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2030312",
+    "slug": "nvidia-senior-system-software-performance-engineer-jr2030312",
+    "company": "nvidia",
+    "title": "Senior System Software Performance Engineer",
+    "locations": [
+      "Israel, Tel Aviv"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation fueled by groundbreaking technology—and exceptional people. We are looking for a Software Performance Engineer to join our Performance Verification team. In this role, you will work closely with NVIDIA's software development and architecture teams responsible for Ethernet AI solutions, gaining deep expertise in NVIDIA's industry-leading products and technologies while driving the performance and quality of next-generation networking solutions.</p><p><b>What you'll be doing:</b></p><ul><li>Collaborate with an international team of software engineers to develop and validate NVIDIA networking products.</li><li>Design, develop, and maintain automated performance verification environments for cutting-edge hardware and software.</li><li>Identify, analyze, and troubleshoot software defects, performance bottlenecks, and quality issues.</li><li>Drive performance, quality, and stability improvements for software acceleration solutions.</li><li>Work closely with development and architecture teams to validate new features and optimize system performance.</li><li>Stay up to date with industry best practices, emerging technologies, and advancements in software verification and performance engineering.</li></ul><p><b><br />What we need to see:</b></p><ul><li>B.Sc. in Computer Science, Computer Engineering, Electrical Engineering, or a related field (or equivalent practical experience).</li><li>5+ years of Strong programming skills in Python.</li><li>Knowledge of networking and compute infrastructure, including servers, switches, routers, and TCP/UDP networking.</li><li>Understanding of performance optimization and infrastructure deployment for high-performance systems.</li><li>Strong software engineering, coding, design, and problem-solving skills.</li><li>Ability to take ownership of features and deliver independently.</li><li>Good understanding of Linux operating system concepts.</li></ul><p><b><br />Ways to stand out from the crowd:</b></p><ul><li>Experience with performance testing methodologies and performance analysis.</li><li>Experience leading technical projects or cross-functional initiatives.</li><li>Excellent communication and collaboration skills.</li><li>Knowledge of networking technologies such as Ethernet, VLANs, TCP/IP, QoS, and Layer 2/Layer 3 protocols.</li><li>Experience with software testing methodologies, automation frameworks, and Python-based test development.</li></ul><p><br />With competitive salaries and a generous benefits package, NVIDIA is widely considered one of the technology world's most desirable employers. We have some of the most forward-thinking and hardworking engineers in the world, and our engineering teams continue to grow rapidly. If you're a creative, autonomous engineer with a passion for solving complex technical challenges, we'd love to hear from you.</p><p><br />NVIDIA is committed to fostering a diverse work environment and is proud to be an equal opportunity employer. We highly value diversity in our current and future employees and do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status, or any other characteristic protected by law.</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-System-Software-Performance-Engineer_JR2030312",
+    "postedAt": "2026-11-30T00:00:00.000Z",
+    "firstSeenAt": "2026-11-30T05:03:38.998Z",
     "source": "workday"
   },
   {
@@ -13045,6 +13081,22 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer---AV-Platform_JR2030679",
     "postedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2030763",
+    "slug": "nvidia-senior-product-manager-distributed-process-simulation-jr2030763",
+    "company": "nvidia",
+    "title": "Senior Product Manager, Distributed Process Simulation",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": true,
+    "category": "product",
+    "descriptionHtml": "<p>NVIDIA is seeking a Senior Product Manager to lead the strategic development of libraries, frameworks, and skills for distributed process simulation within the Omniverse team. This role focuses on simulating the coordinated operation of industrial automation equipment controlled by PLCs and SCADA systems alongside mixed fleets of robots from multiple manufacturers, spanning mobile manipulators, autonomous mobile robots, and fixed robotic arms. We seek a high-impact product leader to advance Physical AI-enabled simulation, planning, and orchestration. These capabilities will help industrial software developers, systems integrators, and customers design, validate, and optimize factory and warehouse processes—from individual workcells to facility-wide operations.</p><br /><h2><b>What You’ll Be Doing:</b></h2><p>Lead product strategy and execution for NVIDIA Omniverse libraries that enable distributed simulation of industrial processes, automation systems, and heterogeneous robot fleets. Deliver capabilities that connect equipment behavior, control logic, robot actions, and material flow into coordinated simulations.</p><ul><li>Define and be responsible for the roadmap, use cases, and developer journeys for distributed process simulation in factories and warehouses.</li><li>Enable developers to simulate orchestration across PLC-controlled equipment, SCADA systems, and robotic systems from various manufacturers with different embodiments and capabilities.</li><li>Prioritize capabilities for connecting simulation environments with industrial control systems, robot fleet managers, and production and warehouse orchestration software.</li><li>Drive requirements for synchronizing distributed simulations, including timing, state exchange, equipment interfaces, and coordination across simulation and control systems.</li><li>Help customers validate control logic and coordination strategies, identify bottlenecks, and evaluate throughput, utilization, and recovery from disruptions before deployment.</li><li>Translate customer and developer needs into clear, prioritized requirements, partnering with engineering on execution and technical trade-offs.</li><li>Build alignment across engineering, research, ecosystem partners, and go-to-market teams, serving as a voice of the developer.</li><li>Develop strategic roadmaps with quarterly milestones and measurable outcomes, and mentor junior PMs to grow product leadership capacity.</li></ul><br /><h2><b>What We Need To See:</b></h2><ul><li>8+ years in product management, including experience owning sophisticated software libraries or developer-facing platforms!</li><li>BS or MS in Mechanical Engineering, Mechatronics, Manufacturing Engineering, Computer Science, or equivalent experience.</li><li>Background in industrial automation, robotics, process simulation, manufacturing systems, or warehouse operations.</li><li>Understanding of how PLCs, SCADA systems, robot controllers, and fleet management systems coordinate equipment and material flow.</li><li>Familiarity with distributed simulation, co-simulation, discrete-event simulation, or software- and hardware-in-the-loop validation.</li><li>Proven ability to lead multi-functional product initiatives, navigate technical and business trade-offs, and deliver measurable customer value.</li><li>Strong strategic and systems thinking, with the ability to connect a long-term product vision to detailed requirements and execution.</li><li>Experience working across customers, developers, and technology partners to define interoperable software capabilities.</li></ul><br /><h2><b>Ways To Stand Out From The Crowd:</b></h2><ul><li>Background with virtual commissioning, industrial control integration, or simulation of coordinated production and logistics processes.</li><li>Experience with mixed-vendor robot fleets and coordination across different robot embodiments, fixed automation, and human-operated workflows.</li><li>Familiarity with industrial communication standards and interfaces, such as OPC UA, MQTT, or relevant industrial Ethernet protocols.</li><li>Experience evaluating orchestration strategies through metrics such as throughput, cycle time, work in progress, equipment utilization, and resilience to disruptions.</li><li>Experience bringing simulation or robotics developer tools to market in both startup and large enterprise settings.</li></ul><br /><p>For over 30 years, NVIDIA has pioneered breakthroughs in AI, graphics, and accelerated computing. At NVIDIA, you will be part of a team redefining the future of intelligent machines and industrial operations. NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most hard-working and dedicated people on the planet working for us. If you’re creative and passionate about technology, we want to hear from you!</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />157,500 USD – 312,000 USD for Level 4; and 195,000 USD – 377,000 USD for Level 5.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager--Distributed-Process-Simulation_JR2030763",
+    "postedAt": "2026-11-29T00:00:00.000Z",
+    "firstSeenAt": "2026-11-30T05:03:38.998Z",
     "source": "workday"
   }
 ]

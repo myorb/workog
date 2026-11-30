@@ -994,7 +994,7 @@
     "postedAt": "2026-11-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "missedRuns": 1,
+    "closedAt": "2026-11-30T05:03:38.998Z",
     "source": "workday"
   },
   {
@@ -2719,7 +2719,7 @@
     "postedAt": "2026-10-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "missedRuns": 1,
+    "closedAt": "2026-11-30T05:03:38.998Z",
     "source": "workday"
   },
   {
@@ -3233,6 +3233,8 @@
     "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Kulim/Packaging-Module-Development-Engineer_JR0287867",
     "postedAt": "2026-10-07T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -5195,7 +5197,7 @@
     "postedAt": "2026-10-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "missedRuns": 1,
+    "closedAt": "2026-11-30T05:03:38.998Z",
     "source": "workday"
   },
   {
@@ -6840,6 +6842,8 @@
     "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Intern-System-Software-Development-Engineer_JR0288820",
     "postedAt": "2026-11-11T00:00:00.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7538,6 +7542,24 @@
     "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--Firmware-Development-_JR0288969",
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-05T14:04:53.510Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
+    "source": "workday"
+  },
+  {
+    "id": "workday:intel:JR0288970",
+    "slug": "intel-graduate-talent-firmware-development-jr0288970",
+    "company": "intel",
+    "title": "Graduate Talent (Firmware Development)",
+    "locations": [
+      "Malaysia, Penang"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<h2><b>Job Details:</b></h2><h2>Job Description: </h2><p>At Intel, we create world-changing technology that enriches the lives of every person on Earth. For more than 50 years, Intel innovations have powered the computing breakthroughs that shape how people live, work, and connect.</p><p>The Physical AI, Client and Edge (PACE) organization within the Client Computing &amp; Physical AI Group (CCPG) is driving the next wave of intelligent computing by bringing Artificial Intelligence closer to where data is created and decisions are made. From intelligent edge devices and robotics to autonomous systems and AI-enabled industrial solutions, PACE develops technologies that enable the future of Physical AI.</p><p>As part of this mission, the Firmware &amp; Functional Safety Technologies (FFST) organization develops critical platform firmware technologies that power Intel's next-generation products. Firmware is where hardware and software come together, enabling silicon features, platform reliability, security, performance, and functional safety capabilities.</p><p>As a Graduate Talent in the Boot Firmware Engineering (BFE) team, you will work alongside experienced firmware engineers to develop and validate low-level platform firmware for Intel reference platforms. You will gain hands-on experience in platform initialization, silicon enablement, system debugging, firmware automation, and AI-assisted engineering workflows while contributing to technologies that power millions of computing devices worldwide.</p><p>What You Will Do</p><ul><li><ul><li>Develop, integrate, and validate boot firmware components for Intel client and edge computing platforms.</li><li>Participate in firmware architecture discussions, feature design reviews, and requirement definition activities.</li><li>Design and execute unit tests, integration tests, and platform validation methodologies to ensure robust firmware quality.</li><li>Investigate, debug, and root-cause hardware, firmware, and system-level issues using industry-standard debugging tools and methodologies.</li><li>Develop automation scripts and engineering tools to improve development efficiency, test coverage, and product quality.</li><li>Collaborate closely with silicon architects, hardware designers, software engineers, validation teams, and platform integrators across Intel's global engineering network.</li><li>Apply Generative AI and Agentic AI solutions to accelerate code development, debugging, validation, knowledge discovery, test creation, and engineering productivity.</li><li>Explore new approaches to AI-powered firmware engineering by leveraging autonomous AI agents, intelligent workflow automation, and large language models (LLMs).<br /> </li></ul></li></ul><h2><b>Qualifications:</b></h2><p>We are seeking passionate graduates who enjoy understanding how systems work from silicon to software and are excited to build the technologies behind tomorrow's intelligent devices.</p><p>Successful candidates often demonstrate a strong curiosity for both hardware and software and enjoy building things beyond academic coursework.</p><p>Minimum Qualifications</p><ul><li><ul><li>Bachelor's or Master's Degree in:<ul><li>Computer Engineering</li><li>Electrical &amp; Electronic Engineering</li><li>Computer Science</li><li>Embedded Systems</li><li>Mechatronics</li><li>Robotics</li><li>Related engineering disciplines</li></ul></li><li>Strong programming skills in one or more of the following:<ul><li>C</li><li>C++</li><li>Python</li></ul></li><li>Understanding of computer architecture, embedded systems, operating systems, and software development fundamentals.</li><li>Strong analytical thinking, debugging skills, and problem-solving abilities.</li><li>Effective communication and teamwork skills.</li><li>Passion for learning emerging technologies and solving challenging technical problems.</li></ul></li></ul><p>Preferred Qualifications</p><p>Candidates will have an advantage if they possess hands-on experience through personal projects, hackathons, internships, university projects, or open-source contributions involving:</p><p>Embedded and Hardware Projects</p><ul><li><ul><li>Arduino, ESP32, STM32, RP2040, PIC, MSP430, or similar microcontroller platforms.</li><li>Raspberry Pi, Jetson Orin Nano, BeagleBone, or other embedded Linux platforms.</li><li>Robotics, IoT, sensor integration, autonomous systems, drones, or industrial automation projects.</li><li>Embedded Linux, RTOS, device drivers, or bare-metal firmware development.</li></ul></li></ul><p>AI and Intelligent Systems</p><ul><li><ul><li>Machine Learning or AI projects using TensorFlow, PyTorch, OpenVINO, ONNX, or similar frameworks.</li><li>Edge AI deployment on embedded devices.</li><li>Computer vision, speech AI, robotics AI, or autonomous systems projects.</li><li>Experience using AI-assisted development tools such as GitHub Copilot, Cursor, Claude, ChatGPT, or other AI coding assistants.</li></ul></li></ul><p>Agentic AI and Engineering Productivity</p><ul><li><ul><li>Development of AI agents, autonomous workflows, retrieval-augmented generation (RAG) systems, or multi-agent applications.</li><li>Experience integrating LLMs into software applications or engineering workflows.</li><li>Building automation pipelines that leverage AI for testing, debugging, code generation, or data analysis.</li></ul></li></ul><p>Additional Differentiators</p><ul><li><ul><li>Active GitHub portfolio showcasing personal technical projects.</li><li>Participation in hackathons, maker communities, robotics competitions, engineering clubs, or open-source initiatives.</li><li>Demonstrated ability to take an idea from concept to working prototype.</li></ul></li></ul><p>We're especially interested in builders and makers. If you've spent your free time creating projects with Arduino, ESP32, Raspberry Pi, robotics kits, autonomous vehicles, smart home systems, AI-powered devices, or other embedded platforms, we'd love to hear about them. We value candidates who are curious, hands-on, and passionate about understanding how hardware and software work together to create intelligent systems. Experience using AI tools to accelerate development and solve complex engineering problems is highly desirable.</p><h2>Shift:</h2>Shift 1 (Malaysia)<h2>Primary Location: </h2>Malaysia, Penang<h2>Additional Locations:</h2><h2>Posting Statement:</h2>All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.<h2>Position of Trust</h2>N/A<p><b>Work Model for this Role</b></p>This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change.<p>*</p>ADDITIONAL INFORMATION:  Intel is committed to Responsible Business Alliance (RBA) compliance and ethical hiring practices. We do not charge any fees during our hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you are asked to pay any fees during our hiring process, please report this immediately to your recruiter.",
+    "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--Firmware-Development-_JR0288970",
+    "postedAt": "2026-11-30T00:00:00.000Z",
+    "firstSeenAt": "2026-11-30T05:03:38.998Z",
     "source": "workday"
   },
   {
@@ -8231,6 +8253,22 @@
     "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Silicon-Photonics-Foundry-Customer-Enablement-Leader_JR0289106",
     "postedAt": "2026-11-12T00:00:00.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:intel:JR0289113",
+    "slug": "intel-system-engineering-student-for-intel-kiryat-gat-jr0289113",
+    "company": "intel",
+    "title": "System Engineering student for Intel Kiryat Gat",
+    "locations": [
+      "Israel, Kiryat-Gat"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<h2><b>Job Details:</b></h2><h2>Job Description: </h2><p>Key Responsibilities<br />•\tFAB Sustaining Operations: Support day-to-day manufacturing tasks, monitor equipment/process health, and investigate excursions to ensure continuous, high-quality output.<br />•\tSupports equipment troubleshooting, maintenance, and qualification activities. Collaborate with engineering teams to optimize process control methodologies and ensure production targets are met.<br />•\tSmart Automation: Identify manual bottlenecks in our reporting and engineering workflows and develop robust scripts to automate them.<br />•\tAI and Data Integration: Build and implement AI-driven solutions to detect correlations and prepare data for advanced analysis, moving our team toward predictive methodologies.<br />•\tMultidisciplinary Problem Solving: Bridge the gap between physical manufacturing processes and software/data engineering, learning the physics and mechanics behind the data you analyze.</p><h2><b>Qualifications:</b></h2><p><u>Required Skills and Qualifications</u><br />•\tEducation: Currently pursuing a degree in Physics and Data Science, Physics and Computer Engineering, Industrial Engineering with a specialization in </p><p>Information Systems, or a related technical field.</p><p>•       with at least 3-4 semesters for graduation.<br />•\tProgramming Skills: Strong proficiency in Python for data manipulation and automation.<br />•\tData Fluency: Exceptional analytical skills with the ability to query, manipulate, and extract actionable insights from massive, complex manufacturing databases (e.g., SQL).<br />•\tAdaptability: A proven ability to step outside your core academic scope. You must be willing to learn the terminology, physics, and constraints of semiconductor manufacturing.<br />•\tInnovative Mindset: A self-starter who proactively looks for opportunities to optimize legacy processes with modern tech.<br /><br />Preferred Attributes<br />•\tExperience with machine learning libraries (e.g., Pandas, Scikit-learn) and data visualization tools.<br />•\tAn understanding of basic manufacturing principles, process control, or hardware architecture.<br />•\tAbility to work effectively in a fast-paced, multidisciplinary team environment.</p><h2>Shift:</h2>Shift 1 (Israel)<h2>Primary Location: </h2>Israel, Kiryat-Gat<h2>Additional Locations:</h2><h2>Posting Statement:</h2>All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.<h2>Position of Trust</h2>N/A<p><b>Work Model for this Role</b></p>This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change.<p>*</p>",
+    "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/System-Engineering-student-for-Intel-Kiryat-Gat_JR0289113",
+    "postedAt": "2026-11-29T00:00:00.000Z",
+    "firstSeenAt": "2026-11-30T05:03:38.998Z",
     "source": "workday"
   },
   {
@@ -9080,6 +9118,8 @@
     "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/System-Architect-for-Physical-AI_JR0289335",
     "postedAt": "2026-11-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-11-29T05:03:29.282Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
