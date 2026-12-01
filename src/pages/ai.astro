@@ -1,0 +1,212 @@
+---
+import Base from "../layouts/Base.astro";
+import { getCompanies, getLatestRun, getOpenJobs, getOpenMedicineJobs } from "../lib/jobs.ts";
+import { formatDate, formatDateTime } from "../lib/format.ts";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { articleFor, infoUrl } from "../lib/articles.ts";
+
+// English only: setup instructions for AI apps, which the MCP server answers in English
+const mcpUrl = new URL("/mcp", Astro.site).href;
+const marketplace = new URL("/claude/marketplace.json", Astro.site).href;
+const techJobs = (await getOpenJobs()).length;
+const medicalJobs = (await getOpenMedicineJobs()).length;
+const companies = (await getCompanies()).length;
+const run = await getLatestRun();
+const n = (k: number) => k.toLocaleString("en-US");
+
+const article = articleFor("/ai")!;
+const title = "Use Workog with AI";
+const description = `Connect Claude, ChatGPT, Cursor or any MCP app to Workog and ask it for jobs: ${n(techJobs)} tech jobs and ${n(medicalJobs)} jobs for doctors, updated daily. Free, no account.`;
+
+const json = (o: unknown) => JSON.stringify(o, null, 2);
+const setups = [
+  {
+    id: "claude",
+    name: "Claude (web, desktop, mobile)",
+    steps: [
+      "Open Settings → Connectors and choose Add custom connector.",
+      "Name it Workog and paste the server URL below. Leave the OAuth fields empty.",
+      "In a chat, turn Workog on from the tools menu and ask for jobs.",
+    ],
+    code: mcpUrl,
+  },
+  {
+    id: "claude-code",
+    name: "Claude Code",
+    steps: ["Install the plugin. It brings the server and a find-jobs skill, and runs on your machine."],
+    code: `claude plugin marketplace add ${marketplace}\nclaude plugin install workog@workog`,
+    alt: { label: "Or add only the server, by URL:", code: `claude mcp add --transport http workog ${mcpUrl}` },
+  },
+  {
+    id: "chatgpt",
+    name: "ChatGPT",
+    steps: [
+      "Turn on developer mode in Settings → Apps & Connectors → Advanced settings.",
+      "Create a connector with the server URL below and no authentication.",
+      "Pick Workog from the tools in a new chat.",
+    ],
+    code: mcpUrl,
+  },
+  {
+    id: "cursor",
+    name: "Cursor, VS Code, Windsurf and other MCP apps",
+    steps: ["Add Workog to the app's MCP configuration (for Cursor, ~/.cursor/mcp.json). Apps that only start local servers can run it from the repository with Node 20 or newer."],
+    code: json({ mcpServers: { workog: { url: mcpUrl } } }),
+    alt: {
+      label: "Local server instead of the URL (after cloning github.com/myorb/workog):",
+      code: json({ mcpServers: { workog: { command: "node", args: ["/path/to/workog/plugins/workog/server/dist/workog-mcp.mjs"] } } }),
+    },
+  },
+];
+
+const tools = [
+  { name: "search_jobs", does: "Finds open jobs by words in the title, company, employer, country, city, remote, technology, job function, employment type, medical specialty, career level, German state and how recently Workog first saw them. Returns up to 50 per call, with each job's Workog link." },
+  { name: "get_job", does: "Reads one posting in full: description, employer, employment type, salary when stated, dates and the link to apply on the employer's or job board's site. Says so when the job has closed." },
+  { name: "count_jobs", does: "Counts the jobs that match, broken down by company, city, country, technology, specialty, level and more. Also lists the values a filter accepts." },
+  { name: "market_summary", does: "Today's headline numbers with 30-day changes, each linked to its Workog page for citing." },
+];
+
+const prompts = [
+  { section: "Tech", text: "Find senior TypeScript or Node.js roles in Berlin or remote in Germany, posted this week. Read the best five and tell me which fit a principal engineer." },
+  { section: "Tech", text: "Which companies are hiring the most Rust engineers in Europe right now?" },
+  { section: "Tech", text: "Compare remote engineering jobs at Stripe, Cloudflare and Datadog: how many are open, and which countries do they accept?" },
+  { section: "Medicine", text: "Oberarzt Kardiologie in Bayern: what's open, and which hospitals are hiring?" },
+  { section: "Medicine", text: "Consultant anaesthetist jobs in the UK with a stated salary. Sort by pay and give me the apply links." },
+  { section: "Medicine", text: "Where in Europe are there the most jobs for residents in psychiatry, and how has that changed in the last month?" },
+];
+---
+
+<Base title={title} description={description} section="start" translated={false}>
+  <div class="wrap page">
+  <Breadcrumbs trail={[{ name: "Info", href: infoUrl }]} current={title} />
+  <h1>{title}</h1>
+  <p class="muted byline"><time datetime={article.date}>{formatDate(article.date, "en")}</time> · {article.tag}</p>
+  <p class="lede">
+    Ask your AI assistant for jobs and it searches Workog for you: {n(techJobs)} open tech jobs at {n(companies)} companies and {n(medicalJobs)} open jobs for doctors across Europe{run && <>, as of {formatDateTime(run.finishedAt, "en")}</>}. It works through Workog's <a href="https://modelcontextprotocol.io">MCP server</a>, which any app that speaks the Model Context Protocol can connect to. It's free, with no account and no key.
+  </p>
+
+  <div class="url-box">
+    <span class="muted">Server URL</span>
+    <code id="mcp-url">{mcpUrl}</code>
+    <button type="button" class="copy" data-copy={mcpUrl}>Copy</button>
+  </div>
+
+  <nav class="jump" aria-label="On this page">
+    <a href="#connect">Connect</a>
+    <a href="#ask">What to ask</a>
+    <a href="#tools">Tools</a>
+    <a href="#how">How it works</a>
+    <a href="#no-mcp">Without MCP</a>
+  </nav>
+
+  <section id="connect">
+    <h2>Connect your app</h2>
+    <div class="setups">
+      {setups.map((s) => (
+        <article id={s.id} class="setup">
+          <h3>{s.name}</h3>
+          <ol>{s.steps.map((step) => <li>{step}</li>)}</ol>
+          <div class="code"><pre><code>{s.code}</code></pre><button type="button" class="copy" data-copy={s.code}>Copy</button></div>
+          {s.alt && (
+            <>
+              <p class="muted alt">{s.alt.label}</p>
+              <div class="code"><pre><code>{s.alt.code}</code></pre><button type="button" class="copy" data-copy={s.alt.code}>Copy</button></div>
+            </>
+          )}
+        </article>
+      ))}
+    </div>
+    <p class="muted">Menu names change between app versions; if one has moved, look for "connectors", "MCP servers" or "tools" in the app's settings.</p>
+  </section>
+
+  <section id="ask">
+    <h2>What to ask</h2>
+    <p>Talk to it the way you'd brief a recruiter: the role, the level, where (or remote), and what matters most. The assistant picks the filters, reads the promising postings and comes back with a short list and apply links.</p>
+    <ul class="prompts">
+      {prompts.map((p) => (
+        <li><span class="tag">{p.section}</span> <q>{p.text}</q></li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="tools">
+    <h2>Tools the assistant gets</h2>
+    <table>
+      <thead><tr><th scope="col">Tool</th><th scope="col">What it does</th></tr></thead>
+      <tbody>
+        {tools.map((tool) => (
+          <tr><td><code>{tool.name}</code></td><td>{tool.does}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="muted">All four only read. The server can't apply for jobs, sign you up for anything or contact employers.</p>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ul>
+      <li><strong>The same data as the site.</strong> Workog fetches jobs once a day from companies' own careers sites, tech job boards, public job services (Bundesagentur für Arbeit, NHS Jobs, Arbetsförmedlingen, job-room.ch, EURES) and hospital groups. The server searches that run's open jobs, so a job can have closed since; <code>get_job</code> says when it has.</li>
+      <li><strong>Apply on the employer's site.</strong> Workog doesn't take applications. Every posting links to the original, and that's where you apply.</li>
+      <li><strong>Numbers you can cite.</strong> Counts are open jobs at Workog's last daily run, and <code>market_summary</code> gives each number with its date and page.</li>
+      <li><strong>Any language in, postings as written.</strong> Ask in your language. Medical postings are often in German, French or Swedish, and the assistant can summarise them for you.</li>
+      <li><strong>Private by design.</strong> No sign-in and no key. The server reads Workog's public job files and doesn't save what you search for. Your assistant app's own privacy terms still apply to your chat.</li>
+      <li><strong>Open source.</strong> The server is in <a href="https://github.com/myorb/workog/tree/main/plugins/workog">plugins/workog</a> on GitHub.</li>
+    </ul>
+  </section>
+
+  <section id="no-mcp">
+    <h2>Without MCP</h2>
+    <p>For assistants that browse the web, or for your own scripts:</p>
+    <ul>
+      <li><a href="/llms.txt">llms.txt</a>: a Markdown map of the site for language models.</li>
+      <li><a href="/llms-full.txt">llms-full.txt</a>: today's headline numbers in plain text.</li>
+      <li><a href="/api/v1/index.json">/api/v1/index.json</a>: every open job as JSON, one slim row each (title, employer, places, tags, dates), updated with each daily run.</li>
+    </ul>
+  </section>
+  </div>
+</Base>
+
+<script>
+  for (const b of document.querySelectorAll<HTMLButtonElement>("button.copy")) {
+    b.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(b.dataset.copy ?? "");
+        b.textContent = "Copied";
+      } catch {
+        b.textContent = "Select and copy";
+      }
+      setTimeout(() => (b.textContent = "Copy"), 1600);
+    });
+  }
+</script>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; max-width: 70ch; }
+  .url-box { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 20px 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+  .url-box code { font-size: 1.05rem; font-weight: 600; overflow-wrap: anywhere; flex: 1 1 auto; }
+  .jump { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 8px; }
+  section { margin-top: 40px; scroll-margin-top: 16px; }
+  .setups { display: grid; align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+  .setup { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; min-width: 0; scroll-margin-top: 16px; }
+  .setup h3 { margin: 0 0 8px; font-size: 1.1rem; }
+  .setup ol { padding-left: 20px; margin: 0 0 12px; }
+  .alt { margin: 12px 0 6px; font-size: 14px; }
+  .code { position: relative; }
+  pre { margin: 0; padding: 12px 72px 12px 12px; background: var(--tag); border-radius: 6px; overflow-x: auto; font-size: 13px; line-height: 1.5; }
+  .code .copy { position: absolute; top: 6px; right: 6px; }
+  button.copy { font: inherit; font-size: 13px; padding: 4px 10px; min-height: 32px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
+  button.copy:hover { border-color: var(--accent); }
+  .prompts { list-style: none; padding: 0; display: grid; gap: 10px; }
+  .prompts li { padding: 10px 14px; border-left: 3px solid var(--border); }
+  .prompts q { quotes: "“" "”"; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); }
+  td:first-child { white-space: nowrap; }
+  #how li { margin-bottom: 8px; max-width: 80ch; }
+  @media (max-width: 600px) {
+    td:first-child { white-space: normal; }
+    th, td { padding-right: 8px; }
+  }
+</style>

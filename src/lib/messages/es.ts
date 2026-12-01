@@ -144,7 +144,7 @@ export const es = {
     remote: "Empleos remotos",
     popular: "Populares",
   },
-  sections: { label: "Secciones", tech: "Empleos tech", medicine: "Empleos en medicina", techShort: "Tech", medicineShort: "Medicina" },
+  sections: { label: "Secciones", tech: "Empleos tech", medicine: "Empleos en medicina", techShort: "Tech", medicineShort: "Medicina", info: "Info", infoShort: "Info" },
   start: {
     heroHeading: "Solo empleos que siguen abiertos",
     heroLive: "Abiertos ahora",

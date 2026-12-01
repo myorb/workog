@@ -146,7 +146,7 @@ export const en = {
     remote: "Remote jobs",
     popular: "Popular",
   },
-  sections: { label: "Sections", tech: "Tech jobs", medicine: "Medical jobs", techShort: "Tech", medicineShort: "Medical" },
+  sections: { label: "Sections", tech: "Tech jobs", medicine: "Medical jobs", techShort: "Tech", medicineShort: "Medical", info: "Info", infoShort: "Info" },
   start: {
     heroHeading: "Only jobs that are still open",
     heroLive: "Open right now",

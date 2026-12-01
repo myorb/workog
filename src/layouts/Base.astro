@@ -7,6 +7,7 @@ import { intlLocale } from "../lib/locale.ts";
 import Logo from "../components/Logo.astro";
 import { faviconPaths } from "../lib/logo.ts";
 import { ldJson } from "../lib/structured-data.ts";
+import { articles, infoUrl } from "../lib/articles.ts";
 
 interface Props {
   title: string;
@@ -116,6 +117,10 @@ const ogImage = new URL(shareImage.path, Astro.site);
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
             <span class="long">{m.sections.medicine}</span><span class="short">{m.sections.medicineShort}</span>
           </a>
+          <a class="tab info" href={infoUrl} aria-label={m.sections.info} aria-current={[infoUrl, ...articles.map((a) => a.href)].includes(pathname.replace(/(.)\/$/, "$1")) ? "page" : undefined}>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7.5v.01" /></svg>
+            <span class="long">{m.sections.info}</span><span class="short">{m.sections.infoShort}</span>
+          </a>
         </nav>
         {
           translated && (
@@ -192,7 +197,7 @@ const ogImage = new URL(shareImage.path, Astro.site);
     <footer class="wrap site-footer">
       {lastCheck && <p>{lastCheck}</p>}
       <p>{m.footerNote}</p>
-      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href="/llms.txt">llms.txt</a></p>
+      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={infoUrl}>Info</a> · <a href="/ai">Use with AI</a> · <a href="/llms.txt">llms.txt</a></p>
     </footer>
     <div class="cookie-notice" role="region" aria-label="Cookies" hidden>
       <span>
@@ -281,12 +286,15 @@ const ogImage = new URL(shareImage.path, Astro.site);
   .top-bar.tech .tab[aria-current] svg { color: #60a5fa; }
   .top-bar.medicine .tab[aria-current] { color: #f5f5f4; font-weight: 600; border-bottom-color: #2dd4bf; }
   .top-bar.medicine .tab[aria-current] svg { color: #2dd4bf; }
+  .top-bar .tab.info[aria-current] { color: #f5f5f4; font-weight: 600; border-bottom-color: #f5f5f4; }
   .tab .short { display: none; }
   @media (max-width: 640px) {
     .tab { padding: 0 9px; }
     .tab .long { display: none; }
     .tab .short { display: inline; }
   }
+  /* room for the language menu on small phones: the Info tab keeps its icon only */
+  @media (max-width: 420px) { .tab.info .short { display: none; } }
 
   .site-header { background: #13233f; border-bottom: 1px solid #22345a; color: #f5f5f4; }
   .site-header.medicine { background: #0f2e2a; border-color: #1d4640; }

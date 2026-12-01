@@ -1,0 +1,229 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { getAllCompanies, getMedicineSnapshots, getSnapshots } from "../lib/jobs.ts";
+import { snapshotLabels } from "../lib/links.ts";
+import { getMedicineCountry, medicineLocationUrl, specialtyUrl } from "../lib/medicine.ts";
+import { comparable, daysBetween, roundPct } from "../lib/trend.ts";
+import { reportUrl } from "../lib/reports.ts";
+import { articleFor, infoUrl } from "../lib/articles.ts";
+import { formatDate } from "../lib/format.ts";
+import { countryName, t } from "../lib/i18n.ts";
+
+// English only. Every number comes from the daily snapshots in data/history as of the
+// article's date, which are never rewritten, so the article reads the same on every build.
+const article = articleFor("/job-market-by-country")!;
+const AS_OF = article.date;
+const WINDOW = 30;
+
+/** the snapshot on AS_OF and the comparable one about WINDOW days before it */
+function pair<S extends { date: string; open: number }>(all: S[]) {
+  const upTo = all.filter((s) => s.date <= AS_OF);
+  const end = upTo.at(-1)!;
+  const usable = comparable(upTo);
+  const cutoff = new Date(Date.parse(end.date) - WINDOW * 86_400_000).toISOString().slice(0, 10);
+  const base = usable.findLast((s) => s.date <= cutoff) ?? usable[0]!;
+  return { end, base, days: daysBetween(base.date, end.date) };
+}
+
+const tech = pair(await getSnapshots());
+const med = pair(await getMedicineSnapshots());
+const all = await getAllCompanies();
+const names = new Map(all.map((c) => [c.key, c.name]));
+const boards = new Set(all.filter((c) => c.board && !c.sector).map((c) => c.key));
+const labels = snapshotLabels("en", names);
+const md = t("en").medicine;
+
+const n = (k: number) => k.toLocaleString("en-US");
+const pct = (from: number, to: number) => roundPct(((to - from) / from) * 100);
+const signed = (p: number) => (p > 0 ? `+${p}%` : p < 0 ? `−${-p}%` : "±0%");
+const share = (part: number, whole: number) => Math.round((part / whole) * 100);
+const date = (iso: string) => formatDate(iso, "en");
+
+interface Row { key: string; label: string; href?: string; to: number; from?: number }
+const rows = (end: Record<string, number>, base: Record<string, number>, label: (k: string) => { label: string; href?: string }) =>
+  Object.entries(end)
+    .sort(([, a], [, b]) => b - a)
+    .map(([key, to]) => ({ key, to, from: base[key], ...label(key) }) as Row);
+const change = (r: Row) => (r.from ? pct(r.from, r.to) : undefined);
+/** the biggest movers in percent among rows that had at least `min` jobs at the start */
+const movers = (list: Row[], min: number, dir: 1 | -1, k = 4) =>
+  list.filter((r) => (r.from ?? 0) >= min).sort((a, b) => dir * (change(b)! - change(a)!)).slice(0, k);
+
+// tech
+const countries = rows(tech.end.countries, tech.base.countries, labels.countries);
+const techs = rows(tech.end.technologies, tech.base.technologies, labels.technologies);
+const companies = rows(tech.end.companies, tech.base.companies, labels.companies);
+const EUROPE = new Set("germany united-kingdom france ireland netherlands switzerland spain poland italy sweden luxembourg austria belgium portugal denmark norway finland czechia romania greece hungary estonia lithuania latvia bulgaria croatia serbia ukraine slovakia slovenia cyprus iceland".split(" "));
+const region = (s: Record<string, number>, test: (k: string) => boolean) => Object.entries(s).filter(([k]) => test(k)).reduce((sum, [, v]) => sum + v, 0);
+const us = { from: tech.base.countries["united-states"] ?? 0, to: tech.end.countries["united-states"] ?? 0 };
+const europe = { from: region(tech.base.countries, (k) => EUROPE.has(k)), to: region(tech.end.countries, (k) => EUROPE.has(k)) };
+const boardSum = (s: Record<string, number>) => region(s, (k) => boards.has(k));
+const direct = { from: tech.base.open - boardSum(tech.base.companies), to: tech.end.open - boardSum(tech.end.companies) };
+const boardGrowth = boardSum(tech.end.companies) - boardSum(tech.base.companies);
+const growth = tech.end.open - tech.base.open;
+const boardRows = companies.filter((c) => boards.has(c.key) && c.from);
+const directCompanies = companies.filter((c) => !boards.has(c.key));
+const remote = { from: tech.base.remote, to: tech.end.remote };
+
+// doctors
+const medCountries = rows(med.end.countries, med.base.countries, (k) => {
+  const c = getMedicineCountry(k);
+  return c ? { label: countryName(c, "en"), href: medicineLocationUrl(k) } : { label: k };
+});
+const specialties = rows(med.end.specialties, med.base.specialties, (k) => ({ label: md.specialties[k] ?? k, href: specialtyUrl(k) }));
+
+const top = countries.slice(0, 12);
+const max = Math.max(...top.map((r) => r.to));
+const medTop = medCountries.slice(0, 10);
+const medMax = Math.max(...medTop.map((r) => r.to));
+const techMonth = reportUrl("tech", AS_OF.slice(0, 7));
+const medMonth = reportUrl("medicine", AS_OF.slice(0, 7));
+
+const title = article.title;
+const description = article.summary;
+---
+
+<Base title={title} description={description} section="start" translated={false}>
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: "Info", href: infoUrl }]} current={title} />
+    <h1>{title}</h1>
+    <p class="muted byline"><time datetime={article.date}>{date(article.date)}</time> · {article.tag} · figures from {date(tech.base.date)} to {date(tech.end.date)}</p>
+
+    <p class="lede">
+      Workog counts every open job it lists at the end of each day. Comparing {date(tech.end.date)} with {date(tech.base.date)}, open tech jobs rose {signed(pct(tech.base.open, tech.end.open))} to {n(tech.end.open)}, and open jobs for doctors rose {signed(pct(med.base.open, med.end.open))} to {n(med.end.open)}. Most of the tech growth came from the job boards Workog reads rather than from companies' own careers sites, and it was strongest in Europe.
+    </p>
+
+    <div class="kpis">
+      <div><span class="k">{n(tech.end.open)}</span><span class="l">open tech jobs</span><span class="d">{signed(pct(tech.base.open, tech.end.open))} in {tech.days} days</span></div>
+      <div><span class="k">{share(us.to, tech.end.open)}%</span><span class="l">of them in the United States</span><span class="d">{signed(pct(us.from, us.to))} US jobs</span></div>
+      <div><span class="k">{n(europe.to)}</span><span class="l">tech jobs in Europe</span><span class="d">{signed(pct(europe.from, europe.to))} in {tech.days} days</span></div>
+      <div><span class="k">{n(med.end.open)}</span><span class="l">open jobs for doctors</span><span class="d">{signed(pct(med.base.open, med.end.open))} in {med.days} days</span></div>
+    </div>
+
+    <section>
+      <h2>Tech jobs by country</h2>
+      <p>The United States holds {share(us.to, tech.end.open)}% of the tech jobs Workog lists, because most of the companies it reads are American and post most of their roles there. Europe's share went from {share(europe.from, tech.base.open)}% to {share(europe.to, tech.end.open)}%.</p>
+      <ol class="bars">
+        {top.map((r) => (
+          <li>
+            <span class="name">{r.href ? <a href={r.href}>{r.label}</a> : r.label}</span>
+            <span class="track"><span class="bar" style={`width:${(r.to / max) * 100}%`} /></span>
+            <span class="num">{n(r.to)}</span>
+            <span class:list={["chg", { up: (change(r) ?? 0) > 0, down: (change(r) ?? 0) < 0 }]}>{change(r) !== undefined ? signed(change(r)!) : "new"}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="muted note">Open tech jobs on {date(tech.end.date)} and the change since {date(tech.base.date)}. A job listed in several countries counts once in each.</p>
+      <div class="two">
+        <div>
+          <h3>Grew fastest</h3>
+          <p class="muted small">Countries with at least 200 jobs at the start</p>
+          <ul class="mov">{movers(countries, 200, 1).map((r) => <li><a href={r.href}>{r.label}</a> <span class="up">{signed(change(r)!)}</span> <span class="muted">{n(r.from!)} → {n(r.to)}</span></li>)}</ul>
+        </div>
+        <div>
+          <h3>Shrank most</h3>
+          <p class="muted small">Same threshold</p>
+          <ul class="mov">{movers(countries, 200, -1).map((r) => <li><a href={r.href}>{r.label}</a> <span class:list={{ down: change(r)! < 0 }}>{signed(change(r)!)}</span> <span class="muted">{n(r.from!)} → {n(r.to)}</span></li>)}</ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Job boards versus careers sites</h2>
+      <p>
+        Workog reads two kinds of source: companies' own careers sites, and job boards that list many employers. Of the {n(growth)} extra tech jobs, {n(boardGrowth)} ({share(boardGrowth, growth)}%) came from the boards:{" "}
+        {boardRows.filter((b) => b.to !== b.from).map((b, i, list) => <>{i > 0 && (i === list.length - 1 ? " and " : ", ")}<a href={b.href}>{b.label}</a> {signed(change(b)!)}</>)}.
+        Jobs on the companies' own careers sites grew {signed(pct(direct.from, direct.to))}, from {n(direct.from)} to {n(direct.to)}.
+      </p>
+      <p>Arbeitnow lists mostly jobs in Germany and We Work Remotely only remote jobs, which goes a long way to explain why Germany and the remote count grew faster than the rest. Remote jobs went from {n(remote.from)} to {n(remote.to)} ({signed(pct(remote.from, remote.to))}), {share(remote.to, tech.end.open)}% of all open tech jobs. Part of a board's growth is the board covering more of the market, not employers hiring more.</p>
+      <div class="two">
+        <div>
+          <h3>Companies adding the most jobs</h3>
+          <ul class="mov">{directCompanies.filter((r) => r.from).sort((a, b) => (b.to - b.from!) - (a.to - a.from!)).slice(0, 5).map((r) => <li><a href={r.href}>{r.label}</a> <span class="up">+{n(r.to - r.from!)}</span> <span class="muted">{signed(change(r)!)}</span></li>)}</ul>
+        </div>
+        <div>
+          <h3>Companies cutting the most</h3>
+          <ul class="mov">{directCompanies.filter((r) => r.from).sort((a, b) => (a.to - a.from!) - (b.to - b.from!)).slice(0, 5).map((r) => <li><a href={r.href}>{r.label}</a> <span class="down">−{n(r.from! - r.to)}</span> <span class="muted">{signed(change(r)!)}</span></li>)}</ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technologies</h2>
+      <p>{techs[0]!.label} is named in the most postings ({n(techs[0]!.to)}), then {techs[1]!.label} and {techs[2]!.label}. Among technologies with at least 500 postings, the fastest growing were {movers(techs, 500, 1, 3).map((r, i, l) => <>{i > 0 && (i === l.length - 1 ? " and " : ", ")}<a href={r.href}>{r.label}</a> ({signed(change(r)!)})</>)}.</p>
+    </section>
+
+    <section>
+      <h2>Jobs for doctors by country</h2>
+      <p>The doctor section draws on Europe's public job services and hospital groups, so its map looks nothing like the tech one. {medTop[0]!.label} leads with {n(medTop[0]!.to)} open jobs, then {medTop[1]!.label} with {n(medTop[1]!.to)}.</p>
+      <ol class="bars med">
+        {medTop.map((r) => (
+          <li>
+            <span class="name">{r.href ? <a href={r.href}>{r.label}</a> : r.label}</span>
+            <span class="track"><span class="bar" style={`width:${(r.to / medMax) * 100}%`} /></span>
+            <span class="num">{n(r.to)}</span>
+            <span class:list={["chg", { up: (change(r) ?? 0) > 0, down: (change(r) ?? 0) < 0 }]}>{change(r) !== undefined ? signed(change(r)!) : "new"}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="muted note">Open jobs for doctors on {date(med.end.date)} and the change since {date(med.base.date)}.</p>
+      <p>By specialty, {specialties[0]!.label.toLowerCase()} has the most openings ({n(specialties[0]!.to)}). Among specialties with at least 300 jobs, {movers(specialties, 300, 1, 2).map((r, i) => <>{i > 0 && " and "}<a href={r.href}>{r.label.toLowerCase()}</a> ({signed(change(r)!)})</>)} grew fastest.</p>
+    </section>
+
+    <section>
+      <h2>How to read these numbers</h2>
+      <ul class="how">
+        <li><strong>Open jobs, not hires.</strong> A count is how many postings were open at the end of a day. A company can fill a role and leave it up, or hire without posting.</li>
+        <li><strong>Only the sources Workog reads.</strong> {n(all.filter((c) => !c.sector).length)} tech sources, mostly large US-based companies plus {boards.size} job boards, and Europe's public job services for doctors. Countries where those sources post little look smaller than their real market.</li>
+        <li><strong>Like with like.</strong> Changes never compare across a day when Workog added or lost sources, which is why this article starts on {date(tech.base.date)}.</li>
+        <li><strong>Check them yourself.</strong> The daily snapshots behind every number are in the <a href="/open-source">open-source repository</a>, under <code>data/history</code>.</li>
+      </ul>
+    </section>
+
+    <section class="more">
+      <h2>Follow the numbers</h2>
+      <ul>
+        <li><a href="/analytics">Tech analytics</a>: daily trends by company, technology and country</li>
+        <li><a href={techMonth}>Tech hiring report</a> and <a href={medMonth}>doctor job market report</a> for this month, updated daily</li>
+        <li><a href="/locations">Tech jobs by location</a> and <a href="/medicine/locations">doctor jobs by location</a></li>
+        <li>Or ask your assistant, after you <a href="/ai">connect it to Workog</a>: "How has the number of tech jobs in Germany changed this month?"</li>
+      </ul>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; max-width: 900px; margin-left: 0; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 40px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 4px; }
+  .small { font-size: 13px; margin: 0 0 6px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px; margin: 24px 0; }
+  .kpis div { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; }
+  .k { font-size: clamp(1.5rem, 5vw, 1.9rem); font-weight: 700; line-height: 1.1; }
+  .l { color: var(--muted); font-size: 14px; }
+  .d { font-size: 14px; font-weight: 600; margin-top: 4px; }
+  .bars { list-style: none; padding: 0; margin: 16px 0 4px; display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr) auto 4.2em; gap: 7px 10px; align-items: center; font-size: 14px; }
+  .bars li { display: contents; }
+  .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .track { height: 12px; }
+  .bar { display: block; height: 100%; min-width: 2px; border-radius: 3px; background: var(--accent); }
+  .med .bar { background: #0d9488; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .chg { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .up { color: #15803d; }
+  .down { color: #b91c1c; }
+  @media (prefers-color-scheme: dark) { .up { color: #4ade80; } .down { color: #f87171; } }
+  .chg.up, .chg.down { font-weight: 600; }
+  .note { font-size: 13px; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 8px 32px; }
+  .mov { list-style: none; padding: 0; margin: 0; line-height: 1.9; }
+  .mov .up, .mov .down { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .how li, .more li { margin-bottom: 8px; }
+  @media (max-width: 520px) {
+    .bars { grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr) auto; }
+    .bars .chg { grid-column: 3; margin-top: -6px; font-size: 12px; }
+  }
+</style>

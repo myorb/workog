@@ -148,7 +148,7 @@ export const de = {
     remote: "Remote-Jobs",
     popular: "Beliebt",
   },
-  sections: { label: "Bereiche", tech: "Tech-Jobs", medicine: "Medizin-Jobs", techShort: "Tech", medicineShort: "Medizin" },
+  sections: { label: "Bereiche", tech: "Tech-Jobs", medicine: "Medizin-Jobs", techShort: "Tech", medicineShort: "Medizin", info: "Info", infoShort: "Info" },
   start: {
     heroHeading: "Nur Stellen, die noch offen sind",
     heroLive: "Jetzt offen",

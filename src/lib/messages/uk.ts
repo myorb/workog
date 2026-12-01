@@ -141,7 +141,7 @@ export const uk = {
     remote: "Віддалена робота",
     popular: "Популярне",
   },
-  sections: { label: "Розділи", tech: "ІТ-вакансії", medicine: "Медичні вакансії", techShort: "ІТ", medicineShort: "Медицина" },
+  sections: { label: "Розділи", tech: "ІТ-вакансії", medicine: "Медичні вакансії", techShort: "ІТ", medicineShort: "Медицина", info: "Інфо", infoShort: "Інфо" },
   start: {
     heroHeading: "Лише вакансії, які ще відкриті",
     heroLive: "Відкрито зараз",

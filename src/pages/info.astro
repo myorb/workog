@@ -1,0 +1,112 @@
+---
+import Base from "../layouts/Base.astro";
+import { articles } from "../lib/articles.ts";
+import { formatDate } from "../lib/format.ts";
+
+// English only, like the articles it lists
+const title = "Info";
+const description = "Guides and news from Workog: how to search jobs with your AI assistant, where the data comes from, and what's new.";
+---
+
+<Base title={title} description={description} section="start" translated={false}>
+  <div class="wrap page">
+  <h1>{title}</h1>
+  <p class="muted lede">Guides and news from Workog.</p>
+
+  <ul class="cards">
+    {articles.map((a) => (
+      <li class="card">
+        <a href={a.href}>
+          <div class="pic" aria-hidden="true">
+            {a.picture === "ai" && (
+              <svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="ai-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#0b1730" />
+                    <stop offset="1" stop-color="#12302b" />
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="150" fill="url(#ai-bg)" />
+                <g fill="none" stroke-width="2" stroke-linecap="round">
+                  <path d="M118 75 H202" stroke="#475569" stroke-dasharray="4 6" />
+                  <path d="M118 75 H202" stroke="#60a5fa" stroke-dasharray="14 76" class="flow" />
+                </g>
+                <g>
+                  <rect x="40" y="43" width="78" height="64" rx="14" fill="#1e293b" stroke="#60a5fa" stroke-width="2" />
+                  <path d="M60 68 h38 M60 80 h26" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round" />
+                  <path d="M66 107 l-8 12 l18 -12" fill="#1e293b" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round" />
+                </g>
+                <g>
+                  <rect x="202" y="43" width="78" height="64" rx="14" fill="#f5f5f4" />
+                  <path d="M222 60 l7 30 l7 -22 l7 22 l7 -30" fill="none" stroke="#0c0a09" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="264" cy="62" r="5" fill="#2dd4bf" />
+                </g>
+                <text x="160" y="64" text-anchor="middle" font-size="12" font-family="ui-monospace, monospace" fill="#94a3b8">MCP</text>
+              </svg>
+            )}
+            {a.picture === "market" && (
+              <svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+                <rect width="320" height="150" fill="#0f1a24" />
+                <g stroke="#1f3242" stroke-width="1">
+                  {[30, 60, 90, 120].map((y) => <path d={`M24 ${y} H296`} />)}
+                </g>
+                <g>
+                  {[[40, 92, "#3b5268"], [74, 70, "#3b5268"], [108, 80, "#3b5268"], [142, 54, "#60a5fa"], [176, 62, "#3b5268"], [210, 40, "#60a5fa"], [244, 48, "#3b5268"]].map(([x, h, c]) => <rect x={x} y={124 - Number(h)} width="22" height={h} rx="3" fill={String(c)} />)}
+                </g>
+                <path d="M30 104 L86 92 L124 96 L160 72 L196 76 L232 50 L290 26" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="290" cy="26" r="5" fill="#2dd4bf" />
+                <path d="M24 124 H296" stroke="#cbd5e1" stroke-width="2" />
+              </svg>
+            )}
+            {a.picture === "oss" && (
+              <svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+                <rect width="320" height="150" fill="#14181f" />
+                <g fill="none" stroke-width="3" stroke-linecap="round">
+                  <path d="M20 96 H300" stroke="#3f4a5a" />
+                  <path d="M92 96 C112 96 112 56 134 56 H206 C228 56 228 96 248 96" stroke="#60a5fa" />
+                </g>
+                <g stroke-width="3">
+                  {[44, 92, 172, 248, 284].map((x) => <circle cx={x} cy="96" r="8" fill="#14181f" stroke="#cbd5e1" />)}
+                  {[134, 170, 206].map((x) => <circle cx={x} cy="56" r="7" fill="#14181f" stroke="#60a5fa" />)}
+                  <circle cx="284" cy="96" r="8" fill="#2dd4bf" stroke="#2dd4bf" />
+                </g>
+                <text x="284" y="128" text-anchor="middle" font-size="11" font-family="ui-monospace, monospace" fill="#94a3b8">today</text>
+                <text x="170" y="36" text-anchor="middle" font-size="11" font-family="ui-monospace, monospace" fill="#94a3b8">your change</text>
+                <g transform="translate(22 18)">
+                  <rect width="44" height="22" rx="5" fill="#f5f5f4" />
+                  <text x="22" y="15" text-anchor="middle" font-size="11" font-weight="700" font-family="ui-monospace, monospace" fill="#0c0a09">MIT</text>
+                </g>
+              </svg>
+            )}
+          </div>
+          <div class="body">
+            <p class="meta"><span class="tag">{a.tag}</span> <time datetime={a.date}>{formatDate(a.date, "en")}</time></p>
+            <h2>{a.title}</h2>
+            <p class="muted">{a.summary}</p>
+            <span class="more">Read more →</span>
+          </div>
+        </a>
+      </li>
+    ))}
+  </ul>
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .lede { font-size: 1.05rem; margin-top: -4px; }
+  .cards { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 20px; }
+  .card { min-width: 0; }
+  .card > a { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color 0.15s, transform 0.15s; }
+  .card > a:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .pic { aspect-ratio: 32 / 15; }
+  .pic svg { display: block; width: 100%; height: 100%; }
+  .body { padding: 14px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .meta { margin: 0; font-size: 13px; color: var(--muted); display: flex; gap: 8px; align-items: center; }
+  .body h2 { font-size: 1.2rem; margin: 8px 0 6px; }
+  .body p.muted { margin: 0 0 12px; }
+  .more { margin-top: auto; color: var(--accent); font-weight: 600; font-size: 15px; }
+  .flow { animation: flow 2.4s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -90; } }
+  @media (prefers-reduced-motion: reduce) { .flow { animation: none; } .card > a { transition: none; } .card > a:hover { transform: none; } }
+</style>

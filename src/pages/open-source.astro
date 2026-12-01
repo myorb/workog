@@ -1,0 +1,163 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { getCompanies, getOpenJobs, getOpenMedicineJobs } from "../lib/jobs.ts";
+import { articleFor, infoUrl } from "../lib/articles.ts";
+import { formatDate } from "../lib/format.ts";
+
+// English only, like the other articles under /info
+const article = articleFor("/open-source")!;
+const repo = "https://github.com/myorb/workog";
+const file = (path: string) => `${repo}/blob/main/${path}`;
+const tree = (path: string) => `${repo}/tree/main/${path}`;
+const n = (k: number) => k.toLocaleString("en-US");
+const companies = (await getCompanies()).length;
+const jobs = (await getOpenJobs()).length + (await getOpenMedicineJobs()).length;
+
+const title = article.title;
+const description = article.summary;
+
+const parts = [
+  { path: "scripts/fetchers/", href: tree("scripts/fetchers"), what: "One module per source. Careers platforms (Greenhouse, Ashby, Lever, SmartRecruiters, Workday, Eightfold), the big companies' own sites (Amazon, Apple, Google), job boards (Arbeitnow, We Work Remotely, Working Nomads), public job services (Bundesagentur für Arbeit, NHS Jobs, EURES, Arbetsförmedlingen, job-room.ch) and hospital groups." },
+  { path: "scripts/fetch.ts", href: file("scripts/fetch.ts"), what: "The daily pipeline: fetch, normalize, validate, merge with yesterday, write." },
+  { path: "data/", href: tree("data"), what: "The data itself, committed every day: open jobs per source, closed jobs in a permanent archive, and a snapshot of the counts at the end of each day." },
+  { path: "src/", href: tree("src"), what: "The Astro site: one pre-rendered page per job and the browse pages, in English, Ukrainian, Spanish and German." },
+  { path: "src/lib/job-index.ts", href: file("src/lib/job-index.ts"), what: "The open-job index under /api/v1: every open job as a slim JSON row." },
+  { path: "plugins/workog/", href: tree("plugins/workog"), what: "The MCP server and Claude Code plugin that let an AI assistant search Workog." },
+];
+
+const day = [
+  { time: "05:00 UTC", text: "A GitHub Actions workflow starts and fetches every source, twelve at a time, the biggest first." },
+  { time: "Checks", text: "A source that fails, returns nothing, drops below half of yesterday's jobs, or has more than a fifth of its jobs fail validation keeps yesterday's file, and an alert goes out." },
+  { time: "Merge", text: "New jobs are added. A job closes only after two successful runs in a row have missed it, so a board that skips jobs at random doesn't close them by mistake." },
+  { time: "Commit", text: "The changed files in data/ are committed to main. If nothing changed, the run stops here." },
+  { time: "Deploy", text: "DigitalOcean App Platform runs the tests, builds the static site and deploys it. If a test fails, the previous version keeps serving." },
+  { time: "Ping", text: "Once the new version is live, the changed job URLs go to IndexNow and Google's Indexing API." },
+];
+
+const commands = `git clone ${repo}.git
+cd workog
+bun install
+bun run fetch stripe figma   # fetch a few companies (or all, without names)
+bun run build                # pre-render the site into dist/
+bun run preview              # serve it on localhost:4321
+bun test                     # pipeline unit tests`;
+
+const newCompany = `{ "key": "acme", "name": "Acme", "website": "https://acme.com",
+  "source": "greenhouse", "boardToken": "acme" }`;
+---
+
+<Base title={title} description={description} section="start" translated={false}>
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: "Info", href: infoUrl }]} current={title} />
+    <h1>{title}</h1>
+    <p class="muted byline"><time datetime={article.date}>{formatDate(article.date, "en")}</time> · {article.tag}</p>
+
+    <p class="lede">
+      Everything that runs Workog is public: the code that fetches {n(jobs)} open jobs every morning, the rules that decide when a job has closed, the site, the reports and the MCP server. So is the data, committed to the repository after every daily run. It's all at <a href={repo}>github.com/myorb/workog</a> under the <a href={file("LICENSE")}>MIT license</a>.
+    </p>
+
+    <div class="repo">
+      <code>{repo}</code>
+      <a class="btn" href={repo}>Open on GitHub</a>
+    </div>
+
+    <section>
+      <h2>Why it's open</h2>
+      <p>A job site makes claims: this job is still open, this company has 400 openings, cardiology jobs are up 15% this month. With the code and the data in the open, anyone can check how each of those numbers is counted, find the day a job first appeared, or see why a source fell back. If a count looks wrong, the reason is in the repository.</p>
+      <p>It also makes Workog easy to build on. The job index, the daily snapshots and the MCP server are there to reuse, and adding a company is a one-line change.</p>
+    </section>
+
+    <section>
+      <h2>What's in the repository</h2>
+      <table class="parts">
+        <thead><tr><th scope="col">Path</th><th scope="col">What it is</th></tr></thead>
+        <tbody>
+          {parts.map((p) => (
+            <tr><td><a href={p.href}><code>{p.path}</code></a></td><td>{p.what}</td></tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="muted">The tech section reads {n(companies)} companies' careers sites and boards directly. Every source is configured in <a href={file("data/companies.json")}><code>data/companies.json</code></a>.</p>
+    </section>
+
+    <section>
+      <h2>How a day runs</h2>
+      <ol class="timeline">
+        {day.map((d) => (
+          <li><span class="when">{d.time}</span><span>{d.text}</span></li>
+        ))}
+      </ol>
+      <p>A closed job keeps its page for 14 days, marked closed, then moves to the archive, where it stays. If it reopens, it gets its old page and first-seen date back. Daily snapshots are never deleted, so a finished month's report shows the same numbers forever.</p>
+    </section>
+
+    <section>
+      <h2>Run it yourself</h2>
+      <p>You need <a href="https://bun.sh">Bun</a>. The stack is TypeScript, Astro and zod, with GitHub Actions for the daily run and DigitalOcean App Platform for hosting.</p>
+      <div class="code"><pre><code>{commands}</code></pre><button type="button" class="copy" data-copy={commands}>Copy</button></div>
+      <p class="muted">The <a href={file("README.md")}>README</a> covers the rest: the daily workflow, the file layout, how big companies are fetched and how the MCP server is built.</p>
+    </section>
+
+    <section>
+      <h2>Contribute</h2>
+      <ul class="ways">
+        <li>
+          <strong>Add a company.</strong> If it hires through Greenhouse, Ashby, Lever, SmartRecruiters, Workday or Eightfold, it's one entry in <code>data/companies.json</code>:
+          <div class="code"><pre><code>{newCompany}</code></pre></div>
+        </li>
+        <li><strong>Add a source.</strong> A new careers platform, job board or public job service is a module in <code>scripts/fetchers/</code> that returns jobs in the shared schema.</li>
+        <li><strong>Improve a language.</strong> The interface text for each language is one file in <a href={tree("src/lib/messages")}><code>src/lib/messages/</code></a>.</li>
+        <li><strong>Report a problem.</strong> A wrong count, a job that won't close, a missing employer: <a href={`${repo}/issues`}>open an issue</a>.</li>
+      </ul>
+    </section>
+
+    <p class="next">Want to search Workog from Claude, ChatGPT or Cursor? Read <a href="/ai">Connect your AI assistant to Workog</a>.</p>
+  </div>
+</Base>
+
+<script>
+  for (const b of document.querySelectorAll<HTMLButtonElement>("button.copy")) {
+    b.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(b.dataset.copy ?? "");
+        b.textContent = "Copied";
+      } catch {
+        b.textContent = "Select and copy";
+      }
+      setTimeout(() => (b.textContent = "Copy"), 1600);
+    });
+  }
+</script>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; max-width: 880px; margin-left: 0; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 40px; }
+  .repo { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 20px 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+  .repo code { flex: 1 1 auto; font-size: 1.02rem; font-weight: 600; overflow-wrap: anywhere; }
+  .btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 6px; background: var(--accent); color: var(--accent-text); font-weight: 600; text-decoration: none; }
+  .btn:hover { filter: brightness(1.08); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); }
+  td:first-child { white-space: nowrap; }
+  .timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--border); }
+  .timeline li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 12px; padding: 8px 0 8px 16px; position: relative; }
+  .timeline li::before { content: ""; position: absolute; left: -6px; top: 16px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  .when { font-weight: 600; white-space: nowrap; }
+  .code { position: relative; margin: 8px 0; }
+  pre { margin: 0; padding: 12px 72px 12px 12px; background: var(--tag); border-radius: 6px; overflow-x: auto; font-size: 13px; line-height: 1.5; }
+  .code .copy { position: absolute; top: 6px; right: 6px; }
+  button.copy { font: inherit; font-size: 13px; padding: 4px 10px; min-height: 32px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
+  button.copy:hover { border-color: var(--accent); }
+  .ways li { margin-bottom: 12px; }
+  .next { margin-top: 40px; padding: 14px 16px; border-left: 3px solid var(--accent); background: var(--surface); }
+  @media (max-width: 600px) {
+    .parts thead { display: none; }
+    .parts tr, .parts td { display: block; }
+    .parts td { padding: 0; border: 0; }
+    .parts tr { padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .parts td:first-child { margin-bottom: 2px; }
+    .timeline li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  }
+</style>

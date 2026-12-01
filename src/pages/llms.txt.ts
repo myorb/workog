@@ -56,7 +56,7 @@ Each job page (\`/jobs/<slug>\`) has the title, employer, locations, posted date
 
 ## For AI assistants
 
-Workog has an MCP server that searches every open job and reads full postings. In Claude Code: \`claude plugin marketplace add ${url("/claude/marketplace.json")}\`, then \`claude plugin install workog@workog\`. Other MCP clients can run its server from \`plugins/workog\` in https://github.com/myorb/workog.
+Workog has an MCP server that searches every open job and reads full postings, with setup for each app at ${url("/ai")}. Apps that connect by URL use ${url("/mcp")} (streamable HTTP, no authentication). In Claude Code: \`claude plugin marketplace add ${url("/claude/marketplace.json")}\`, then \`claude plugin install workog@workog\`. Other MCP clients can run its server from \`plugins/workog\` in https://github.com/myorb/workog.
 
 ## Data and reports
 
