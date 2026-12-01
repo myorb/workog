@@ -1,9 +1,9 @@
 ---
-import Base from "../layouts/Base.astro";
-import { getCompanies, getLatestRun, getOpenJobs, getOpenMedicineJobs } from "../lib/jobs.ts";
-import { formatDate, formatDateTime } from "../lib/format.ts";
-import Breadcrumbs from "../components/Breadcrumbs.astro";
-import { articleFor, infoUrl } from "../lib/articles.ts";
+import Base from "../../layouts/Base.astro";
+import { getCompanies, getLatestRun, getOpenJobs, getOpenMedicineJobs } from "../../lib/jobs.ts";
+import { formatDate, formatDateTime } from "../../lib/format.ts";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { articleFor, infoUrl } from "../../lib/articles.ts";
 
 // English only: setup instructions for AI apps, which the MCP server answers in English
 const mcpUrl = new URL("/mcp", Astro.site).href;
@@ -14,7 +14,7 @@ const companies = (await getCompanies()).length;
 const run = await getLatestRun();
 const n = (k: number) => k.toLocaleString("en-US");
 
-const article = articleFor("/ai")!;
+const article = articleFor("/info/ai")!;
 const title = "Use Workog with AI";
 const description = `Connect Claude, ChatGPT, Cursor or any MCP app to Workog and ask it for jobs: ${n(techJobs)} tech jobs and ${n(medicalJobs)} jobs for doctors, updated daily. Free, no account.`;
 

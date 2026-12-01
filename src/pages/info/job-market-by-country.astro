@@ -1,18 +1,18 @@
 ---
-import Base from "../layouts/Base.astro";
-import Breadcrumbs from "../components/Breadcrumbs.astro";
-import { getAllCompanies, getMedicineSnapshots, getSnapshots } from "../lib/jobs.ts";
-import { snapshotLabels } from "../lib/links.ts";
-import { getMedicineCountry, medicineLocationUrl, specialtyUrl } from "../lib/medicine.ts";
-import { comparable, daysBetween, roundPct } from "../lib/trend.ts";
-import { reportUrl } from "../lib/reports.ts";
-import { articleFor, infoUrl } from "../lib/articles.ts";
-import { formatDate } from "../lib/format.ts";
-import { countryName, t } from "../lib/i18n.ts";
+import Base from "../../layouts/Base.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { getAllCompanies, getMedicineSnapshots, getSnapshots } from "../../lib/jobs.ts";
+import { snapshotLabels } from "../../lib/links.ts";
+import { getMedicineCountry, medicineLocationUrl, specialtyUrl } from "../../lib/medicine.ts";
+import { comparable, daysBetween, roundPct } from "../../lib/trend.ts";
+import { reportUrl } from "../../lib/reports.ts";
+import { articleFor, infoUrl } from "../../lib/articles.ts";
+import { formatDate } from "../../lib/format.ts";
+import { countryName, t } from "../../lib/i18n.ts";
 
 // English only. Every number comes from the daily snapshots in data/history as of the
 // article's date, which are never rewritten, so the article reads the same on every build.
-const article = articleFor("/job-market-by-country")!;
+const article = articleFor("/info/job-market-by-country")!;
 const AS_OF = article.date;
 const WINDOW = 30;
 
@@ -177,7 +177,7 @@ const description = article.summary;
         <li><strong>Open jobs, not hires.</strong> A count is how many postings were open at the end of a day. A company can fill a role and leave it up, or hire without posting.</li>
         <li><strong>Only the sources Workog reads.</strong> {n(all.filter((c) => !c.sector).length)} tech sources, mostly large US-based companies plus {boards.size} job boards, and Europe's public job services for doctors. Countries where those sources post little look smaller than their real market.</li>
         <li><strong>Like with like.</strong> Changes never compare across a day when Workog added or lost sources, which is why this article starts on {date(tech.base.date)}.</li>
-        <li><strong>Check them yourself.</strong> The daily snapshots behind every number are in the <a href="/open-source">open-source repository</a>, under <code>data/history</code>.</li>
+        <li><strong>Check them yourself.</strong> The daily snapshots behind every number are in the <a href="/info/open-source">open-source repository</a>, under <code>data/history</code>.</li>
       </ul>
     </section>
 
@@ -187,14 +187,15 @@ const description = article.summary;
         <li><a href="/analytics">Tech analytics</a>: daily trends by company, technology and country</li>
         <li><a href={techMonth}>Tech hiring report</a> and <a href={medMonth}>doctor job market report</a> for this month, updated daily</li>
         <li><a href="/locations">Tech jobs by location</a> and <a href="/medicine/locations">doctor jobs by location</a></li>
-        <li>Or ask your assistant, after you <a href="/ai">connect it to Workog</a>: "How has the number of tech jobs in Germany changed this month?"</li>
+        <li>Or ask your assistant, after you <a href="/info/ai">connect it to Workog</a>: "How has the number of tech jobs in Germany changed this month?"</li>
       </ul>
     </section>
   </div>
 </Base>
 
 <style>
-  .page { padding-top: 8px; padding-bottom: 32px; max-width: 900px; margin-left: 0; }
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 900px; }
   .byline { margin-top: -8px; font-size: 14px; }
   .lede { font-size: 1.1rem; }
   section { margin-top: 40px; }

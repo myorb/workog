@@ -1,12 +1,12 @@
 ---
-import Base from "../layouts/Base.astro";
-import Breadcrumbs from "../components/Breadcrumbs.astro";
-import { getCompanies, getOpenJobs, getOpenMedicineJobs } from "../lib/jobs.ts";
-import { articleFor, infoUrl } from "../lib/articles.ts";
-import { formatDate } from "../lib/format.ts";
+import Base from "../../layouts/Base.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { getCompanies, getOpenJobs, getOpenMedicineJobs } from "../../lib/jobs.ts";
+import { articleFor, infoUrl } from "../../lib/articles.ts";
+import { formatDate } from "../../lib/format.ts";
 
 // English only, like the other articles under /info
-const article = articleFor("/open-source")!;
+const article = articleFor("/info/open-source")!;
 const repo = "https://github.com/myorb/workog";
 const file = (path: string) => `${repo}/blob/main/${path}`;
 const tree = (path: string) => `${repo}/tree/main/${path}`;
@@ -111,7 +111,7 @@ const newCompany = `{ "key": "acme", "name": "Acme", "website": "https://acme.co
       </ul>
     </section>
 
-    <p class="next">Want to search Workog from Claude, ChatGPT or Cursor? Read <a href="/ai">Connect your AI assistant to Workog</a>.</p>
+    <p class="next">Want to search Workog from Claude, ChatGPT or Cursor? Read <a href="/info/ai">Connect your AI assistant to Workog</a>.</p>
   </div>
 </Base>
 
@@ -130,7 +130,8 @@ const newCompany = `{ "key": "acme", "name": "Acme", "website": "https://acme.co
 </script>
 
 <style>
-  .page { padding-top: 8px; padding-bottom: 32px; max-width: 880px; margin-left: 0; }
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 880px; }
   .byline { margin-top: -8px; font-size: 14px; }
   .lede { font-size: 1.1rem; }
   section { margin-top: 40px; }
