@@ -604,7 +604,7 @@
     "postedAt": "2026-07-14T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -841,6 +841,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--Performance---CUDA-Driver_JR2009423",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -2756,6 +2758,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Applied-AI-Engineer---Silicon-Co-Design-Group_JR2017301",
     "postedAt": "2026-05-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -3005,7 +3009,7 @@
     "postedAt": "2026-05-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -3176,7 +3180,7 @@
     "postedAt": "2026-06-01T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -3684,6 +3688,22 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2019516",
+    "slug": "nvidia-senior-ai-platform-engineer-jr2019516",
+    "company": "nvidia",
+    "title": "Senior AI Platform Engineer",
+    "locations": [
+      "Israel, Yokneam"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>The NVIDIA Networking Advanced Development Software group builds groundbreaking technologies that open new markets and deepen customer relationships. We focus on emerging areas at the intersection of networking and AI — including AI-driven development tools, high-performance networking for AI factories and data centers, and intelligent automation across the software lifecycle. Our work spans the full stack: from application-level analysis and architecture definition down to implementation, leveraging NVIDIA's world-leading networking devices. We collaborate with partners and key customers throughout the process and actively engage with open-source communities.</p><p>Within this group, our team is building an AI engineering platform — a cross-domain, distributed and multi-disciplinary systems that enable AI agentic workflows to accelerate engineering development processes, on all stages of the development cycle. The platform combines multiple technologies within the industry standards, introducing new ways to handle complex tasks. Our technological stack based on K8s, AI harness agent, RAG, MCPs, and top tier LLMs. It is designed to drive the next generation of fully autonomous, long living agentic workflows, in scale and best performance in the industry.</p><p><b>What you'll be doing:</b></p><ul><li><p>Design and build the core platform that powers an autonomous AI agent — including its reasoning engine, tool orchestration, and the runtime infrastructure it operates on</p></li><li><p>Develop and evolve the Micro-services ecosystem that gives the agent its capabilities — from knowledge retrieval and log analysis to code execution and workflow automation</p></li><li><p>Own features end-to-end: from requirements analysis and architecture, through implementation, to production deployment and iteration based on real usage</p></li><li><p>Instrument, evaluate, and improve the platform's reliability — build observability, track quality, and feed signals back into the system to make the agent more effective over time</p></li><li><p>Collaborate with engineering teams across the organization to identify high-impact workflows and translate them into AI-assisted automation that boosts developer productivity</p></li><li><p>Work across the stack when the problem requires it — Python services, Kubernetes infrastructure, data stores, CI/CD pipelines, and developer-facing tools</p></li></ul><p><b>What we need to see:</b></p><ul><li><p>B.Sc. in Computer Science, Computer Engineering, or a related field</p></li><li><p>5+ years of relevant experience</p></li><li><p>Solid system-level understanding with experience designing and delivering production services</p></li><li><p>Ability to architect solutions, guide AI tools effectively, and reason about system behavior end-to-end</p></li><li><p>Familiarity with containerization and orchestration (Docker, Kubernetes)</p></li><li><p>Understanding of REST APIs, microservice architectures, and distributed systems</p></li><li><p>Ability to learn complex concepts in a fast-paced environment</p></li></ul><p><b>Ways to stand out from the crowd:</b></p><ul><li><p>Familiarity with Kubernetes operators, Helm charts, and cluster management</p></li><li><p>Experience with LLM application development — prompt engineering, agentic frameworks (ReAct, tool-use), or RAG pipelines</p></li><li><p>Hands-on experience with FastAPI, async Python, or similar modern Python web frameworks</p></li><li><p>Experience with vector databases, semantic search, or embedding models</p></li><li><p>Knowledge of OAS (OpenAPI Specification), MCP (Model Context Protocol), and A2A (Agent-to-Agent) protocol ecosystem</p></li></ul><p>NVIDIA is widely considered to be one of the technology world's most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you! NVIDIA is committed to fostering a diverse work environment and is proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-AI-Platform-Engineer_JR2019516",
+    "postedAt": "2026-11-30T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2019563",
     "slug": "nvidia-senior-software-engineer-accelerated-quantum-chemistry-and-cuest-jr2019563",
     "company": "nvidia",
@@ -3937,6 +3957,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Marketing-Manager--Desktop-AI-Products_JR2020123",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -4760,6 +4782,27 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-Hardware-Engineer_JR2021407",
     "postedAt": "2026-08-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2021436",
+    "slug": "nvidia-senior-platform-engineer-network-infrastructure-dgx-cloud-jr2021436",
+    "company": "nvidia",
+    "title": "Senior Platform Engineer, Network Infrastructure - DGX Cloud",
+    "locations": [
+      "US, CA, Santa Clara",
+      "US, IL, Remote",
+      "US, WA, Remote",
+      "US, Remote",
+      "US, CA, Remote",
+      "US, MA, Remote"
+    ],
+    "remote": true,
+    "category": "engineering",
+    "descriptionHtml": "<p>Cloud Foundations Reliability (CFR) is part of NVIDIA’s Global Network Infrastructure (GNI) organization. We deploy, integrate, and operate the Kubernetes-based platform and shared services used to provision, monitor, and operate NVIDIA’s global network across data centers, colocation facilities, and cloud environments. The team owns the architecture and lifecycle of this platform, including cluster provisioning and upgrades, GitOps delivery, observability, capacity, and service enablement. We build software and automation to standardize how network platforms and services are deployed, scaled, and managed across environments.</p><p>We are looking for a hands-on senior engineer to own the lifecycle and automation of the Kubernetes platform supporting GNI network systems. You will also provide production support for network services running on the platform, partnering with their engineering owners when issues or changes cross the platform boundary. You will take complex problems from design through production and remain accountable for the outcome. You will bring deep Kubernetes expertise and help establish consistent engineering practices across the US and Bangalore teams. This is a senior individual contributor role with end-to-end ownership and production responsibility.</p><p><b>What You’ll Be Doing:</b></p><ul><li><p>Design, build, and operate the Kubernetes platform that powers GNI network automation, telemetry, and operations across data center, colocation, and cloud environments.</p></li><li><p>Own the lifecycle management for GNI Kubernetes environments, including cluster onboarding, upgrades, capacity, availability, and recovery.</p></li><li><p>Develop production-quality software and automation for cluster provisioning, validation, upgrades, remediation, and safe multi-cluster delivery through GitOps.</p></li><li><p>Provide production support for network services hosted on the platform, working with Network Automation and service teams that retain ownership of application architecture, code, and features.</p></li><li><p>Diagnose complex Kubernetes platform and hosted-service failures involving control-plane health, cluster networking, storage, scheduling, workload placement, and multi-cluster dependencies. Drive issues from initial signal through verified resolution.</p></li><li><p>Define production-readiness and observability standards for the platform and hosted network services, including health signals, capacity, alerts, runbooks, and recovery.</p></li><li><p>Participate in CFR’s production on-call rotation, including scheduled after-hours and weekend coverage. Lead incident response and recovery, then drive corrective actions to completion.</p></li></ul><p><b>What We Need to See:</b></p><ul><li><p>Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent experience.</p></li><li><p>8+ years of experience building or operating production Kubernetes platforms, network infrastructure, or distributed systems.</p></li><li><p>Deep experience with Kubernetes at scale, including cluster lifecycle, upgrades, networking, storage, and recovery.</p></li><li><p>Proficiency in at least one general-purpose programming language, such as Go or Python.</p></li><li><p>Experience with GitOps, infrastructure as code, CI/CD, and automated production delivery.</p></li><li><p>Experience deploying and supporting network automation or telemetry services on Kubernetes.</p></li><li><p>Experience with production on-call, incident response, root-cause analysis, and driving corrective actions to completion.</p></li></ul><p><b>Ways to Stand Out From the Crowd:</b></p><ul><li><p>Strong knowledge of IP routing, data center fabrics, and cloud networking is a great plus.</p></li><li><p>Experience designing and operating large, multi-region Kubernetes fleets, including fleet-wide upgrades and recovery.</p></li><li><p>Hands-on experience with Cluster API (CAPI) and Metal3 for bare-metal provisioning, cluster lifecycle, machine remediation, and upgrades.</p></li><li><p>Experience building Kubernetes controllers or operators in Go using custom resources and reconciliation patterns. Experience designing or operating network automation and telemetry services on Kubernetes at global scale.</p></li><li><p>Contributions to Cluster API, Metal3, or other open-source Kubernetes infrastructure projects.</p></li></ul><p>​</p><p>NVIDIA’s deep learning platforms have made major impact to various fields is broadly used across leading academic institutions, start-ups, and industry, including the world’s largest Internet companies. We need passionate, hard-working and creative people to help us take on more of these unique opportunities in deep learning cloud solutions. NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hard-working people in the world working for us. Are you creative and autonomous? Do you love a challenge? If so, we want to hear from you.</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />180,000 USD – 344,500 USD for Level 4; and 217,500 USD – 416,000 USD for Level 5.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 4, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Platform-Engineer--Network-Infrastructure---DGX-Cloud_JR2021436",
+    "postedAt": "2026-11-30T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -5866,7 +5909,7 @@
     "postedAt": "2026-08-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -8517,6 +8560,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Framework-Communications-Engineer---New-College-Grad-2026_JR2026129-1",
     "postedAt": "2026-11-14T00:00:00.000Z",
     "firstSeenAt": "2026-11-15T05:03:03.938Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -9406,6 +9451,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Technical-Support-Engineer--Networking_JR2027104",
     "postedAt": "2026-10-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -9733,6 +9780,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Remote/Senior-Software-Engineer--Networking_JR2027526",
     "postedAt": "2026-10-08T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -11284,6 +11333,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Data-Scientist--Data-Quality-and-AI-Evaluation_JR2028769",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -11874,6 +11925,22 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2029120",
+    "slug": "nvidia-hardware-applications-engineering-intern-physical-ai-summer-2027-jr2029120",
+    "company": "nvidia",
+    "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can make a lasting impact on the world. <br /></p><p>We are looking for a Physical AI System Hardware Applications Engineering Intern to join our Santa Clara team. Physical AI brings sensing, computing, and actuation together in machines that interact with the real world. In this role, you will help customers adopt and integrate NVIDIA automotive and robotics platforms into their products. Working alongside experienced applications engineers, you will support customers across the product lifecycle—from pre-sales evaluation and design-in through manufacturing, production, and sustaining. You will assist in responding to technical inquiries, reviewing customer designs, and reproducing and troubleshooting board- and system-level issues, helping translate lab findings into clear, actionable guidance for customers. </p><p><b><br />What you’ll be doing: </b></p><ul><li>Support customers adopting NVIDIA automotive and robotics platforms from pre-sales evaluation and design-in through manufacturing, production, and sustaining, assisting in responding to technical inquiries professionally and effectively. </li></ul><ul><li>Review customer schematics, PCB layouts, and system designs against NVIDIA design guidelines; help identify risks in power supplies, clocks, and interfaces, and communicate actionable recommendations. </li></ul><ul><li>Help customers bring up, validate, and troubleshoot their hardware by reproducing reported issues and using lab measurements to investigate board- and system-level behavior, collaborating with system, silicon, and software engineers to drive issues to resolution.  </li></ul><ul><li>Help develop and maintain customer-facing technical documentation, including design guides, application notes, and troubleshooting procedures, translating engineering findings into clear, accurate, and actionable guidance. </li></ul><ul><li>Develop scripts, lightweight tools, and AI-assisted workflows to improve the efficiency of customer support, hardware debugging, test data analysis, and customer documentation, while validating outputs for technical accuracy. </li></ul><br /><p><b>What we need to see:</b></p><ul><li>Pursuing a BS or MS in Electrical Engineering, Electronics Engineering, or a closely related field with substantial electrical and electronics coursework, or an equivalent program area.</li></ul><ul><li>Strong fundamentals in circuit analysis, digital and analog electronics, and power supplies, with hands-on schematic and PCB layout experience through coursework, research, internships, or personal projects. </li></ul><ul><li>Working knowledge of signal integrity concepts such as controlled impedance, differential pairs, and return paths, plus familiarity with at least one board-level interface such as PCI Express (PCIe), Ethernet, USB, I2C, or SPI. </li></ul><ul><li>Hands-on hardware debugging experience using an oscilloscope and digital multimeter to form hypotheses, perform measurements, and test potential causes methodically. </li></ul><ul><li>Proficiency in using AI tools for technical research, engineering problem-solving, and technical writing, with the ability to craft effective prompts, critically evaluate outputs, and protect confidential and customer information. </li></ul><p><b><br />Ways to stand out from the crowd: </b></p><ul><li>Experience bringing up a processor- or system-on-chip (SoC)-based board and debugging power-up, clock, reset, or interface issues </li></ul><ul><li>Experience analyzing signal or power integrity through simulation and correlating results with lab measurements. </li></ul><ul><li>Interest in physical AI demonstrated through hands-on projects, such as autonomous vehicles or robots that integrate sensors and embedded computing. </li></ul><p><br />NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you! </p>Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this position is 20 USD – 86 USD.<p>You will also be eligible for Intern <a href=\"https://www.nvidia.com/en-us/benefits/interns/\">benefits</a>. ​</p>Applications for this job will be accepted at least until December 4, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
+    "postedAt": "2026-11-30T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2029155",
     "slug": "nvidia-accounting-ai-solution-engineer-intern-summer-2027-jr2029155",
     "company": "nvidia",
@@ -12055,7 +12122,7 @@
     "postedAt": "2026-11-16T00:00:00.000Z",
     "firstSeenAt": "2026-11-16T05:03:35.318Z",
     "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -12581,7 +12648,7 @@
     "postedAt": "2026-11-08T00:00:00.000Z",
     "firstSeenAt": "2026-11-09T05:03:23.512Z",
     "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -13042,6 +13109,22 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2030078",
+    "slug": "nvidia-inventory-control-analyst-jr2030078",
+    "company": "nvidia",
+    "title": "Inventory Control Analyst",
+    "locations": [
+      "Vietnam, Remote"
+    ],
+    "remote": true,
+    "category": "data",
+    "descriptionHtml": "<p>We are looking for a highly motivated Inventory Control Planner to strengthen inventory accuracy, system integrity, and digital execution across our Contract Manufacturers. This role plays a critical part in protecting production continuity, on-time delivery (OTD), and financial health by ensuring that system records accurately reflect physical inventory reality across consigned materials, SFG, and FG. In this role, you will work closely with CMs, Operations, Global Supply Chain, Finance, and IT to drive world‑class inventory control while actively leveraging data, automation, and AI tools to improve productivity, accuracy, and scalability of inventory management processes.</p><p><b>What you’ll be doing:</b></p><ul><li>Own end‑to‑end inventory accuracy for consigned materials, SFG, FG, and bone‑pile inventory across assigned CMs, ensuring compliance with NVIDIA policies, audits, and SOX requirements.</li><li>Lead regular book‑to‑book (B2B) reconciliation between NVIDIA SAP and CM ERP systems, driving root‑cause analysis and corrective/preventive actions for inventory variances.</li><li>Act as the primary owner of EDI/B2B interfaces, monitoring GR/GI, consumption, and adjustment transactions, and resolving data mismatches related to timing, execution, or master data issues.</li><li>Partner with IT, CEM, and internal stakeholders to stabilize, standardize, and continuously improve B2B data flows and system integration.</li><li>Own bone‑pile governance, including tracking, aging, reconciliation, disposition, and system cleanup, while reducing ADSI and financial write‑off risk through proactive execution.</li><li>Serve as SAP key user for inventory processes, supporting goods receipt, issue, transfers, adjustments, UAT, system enhancements, and training for internal users and CM partners.</li><li>Drive digitalization and AI‑enabled analytics (dashboards, RPA, exception detection, reconciliation automation) to improve inventory accuracy, B2B health, and operational efficiency.</li><li>Proactively identify inventory and execution risks impacting production, OTD, and financial exposure, and lead continuous improvement initiatives supported by clear KPIs and metrics.</li></ul><p><b>What we need to see:</b></p><ul><li>Bachelor’s degree or above, with 5+ years of experience in inventory control, supply chain operations, or factory planning.</li><li>Strong hands‑on experience as a SAP inventory key user.</li><li>Solid understanding of book‑to‑book reconciliation and EDI (B2B) processes with CMs.</li><li>Experience working with contract manufacturers in electronics manufacturing.</li><li>Experience leveraging data, automation, or emerging digital tools (including AI‑enabled solutions) to improve work efficiency, accuracy, or decision‑making.</li><li>Strong analytical, problem‑solving, and cross‑functional collaboration skills.</li><li>Fluent in written and spoken English, with the ability to communicate clearly with global teams.</li></ul><p><b>Ways to stand out from the crowd:</b></p><ul><li>Demonstrated hands‑on practice using AI or automation to boost personal or team productivity</li><li>Experience with SQL, Python, Power BI/Tableau, RPA, or AI‑driven analytics tools</li><li>Strong passion for operational excellence and digital transformation</li><li>Self‑motivated, fast learner, and comfortable working in a fast‑paced, high‑pressure environment</li><li>Well‑organized, detail‑oriented, with strong follow‑through and ownership mindset</li></ul><p>NVIDIA is widely considered one of the technology world’s most desirable employers. We bring together some of the brightest minds to solve complex problems at massive scale. If you are passionate about operational excellence, data‑driven execution, and using AI to work smarter, we’d love to hear from you.</p><br />",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Remote/Inventory-Control-Analyst_JR2030078",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2030085",
     "slug": "nvidia-senior-infrastructure-manufacture-engineer-jr2030085",
     "company": "nvidia",
@@ -13186,6 +13269,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Distributed-Systems_JR2030254",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -13251,6 +13336,23 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Lifecycle-Operations-Project-Manager_JR2030346-1",
     "postedAt": "2026-11-20T00:00:00.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2030416",
+    "slug": "nvidia-senior-manager-cloud-services-platform-jr2030416",
+    "company": "nvidia",
+    "title": "Senior Manager, Cloud Services Platform",
+    "locations": [
+      "US, CA, Santa Clara",
+      "US, TX, Austin"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>For over 25 years, NVIDIA has been revolutionizing computer graphics, PC gaming, and accelerated computing. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people.</p><br /><p>At NVIDIA, we are seeking a highly skilled Senior Engineer Operations Manager to join our world-class NGC Cloud team. In this role, you will help drive the efficiency, reliability, and scalability of the systems that power our global business operations. This is an exceptional opportunity to shape how we automate, streamline, and support critical operational workflows across the organization. You will define how we implement innovative automation and support solutions, enabling teams to operate seamlessly and deliver impact at global scale—all within an encouraging and inclusive environment.</p><br /><p><b>What you'll be doing:</b></p><ul><li>Lead strategy and execution for cloud services that provide container, artifact, and ML model registry capabilities for NVIDIA engineering teams.</li><li>Partner with AI infrastructure, security, product, and engineering teams to define standards for model packaging, image build pipelines, artifact management, and deployment workflows.</li><li>Establish and enforce policies for access control, compliance, software supply chain security, and auditability across registry and hub platforms.</li><li>Define and track KPIs and SLAs for registry and related services, including availability, latency, storage efficiency, reliability, and developer experience.</li><li>Drive operational excellence for secure, scalable registry services that support AI and cloud-native software delivery.</li><li>Mentor and coach engineering managers and senior individual contributors; build a strong leadership bench and a healthy, inclusive engineering culture.</li><li>Influence architecture and technical direction while empowering teams to own detailed design and implementation decisions.</li><li>Communicate clearly with senior leadership on strategy, risks, execution progress, and outcomes; represent the platform in multi-functional planning discussions.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>12+ overall years of software engineering experience with significant ownership of cloud platforms, distributed systems, developer platforms, artifact registry systems, storage systems, or infrastructure services.</li><li>5+ years of engineering leadership experience, including experience managing managers or leading multiple senior technical workstreams through other leaders and Bachelors degree or equivalent experience.</li><li>Proven success operating customer-facing or company-critical services with demanding availability, latency, throughput, data integrity, and security expectations.</li><li>Strong technical judgment in registry, artifact management, or developer platform systems.</li><li>Deep cloud-native systems background across Kubernetes, object storage, relational or NoSQL databases, event streaming, caching, API design, service-to-service authentication, and observability.</li><li>Experience with containerization and registries such as Docker, Kubernetes, Docker Hub, Harbor, ECR, GCR, GAR, or similar technologies at enterprise scale.</li><li>Excellent people leadership skills, including hiring, performance management, career development, and building diverse, high-performing teams.</li><li>Strong communication skills, with experience presenting to senior executives and influencing cross-organization priorities.</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>Directly led teams building and operating artifact management platforms at enterprise scale.</li><li>You have led reliability transformations for large services, including SLO adoption, forecasting resource needs, load testing, and stress testing.</li><li>Worked in AI infrastructure, accelerated computing, model distribution, or regulated enterprise software delivery.</li><li>Track record of growing managers and senior technical leaders who can own ambiguous, high-impact platform areas without constant blocking issue.</li></ul><br /><p>Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family <a href=\"http://www.nvidiabenefits.com/\">www.nvidiabenefits.com/</a> </p><p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 4, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Cloud-Services-Platform_JR2030416",
+    "postedAt": "2026-11-30T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -13472,6 +13574,24 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer_JR2030535",
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
+    "lastSeenAt": "2026-11-30T05:03:38.998Z",
+    "missedRuns": 1,
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2030579",
+    "slug": "nvidia-software-engineer-doca-networking-jr2030579",
+    "company": "nvidia",
+    "title": "Software Engineer, DOCA Networking",
+    "locations": [
+      "Palestine, Rawabi"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people.</p><br /><p>Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.</p><br /><p>How do you build software for the networks that connect GPUs across an AI cluster? Join NVIDIA’s DOCA Networking team to find out! We build applications and frameworks for accelerated networking on NVIDIA DPUs and SuperNICs.</p><br /><p>Our work spans remote direct memory access (RDMA) technologies for AI training and inference. We’re currently building software for upcoming RDMA deliveries, alongside work on MRC, flow steering, and hardware offloads. We develop these capabilities with engineers across the software, firmware, and hardware teams.</p><br /><h2>What you’ll be doing</h2><ul><li>Develop C applications that use DOCA Flow to steer and process packets in hardware.</li><li>Build Python frameworks that configure network setups, generate traffic, and analyze packet behavior.</li><li>Design reusable components to reproduce network scenarios across hardware platforms.</li><li>Partner with software, firmware, and hardware engineers to bring up new features.</li><li>Use packet captures and hardware counters to build tools that help teams isolate problems.</li></ul><br /><h2>What we need to see</h2><ul><li>2–4 years of experience developing software, engineering tools, or automation.</li><li>Experience writing software in C or Python and familiarity with the other language.</li><li>Experience debugging software and explaining your findings to other engineers.</li><li>Bachelor’s degree in computer science, computer engineering, or a related field, or equivalent experience.</li></ul><br /><h2>Ways to stand out from the crowd</h2><ul><li>Working knowledge of Linux and networking fundamentals such as Ethernet and IP.</li><li>Experience with DOCA, DPDK, or another user-space networking framework.</li><li>Familiarity with RDMA, including RDMA over Converged Ethernet (RoCE), or networking for distributed workloads.</li><li>Experience working with network adapters, DPUs, or hardware offloads such as flow steering or tunneling.</li><li>Familiarity with Git and collaborative development workflows, including code reviews and pull or merge requests.</li></ul><br /><p>We welcome applications from people with different backgrounds and experiences. If this role interests you, we encourage you to apply.</p><p>NVIDIA is an equal opportunity employer. We provide reasonable accommodations for applicants with disabilities upon request. If you need an accommodation during the application or interview process, contact NVIDIA Human Resources.</p><br /><p>We offer benefits that support your health, well-being, and financial security. Ask your recruiter about the benefits available for this role.</p><br /><p>Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Palestine-Rawabi/Software-Engineer--DOCA-Networking_JR2030579",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -13489,6 +13609,22 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-RTL-Analysis-Methodology-Engineer_JR2030580",
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2030593",
+    "slug": "nvidia-software-engineer-intern-test-infrastructure-jr2030593",
+    "company": "nvidia",
+    "title": "Software Engineer Intern - Test Infrastructure",
+    "locations": [
+      "Germany, Wuerselen"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people.</p><p>Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.</p><p>We are looking for a Software Engineer - Intern for our Workstation Automated Test Lab team in Würselen near Aachen to develop and maintain Test Automation Infrstructure. This role is ideal for active students looking for first experience and seeking for opportunities to widen their visibility within a professional work environment and across different but equally engaged teams.</p><br /><h2><b>What you’ll be doing:</b></h2><ul><li>A key part of the job is to automate, integrate and analyze new and existing tests into the automation pipeline.</li><li>Helping maintain and upgrade the lab's physical infrastructure, including upgrading, troubleshooting and repairing broken test clients and network resources.</li><li>Where possible, finding ways to automate Infrstructure monitoring and recovery using AI tools.</li><li>Implementing new infrastructure within the lab to handle constantly evolving workloads is another interesting aspect of the role.</li><li>A regular stream of new applications, operating systems, CPUs, and GPUs present many opportunities to learn and grow your skills and career.</li><li>Collaborate with other outstanding NVIDIA engineers to make a difference in the industry!</li></ul><br /><h2><b>What we need to see:</b></h2><ul><li>Pursuing a BS or MS in EE, Computer Science or Software Engineering</li><li>Solid knowledge of Python and mastery of associated development environments. Experience in C/C++, debugging and profiling tools is a plus.</li><li>Understanding of AI tools, their applicability in SW development and Agentic workflow</li><li>Proficiency in Linux and/or Windows operating systems.</li><li>Capable of working in an energizing environment without losing focus.</li><li>Strong time-management and organization skills, with the ability to coordinate multiple initiatives and priorities.</li><li>Highly organized, dedicated and able to work with minimum supervision.</li><li>Flexible availability and reliable work attitude.</li><li>Proficiency in English.</li></ul><br /><p>NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative, autonomous and love a challenge, we want to hear from you.</p><p>We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.</p><p>Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/</p>Our internship pay is based on the position, your location, year in school, degree, and experience. Pay is pro-rated for the duration of the internship. The expected annual rate for this position is 52,800 EUR – 91,520 EUR.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593",
+    "postedAt": "2026-11-30T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   },
   {
@@ -13540,6 +13676,22 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2030706",
+    "slug": "nvidia-senior-power-integrity-methodology-cad-engineer-jr2030706",
+    "company": "nvidia",
+    "title": "Senior Power Integrity Methodology CAD Engineer",
+    "locations": [
+      "Taiwan, Hsinchu"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.</p><br /><p>We are now looking for a Senior Power Integrity Methodology CAD Engineer.</p><br /><p><b>What you'll be doing:</b></p><ul><li>Developing physical design methodologies for rail analysis and signoff.</li><li>Responsible for coming up with unique and creative solutions for pioneering IR analysis and signoff that are needed for NVIDIA chips.</li><li>Crafting workflows and tool methodologies for power and noise analysis across multiple projects.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>Master's degree or equivalent experience in Electrical Engineering or related field.</li><li>8+ years of experience in EMIR flow methodology development and support.</li><li>Strong understanding of all aspects of EMIR analysis and signoff.</li><li>Familiar with hierarchical design approach and hierarchical signoff.</li><li>Experience with shift-left methodologies for EMIR optimization and convergence earlier in the chip build cycle.</li><li>Ability to collaborate across teams: Strong interpersonal, communication and teamwork skills, with a track record of working closely with hardware and design teams to facilitate EMIR signoff</li><li>Proficiency in programming and scripting languages, such as TCL, Perl, Python, and C++.</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>Experience in crafting custom workflows from scratch.</li><li>Adaptability and problem-solving skills: Ability to thrive in a dynamic, fast-paced environment where quick thinking and creative solutions are often required.</li><li>Experience using AI tools to improve capabilities in the power integrity domain, such as automating analysis and improving tool/flow features</li></ul><br />",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Senior-Power-Integrity-Methodology-CAD-Engineer_JR2030706",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2030728",
     "slug": "nvidia-senior-package-layout-engineer-hardware-jr2030728",
     "company": "nvidia",
@@ -13553,6 +13705,22 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Package-Layout-Engineer---Hardware_JR2030728",
     "postedAt": "2026-11-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2030733",
+    "slug": "nvidia-chip-design-verification-engineer-jr2030733",
+    "company": "nvidia",
+    "title": "Chip Design Verification Engineer",
+    "locations": [
+      "Israel, Tel Aviv"
+    ],
+    "remote": false,
+    "category": "design",
+    "descriptionHtml": "<p>We are looking for a talented, fast learner, and highly motivated Chip Design – Verification Engineer. As a member of our Chip Design Team, you will be responsible for verifying portions of the design, of a high performance and low power chip, focusing on such tasks as micro-architectural understanding, Verification environment coding and logic debug. This position offers you the opportunity to have real impact in a dynamic, technology-focused company impacting product lines roadmap. We have crafted a team of extraordinary people, whose mission is to push the frontiers of what is possible today and define the platform for the future of computing.</p><br /><p><b>What you'll be doing:</b></p><p>As a member of our Chip Design team, you'll own and be responsible for crafting and timely delivery of a verification components and quality of Chip Design related logic. Day to day tasks include:</p><ul><li>Understand and analyze uArch definitions.</li><li>Implement verification components to verify RTL meets specifications.</li><li>Collaborate with our RTL, Arch and uArch teams.</li><li>Work on logic related to switch design.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>A Bachelor’s Degree in Electrical Engineering, Computer Engineering or Computer Science, or equivalent experience.</li><li>2+ years of hardware description language expertise and verification background required</li><li>Strong communication and interpersonal skills are required along with the work in a dynamic environment.</li><li>A strong background in computer communication is highly desirable.</li></ul><br /><p>NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and talented people in the world working for us. Are you creative and autonomous? Do you love the challenge of crafting the fastest and most power efficient chips in their class? If so, come join our Chip Design team, we want to hear from you!</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Chip-Design-Verification-Engineer_JR2030733",
+    "postedAt": "2026-11-30T00:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:04:14.045Z",
     "source": "workday"
   }
 ]
