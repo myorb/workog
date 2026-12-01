@@ -1,0 +1,10 @@
+{
+  "name": "workog-mcp",
+  "private": true,
+  "type": "module",
+  "description": "Workog MCP server over HTTP. The server is prebuilt into server/dist by `bun run mcp:build` at the repo root and has no dependencies.",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "start": "node server/dist/workog-mcp.mjs --http ${PORT:-8080}"
+  }
+}
