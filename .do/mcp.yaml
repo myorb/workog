@@ -1,14 +1,8 @@
-# DigitalOcean App Platform spec for the Workog MCP server (streamable HTTP at /mcp).
-# Built with the Node buildpack from plugins/workog; no Docker. Create or update with:
-#   doctl apps create --spec .do/mcp.yaml
-#   doctl apps update <app-id> --spec .do/mcp.yaml
-name: workog-mcp
-region: fra
-domains:
-  # Point DNS at the app: CNAME mcp -> the app's *.ondigitalocean.app host
-  # (or add `zone: workog.com` if workog.com's DNS is hosted on DigitalOcean).
-  - domain: mcp.workog.com
-    type: PRIMARY
+# Workog MCP server (streamable HTTP) as a service component of the existing
+# workog.com App Platform app, so it is served at https://workog.com/mcp.
+# Add it in the app's Settings (Create → Create Resources From Source Code),
+# or paste this `services:` entry into the app's spec (Settings → App Spec).
+# Built with the Node buildpack from plugins/workog; no Docker.
 services:
   - name: mcp
     github:
@@ -21,6 +15,10 @@ services:
     http_port: 8080
     instance_count: 1
     instance_size_slug: apps-s-1vcpu-0.5gb
+    routes:
+      # The server answers at /mcp itself, so keep the prefix.
+      - path: /mcp
+        preserve_path_prefix: true
     health_check:
       http_path: /health
     envs:
