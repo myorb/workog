@@ -968,6 +968,8 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206537584-S",
     "postedAt": "2026-05-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -1834,7 +1836,7 @@
     "postedAt": "2026-10-12T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -2598,6 +2600,26 @@
     "source": "arbeitsagentur"
   },
   {
+    "id": "arbeitsagentur:10000-1208856481-S",
+    "slug": "manfred-gundel-wir-suchen-verstarkung-unseres-praxisteams-10000-1208856481-s",
+    "company": "arbeitsagentur",
+    "employer": "Manfred Gundel",
+    "title": "Wir suchen Verstärkung unseres Praxisteams",
+    "locations": [
+      "Ansbach, Mittelfranken, Bayern, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Allgemeinmedizin (Hausarzt/-ärztin)",
+    "category": "medicine",
+    "specialty": "general-practice",
+    "level": "specialist",
+    "descriptionHtml": "<p>### Für unsere langjährig bestehende Allgemeinarztpraxis in Ansbach suchen wir zur Verstärkung unseres Praxisteams eine/n Allgemeinarzt/-ärztin oder hausärztliche/n Internist/in in Voll- oder Teilzeit zum 01.02.2027 oder später.</p><p>**Über uns:**</p><p>Wir sind ein Ärzteteam bestehend aus einem Facharzt für Allgemeinmedizin (Praxisinhaber), einer Internistin, einem Facharzt für Nephrologie und einer Weiterbildungsassistentin.</p><p>Unsere Praxis verfügt über ein umfangreiches Diagnostik- und Therapiespektrum (EKG, Lungenfunktionsdiagnostik, Ergometrie, LZ-RR, LZ-EKG, Abdomen-, Schilddrüsen- und Doppler-Sonographie u. v. m.).</p><p>Sie erwartet ein eingespieltes, engagiertes und freundliches Team aus Ärzten, medizinischen Fachangestellten und Pflegefachkräften. Wir legen großen Wert auf eine angenehme, offene Arbeitsatmosphäre, kollegialen Austausch und eine qualitativ hochwertige, menschliche Patientenversorgung.</p><p>**Das bieten wir Ihnen:**</p><ul><li>Attraktive Vergütung</li><li>Voll- oder Teilzeit möglich</li><li>Flexible, familienfreundliche Arbeitszeitmodelle</li><li>Wertschätzendes Arbeitsumfeld mit einem erfahrenen Praxisteam</li><li>Mehr Zeit für Medizin – weniger Bürokratie</li><li>Kollegialer Austausch in einem vierköpfigen Ärzteteam</li><li>Breites hausärztliches Behandlungsspektrum</li><li>Moderne Praxisausstattung (Mehrere Ultraschallgeräte, Ergometrie, EKG, Lungenfunktionsdiagnostik etc.)</li><li>Auf Wunsch Wohnraum zu vergünstigten Konditionen</li></ul><p>**Praxisort:**</p><p>Ansbach ist die Regierungshauptstadt Mittelfrankens mit rund 42.000 Einwohnern. Es gibt alle weiterführenden Schulformen, eine Hochschule, vielfältige Einkaufsmöglichkeiten, internationale Arbeitgeber und zahlreiche Freizeit- und Sportmöglichkeiten vor Ort.</p><p>Unsere großzügigen und modern gestalteten Räumlichkeiten (u. a. fünf Sprechzimmer) bieten viel Platz für eine individuelle Patientenversorgung.</p><p>Wir würden uns sehr darüber freuen, Sie als Verstärkung für unser Praxisteam zu gewinnen.</p><p>**Wir freuen uns auf Ihre Bewerbung!**</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208856481-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
     "id": "arbeitsagentur:10001-1000093652-S",
     "slug": "klinik-st-irmingard-gmbh-assistenzarzte-psychosomatik-m-w-d-10001-1000093652-s",
     "company": "arbeitsagentur",
@@ -3018,7 +3040,7 @@
     "postedAt": "2025-05-15T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -3342,7 +3364,7 @@
     "postedAt": "2026-01-01T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -3904,16 +3926,16 @@
     "employer": "DOCWISE - das Medizinernetzwerk",
     "title": "Facharzt (m/w/d) für Psychiatrie und Psychotherapie",
     "locations": [
-      "Würzburg, Bayern, Germany",
       "Nürnberg, Mittelfranken, Bayern, Germany",
-      "Regensburg, Bayern, Germany",
+      "Saarbrücken, Saarland, Germany",
+      "Würzburg, Bayern, Germany",
+      "Kaiserslautern, Rheinland-Pfalz, Germany",
+      "Passau, Bayern, Germany",
       "Freiburg im Breisgau, Baden-Württemberg, Germany",
       "Frankfurt am Main, Hessen, Germany",
+      "Regensburg, Bayern, Germany",
       "München, Bayern, Germany",
-      "Saarbrücken, Saarland, Germany",
-      "Stuttgart, Baden-Württemberg, Germany",
-      "Passau, Bayern, Germany",
-      "Kaiserslautern, Rheinland-Pfalz, Germany"
+      "Stuttgart, Baden-Württemberg, Germany"
     ],
     "remote": false,
     "department": "Facharzt/-ärztin - Psychiatrie und Psychotherapie",
@@ -5247,7 +5269,7 @@
     "postedAt": "2026-10-14T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -5898,7 +5920,7 @@
     "postedAt": "2026-11-06T00:00:00.000Z",
     "firstSeenAt": "2026-11-06T10:50:31.526Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -6374,7 +6396,7 @@
     "id": "arbeitsagentur:10001-1004080366-S",
     "slug": "medizinischer-dienst-nord-facharztlicher-gutachter-m-w-d-fur-die-abteilung-krankenhaus-10001-1004080366-s",
     "company": "arbeitsagentur",
-    "employer": "Medizinischer Dienst Nord",
+    "employer": "MD Nord K.d.ö.R.",
     "title": "Fachärztlicher Gutachter (m/w/d) für die Abteilung Krankenhaus",
     "locations": [
       "Kiel, Schleswig-Holstein, Germany",
@@ -6392,6 +6414,46 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004080366-S",
     "postedAt": "2026-11-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-28T05:03:12.153Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:10001-1004092479-S",
+    "slug": "medizinischer-dienst-hessen-facharzt-als-gutachter-w-m-d-mit-schwerpunkt-padiatrie-intensivmedizin-anasthesi-10001-1004092479-s",
+    "company": "arbeitsagentur",
+    "employer": "Medizinischer Dienst Hessen",
+    "title": "Facharzt als Gutachter (w/m/d) mit Schwerpunkt Pädiatrie, Intensivmedizin, Anästhesie, Innere Medizi",
+    "locations": [
+      "Oberursel (Taunus), Hessen, Germany"
+    ],
+    "remote": true,
+    "department": "Facharzt/-ärztin - Kinder- und Jugendmedizin",
+    "category": "medicine",
+    "specialty": "paediatrics",
+    "level": "specialist",
+    "descriptionHtml": "<p>**Auf der Suche nach einer anspruchsvollen Tätigkeit auf hohem medizinischem Niveau? Nah am Menschen, gepaart mit einer guten Vereinbarkeit von Beruf und Familie? Wir haben den Job dazu!**</p><p>**Zeit für Veränderung:** Für das Team **Intensiv- und Palliativversorgung des Geschäftsbereichs Ambulante Versorgung** am Standort **Oberursel** suchen wir zum nächstmöglichen Zeitpunkt einen</p><p># **Facharzt als Gutachter (w/m/d) mit Schwerpunkt Pädiatrie, Intensivmedizin, Anästhesie, Innere Medizin, Chirurgie, Neurologie oder HNO**</p><p>## **Ihr neues Team und Tätigkeitsfeld**</p><p>Es erwartet Sie ein motiviertes Team, das gemeinsam an der Zukunft und Verbesserung des Gesundheitswesens aktiv mitwirkt. In dieser verantwortungsvollen Position erstellen Sie Gutachten zu Fragen bezüglich außerklinischer Intensivpflege, Bearbeitung von Fragestellungen zu Palliativ- und Hospizversorgung, häuslicher Krankenpflege und weiteren Themengebieten. Ihr umfangreiches, medizinisches Wissen ist gefragt – ob bei Begutachtungen nach Aktenlage oder vor Ort. Dabei behalten Sie die sozialmedizinischen Vorgaben stets im Blick und sind motiviert, sich auch in fachfremden Themen einzuarbeiten.</p><p>## **Wer zu uns passt**</p><p>Sie verfügen über eine abgeschlossene Facharztweiterbildung mit Berufserfahrung, z. B. in den Bereichen Pädiatrie, Intensivmedizin, Anästhesie, Innere Medizin, Chirurgie, Neurologie oder HNO. Sie interessieren sich für sozialmedizinische Themen, freuen sich auf eine Tätigkeit in einem multidisziplinären Team mit kollegialem Austausch und schauen fachlich gerne über den Tellerrand. Sie sind empathisch im Umgang mit Versicherten, arbeiten strukturiert und eigenverantwortlich. Das Formulieren von medizinischen Sachverhalten fällt Ihnen leicht.</p><p>## **Wir bieten Ihnen**</p><ul><li>Attraktive Vergütung nach Vergütungsgruppe 13 TV MD, zzgl. betrieblicher Altersversorgung, 13. Monatsgehalt, vermögenswirksame Leistungen</li><li>Flexible Arbeitszeiten im Rahmen einer 38,5 Stunden-Woche und die Möglichkeit zum mobilen Arbeiten</li><li>Eine fachlich verantwortungsvolle Tätigkeit und strukturierte Einarbeitung</li><li>Die Möglichkeit zum Erwerb der Zusatzbezeichnung Sozialmedizin</li><li>Umfangreiche Angebote zur Fort- und Weiterbildung sowie zur Gesundheitsförderung</li><li>Mitarbeiterrabatte über Corporate Benefit sowie einen Zuschuss zum Deutschlandticket</li><li>Vereinbarkeit von Beruf, Familie und Pflege</li></ul><p>Der MD Hessen schätzt Vielfalt und fördert bewusst das Miteinander in den Teams. Die Inklusion von Menschen mit Behinderung entspricht unserem Selbstverständnis und wir begrüßen ihre Bewerbung. Die Stelle ist auch für Teilzeitbeschäftigte zugänglich.</p><p>Nähere Auskünfte erteilt Ihnen gerne **Herr Dr. med. Ulfert Grimm, Teamleiter Einzelfallbegutachtung,** unter der Telefonnummer **06171 634-732.**</p><p>Wir freuen uns auf Ihre aussagekräftige Bewerbung unter Angabe der **Kennziffer AV-IP-FA-OU-122026** bis zum **29.12.2026**.</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092479-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:10001-1004092857-S",
+    "slug": "germany-artery-ug-haftungsbeschrankt-facharzt-arztin-arbeitsmedizin-m-w-d-10001-1004092857-s",
+    "company": "arbeitsagentur",
+    "employer": "Germany Artery UG (haftungsbeschränkt)",
+    "title": "Facharzt /-ärztin - Arbeitsmedizin (m/w/d)",
+    "locations": [
+      "Berlin, Berlin, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Arbeitsmedizin",
+    "category": "medicine",
+    "specialty": "occupational-medicine",
+    "level": "specialist",
+    "descriptionHtml": "<p>Germany Artery ist ein kompetenter Anbieter von Dienstleistungen in den Bereichen Arbeitsmedizin, Arbeitssicherheit, Brandschutz sowie Arbeitspsychologie.</p><p>Als wachsendes Unternehmen suchen wir Sie als Verstärkung unseres Teams:</p><p>Die Stelle ist als Vollzeit, Teilzeit oder auch auf Honorarbasis möglich.</p><p>Ihre Aufgaben sind:</p><ul><li>Überbetriebliche arbeitsmedizinische Betreuung der Mandanten.</li><li>Durchführung von Grundbetreuung sowie betriebsspezifische Betreuung</li><li>Teilnehmen an den regelmäßigen ASA-Besprechungen</li></ul><p>Sie werden in Ihrer Arbeit durch eine fachliche Leitung und regelmäßigen Erfahrungsaustausch im Team begleitet. Eine Weiterentwicklung im Rahmen der Einarbeitung in neue Aufgabenfelder ermöglichen wir Ihnen gerne.</p><p>Was wir bieten?</p><ul><li>eine verantwortungsvolle und abwechslungsreiche Tätigkeit im Bereich der Arbeitssicherheit in einem hoch motivierten Team</li><li>ein gutes Betriebsklima und kollegiales Miteinander</li><li>Keine Wochenendarbeit (Montag bis Freitag)</li><li>Keine Wechseldienste oder Nachtschichten</li><li>faire Vergütung, 30 Tage Urlaub</li><li>Dienstwagen</li></ul>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092857-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -6990,7 +7052,7 @@
     "postedAt": "2026-09-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -7317,6 +7379,8 @@
     "applyUrl": "https://jobs.ams.at/public/emps/jobs/9ccfd063-ee12-3996-9e28-7e7dfdd3ae99",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -7333,6 +7397,8 @@
     "applyUrl": "https://jobs.ams.at/public/emps/jobs/03d6177a-6e8f-3ca4-90f6-6a3e9c9389eb",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -7400,6 +7466,8 @@
     "applyUrl": "https://jobs.ams.at/public/emps/jobs/faa13c76-96b5-3f49-a01d-0dd71475d223",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -7686,7 +7754,7 @@
       "Wermsdorf, Sachsen, Germany"
     ],
     "remote": false,
-    "department": "Facharzt/-ärztin - Psychosomatische Medizin und Psychotherapie",
+    "department": "Oberarzt/-ärztin",
     "category": "medicine",
     "specialty": "psychiatry",
     "level": "senior",
@@ -8409,6 +8477,26 @@
     "source": "arbeitsagentur"
   },
   {
+    "id": "arbeitsagentur:12513-0007663839-S",
+    "slug": "kliniken-des-landkreises-lorrach-gmbh-oberarzt-onkologie-w-m-d-12513-0007663839-s",
+    "company": "arbeitsagentur",
+    "employer": "Kliniken des Landkreises Lörrach GmbH",
+    "title": "Oberarzt Onkologie (w/m/d)",
+    "locations": [
+      "Lörrach, Baden-Württemberg, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Innere Medizin und Hämatologie und Onkologie",
+    "category": "medicine",
+    "specialty": "oncology",
+    "level": "senior",
+    "descriptionHtml": "<p>OBERARZT ONKOLOGIE (W/M/D)</p><p>Für unsere KLINIK FÜR INNERE MEDIZIN II - GASTROENTEROLOGIE, ONKOLOGIE UND PALLIATIVMEDIZIN IM DREILAND-KLINIKUM LÖRRACH suchen wir eine/n</p><p>OBERÄRZTIN / OBERARZT FÜR ONKOLOGIE (W/M/D)<br />80-100 % | ab sofort | unbefristet</p><p>IHRE AUFGABEN:</p><ul><li>Oberärztliche Versorgung der onkologischen Patienten im stationären Bereich am Standort Lörrach</li><li>Supervision der Assistenzärztinnen und -ärzte auf Station</li><li>Bei Bedarf Teilnahme am OA-Rufdienst der Klinik für Innere Medizin</li><li>Mitarbeit und Weiterentwicklung des OSP Lörrach</li></ul><p>IHR PROFIL:</p><ul><li>Abgeschlossene Facharztausbildung Innere Medizin mit Schwerpunkt Hämatologie / Internistische Onkologie, bestenfalls Zusatzbezeichnung Palliativmedizin</li><li>Nachweis der deutschen Approbation</li><li>Hohes Maß an Eigenverantwortung</li><li>Teamfähigkeit und gute kommunikative Fähigkeiten</li><li>Engagement im Rahmen der Möglichkeiten für das neu entstehende Dreiland-Klinikum</li></ul><p>UNSERE VORTEILE:</p><ul><li>WIR BIETEN SICHERHEIT: Arbeitsverhältnis mit leistungsgerechter Vergütung nach TV-Ärzte VKA sowie betrieblicher Altersvorsorge (ZVK)</li><li>PERSPEKTIVE:Mitarbeit bei der Planung und Entwicklung der onkologischen Versorgung am neuen Standort</li><li>MOBILITÄT: Zuschuss zum Jobrad oder Jobticket (Deutschlandticket)</li><li>WIR FÖRDERN DIE ERHOLUNG: Mind. 30 Tage Urlaub</li><li>WIR LEBEN GESUNDHEIT: Angebot einer betrieblichen Krankenzusatzversicherung über die PlusCard „Wir für Gesundheit“</li><li>VERGÜNSTIGUNGEN: Unter anderem der Personaleinkauf bei unserer Apotheke</li><li>BALANCE: Ein Arbeitsplatz, der zum persönlichen Leben passt</li><li>BERUFLICH UND PERSÖNLICH WEITERKOMMEN: Zahlreiche geförderte Fort- und Weiterbildungsmöglichkeiten</li><li>GEMEINSAM AKTIV: Verschiedenen Sportangebote und Mitarbeitendenfest</li><li>ZUKUNFTSPROJEKT: Werden Sie Teil des Teams zum Start des neuen Dreiland-Klinikums</li></ul><p>WEITERE INFORMATIONEN:</p><p>Dr. Norbert Krauss | Chefarzt der Klinik für Gastroenterologie, Onkologie und Palliativmedizin | 07621 / 416 - 8228</p><p>HABEN WIR IHR INTERESSE GEWECKT?<br />Dann freuen wir uns auf Ihre Bewerbung!</p><p>DREILAND-KLINIKUM LÖRRACH - WO KARRIERE EINE HEIMAT HAT</p><p>Mit dem Dreiland-Klinikum Lörrach entsteht ein Modellprojekt für die wohnortnahe Medizin der Zukunft.</p><p>Moderne Versorgungsstrukturen, ein hoher Digitalisierungsgrad und eine gelebte Unternehmenskultur schaffen beste Rahmenbedingungen für eine hochwertige Patientenversorgung und ein attraktives Arbeitsumfeld.</p><p>Rund 2.200 Mitarbeitende arbeiten bei uns interdisziplinär zusammen und begleiten jährlich etwa 27.000 Patientinnen und Patienten - von der Prävention über die Akutversorgung bis zur Nachsorge. Dabei verbinden wir medizinische und pflegerische Qualität mit einer Kultur, die von Respekt, Verlässlichkeit und Menschlichkeit geprägt ist.</p><p>Als Gesundheitscampus gestalten wir gemeinsam mit unseren regionalen Partnern die Gesundheitsversorgung der Zukunft - sektorenübergreifend und vernetzt. Unser Anspruch ist, alle Entscheidungen an einer einfachen Frage auszurichten: Was hilft unseren Patientinnen und Patienten am meisten?</p><p>Werden Sie Teil unseres Teams und gestalten Sie mit uns die Medizin der Zukunft. Freuen Sie sich auf ein Arbeitsumfeld, in dem Innovation, Teamgeist und Menschlichkeit den Arbeitsalltag prägen - und auf die Chance, die Gesundheitsversorgung einer ganzen Region aktiv mitzugestalten.</p>",
+    "applyUrl": "https://www.jobboerse-direkt.de/stellenangebote/Oberarzt-Onkologie-w-m-d-7663839",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
     "id": "arbeitsagentur:12518-KW88XY-TGB-S",
     "slug": "aida-cruises-schiffsarzt-m-w-d-12518-kw88xy-tgb-s",
     "company": "arbeitsagentur",
@@ -8548,6 +8636,26 @@
     "applyUrl": "https://www.frankfurter-jobanzeiger.de/job/detail/REG-46721/?utm_source=bundesagentur&utm_medium=unpaid-partner&utm_campaign=000",
     "postedAt": "2026-11-16T00:00:00.000Z",
     "firstSeenAt": "2026-11-06T10:50:31.526Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:12688-REG-47775-RJA-S",
+    "slug": "praxis-fur-allgemeinmedizin-dr-leonie-becker-facharzt-fur-allgemeinmedizin-oder-facharzt-fur-innere-medizin-hausarztlicher-in-12688-reg-47775-rja-s",
+    "company": "arbeitsagentur",
+    "employer": "Praxis für Allgemeinmedizin Dr. Leonie Becker",
+    "title": "Facharzt für Allgemeinmedizin oder Facharzt für Innere Medizin (Hausärztlicher Internist) (m/w/d)",
+    "locations": [
+      "Köln, Nordrhein-Westfalen, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Allgemeinmedizin (Hausarzt/-ärztin)",
+    "category": "medicine",
+    "specialty": "general-practice",
+    "level": "specialist",
+    "descriptionHtml": "<p>html Facharzt für Allgemeinmedizin (m/w/d)oderFacharzt für Innere Medizin (Hausärztlicher Internist) (m/w/d) Wir suchen genau Sie!</p><p>Sie wünschen sich eigenverantwortliches Arbeiten und gleichzeitig den Rückhalt eines besonders herzlichen, kollegialen Teams? Dann sind Sie bei uns richtig!</p><p>Wir, eine Praxis für Allgemeinmedizin und Sportmedizin in Köln-Junkersdorf, suchen zum<br />01\\. Januar 2027 oder später motivierte ärztliche Verstärkung. Ein aufgeschlossenes, und sehr harmonisches Team mit viel Freude an der Arbeit wartet auf Sie und freut sich darauf, Sie kennenzulernen!</p><p>Facharzt für Allgemeinmedizin (m/w/d)<br />oder<br />Facharzt für Innere Medizin (Hausärztlicher Internist) (m/w/d) Wir wünschen uns</p><ul><li>Interesse an Allgemeinmedizin und Sportmedizin</li><li>Freude am persönlichen Kontakt mit Patientinnen und Patienten</li><li>Engagement, Einfühlungsvermögen und Teamgeist</li><li>Selbstständiges und verantwortungsbewusstes Arbeiten</li><li>Gute EDV-Kenntnisse</li><li>Sehr gute Deutschkenntnisse in Wort und Schrift</li><li>Gute Englisch Kenntnisse</li><li>Freude an Teamarbeit</li></ul><p>Wir bieten Ihnen<br />* Sehr gute Arbeitsbedingungen und eine angenehme Arbeitsatmosphäre<br />* Ein abwechslungsreiches medizinisches Spektrum mit allgemeinmedizinischem und sportmedizinischem Schwerpunkt<br />* Die Möglichkeit, eine Weiterbildungszeit von 6 Monaten im Bereich Sportmedizin zu absolvieren – ideal auch für Ärzte (m/w/d), die sich in diesem Bereich weiterqualifizieren möchten<br />* Eine langfristige Zusammenarbeit in einem wertschätzenden Umfeld<br />* Eine Festanstellung mit 31 Wochenstunden<br />* 5 Tage Woche ohne Wochenend- und Nachtdienste der KV<br />* Geregelte Arbeitszeiten<br />* 13\\. Monatsgehalt<br />* Zusätzliche Urlaubstage an: Rosenmontag, Heiligabend und Silvester<br />* Ein ausgesprochen nettes, herzliches und hilfsbereites Team</p><p>Klingt das interessant?</p><p>Dann freuen wir uns auf Ihre schriftliche Bewerbung mit Lebenslauf und Zeugnissen sowie Angabe Ihres möglichen Eintrittstermins und Ihrer Gehaltsvorstellung, bevorzugt per E-Mail an: vogels@arztpraxis-becker.de.</p><p>Vielleicht sind Sie schon bald Teil unseres Teams!<br />Bewerbungen bitte bis 31.01.2027</p><p>Mit freundlichen Grüßen<br />Dr. Leonie Becker</p><p>Sie möchten mehr Infos über uns?<br />Schauen Sie auf unsere Internetseite: www.arztpraxis-becker.de</p>",
+    "applyUrl": "https://www.koelner-jobanzeiger.de/job/detail/REG-47775/?utm_source=bundesagentur&utm_medium=unpaid-partner&utm_campaign=000",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -8862,8 +8970,8 @@
     "employer": "MVZ Hochsauerland GmbH",
     "title": "Facharzt Hämatologie/Onkologie mwd - für unser MVZ in Arnsberg & Meschede,Meschede,Arnsberg",
     "locations": [
-      "Meschede, Nordrhein-Westfalen, Germany",
-      "Arnsberg, Westfalen, Nordrhein-Westfalen, Germany"
+      "Arnsberg, Westfalen, Nordrhein-Westfalen, Germany",
+      "Meschede, Nordrhein-Westfalen, Germany"
     ],
     "remote": false,
     "department": "Facharzt/-ärztin - Innere Medizin und Hämatologie und Onkologie",
@@ -9197,7 +9305,7 @@
     "postedAt": "2026-08-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -9610,7 +9718,7 @@
     "postedAt": "2026-11-03T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -9842,8 +9950,8 @@
     "employer": "MVZ Fachärzte Rhein-Main Dr. Brüning, Dr. Arkan und Kollegen, Netzwerk der Emma-Klinik Gmb",
     "title": "Facharzt/Fachärztin (m/w/d) Allgemeinchirurgie/Gefäßchirurgie Schwerpunkt...,Offenbach am Main,Hanau",
     "locations": [
-      "Offenbach am Main, Hessen, Germany",
-      "Hanau, Hessen, Germany"
+      "Hanau, Hessen, Germany",
+      "Offenbach am Main, Hessen, Germany"
     ],
     "remote": false,
     "department": "Facharzt/-ärztin - Innere Medizin",
@@ -9894,6 +10002,46 @@
     "applyUrl": "https://www.finest-jobs.com/stellenanzeige/Oberarzt-Unfallchirurgie-Und-Orthopaedie-D-1331298?cp=BA",
     "postedAt": "2026-11-30T00:00:00.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:12811-2389247-S",
+    "slug": "marienhospital-assistenzarzt-facharzt-m-w-d-anasthesiologie-stuttgart-12811-2389247-s",
+    "company": "arbeitsagentur",
+    "employer": "Marienhospital",
+    "title": "Assistenzarzt/Facharzt (m/w/d) Anästhesiologie, Stuttgart",
+    "locations": [
+      "Stuttgart, Baden-Württemberg, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Anästhesiologie",
+    "category": "medicine",
+    "specialty": "anaesthesiology",
+    "level": "resident",
+    "descriptionHtml": "<p>Gut behandelt. Wir am Marienhospital Stuttgart stellen die Zuwendung zu unseren Patient*innen in den Mittelpunkt. Moderne Hightech-Medizin von Menschen für Menschen - das können Sie als Mitarbeiter*in unseres Teams jeden Tag erleben. Ihr Vertrag ist im Rahmen der Facharztweiterbildung zunächst befristet und Sie arbeiten in Vollzeit (40 Stunden/Woche). Das sind Ihre Aufgaben Sie sind in allen operativen und interventionellen Bereichen der Klinik anästhesiologisch tätig. Sie betreiben evidenzbasierte Intensivmedizin auf höchstem Niveau. Sie sind verantwortlich für die ärztliche Betreuung der Intermediate Care Station. Gemeinsam mit unseren Pain Nurses besetzen Sie den Akutschmerzdienst und betreuen die entsprechenden Patient*innen in der gesamten Klinik. Sie engagierten sich überdurchschnittlich bei der Aus-, Fort- und Weiterbildung von Ärztinnen und Ärzten, Pflegenden und anderen Berufsgruppen. Wir erwarten von Ihnen die jährliche Teilnahme am Home Online Assessment (HOLA) der European Society of Anaesthesiology and Intensive Care, um Ihren Weiterbildungsfortschritt objektiv zu erfassen. Das sind Sie Sie haben ein abgeschlossenes Medizinstudium mit erteilter Approbation. Ein überdurchschnittliches Engagement und das gemeinsame Ziehen an einem Strang als Teamplayer sind für Sie selbstverständlich. Außerdem überzeugen Sie durch gute kommunikative Fähigkeiten und ein großes Maß an Zuverlässigkeit, Sorgfalt, Flexibilität und Belastbarkeit. Sie haben ein überdurchschnittliches Interesse an Fort- und Weiterbildungsmaßnahmen. Das tun wir für Sie Die volle Weiterbildung auf dem Gebiet der Anästhesiologie. Die Möglichkeit zur Erlangung der Zusatzbezeichnungen Notfallmedizin, Intensivmedizin sowie spezielle Schmerztherapie. Eine intensive Einarbeitung mit Mentorensystem. Eine strukturierte Weiterbildung im gesamten Fachgebiet anhand unseres Kompetenzstufenmodells. Ein DEGUM zertifiziertes Ausbildungszentrum in einem der größten Zentren für Regionalanästhesie Süddeutschlands. Wir bereiten sie systematisch auf die deutsche Facharztprüfung sowie bei Interesse auf die europäischen Facharztdiplome DESAIC und EDIC vor. Wir streben eine langfristige Zusammenarbeit an und fördern Sie durch außergewöhnlich intensive interne und externe Fort- und Weiterbildungen. Sie haben noch Fragen? Gerne! Sabine Plett, Chefarztsekretärin (0711 6489-2716), oder Lukas Schygulla, HR Business Partner (-0711 6489-2945), freuen sich auf Ihren Anruf.   Die Vergütung erfolgt nach den Arbeitsvertragsrichtlinien (AVR). Die Position ist in Entgeltgruppe EG 1 - EG 2 eingruppiert. Das monatliche Bruttogehalt beträgt - je nach Berufserfahrung - ca. 5722,05 EUR bis 9698,91 EUR (bei Vollzeit).</p>",
+    "applyUrl": "https://www.finest-jobs.com/stellenanzeige/Assistenzarzt-Facharzt-D-Anaesthesiologie-435769?cp=BA",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:12811-2389852-S",
+    "slug": "herz-kreislauf-zentrum-klinikum-hersfeld-rotenburg-gmbh-assistenzarzt-m-w-d-herzchirurgie-herz-kreislauf-zentrum-klinikum-hersfeld-roten-12811-2389852-s",
+    "company": "arbeitsagentur",
+    "employer": "Herz-Kreislauf-Zentrum Klinikum Hersfeld-Rotenburg GmbH",
+    "title": "Assistenzarzt (m/w/d) Herzchirurgie, Herz-Kreislauf-Zentrum Klinikum Hersfeld-Rotenburg GmbH",
+    "locations": [
+      "Rotenburg an der Fulda, Hessen, Germany"
+    ],
+    "remote": false,
+    "department": "Assistenzarzt/-ärztin",
+    "category": "medicine",
+    "specialty": "surgery",
+    "level": "resident",
+    "descriptionHtml": "<p>Werden Sie Teil eines starken Teams! Zur Verstärkung unseres herzchirurgischen Expertenteams suchen wir zum nächstmöglichen Zeitpunkt einen engagierten Assistenzarzt Herzchirurgie (m/w/d) in Vollzeit. Assistenzarzt Herzchirurgie (m/w/d)   Das Herz-Kreislauf-Zentrum Rotenburg zählt mit seinen Fachbereichen Kardiologie einschließlich Rehabilitation, Herzchirurgie, Anästhesiologie sowie Neurologischer Rehabilitation zu den etablierten Spezialzentren der Herz- und Gefäßmedizin. Seit 2016 ist das Herz-Kreislauf-Zentrum Teil des größten europäischen Verbundes für Herz- und Gefäßmedizin. In Kooperation mit den hessischen Spezialkliniken in Rotenburg und Bad Nauheim (Kerckhoff Klinik) sowie den Universitätskliniken Gießen und Marburg steht unser Zentrum für moderne, interdisziplinäre und patientenorientierte Medizin. Unsere Klinik für Herzchirurgie verbindet höchste medizinische Qualität mit innovativen Behandlungskonzepten. Durch minimalinvasive Operationsverfahren, moderne Hybrid-OPs und die enge Zusammenarbeit mit der Kardiologie und Angiologie ermöglichen wir eine sichere und individuell abgestimmte Versorgung unserer Patientinnen und Patienten. Die postoperative intensivmedizinische Betreuung erfolgt nach modernsten Behandlungsverfahren auf Grundlage aktueller S3-Leitlinien. Unser Leistungsspektrum umfasst: Minimalinvasive Herzchirurgie Doppelmammaria-Chirurgie Kunstherzimplantationen TAVI-Interventionen Hybrid-Eingriffe Ihr Aufgabenbereich umfasst die: Assistenz bei herzchirurgischen Eingriffen sowie - entsprechend Ihrer Qualifikation und Ihrem Ausbildungsstand - die selbstständige Durchführung von Operationen Ärztliche Betreuung unserer Patientinnen und Patienten vor, während und nach herzchirurgischen Eingriffen Sichtung, Bewertung und Verifizierung präoperativer Befunde Erstellung individueller Therapie- und Behandlungspläne Durchführung diagnostischer und therapeutischer Maßnahmen, beispielsweise transthorakale Echokardiographie, temporäre Schrittmachertherapie und Pleurapunktionen Erstellung von Arztbriefen und medizinischer Dokumentation Enge interdisziplinäre Zusammenarbeit mit den beteiligten Fachbereichen Teilnahme an Bereitschafts- und Rufbereitschaftsdiensten Ihr Profil Sie verfügen über eine deutsche Approbation.  Als Assistenzarzt (m/w/d) bringen Sie idealerweise erste Berufserfahrung im chirurgischen Bereich mit oder möchten Ihre ärztliche Laufbahn gezielt in der Herzchirurgie beginnen. Ihre Deutschkenntnisse entsprechen mindestens dem Niveau C1. Sie zeichnen sich durch Verantwortungsbewusstsein, Teamfähigkeit und eine strukturierte Arbeitsweise aus. Sie haben Freude an der Arbeit in einem anspruchsvollen, interdisziplinären und patientenorientierten Umfeld. Unser Angebot Eine verantwortungsvolle und abwechslungsreiche Tätigkeit in einem hochspezialisierten herzchirurgischen Umfeld Mitarbeit in einem engagierten, interdisziplinären und erfahrenen Team Strukturierte und umfassende Einarbeitung in die Organisations- und Arbeitsabläufe Vielfältige Fort- und Weiterbildungsmöglichkeiten sowie gezielte Förderung Ihrer fachlichen Entwicklung Moderne medizinisch-technische Ausstattung und innovative Behandlungskonzepte Unterstützung bei der Vereinbarkeit von Familie und Beruf Vertragsbestandteile: VERGÜTUNG: Tarifliche Leistungsvergütung nach TV-Ärzte VKA ARBEITSBEGINN: Zum nächstmöglichen Zeitpunkt ARBEITSZEIT: Vollzeit Werden Sie Teil unseres Teams, wir freuen uns auf Sie! Wenn Sie sich angesprochen fühlen und Teil unseres engagierten Teams werden möchten, freuen wir uns auf Ihre aussagekräftige Bewerbung- vorzugsweise über unser Karriere-Portal. Für weitere Informationen steht Ihnen unser Chefarzt der Klinik für Herzchirurgie gerne zur Verfügung.</p>",
+    "applyUrl": "https://www.finest-jobs.com/stellenanzeige/Assistenzarzt-D-Herzchirurgie-1334950?cp=BA",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -9958,6 +10106,8 @@
     "applyUrl": "https://www.heyjobs.co/de-de/jobs/0e568ac1-ff08-4d79-a5f2-2191c32620e3?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse",
     "postedAt": "2026-10-20T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -10055,6 +10205,8 @@
     "applyUrl": "https://www.heyjobs.co/de-de/jobs/3e5b57c9-f3a0-4363-b401-b500d6fb3fd2?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse",
     "postedAt": "2026-09-21T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -10194,7 +10346,7 @@
     "postedAt": "2026-09-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -10343,6 +10495,8 @@
     "applyUrl": "https://www.heyjobs.co/de-de/jobs/691fa731-a045-4517-9a9c-28c22545d76b?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse",
     "postedAt": "2026-08-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -10424,7 +10578,7 @@
     "postedAt": "2026-09-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -10484,6 +10638,8 @@
     "applyUrl": "https://www.heyjobs.co/de-de/jobs/a7d243e2-4722-499f-8746-3b236ec604c0?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse",
     "postedAt": "2026-08-31T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -10621,6 +10777,8 @@
     "applyUrl": "https://www.heyjobs.co/de-de/jobs/dc19ec56-e28e-47b4-b697-cf72a260a7df?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse",
     "postedAt": "2026-09-01T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -10664,7 +10822,7 @@
     "postedAt": "2026-11-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -10854,6 +11012,8 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13270-P00588222-1-S",
     "postedAt": "2026-10-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -10931,7 +11091,7 @@
     "postedAt": "2026-09-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -11439,7 +11599,7 @@
     "specialty": "laboratory-medicine",
     "level": "specialist",
     "descriptionHtml": "<p>Über Bioscientia MVZ Labor Mittelhessen GmbH Die Sicherung der regionalen Gesundheitsversorgung durch präzise Labordiagnostik bildet den Kern dieser Arbeit. Du trägst aktiv dazu bei, verlässliche Antworten auf medizinische Fragen zu liefern, indem du moderne Analyseverfahren begleitest. Deine Tätigkeit im Labor schafft die Grundlage für Therapieentscheidungen von Ärzten. Hier erwartet dich ein krisensicherer Arbeitsplatz mit langfristiger Perspektive.<br />Sie arbeiten in allen Bereichen der labormedizinischen Diagnostik<br />Sie wirken bei Fortbildungs- und Lehrveranstaltungen mit<br />Sie führen das Methodenspektrum im Labor ein, entwickeln es weiter und validieren es<br />Sie gewährleisten schnelle und zuverlässige medizinische Diagnostik und Befundung auf höchstem Qualitätsniveau<br />Sie bieten kompetente, serviceorientierte und medizinische Beratung und Betreuung unserer Einsender:innen und Kliniken in allen Bereichen der Laboratoriumsmedizin<br />Sie entwickeln geeignete Maßnahmen zur kontinuierlichen Verbesserung des Laborstandortes hinsichtlich der labormedizinischen Diagnostik und Qualitätssicherung</p><p>Sie besitzen die Approbation als Arzt (m/w/d) sowie eine erfolgreich abgeschlossene Weiterbildung zum Facharzt (m/w/d) für Laboratoriumsmedizin, die in Deutschland anerkannt ist<br />Sie verfügen über sehr gute Deutschkenntnisse in Wort und Schrift<br />Sie arbeiten strukturiert und effizient und haben Freude an interdisziplinärer Zusammenarbeit<br />Sie sind verantwortungsbewusst und verbindlich<br />Sie haben Interesse an Entwicklungen und Innovationen in der modernen Labordiagnostik<br />Sie zeichnen sich durch Empathie und gewinnbringende Kommunikation aus</p><p>Attraktiver Arbeitsplatz: Sie arbeiten in einem interessanten und abwechslungsreichen Umfeld in einem kollegialen Team mit hoher fachlicher Kompetenz<br />Leistungsgerechte Vergütung: Sie erhalten eine faire Bezahlung, die Ihrer Leistung entspricht<br />Umfangreicher Urlaubsanspruch: Sie profitieren von 30 Tagen Urlaub im Kalenderjahr sowie 8 bezahlten Fortbildungstagen<br />Fort- und Weiterbildung: Sie haben Zugang zu vielfältigen Fort- und Weiterbildungsmöglichkeiten<br />Angenehmes Betriebsklima: Sie arbeiten in einem freundlichen und angenehmen Arbeitsumfeld<br />Attraktive Zusatzleistungen: Sie profitieren von einer betrieblichen Altersvorsorge und weiteren Mitarbeiter-Benefits wie JobRad, EgymWellPass, frischem Obst, Kaffee und Getränken sowie einem betrieblichen Gesundheitsmanagement</p>",
-    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-laboratoriumsmedizin-4e68f3f4c30fd8c1/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid275428&utm_content=b2c&utm_term=tmf8eca_uic4854acb",
+    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-laboratoriumsmedizin-4e68f3f4c30fd8c1/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid275428&utm_content=b2c&utm_term=tmf8eca_uice97aac9",
     "postedAt": "2026-10-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "source": "arbeitsagentur"
@@ -11459,7 +11619,7 @@
     "specialty": "radiology",
     "level": "specialist",
     "descriptionHtml": "<p>Über Meliva GmbH</p><p>Gesundheit mit Herz: Das ist bei Meliva Deutschland mehr als ein Leitsatz. Es ist die Haltung, mit der wir Patientinnen und Patienten begegnen und miteinander arbeiten. Wir sind das deutsche Tochterunternehmen der Mehiläinen Group, die vor 117 Jahren in Finnland gegründet wurde und heute mit rund 70.000 Mitarbeitenden zu den führenden Gesundheitsunternehmen Nordeuropas zählt. Seit 2021 sind wir mit Meliva in Deutschland am Start. Bei uns trifft die Stabilität eines traditionsreichen Konzerns auf die Kultur eines Teams, in dem jede und jeder auf Augenhöhe zählt. Ob Ärztin, Arzt, MFA, Pflege- oder Fachkraft, ob Praxisteam oder Verwaltung: Bei Meliva arbeitest du ohne starre Hierarchien, mit kurzen Wegen und echter Mitsprache. Deine Erfahrung zählt, nicht dein Titel. Wir wollen, dass du gern zur Arbeit kommst und danach gern nach Hause gehst. Deshalb gestalten wir Dienstpläne und Arbeitszeitmodelle so, dass sie zu deinem Leben passen, nicht umgekehrt. Familie, Kinder, Pflege von Angehörigen oder persönliche Ziele haben bei uns ihren festen Platz. Und wir machen den Alltag leichter: Als digitaler Vorreiter im ambulanten Bereich setzen wir auf moderne Systeme und schlanke Prozesse. Weniger Papierkram, mehr Zeit für Menschen. Du willst Teil davon werden? Dann lerne uns kennen. Wir freuen uns auf dich.<br />Sie übernehmen die eigenverantwortliche und qualifizierte Befundung sämtlicher bildgebender Diagnostik (MRT, CT, Röntgen) in unseren modern ausgestatteten Praxisräumen<br />Sie planen und überwachen die Durchführung radiologischer Untersuchungen in enger Abstimmung mit den zuweisenden Kolleg:innen sowie unserem erfahrenen Team der medizinisch-technischen Radiologieassistent:innen (MTRA)<br />Sie stellen eigenständig die Indikation für radiologische Untersuchungen und setzen diese für unsere ambulanten Patient:innen um, stets unter Berücksichtigung der neuesten medizinischen Standards<br />Sie pflegen eine enge und konstruktive Zusammenarbeit mit Kolleg:innen aus anderen Fachbereichen und Standorten, um eine umfassende und integrierte Patient:innenversorgung zu gewährleisten<br />Sie beteiligen sich aktiv an der Sicherstellung und Weiterentwicklung unserer hohen Qualitätsstandards in der radiologischen Diagnostik</p><p>Sie verfügen über eine abgeschlossene Facharztausbildung im Fachbereich Radiologie und besitzen eine gültige deutsche Approbation<br />Sie bringen idealerweise fundierte Erfahrungen in der Schnittbilddiagnostik (MRT, CT) mit und sind sicher im Umgang mit modernen radiologischen Systemen<br />Sie zeichnen sich durch ausgeprägte Teamfähigkeit, ein hohes Maß an Verantwortungsbewusstsein und eine exzellente Patient:innenorientierung aus. Ihre Kommunikationsstärke und Empathie sind für Sie selbstverständlich<br />Sie besitzen verhandlungssichere Deutschkenntnisse (C1-Niveau oder höher) in Wort und Schrift, die für diese Position unerlässlich sind</p><p>Attraktive Vergütung: Sie erhalten ein faires Gehalt und profitieren von unbefristeten Arbeitsverträgen<br />Umfassende Absicherung: Wir bieten Ihnen eine betriebliche Altersversorgung und eine betriebliche Krankenzusatzversicherung<br />Berufliche Entwicklung: Sie haben Zugang zu Fort- und Weiterbildungen sowie Karriere-Entwicklung und Aufstiegsmöglichkeiten<br />Gesundheitsförderung: Sie profitieren von einer HANSEFIT-Mitgliedschaft und der Möglichkeit, ein Jobrad zu nutzen<br />Zusätzliche Vorteile: Sie erhalten Zugang zu Corporate Benefits<br />Work-Life-Balance: Wir unterstützen die Vereinbarkeit von Familie und Beruf und bieten Ihnen keine Dienste an Wochenenden und Feiertagen</p>",
-    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-radiologie-88cc869076c391b6/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid276760&utm_content=b2c&utm_term=tmf8eca_uic53be1a2",
+    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-radiologie-88cc869076c391b6/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid276760&utm_content=b2c&utm_term=tmf8eca_uicd7d15e6",
     "postedAt": "2026-11-09T00:00:00.000Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
     "source": "arbeitsagentur"
@@ -11521,9 +11681,29 @@
     "specialty": "internal-medicine",
     "level": "specialist",
     "descriptionHtml": "<p>Wenn Du zu uns kommst, werde Teil einer großen Familie:</p><p>Als VITREA Deutschland gehören wir zur VITREA Gruppe in Wien, dem zweitgrößten Rehabilitationsanbieter Europas. Unsere deutsche Zentrale befindet sich in Damp. Im Rahmen der Gruppe betreiben wir mehr als 70 stationäre und ambulante Einrichtungen in Deutschland, Österreich und der Schweiz und beschäftigen rund 14.000 Mitarbeiterinnen und Mitarbeiter.</p><p>In Deutschland betreiben wir 27 Rehakliniken, zwei Akutkliniken, acht ambulante Rehazentren, zwei Medizinische Versorgungszentren (MVZ), neun Pflegeeinrichtungen sowie ein Prevention Center. Zudem führen wir einen touristischen Standort in Damp. Jährlich entscheiden sich rund 63.000 Patientinnen und Patienten für eine stationäre Rehabilitation in unseren Einrichtungen; etwa 21.000 werden in unseren Akutbereichen behandelt, rund 37.000 besuchen unsere ambulanten Rehazentren und etwa 70.000 Patientinnen und Patienten werden in unseren MVZs betreut. In unseren Pflegeeinrichtungen versorgen wir rund 1.200 Bewohnerinnen und Bewohner. Insgesamt beschäftigen wir bei VITREA Deutschland rund 8.800 Mitarbeiterinnen und Mitarbeiter.</p><p>Leitender Oberarzt (m/w/d) Onkologie Die VITREA Klinik Scheidegg ist eine spezialisierte Rehabilitationsklinik für die onkologische Nachsorge. Mit den Schwerpunkten gynäkologische, internistische und urologische Onkologie versorgen wir unsere Patient:innen in einem modernen Haus mit 212 Betten. Die attraktive Lage nahe Bodensee und Dreiländereck Deutschland-Österreich-Schweiz bietet hohe Lebensqualität und vielfältige Freizeitmöglichkeiten.</p><p>Du verstärkst unser Team mit folgenden Aufgaben:</p><p>Leitende fachärztliche Verantwortung im internistisch-onkologischen Bereich<br />Supervision und fachliche Weiterentwicklung des ärztlichen Teams<br />Sicherstellung und Weiterentwicklung medizinischer Standards, Prozesse und Strukturen<br />Enge Zusammenarbeit mit Therapie, Pflege, Psychologie, Sozialdienst sowie externen Zuweisern und Kooperationspartnern<br />Mitwirkung an sozialmedizinischen Fragestellungen</p><p>Facharzt (m/w/d) für Innere Medizin mit Schwerpunktbezeichnung Hämatologie und Onkologie oder alternativ Zusatzbezeichnung Medikamentöse Tumortherapie<br />Mehrjährige klinische Erfahrung im onkologischen Bereich<br />Führungskompetenz und Freude an Teamarbeit<br />Interesse an rehabilitativer Medizin und sozialmedizinischen Themen<br />Strukturierte, pragmatische und lösungsorientierte Arbeitsweise<br />Du leistest jeden Tag Großartiges: Das wissen und wertschätzen wir. Deshalb bieten wir:</p><p>Eine unbefristete Position in Teil- oder Vollzeit als Oberarzt (m/w/d) für Innere Medizin / Onkologie bei abgeschlossener Weiterbildung<br />Ein anspruchsvolles Aufgabengebiet in einem hoch engagierten spezialisierten multiprofessionellen Team</p><p>Kurze Entscheidungswege und direkte Zusammenarbeit mit der Klinikleitung</p><p>Professionalität im Beruf mit Werten als Grundlage für ein Miteinander, welches von Achtung, Würde und Respekt geprägt ist<br />Ein begeisterndes, hochinteressantes und verantwortungsvolles Tätigkeitsgebiet mit persönlichen Entwicklungsmöglichkeiten</p><p>Raum zur Umsetzung neuer Versorgungsideen, z. B. onkologische Ermächtigungsambulanz<br />Förderung Deiner Qualifizierung durch Zusatzweiterbildungen<br />Gefördertes betriebliches Gesundheitsmanagement<br />Über unser JobRad-Angebot kannst Du ein Dienstfahrrad leasen und damit gesund, kostengünstig und umweltbewusst unterwegs sein<br />Leckere und kostengünstige Mahlzeiten aus der hauseigenen Küche<br />Attraktive Mitarbeitervergünstigungen über Corporate Benefits und unsere Partner</p>",
-    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-innere-medizin-c18365e8d0501f49/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid277567&utm_content=b2c&utm_term=tmf8eca_uic9f5632f",
+    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-innere-medizin-c18365e8d0501f49/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid277567&utm_content=b2c&utm_term=tmf8eca_uic9aa8314",
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:14225-cea5cd55065c9e0a-S",
+    "slug": "elbe-elster-klinikum-gmbh-facharzt-fur-gynakologie-geburtshilfe-m-w-d-14225-cea5cd55065c9e0a-s",
+    "company": "arbeitsagentur",
+    "employer": "Elbe-Elster Klinikum GmbH",
+    "title": "Facharzt für Gynäkologie, Geburtshilfe (m/w/d)",
+    "locations": [
+      "Schönewalde bei Herzberg, Elster, Brandenburg, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Arbeitsmedizin",
+    "category": "medicine",
+    "specialty": "gynaecology",
+    "level": "specialist",
+    "descriptionHtml": "<p>Lust auf Karriere?</p><p>Willkommen im Elbe-Elster Klinikum - Ihrem zuverlässigen Gesundheitspartner im Herzen Südbrandenburgs!</p><p>An unseren drei Standorten in Elsterwerda, Finsterwalde und Herzberg kümmern sich knapp 1.000 engagierte Mitarbeitende um mehr als 40.000 stationäre und ambulante Patient*innen jährlich. So stellen wir eine erstklassige Grundversorgung sicher, die langfristig zukunftsfähig an einen zentralen Standort zusammengeführt wird.</p><p>Gestalten Sie mit uns gemeinsam die Zukunft!</p><p>Facharzt (m/w/d) Gynäkologie / Geburtshilfe<br />Sie führen eigenständig und verantwortungsvoll die Versorgung unserer gynäkologischen Patienten durch<br />unser Spektrum umfasst neben der gynäkologischen Diagnostik auch die konservative und operative Therapie an - wir decken das gesamte operative Spektrum ausschließlich der Karzinomchirurgie ab<br />Sie beherrschen das geburtshilfliche Leistungsspektrum, um in unserem Kreißsaal mitzuwirken - hier betreuen wir rund 300 Geburten jährlich<br />Sie geben Ihr Wissen gern an unsere Assistenzärzte weiter und beteiligen sich an der Ausbildung<br />die Teilnahme an Rufbereitschaftsdiensten bzw. Bereitschaftsdienst ist für Sie selbstverständlich</p><p>Sie verfügen über einen Facharzttitel (m/w/d) für Gynäkologie/Geburtshilfe, Deutsche Approbation<br />Sie verfügen über Emphathie und Einfühlungsvermögen, hohe Sensitivität und Flexibilität im Umgang mit verschiedenen Ansprechpartnern<br />Sie tragen eine hohe Eigenverantwortung in der Betreuung von Patienten in diagnostischen, therapeutischen und beratenden Bereich</p><p>sicherer Arbeitsplatz: in einem zukunftsfähigen Unternehmen<br />Work-Life-Balance: flexible Arbeitszeiten, 30 Tage Urlaub, Unterstützung bei Fort- und Weiterbildungsmaßnahmen<br />leistungsgerechte Vergütung: auf Basis des Haustarifvertrages mit dem Marburger Bund<br />attraktive Zusatzleistungen: Mitarbeiterrabatte bspw. über den hauseigenen Einkauf oder über Corporate Benefits bei namhaften Anbietern, betriebliche Altersvorsorge, Weihnachtsgeschenke, Essenversorgung in unseren Kantinen, Jobrad, kostenlose Parkplätze, Unterstützung bei der Wohnungssuche<br />Teamgeist und Events: regelmäßige Mitarbeiterfeste, Kinderweihnachtsfeier und weitere Veranstaltungen<br />angenehme Arbeitsumgebung: Kommunikation auf Augenhöhe zwischen den Berufsgruppen und im Team, Arbeitsplatz mitten in der Natur, viele Freizeitmöglichkeiten</p>",
+    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-gynaekologie-cea5cd55065c9e0a/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid278818&utm_content=b2c&utm_term=tmf8eca_uic9402439",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -11541,7 +11721,7 @@
     "specialty": "occupational-medicine",
     "level": "specialist",
     "descriptionHtml": "<p>Zeit für den Menschen - Zeit zum Leben.</p><p>Legen Sie Wert auf eine gute Vereinbarkeit von Familie und Beruf?<br />Wünschen Sie sich wieder mehr Zeit für ärztliche Tätigkeiten - ohne Akquise?</p><p>Kommen Sie zu uns ins Team!</p><p>Wir sind der Arbeitsmedizinische Dienst der Baubranche.</p><p>Der AMD der BG BAU betreut bundesweit in seinen über 60 Zentren und im Außendienst die Versicherten des Bauhaupt- und Baunebengewerbes sowie große Reinigungs- und Serviceunternehmen.<br />Wir bieten unseren Beschäftigten einen sicheren Arbeitsplatz mit Zukunftsperspektiven und Weiterbildungsmöglichkeiten sowie flexible Arbeitszeiten durch unser Gleitzeitmodell und eine attraktive betriebliche Altersvorsorge (VBL).<br />Setzen Sie sich gemeinsam mit uns ein - für Sicherheit, Gesundheit und Prävention in einer spannenden Branche!</p><p>Für unsere Standorte Berlin Weißensee und Greifswald suchen wir je einen</p><p>Facharzt (m/w/d) für Arbeitsmedizin oder Arzt (m/w/d) mit der Zusatz-Weiterbildung Betriebsmedizin Sie...</p><p>sind präventiv tätig, betreuen und beraten unsere Mitgliedsbetriebe zum Arbeits- und Gesundheitsschutz<br />arbeiten in einem kollegialen Team in unserem arbeitsmedizinischen Zentrum und im Außendienst mit qualifiziertem Assistenzpersonal<br />erkennen arbeitsbedingte Erkrankungen frühzeitig und helfen diese zu verhindern<br />sind Berater (m/w/d) beim betrieblichen Gesundheitsmanagement in Unternehmen<br />wirken bei der individuellen beruflichen und medizinischen Rehabilitation mit</p><p>Facharzt (m/w/d) für Arbeitsmedizin oder Arzt (m/w/d) mit der Zusatz-Weiterbildung Betriebsmedizin<br />Sicheres und positives Auftreten<br />Kontaktfreudigkeit, Teamfähigkeit und Engagement<br />Pkw-Führerschein<br />Vereinbarkeit von Familie und Beruf</p><p>Flexible Arbeitszeit ohne Nacht-, Bereitschafts- und Wochenenddienst<br />6 Wochen Jahresurlaub, 4 Flextage pro Jahr und bis zu 16 Gleittage</p><p>Fester Kundenstamm</p><p>mehr Zeit für ärztliche Tätigkeiten - ohne Akquise</p><p>Attraktive Vergütung</p><p>Dienstfahrzeug - auch zur privaten Nutzung, Möglichkeit zur Teilnahme am Bonussystem, Vermögenswirksame Leistungen (VWL)</p><p>Gesundheitsförderung</p><p>mit Angeboten wie einer kostenfreien Mitgliedschaft im Urban Sports Club und jährlichen Gesundheitstagen</p><p>Sicherheit des öffentlichen Dienstes</p><p>mit einer zusätzlichen Altersversorgung (VBL) (Tochter der BG BAU)</p>",
-    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-arbeitsmedizin-ceef0a318ce632cd/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid278157&utm_content=b2c&utm_term=tmf8eca_uicbb3e547",
+    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-arbeitsmedizin-ceef0a318ce632cd/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid278157&utm_content=b2c&utm_term=tmf8eca_uic4883d26",
     "postedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
     "source": "arbeitsagentur"
@@ -11561,9 +11741,28 @@
     "specialty": "general-practice",
     "level": "specialist",
     "descriptionHtml": "<p>Über Salus Altmark Holding gGmbH</p><p>Medizin und Psychologie. Fachtherapie und Pflege. Sozialarbeit und Pädagogik. Berufliche Integration und vieles mehr: Unter dem Dach der Salus Altmark Holding sind die Kompetenzen und Kräfte verschiedener Professionen und Einrichtungen der Salus gGmbH, der Altmark-Klinikum gGmbH sowie der Krankenhaus Seehausen gGmbH gebündelt.<br />Sie versorgen Patient:innen<br />Sie sind zeitlich flexibel<br />Sie haben möglichst wenig bürokratischen Aufwand<br />Sie finden die Balance zwischen Großstadt-Trubel und ländlicher Idylle</p><p>Sie haben eine abgeschlossene Facharztausbildung im Fachgebiet der Allgemeinmedizin oder der Inneren Medizin<br />Sie bringen idealerweise erste einschlägige Berufserfahrungen mit<br />Sie verfügen über ein hohes Maß an Empathie und Einfühlungsvermögen im Umgang mit Patient:innen<br />Für die professionelle Kommunikation im Arbeitsalltag verfügen Sie über sehr gute Deutschkenntnisse (C1-Niveau).<br />Durch das komplexe Leistungsspektrum wird eine umfassende somatische sowie psychiatrisch-psychotherapeutische Versorgung gewährleistet: Menschen in unterschiedlichsten Krankheitssituationen, Lebens- und Problemlagen können behandelt, unterstützt und bestärkt werden. Von Kindesbeinen an bis ins hohe Alter. Was bieten wir Ihnen?</p><p>Attraktive Vergütung: Sie erhalten eine faire Bezahlung nach Tarifvertrag, ergänzt durch eine Jahressonderzahlung<br />Familienfreundliche Arbeitszeitgestaltung: Sie profitieren von flexiblen Arbeitszeiten, die sich gut mit familiären Verpflichtungen vereinbaren lassen<br />Unterstützung bei der Wohnungs- und Kinderbetreuungssuche: Wir helfen Ihnen, eine passende Unterkunft zu finden und unterstützen bei der Suche nach Kinderbetreuung<br />Minimale Belastung durch Reduzierung nichtärztlicher Leistungen: Sie können sich auf Ihre ärztlichen Aufgaben konzentrieren, da der bürokratische Aufwand minimiert wird<br />Vielfältige Fort- und Weiterbildungsmöglichkeiten: Sie haben Zugang zu zahlreichen Weiterbildungsangeboten, um Ihre beruflichen Fähigkeiten zu erweitern<br />Gesundheitsfördernde Maßnahmen und betriebliche Altersvorsorge: Sie profitieren von Maßnahmen zur Gesundheitsförderung sowie von einer betrieblichen Altersvorsorge und vermögenswirksamen Leistungen</p>",
-    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-allgemeinmedizin-d88ae8b4748e368c/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid275390&utm_content=b2c&utm_term=tmf8eca_uica4c8654",
+    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-allgemeinmedizin-d88ae8b4748e368c/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid275390&utm_content=b2c&utm_term=tmf8eca_uic90748bf",
     "postedAt": "2026-10-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:14225-dd791be6ba75a9da-S",
+    "slug": "elbe-elster-klinikum-gmbh-internist-hausarzt-m-w-d-14225-dd791be6ba75a9da-s",
+    "company": "arbeitsagentur",
+    "employer": "Elbe-Elster Klinikum GmbH",
+    "title": "Internist, Hausarzt (m/w/d)",
+    "locations": [
+      "Finsterwalde, Brandenburg, Germany"
+    ],
+    "remote": false,
+    "department": "Arzt/Ärztin",
+    "category": "medicine",
+    "specialty": "general-practice",
+    "descriptionHtml": "<p>Lust auf was Neues?</p><p>Die Elbe-Elster Klinikum GmbH mit den Standorten Elsterwerda, Finsterwalde und Herzberg ist ein Klinikum der gehobenen Grundversorgung mit 444 Planbetten. Wir versorgen jährlich rund 40.000 stationäre und ambulante Patienten. Das Medizinische Versorgungszentrum (MVZ) des Klinikums ergänzt die ambulante medizinische Versorgung in der Region und bietet den Patienten eine attraktive, wohnortnahe Behandlung. Das MVZ betreibt 17 Arztpraxen an neun Standorten, arbeitet interdisziplinär, nutzt die Krankenhausdiagnostik und hat damit eine optimale medizinische Infrastruktur.</p><p>Für unsere Medizinischen Versorgungszentren suchen wir zum nächstmöglichen Zeitpunkt eine/n:</p><p>Hausarzt / Hausärztin oder hausärztlich tätigen Internisten/in (m/w/d).<br />hausärztliche Tätigkeit in einem wirtschaftlich stabilen MVZ mit einer etablierten Praxis in Elbe-Elster<br />allgemeinmedizinische und hausärztliche Betreuung der Patientinnen und Patienten<br />zum Leistungsspektrum gehören die gesamte Hausarztmedizin mit breitem Alters- und Erkrankungsspektrum von akuten Fällen, Behandlung der chronischen Erkrankungen, Prävention, Impfungen, Heim- und Hausbesuche etc.</p><p>Facharztanerkennung in Allgemeinmedizin oder Innerer Medizin<br />Lust, das Medizinische Versorgungszentrum aktiv mitzugestalten<br />wertschätzender Umgang mit Patienten und den Mitarbeitenden</p><p>ein attraktives überdurchschnittliches Gehalt inkl. Zielvereinbarung als weitere Möglichkeit des Zuverdienstes<br />moderne und elektronische Praxisausstattung<br />flexible Sprechstundengestaltung zur Vereinbarkeit von Beruf und Familie<br />Entlastung von Verwaltungsaufgaben<br />30 Tage Urlaub<br />ein engagiertes und eingespieltes Praxisteam<br />Unterstützung bei medizinischen Qualifizierungen - auch finanziell<br />Unterstützung bei Wohnungssuche und Kita- oder Schulplatz<br />einen attraktiven und zukunftssicheren Arbeitsplatz in direkter Verbindung zum Spreewald und dem Lausitzer Seenland<br />Leben und Arbeiten in grüner und familienfreundlicher Umgebung<br />attraktive Zusatzleistungen: Mitarbeiterrabatte bspw. über den hauseigenen Einkauf oder über Corporate Benefits bei namhaften Anbietern, betriebliche Altersvorsorge, Weihnachtsgeschenke, Essenversorgung in unseren Kantinen, \"Jobrad\" - unser attraktives Fahrradleasing, kostenlose Parkplätze</p>",
+    "applyUrl": "https://www.jobvector.de/job/internist-dd791be6ba75a9da/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid278817&utm_content=b2c&utm_term=tmf8eca_uicb3a60b4",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -11604,7 +11803,7 @@
     "postedAt": "2026-09-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -12068,6 +12267,8 @@
     "applyUrl": "https://www.valmedi.de/job/oberarzt-kardiologie-m-w-d-169493/strausberg?utm_source=arbeitsagentur",
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-05T14:04:53.510Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -12150,6 +12351,26 @@
     "applyUrl": "https://www.valmedi.de/job/oberarzt-aerztin-plastische-und-aesthetische-chirurgie-m-w-d-182829/essen?utm_source=arbeitsagentur",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:14752-194224V1-S",
+    "slug": "stadtisches-klinikum-gorlitz-ggmbh-assistenzarzt-arztin-urologie-m-w-d-14752-194224v1-s",
+    "company": "arbeitsagentur",
+    "employer": "Städtisches Klinikum Görlitz gGmbH",
+    "title": "Assistenzarzt*ärztin Urologie m/w/d",
+    "locations": [
+      "Görlitz, Neiße, Sachsen, Germany"
+    ],
+    "remote": false,
+    "department": "Assistenzarzt/-ärztin",
+    "category": "medicine",
+    "specialty": "urology",
+    "level": "resident",
+    "descriptionHtml": "<p>Das Städtische Klinikum Görlitz ist Akademisches Lehrkrankenhaus der TU Dresden und größter Schwerpunktversorger östlich von Dresden, Gesundheitsmarktführer sowie größter Arbeitgeber der Region. Wir kümmern uns jährlich um mehr als 65.000 stationäre und ambulante Patienten in 17 Fachkliniken, zwei Instituten und mit fünf Tochter-GmbHs. Unser Krankenhaus verfügt dafür über 634 stationäre und tagesklinische Behandlungsplätze sowie ein breites ambulantes Angebot inklusive umfangreicher Kooperationen.</p><p>Sie möchten Ihre urologische Expertise einbringen, sich fachlich weiterentwickeln und die Medizin von morgen aktiv mitgestalten? Dann werden Sie Teil unseres Teams! Die Urologische Klinik sucht engagierte Verstärkung als<br />**Assistenzarzt:ärztin (m/w/d) für Urologie**</p><p>Die Urologische Klinik verfügt derzeit über 30 Planbetten. Es wird das gesamte Spektrum der spezifischen Diagnostik und Therapie des Fachgebietes angeboten. Dazu gehören vor allen sehr große Tumoroperationen, unter anderem Blasenersatz, aber auch die klassischen Eingriffe am Urogenitalsystem, endourologische und laparoskopische OP-Verfahren, Inkontinenz-Behandlungen und Operationen der Kinderurologie. Bestandteil der Klinik ist ein roboterassistiertes Operationssystem (da Vinci®) und eine Funktionsabteilung mit hochmodernen digitalen Röntgenarbeitsplatz und Lithotripter sowie einem urodynamischen Messplatz. Die hochqualifizierten Mitarbeiter betreuen mit den modernen diagnostischen und therapeutischen Verfahren jährlich mehr als 1650 stationäre und 2050 ambulante Patienten.</p><p>Das bringen Sie mit</p><ul><li>Erfolgreich abgeschlossenes Studium der Humanmedizin</li><li>Deutsche Approbation als Arzt (m/w/d)</li><li>Ausgeprägte Teamfähigkeit und Kommunikationsstärke</li><li>Selbstständige, strukturierte und verantwortungsbewusste Arbeitsweise</li><li>Hohe soziale Kompetenz sowie ein empathischer Umgang mit Patienten und Angehörigen</li><li>Gute EDV-Kenntnisse und sicherer Umgang mit den gängigen IT-Anwendungen</li><li>Freude an der interdisziplinären Zusammenarbeit und am fachlichen Austausch</li></ul><p>### Sie finden</p><p>### Krisensicherer Arbeitsplatz</p><p>Arbeiten Sie in einem etablierten Unternehmen mit langfristigen Perspektiven.</p><p>### Moderne Labortechnik</p><p>Nutzen Sie modernste Geräte und innovative Analysemethoden.</p><p>### Attraktive Zusatzleistungen</p><p>Profitieren Sie von betrieblicher Altersvorsorge und unserem Betriebskindergarten.</p><p>### Umfassende Einarbeitung</p><p>Individuelle Betreuung durch erfahrene Kollegen für einen reibungslosen Einstieg.</p><p>### Wertschätzendes Team</p><p>Ein starkes Team, in dem Zusammenarbeit und gegenseitige Unterstützung großgeschrieben werden.</p><p>### Mitarbeiterrabatte</p><p>Genießen Sie gesundes und vergünstigtes Essen in unserer Betriebskantine.</p><p>### Social Media</p><p>Für weitere Fragen und Auskünfte steht Ihnen die Laborleitung der MedLab Görlitz GmbH, unter der Telefonnummer 03581/37-1525, gern zur Verfügung.</p><p>### Haben wir Ihr Interesse geweckt?</p><p>Möchten Sie ein Teil unseres Teams werden? Wir freuen uns auf Ihre Bewerbung. Bitte senden Sie uns Ihre vollständigen Unterlagen im PDF Format über den Bewerbungsbutton. Weitere Informationen über unsere Einrichtung finden Sie unter: [www.klinikum-goerlitz.de](http://www.klinikum-goerlitz.de)</p>",
+    "applyUrl": "https://www.valmedi.de/job/assistenzarzt-aerztin-urologie-m-w-d-194224/goerlitz?utm_source=arbeitsagentur",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -12473,6 +12694,26 @@
     "source": "arbeitsagentur"
   },
   {
+    "id": "arbeitsagentur:14893-0069087122-S",
+    "slug": "msg-management-und-servicegesellschaft-fur-soziale-einrichtungen-mbh-facharzt-w-m-d-fur-allgemeinmedizin-im-mvz-chemnitz-14893-0069087122-s",
+    "company": "arbeitsagentur",
+    "employer": "MSG Management- und Servicegesellschaft für soziale Einrichtungen mbH",
+    "title": "Facharzt (w/m/d) für Allgemeinmedizin im MVZ Chemnitz",
+    "locations": [
+      "Chemnitz, Sachsen, Sachsen, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Urologie",
+    "category": "medicine",
+    "specialty": "general-practice",
+    "level": "specialist",
+    "descriptionHtml": "<p>Wir suchen in unserem **MVZ Chemnitz**  für unsere **Praxis für Allgemeinmedizin**  zum nächstmöglichen Zeitpunkt einen Facharzt (m/w/d) für Allgemeinmedizin.</p><p>**Ihre Aufgaben**<br />* medizinische Versorgung der Patient:innen<br />* ärztliche Diagnostik und Therapie<br />* Steuerung und Organisation der Betriebsabläufe aus fachlich-medizinischer Sicht<br />* Mitwirkung an KV-Bereitschaftsdiensten</p><p>**Ihr Profil**<br />* abgeschlossene Facharztausbildung für Allgemeinmedizin<br />* fundiertes theoretisches und praktisches Wissen<br />* Fähigkeit, eigenverantwortlich zu arbeiten<br />* hohe soziale und fachliche Kompetenz<br />* Identifizierung mit den Unternehmenszielen und dem diakonischen Grundgedanken<br />* Sie sind gegen Masern geimpft oder dagegen immun<br />o Masernimpfung ab Jahrgang 1971 Nachweis ist notwendig</p><p>**Was Sie erwarten dürfen**<br />* einen unbefristeten Dienstvertrag in Teilzeit<br />* leistungsorientierte Vergütung<br />* 30 Tage Urlaub<br />* kollegiale und familiäre Arbeitsatmosphäre mit gelebter interdisziplinärer Zusammenarbeit<br />* verantwortungsvolle Tätigkeit in einem innovativen Unternehmensverbund<br />* familienfreundliche Arbeitszeitgestaltung<br />* umfangreiche Angebote für Mitarbeiter:innen<br />* betriebliche Altersvorsorge sowie Beihilfen und soziale Leistungen<br />* Vergünstigungen durch Mitarbeiterrabatte bei einer Vielzahl von Unternehmen (sky, Telekom, adidas, Apollo, Roller und viele mehr)</p><ul><li>Zuschuss für ein Jobticket im öffentlichen Personennahverkehr</li></ul><p>** Sie haben Fragen**</p><p>Vertrauen, Ambition, Verantwortung und ein respektvolles Miteinander sind die Basis unseres Handelns. Sie können sich mit unseren christlich-diakonischen Werten identifizieren?</p><p>**Dann freuen wir uns über Ihre Bewerbung!**</p><p>Kontakt:</p><p>Mandy Neumann<br />HR Sachbearbeiterin<br />mandy.neumann@agaplesion.de</p><p>Hinweis zur gendergerechten Sprache:</p><p>Wir bei AGAPLESION stehen für Vielfalt und Toleranz. Alle Formulierungen und Begriffe gelten im Sinne der Gleichbehandlung für alle Geschlechter.</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14893-0069087122-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
     "id": "arbeitsagentur:14922-145488-S",
     "slug": "hb-pro-leitung-bereich-arbeitsmedizin-m-w-d-14922-145488-s",
     "company": "arbeitsagentur",
@@ -12722,6 +12963,8 @@
     "applyUrl": "https://www.job.fish/heyrecruit/148591_2347_6b043516a1075?utm_campaign=heyrecruit-multiposting&utm_source=bundesagentur&utm_medium=kostenloses-multiposting",
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -13368,8 +13611,8 @@
     "employer": "Landschaftsverband Rheinland",
     "title": "Geschäftsführende Oberärztin / Geschäftsführender Oberarzt (m/w/d)",
     "locations": [
-      "Moers, Nordrhein-Westfalen, Germany",
-      "Geldern, Nordrhein-Westfalen, Germany"
+      "Geldern, Nordrhein-Westfalen, Germany",
+      "Moers, Nordrhein-Westfalen, Germany"
     ],
     "remote": false,
     "department": "Facharzt/-ärztin - Psychiatrie und Psychotherapie",
@@ -14289,6 +14532,26 @@
     "source": "arbeitsagentur"
   },
   {
+    "id": "arbeitsagentur:17426-0069084667-S",
+    "slug": "grn-gesundheitszentren-rhein-neckar-ggmbh-zentrale-geschaftsfuhrung-assistenzarzt-innere-medizin-m-w-d-17426-0069084667-s",
+    "company": "arbeitsagentur",
+    "employer": "GRN Gesundheitszentren Rhein-Neckar gGmbH Zentrale Geschäftsführung",
+    "title": "Assistenzarzt Innere Medizin (m/w/d)",
+    "locations": [
+      "Weinheim, Bergstraße, Baden-Württemberg, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Innere Medizin",
+    "category": "medicine",
+    "specialty": "internal-medicine",
+    "level": "resident",
+    "descriptionHtml": "<p>**Worauf Sie sich freuen können**<br />* **Unterstützung durch Teamassistent:innen**  und Kodierfachkräfte bei administrativen Tätigkeiten<br />* Es ist uns ein besonderes Anliegen auch Berufseinsteiger:innen in sicherer Umgebung auf Ihrem Weg **zum Facharzt zu begleiten**<br />* Attraktive und faire** Vergütung nach TV-Ärzte VKA**<br />* Zusätzliche** betriebliche Altersvorsorge**<br />* Möglichkeit zur** Teilnahme am Notarztdienst** indem Haus angegliederten notärztlichen Einsatzfahrzeug (NEF)<br />* Zuschuss zur **Kleinkinder- und Ferienbetreuung**<br />* **31 Tage Urlaub**  sowie Zusatzurlaub nach tariflicher Regelung<br />* Anspruch auf **Fortbildungs-/Weiterbildungsurlaub**  von 5 Arbeitstagen im Kalenderjahr<br />* Regelmäßige zertifizierte** interne und externe Fortbildungsangebote**  mit beruflichen und persönlichen Entwicklungsmöglichkeiten<br />* **Betriebliches Gesundheitsmanagement**<br />* Company Bike – **Fahrradleasing**<br />* Zuschuss zum **Deutschlandticket-Job**<br />* **Mitarbeiterrabatte**  bei zahlreichen Shops und Marken</p><p>**Einblick in Ihre Aufgaben**<br />* Unterstützung der Abteilung in allen Belangen inklusive eigenverantwortlicher ärztlicher Betreuung unserer Patient:innen<br />* Kommunikation mit unseren Patient:innen und deren Angehörigen<br />* Begleitung und Mitgestaltung desAusbaus unserer Inneren Medizin<br />* Für Assistent:innen in Weiterbildung gibt es die Möglichkeit des Einsatzes schwerpunktmäßig oder ausschließlich in unserer zentralen Notaufnahme</p><p>**Darauf freuen wir uns**<br />* Deutsche Approbation<br />* Fließend Deutsch in Wort und Schrift (mind. Niveau C1)<br />* Interesse an einer breit angelegten Inneren Medizin oder Allgemeinmedizin</p><p>**Kontakt**</p><p>Herr Prof. Dr. med. Grigorios Korosoglou<br />Chefarzt<br />Tel.: 06201 89-2502</p><p>Herr Prof. Dr. med. Christoph Eisenbach<br />Chefarzt<br />Tel.: 06201 89-2500</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17426-0069084667-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
     "id": "arbeitsagentur:17825-0009f30013e002-S",
     "slug": "grafliche-mvz-gmbh-facharzt-physikalische-und-rehabilitative-medizin-17825-0009f30013e002-s",
     "company": "arbeitsagentur",
@@ -14485,6 +14748,26 @@
     "source": "arbeitsagentur"
   },
   {
+    "id": "arbeitsagentur:18024-100PJ000WaO0k-S",
+    "slug": "clemens-august-klinik-oberarzt-oberarztin-m-w-d-fur-fachklinik-psychiatrie-und-psychosomatische-medizi-18024-100pj000wao0k-s",
+    "company": "arbeitsagentur",
+    "employer": "Clemens-August-Klinik",
+    "title": "Oberarzt / Oberärztin (m/w/d) für Fachklinik Psychiatrie und Psychosomatische Medizin in Teilzeit",
+    "locations": [
+      "Neuenkirchen-Vörden, Niedersachsen, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Psychiatrie und Psychotherapie",
+    "category": "medicine",
+    "specialty": "psychosomatic-medicine",
+    "level": "senior",
+    "descriptionHtml": "<p>Die Clemens-August-Klinik als Einrichtung der Clemens-August-Stiftung ist ein Fachkrankenhaus für Psychiatrie, Psychotherapie und Psychosomatik mit 132 stationären und 16 teilstationären Behandlungsplätzen sowie einer angeschlossenen Institutsambulanz. Die Indikationsschwerpunkte liegen in den Bereichen Depressionen, Angst- und Zwangsstörungen, posttraumatische Belastungsstörungen, dissoziative Störungen, somatoforme Störungen, Essstörungen und Persönlichkeitsstörungen. Neben Einzel- und Gruppenpsychotherapien werden vielfältige Behandlungsmethoden angeboten wie Kunst-, Tanz-, Körper-, Musik-, Entspannungs-, Physio- und Ergotherapie.</p><p>Oberarzt / Oberärztin (m/w/d) für Fachklinik Psychiatrie und Psychosomatische Medizin in Teilzeit<br />Oberarzt / Oberärztin (m/w/d) für Fachklinik Psychiatrie und Psychosomatische Medizin in Teilzeit</p><p>Ihre Aufgaben:</p><ul><li>Oberärztliche Leitung</li><li>Konzeptionelle Weiterentwicklung der Behandlungs- und Therapiekonzepte</li><li>Fachliche Aus- und Weiterbildung sowie Supervision der Assistenzärzte (m/w/d) und Psychologen (m/w/d)</li><li>Zusammenarbeit mit einem multiprofessionellen Team</li><li>Teilnahme am ärztlichen Hintergrunddienst</li></ul><p>Sie bringen mit:</p><ul><li>Facharzt (m/w/d) für Psychiatrie und Psychotherapie oder Psychosomatische Medizin und Psychotherapie</li><li>Erfahrung in psychotherapeutischer Arbeit ist wünschenswert</li><li>Engagierte und aufgeschlossene Persönlichkeit</li><li>Selbstständige und zugleich teamorientierte Arbeitsweise</li><li>Freundlicher und wertschätzender Umgang mit unseren Patientinnen und Patienten</li></ul><p>Wir bieten Ihnen:</p><ul><li>Ein interessantes und abwechslungsreiches Aufgabengebiet mit einem hohen Maß an Selbstständigkeit und Verantwortung</li><li>Gründlich Einarbeitung und kontinuierliche Begleitung</li><li>Zusammenarbeit in einem interdisziplinären Team</li><li>Vergütung nach den Arbeitsvertragsrichtlinien der Caritas (AVR-C)</li><li>Übernahme der betrieblichen Altersvorsorge (KZVK)</li><li>Firmenfitness</li><li>Dienstradleasing</li><li>Berufsunfähigkeitsversicherung</li><li>Mitarbeiterrabatte über corporate benefits Portal</li><li>Vermögenswirksame Leistungen</li><li>Möglichkeit der privaten Entgeltumwandlung zur Altersvorsorge</li><li>31 Urlaubstage (bei einer 5-Tage-Woche)</li><li>Regelmäßige Arbeitszeiten</li></ul><p>Haben wir Ihr Interesse geweckt?</p><p>Dann freuen wir uns auf Ihre aussagekräftige Bewerbung</p>",
+    "applyUrl": "https://helixjobs.com/_/jobad?prj=1569p125264&source=ba",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
     "id": "arbeitsagentur:18091-JR105272-S",
     "slug": "stadtisches-klinikum-braunschw-eig-ggmbh-arzt-m-w-d-in-weiterbildung-zum-facharzt-psychiatrie-und-psychotherapie-18091-jr105272-s",
     "company": "arbeitsagentur",
@@ -14657,6 +14940,24 @@
     "source": "arbeitsagentur"
   },
   {
+    "id": "arbeitsagentur:18127-2076-1805844-0-S",
+    "slug": "multicareer-gmbh-sachsen-anhalt-leitender-oberarzt-zentrale-notaufnahme-m-w-d-18127-2076-1805844-0-s",
+    "company": "arbeitsagentur",
+    "employer": "multicareer GmbH",
+    "title": "Sachsen-Anhalt - Leitender Oberarzt Zentrale Notaufnahme (m/w/d)",
+    "locations": [],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Innere Medizin",
+    "category": "medicine",
+    "specialty": "emergency-medicine",
+    "level": "senior",
+    "descriptionHtml": "<p>Individuelle Jobvermittlung für Ihren nächsten Karriere-Step<br />Sie suchen neue berufliche Herausforderungen? Wir sind Ihr diskreter Partner für den perfekten Job. Verlässlich schaffen wir bundesweit, berufliche Verbindungen zwischen Spezialisten  Führungskräften und den passenden Unternehmen.<br />Ihr Vorteil: Wir finden für Sie kostenfrei den idealen Karriere-Fit!</p><p>Sie möchten Notfallmedizin nicht nur organisieren, sondern aktiv weiterentwickeln?<br />Sie suchen den nächsten Karriereschritt mit echter Führungsverantwortung, medizinischer Vielfalt und der Möglichkeit, Strukturen nachhaltig mitzugestalten? Dann bietet Ihnen diese Position die Chance, eine etablierte Zentrale Notaufnahme in einer verantwortungsvollen Leitungsfunktion aktiv weiterzuentwickeln und gleichzeitig Ihre notfallmedizinische Expertise täglich einzubringen.</p><p>Warum diese Position spannend ist<br />Hier übernehmen Sie weit mehr als die klassische oberärztliche Patientenversorgung. Sie gestalten gemeinsam mit der ärztlichen Leitung die medizinische und organisatorische Weiterentwicklung einer interdisziplinären Zentralen Notaufnahme. Dabei profitieren Sie von kurzen Entscheidungswegen, einem akademischen Umfeld sowie vorhandenen Weiterbildungsermächtigungen und können sowohl medizinische Qualität als auch Abläufe nachhaltig mitprägen.</p><p>Was Sie hier erwartet<br />Sie arbeiten in einer Zentralen Notaufnahme der erweiterten Notfallversorgung mit rund 25.000 Patientenkontakten jährlich. Gemeinsam mit den Fachkliniken koordinieren Sie die Versorgung unterschiedlichster Akutpatienten und übernehmen eine zentrale Rolle in der medizinischen Steuerung sowie der Weiterentwicklung interdisziplinärer Prozesse. Neben der Patientenversorgung begleiten Sie die Ausbildung des ärztlichen Nachwuchses und bringen Ihre Führungserfahrung in die Weiterentwicklung des Teams ein.</p><p>Ihr fachlicher Schwerpunkt<br />Das Spektrum umfasst die interdisziplinäre Akut- und Notfallmedizin einschließlich Erstdiagnostik, Behandlungssteuerung und enger Zusammenarbeit mit sämtlichen klinischen Fachbereichen. Ergänzt wird das medizinische Profil durch die Beteiligung am Notarztdienst sowie die Möglichkeit, vorhandene Weiterbildungsermächtigungen aktiv zu nutzen.</p><p>Sachsen-Anhalt - Leitender Oberarzt Zentrale Notaufnahme (m/w/d) - JOB ID 2076</p><p>Ihre Verantwortung</p><ul><li>Sie übernehmen die stellvertretende Leitung der Zentralen Notaufnahme.</li><li>Sie versorgen Notfallpatientinnen und Notfallpatienten einer Zentralen Notaufnahme der erweiterten Notfallversorgung.</li><li>Sie koordinieren Diagnostik, Erstversorgung und die strukturierte Weiterbehandlung in den jeweiligen Fachabteilungen.</li><li>Sie wirken am Notarztdienst sowie am Leitungshintergrund der Zentralen Notaufnahme mit.</li><li>Sie fördern Assistenzärztinnen und Assistenzärzte, Medizinstudierende sowie Famulantinnen und Famulanten.</li><li>Sie engagieren sich in Projekten zur Weiterentwicklung medizinischer und organisatorischer Prozesse.</li></ul><p>Was Sie mitbringen</p><ul><li>Facharztanerkennung für Innere Medizin.</li><li>Zusatzweiterbildung Klinische Akut- und Notfallmedizin.</li><li>Idealerweise Zusatzweiterbildung Notfallmedizin.</li><li>Wünschenswert ist die Qualifikation Leitender Notarzt.</li><li>Fachkunde Strahlenschutz.</li><li>Umfangreiche Erfahrung in der klinischen Notfallmedizin.</li><li>Ausgeprägte Führungs-, Organisations- und Kommunikationskompetenz.</li><li>Freude an interdisziplinärer Zusammenarbeit und an der Weiterentwicklung eines Teams.</li></ul><p>Warum sich ein Wechsel lohnt<br />Diese Position verbindet medizinische Verantwortung mit echtem Gestaltungsspielraum. Sie übernehmen eine etablierte Führungsfunktion in einer leistungsfähigen Zentralen Notaufnahme und arbeiten in einem akademischen Umfeld mit klaren Entwicklungsmöglichkeiten. Besonders attraktiv sind die vorhandenen Weiterbildungsermächtigungen, die Möglichkeit zur Mitgestaltung von Versorgungsstrukturen sowie die Kombination aus klinischer Akutmedizin, Führungsverantwortung und notärztlicher Tätigkeit. Ergänzend profitieren Sie von einer tariforientierten Vergütung, umfangreichen Fortbildungsangeboten, einem strukturierten Führungskräfteprogramm sowie vielfältigen Gesundheits- und Mobilitätsangeboten.</p><p>Haben wir Ihre Lust auf etwas Neues geweckt? Dann senden Sie einfach Ihren Lebenslauf und die JOB ID 2076 an: recruiting@multicareer.de. Wir freuen uns auf Ihre Nachricht und melden uns zeitnah bei Ihnen.</p><p>PS: Kennen Sie jemanden, der perfekt zu dieser Stelle passen würde? Dann leiten Sie diese Anzeige gerne weiter!</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18127-2076-1805844-0-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
     "id": "arbeitsagentur:18127-2106-1801808-0-S",
     "slug": "multicareer-gmbh-sachsen-anhalt-leitender-oberarzt-anasthesiologie-und-intensivmedizin-m-w-d-job-18127-2106-1801808-0-s",
     "company": "arbeitsagentur",
@@ -14693,6 +14994,24 @@
     "source": "arbeitsagentur"
   },
   {
+    "id": "arbeitsagentur:18127-2154-1805845-0-S",
+    "slug": "multicareer-gmbh-baden-wurttemberg-facharzt-fur-psychiatrie-und-psychotherapie-m-w-d-job-id-2154-18127-2154-1805845-0-s",
+    "company": "arbeitsagentur",
+    "employer": "multicareer GmbH",
+    "title": "Baden-Württemberg - Facharzt für Psychiatrie und Psychotherapie (m/w/d) - Job ID 2154",
+    "locations": [],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Psychiatrie und Psychotherapie",
+    "category": "medicine",
+    "specialty": "psychiatry",
+    "level": "specialist",
+    "descriptionHtml": "<p>Psychiatrisch und psychotherapeutisch anspruchsvoll arbeiten - und trotzdem einen Arbeitsalltag haben, der planbar bleibt.<br />Diese Position verbindet fachärztliche Verantwortung in der medizinischen Rehabilitation mit einem klaren suchtmedizinischen Schwerpunkt. Besonders interessant ist sie für Fachärztinnen und Fachärzte, die weiterhin nah am Patienten arbeiten möchten, aber bewusst eine Alternative zum klassischen psychiatrischen Klinikbetrieb suchen.<br />Die unbefristete Teilzeitposition umfasst 80 % beziehungsweise 32 Wochenstunden.</p><p>Warum diese Position spannend ist<br />Im Mittelpunkt steht nicht die Akutpsychiatrie, sondern die längerfristige medizinische Begleitung von Menschen mit Abhängigkeitserkrankungen.<br />Das eröffnet Raum für eine Medizin, bei der psychiatrische Diagnostik, Psychotherapie, Suchtmedizin und Rehabilitation ineinandergreifen. Ein besonderer Schwerpunkt liegt auf der Verbindung von Abhängigkeitserkrankungen und depressiven Störungen.<br />Gleichzeitig bleibt der Arbeitsalltag planbar: ohne regulären Schicht- und Wochenendbetrieb.<br />Was Sie hier erwartet<br />Als Facharzt für Psychiatrie und Psychotherapie übernehmen Sie die medizinische Fallführung innerhalb eines multiprofessionellen Behandlungskonzeptes.<br />Dabei geht es nicht nur um Diagnostik und medizinische Versorgung. Gemeinsam mit ärztlichen, therapeutischen und pflegerischen Kolleginnen und Kollegen gestalten Sie Behandlungsverläufe und begleiten Rehabilitanden über einen längeren Zeitraum auf ihrem Weg zu mehr Stabilität und Abstinenz.<br />Ihr fachlicher Schwerpunkt<br />Behandelt werden volljährige männliche Rehabilitanden mit Abhängigkeitserkrankungen. Im Mittelpunkt stehen Alkohol- und Cannabisabhängigkeit.<br />Eine medizinische Besonderheit bildet die Behandlung von Suchtmittelabhängigkeit in Verbindung mit depressiven Störungen.<br />Damit bietet die Position ein interessantes Arbeitsfeld an der Schnittstelle von Psychiatrie, Psychotherapie, Suchtmedizin und medizinischer Rehabilitation.</p><p>Baden-Württemberg - Facharzt für Psychiatrie und Psychotherapie (m/w/d) - Job ID 2154</p><p>Ihre Verantwortung</p><ul><li>Sie übernehmen die medizinische Betreuung, psychiatrische Diagnostik und ärztliche Fallführung der Ihnen anvertrauten Rehabilitanden.</li><li>Sie stimmen Diagnostik und Behandlung eng mit dem interdisziplinären ärztlichen und therapeutischen Team ab.</li><li>Sie wirken aktiv an der individuellen Behandlungs- und Rehabilitationsplanung mit.</li><li>Sie begleiten Menschen mit Abhängigkeitserkrankungen medizinisch auf ihrem Weg zu Stabilisierung, Abstinenz und gesellschaftlicher beziehungsweise beruflicher Teilhabe.</li><li>Sie bringen Ihre fachärztliche Perspektive in die multiprofessionelle Zusammenarbeit mit Therapie und Pflege ein.</li></ul><p>Was Sie mitbringen<br />Gesucht wird ein Facharzt für Psychiatrie und Psychotherapie (m/w/d), der Interesse an Suchtmedizin und rehabilitativen Behandlungskonzepten mitbringt.<br />Wichtig sind eine ausgeprägte fachliche und soziale Kompetenz sowie Freude an einer engen multiprofessionellen Zusammenarbeit. Sehr gute Deutschkenntnisse auf C1-Niveau sind von Vorteil.</p><p>Warum sich ein Wechsel lohnt<br />Der wesentliche Unterschied zu vielen klassischen psychiatrischen Facharztpositionen liegt in der Kombination aus anspruchsvoller Medizin und planbaren Rahmenbedingungen.<br />Sie arbeiten in einer unbefristeten 80-%-Position mit 32 Wochenstunden - ohne regulären Schicht- und Wochenendbetrieb.<br />Hinzu kommt die Möglichkeit, sich gezielt in Suchtmedizinischer Grundversorgung und Sozialmedizin weiterzuentwickeln. Hausinterne CME-zertifizierte Fortbildungen und Supervisionen ergänzen das fachliche Angebot.<br />Bereitschaftsdienste werden als bezahlte Rufbereitschaft ohne Präsenzpflicht organisiert.<br />Die Vergütung erfolgt nach AVR Caritas. Hinzu kommen eine betriebliche Altersvorsorge über die Kirchliche Zusatzversorgungskasse sowie Angebote zur Gesundheitsförderung über Hansefit.</p><p>Haben wir Ihre Lust auf etwas Neues geweckt? Dann senden Sie einfach Ihren Lebenslauf und die JOB ID 2154 an: recruiting@multicareer.de.<br />Wir freuen uns auf Ihre Nachricht und melden uns innerhalb von einem Tag bei Ihnen.</p><p>PS: Kennen Sie jemanden, der perfekt zu dieser Stelle passen würde? Dann leiten Sie diese Anzeige gerne weiter!</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18127-2154-1805845-0-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "source": "arbeitsagentur"
+  },
+  {
     "id": "arbeitsagentur:18127-2157-1801855-0-S",
     "slug": "multicareer-gmbh-mecklenburg-vorpommern-oberarzt-geriatrie-m-w-d-job-id-2157-18127-2157-1801855-0-s",
     "company": "arbeitsagentur",
@@ -14726,6 +15045,8 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18127-2172-1798118-0-S",
     "postedAt": "2026-09-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -14746,6 +15067,24 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18127-2178-1803368-0-S",
     "postedAt": "2026-11-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:18127-2188-1805833-0-S",
+    "slug": "multicareer-gmbh-oberarzt-gefa-chirurgie-m-w-d-sachsen-anhalt-job-id-2188-18127-2188-1805833-0-s",
+    "company": "arbeitsagentur",
+    "employer": "multicareer GmbH",
+    "title": "Oberarzt Gefäßchirurgie (m/w/d) | Sachsen-Anhalt | JOB-ID 2188",
+    "locations": [],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Gefäßchirurgie",
+    "category": "medicine",
+    "specialty": "surgery",
+    "level": "senior",
+    "descriptionHtml": "<p>Moderne Gefäßchirurgie, operative Verantwortung und die Möglichkeit, eine Fachabteilung aktiv mitzugestalten.<br />Für eine etablierte Klinik der Maximalversorgung in Sachsen-Anhalt suchen wir im Auftrag unseres Mandanten einen Oberarzt (m/w/d) für Gefäßchirurgie. Die Position verbindet ein breites operatives Spektrum mit moderner endovaskulärer Medizin und der Perspektive, schrittweise zusätzliche Leitungsverantwortung zu übernehmen.</p><p>Sie arbeiten in einer Klinik mit rund 750 Betten, einem interdisziplinären Gefäßzentrum und einem modern ausgestatteten Hybrid-OP. Neben konventionellen gefäßchirurgischen Eingriffen gehören minimalinvasive und endovaskuläre Verfahren zum Behandlungsspektrum. Gemeinsam mit dem Chefarzt entwickeln Sie die Abteilung fachlich und organisatorisch weiter.</p><p>Oberarzt Gefäßchirurgie (m/w/d)  Sachsen-Anhalt  JOB-ID 2188</p><p>Ihre Aufgaben</p><ul><li>Eigenverantwortliche oberärztliche Betreuung und fachliche Leitung eines definierten gefäßchirurgischen Aufgabenbereichs</li></ul><ul><li>Durchführung und Weiterentwicklung konventioneller sowie endovaskulärer Behandlungsverfahren entsprechend Ihrer operativen Expertise</li></ul><ul><li>Ärztinnen und Ärzte in Weiterbildung begleiten Sie fachlich und fördern deren operative Entwicklung sowie die Ausbildung von Medizinstudierenden</li></ul><ul><li>Gemeinsam mit dem Chefarzt gestalten Sie klinische Abläufe, Behandlungspfade und Qualitätsstandards</li></ul><ul><li>Organisation gefäßchirurgischer Fortbildungen und aktive Zusammenarbeit mit den beteiligten Fachdisziplinen</li></ul><ul><li>Teilnahme am Rufdienstsystem sowie optionales Engagement in klinischen Forschungs- und Entwicklungsprojekten</li></ul><p>Ihr Profil</p><ul><li>Anerkennung als Facharzt (m/w/d) für Gefäßchirurgie</li></ul><ul><li>Fundierte operative Erfahrung und fachliche Kompetenzen über das reguläre Facharztniveau hinaus</li></ul><ul><li>Interesse an medizinischer Weiterentwicklung und der Übernahme organisatorischer Führungsverantwortung</li></ul><ul><li>Strukturierte, eigenverantwortliche Arbeitsweise und ausgeprägte interdisziplinäre Zusammenarbeit</li></ul><ul><li>Eine Promotion ist wünschenswert, jedoch keine zwingende Voraussetzung</li></ul><p>Ihre Vorteile</p><ul><li>Attraktive Vergütung: 8.613,55  bis 10.314,15  brutto monatlich gemäß Haustarifvertrag, abhängig von Qualifikation und Berufserfahrung, zuzüglich tariflicher Zuschläge</li></ul><ul><li>Unbefristete Vollzeitposition mit 40 Wochenstunden</li></ul><ul><li>31 Tage Urlaub sowie zusätzliche betriebliche Altersversorgung</li></ul><ul><li>Moderne operative Infrastruktur mit Hybrid-OP und einem breiten gefäßchirurgischen Behandlungsspektrum</li></ul><ul><li>Aktive Mitgestaltung: Entwicklung der Abteilung in enger Zusammenarbeit mit dem Chefarzt und strukturierte Heranführung an zusätzliche Leitungsaufgaben</li></ul><ul><li>Wissenschaftliche Perspektiven einschließlich der Möglichkeit zur Promotion</li></ul><ul><li>Interdisziplinäres Arbeitsumfeld, kollegiale Zusammenarbeit und Corporate Benefits</li></ul><p>Ihr neuer Arbeitsort<br />Ihr zukünftiger Arbeitsplatz liegt in Sachsen-Anhalt, in einer größeren Stadt mit universitärer und umfassender medizinischer Infrastruktur. Die Region bietet eine gute Verkehrsanbindung, vielfältige Freizeitmöglichkeiten und attraktive Wohnbedingungen.<br />Interesse an einer Position mit Gestaltungsspielraum?<br />Dann freuen wir uns darauf, Sie kennenzulernen. MultiCareer begleitet Sie persönlich, vertraulich und mit einem klaren Blick auf Ihre fachlichen und beruflichen Vorstellungen.<br />Ihre Vorteile mit Multicareer: 100 % diskret, kostenfrei und persönlich begleitet.</p><p>Haben wir Ihre Lust auf etwas Neues geweckt? Dann senden Sie einfach Ihren Lebenslauf und die JOB ID 2188 an: recruiting@multicareer.de. Wir freuen uns auf Ihre Nachricht und melden uns innerhalb von einem Tag bei Ihnen.<br />PS: Kennen Sie jemanden, der perfekt zu dieser Stelle passen würde? Dann leiten Sie diese Anzeige gerne weiter!</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18127-2188-1805833-0-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -14901,6 +15240,8 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18489-j109S16770-46223-S",
     "postedAt": "2026-10-06T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -15769,6 +16110,8 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20548-0CEB8BE751831BD909C-S",
     "postedAt": "2026-05-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-01T05:04:14.045Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -15935,7 +16278,7 @@
     "postedAt": "2026-10-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
@@ -15956,6 +16299,26 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21171-2379832-S",
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:21171-2389787-S",
+    "slug": "klinikum-magdeburg-ggmbh-facharzt-w-m-d-fur-anasthesiologie-21171-2389787-s",
+    "company": "arbeitsagentur",
+    "employer": "Klinikum Magdeburg gGmbH",
+    "title": "Facharzt (w/m/d) für Anästhesiologie",
+    "locations": [
+      "Magdeburg, Sachsen-Anhalt, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Anästhesiologie",
+    "category": "medicine",
+    "specialty": "anaesthesiology",
+    "level": "specialist",
+    "descriptionHtml": "<p>Stellen-ID: 4068<br />Eintritt: sofort<br />Umfang: Vollzeit/ Teilzeit<br />Vertragsart: unbefristet</p><p>Innerhalb unseres **Zentrums für** **Anästhesiologie und Intensivmedizin** in unserem modern ausgestatteten Zentral-OP mit 12 OP-Sälen, inklusive unserem Hybrid-OP, sowie den zwei dezentralen Anästhesiearbeitsplätzen führen wir jährlich ca. 14.000 Anästhesien für Patienten aller Alters\\- und Risikogruppen durch. Die anästhesiologisch geführte interdisziplinäre Intensivstation verfügt über 44 Betten mit 30 Beatmungsplätzen. Hier kommen alle gängigen Organersatzverfahren, inclusive ECMO\\- und Leberersatzverfahren, zur Anwendung. Ein 24-Stunden-Akutschmerzdienst sowie die stationäre Betreuung von multimodalen Schmerzpatienten gehören ebenfalls zu unserem Aufgabenspektrum.<br />Die Notärzte unserer Klinik besetzen zwei Notarzteinsatzfahrzeuge und in Kooperation mit der Universitätsklinik den Rettungshubschrauber und stellen eine Gruppe Leitender Notärzte. Die Chefärzte besitzen die volle Weiterbildungsermächtigung für Anästhesiologie und Intensivmedizin (auch für Fachärzte anderer Fachdisziplinen möglich). Außerdem können Sie bei uns gern die Zusatzbezeichnungen ,,Notfallmedizin\", ,,Spezielle Schmerztherapie\" und ,,Spezielle anästhesiologische Intensivmedizin\" erlangen.</p><p>### Das bringen Sie mit</p><ul><li>Facharzt (w/m/d) in der Anästhesiologie</li><li>deutsche Approbation als Arzt (m/w/d)</li><li>Interesse an der aktiven Mitgestaltung der intensivmedizinischen Patientenversorgung sowie an der fachlichen Weiterentwicklung im Bereich Intensivmedizin</li><li>Motivation und Teamfähigkeit</li><li>eigenverantwortliches Arbeiten</li></ul><p>### Wir bieten Ihnen<br />Neben internen und externen Fort\\- u. Weiterbildungsmöglichkeiten, einer leistungsgerechten Vergütung gemäß Haustarifvertrag in der EGI, je nach Qualifikation und entsprechender Berufserfahrung zwischen 7.002,84EUR und 8.987,39EUR brutto monatlich zzgl. entsprechender tariflicher Zuschläge und einer attraktiven Altersversorgung bieten wir vor allem ein sehr interessantes und verantwortungsvolles Aufgabengebiet in einem Team, das Sie gern bei Ihrer Einarbeitung in Form eines Mentorensystems unterstützt.</p><p>Gern bieten wir Ihnen die Möglichkeit zur Promotion.</p><p>### Kontakt<br />Noch Fragen? Rufen Sie gerne direkt bei Chefarzt Prof. Dr. Med Thomas Schilling oder Chefarzt Prof. Dr. med. habil. Martin Sauer an: 0391 791-3101.<br />Sie wollen uns erstmal kennenlernen? Kommen Sie einfach vorbei oder bewerben Sie sich bis zum **28.12.2026**.</p><p>Schwerbehinderte Menschen und ihnen Gleichgestellte werden bei gleicher Eignung, Befähigung und fachlicher Leistung bevorzugt berücksichtigt.</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21171-2389787-S",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "arbeitsagentur"
   },
   {
