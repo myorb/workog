@@ -5,6 +5,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { z } from "zod";
+import { dropBoardDuplicates } from "./board-duplicates.ts";
 import { type EmploymentType, employmentTypeOf } from "./employment.ts";
 import { readAllJobs } from "./job-files.ts";
 import { LEADERSHIP_CATEGORIES, slugify } from "./normalize.ts";
@@ -26,7 +27,8 @@ let snapshotsCache: Promise<Snapshot[]> | undefined;
 let medicineSnapshotsCache: Promise<MedicineSnapshot[]> | undefined;
 
 async function loadJobs(): Promise<Job[]> {
-  return (await readAllJobs(DATA_DIR)).sort(byNewest);
+  // the same practice job can come from several Bavarian boards; show it once
+  return dropBoardDuplicates(await readAllJobs(DATA_DIR)).sort(byNewest);
 }
 
 /** Newest first by first-seen date, then by posted date, then title, then id so the order never depends on how files are split. */

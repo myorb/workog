@@ -19,6 +19,7 @@ import { join } from "node:path";
 import { z } from "zod";
 import { MEDICINE_SNAPSHOT_DIMENSIONS, medicineSnapshotOf, SNAPSHOT_DIMENSIONS, snapshotOf } from "../src/lib/analytics.ts";
 import { readAllArchived } from "../src/lib/archive.ts";
+import { dropBoardDuplicates } from "../src/lib/board-duplicates.ts";
 import { readAllJobs } from "../src/lib/job-files.ts";
 import { isMedicine } from "../src/lib/medicine.ts";
 import { type ArchivedJob, CompanyConfigSchema, type Job, type MedicineSnapshot, type Snapshot } from "../src/lib/schema.ts";
@@ -59,7 +60,7 @@ export async function writeSnapshot(jobs: Job[], date: string, dataDir = DATA_DI
   const snapshot = snapshotOf(jobs.filter((j) => !isMedicine(j)), date, archived.filter((j) => !isMedicine(j)));
   await mkdir(join(dataDir, "history"), { recursive: true });
   await writeFile(join(dataDir, "history", `${date}.json`), snapshotJson(snapshot));
-  const medical = [...jobs, ...archived].filter(isMedicine);
+  const medical = [...dropBoardDuplicates(jobs), ...archived].filter(isMedicine);
   if (medical.length) {
     const medicine = medicineSnapshotOf(medical, date, await hospitalGroups(dataDir));
     // no file for days before the first medical job, which would read as a drop to zero

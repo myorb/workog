@@ -8,6 +8,9 @@ import { parsePosting } from "./jobposting.ts";
 import { eightfold } from "./eightfold.ts";
 import { applyLinkOf, euresLocations, searchCountry, type Search } from "./eures.ts";
 import { helios, parseAddress } from "./helios.ts";
+import { employerOf as havEmployer, isJobListing, parseList as parseHavList } from "./hausaerzteverband.ts";
+import { adUrl, descriptionOf, employerOf as kvbEmployer, isJobAd, titleOf, type KvbAd } from "./kvb.ts";
+import { detailHtml, employerOf as kostaEmployer, parseDetail as parseKostaDetail, parseList as parseKostaList } from "./kosta.ts";
 import { isSwissDoctor, markdownToHtml } from "./jobroom.ts";
 import { jobtechLocations } from "./jobtech.ts";
 import { innerHtmlById, nhsLocation, nhsSalary, parseFeed } from "./nhs.ts";
@@ -618,5 +621,99 @@ describe("rexx", () => {
       level: "senior",
       postedAt: "2026-11-02T00:00:00.000Z",
     });
+  });
+});
+
+describe("kosta", () => {
+  test("parseList reads each card's id, institution and district", () => {
+    const html = `<div class="thumbnail clickable shadowed" id="id1" onClick="window.open('https://www.kosta-bayern.de/x/stellenangebot-details?ID=8575EE3C-5056-8634-5B591D0C25D08269','Details');">
+      <ul><li>ab <span>01.12.2026</span> \n</li>\n<li>Gemeinschaftspraxis   </li></ul>
+      <span>Dingolfing-Landau/Isar</span>\n<span class="glyphicon glyphicon-map-marker" aria-hidden="true"></span></div>`;
+    expect(parseKostaList(html)).toEqual([{ id: "8575EE3C-5056-8634-5B591D0C25D08269", institution: "Gemeinschaftspraxis", district: "Dingolfing-Landau/Isar" }]);
+  });
+
+  test("parseDetail reads the trainer, town and texts, and the description leaves out contact details", () => {
+    const html = `
+      <td><strong>Titel/Vor- u. Nachname</strong></td><td valign="top"><p>Dr. med. Albert Wicht</p></td>
+      <td><strong>Befugnis/WO (Jahr)</strong></td><td valign="top"><p>24 Monate FA Allgemeinmedizin <!-- // <br /><em>old</em> // ---> <br /><br><em>Näheres …</em></p></td>
+      <h3 class="panel-title pull-left">DATEN</h3><div class="clearfix"></div></div><div class="panel-body">
+        <span class="form-control-static">Dingolfing</span><span class="form-control-static">Allgemeinmedizin</span>
+        <span class="form-control-static">kein Verbund</span><span id="t" class="form-control-static">Gemeinschaftspraxis</span>
+      </div></div>
+      <h3 class="panel-title pull-left">BESCHREIBUNG DER WEITERBILDUNGSSTÄTTE/LEISTUNGSSPEKTRUM</h3><div class="clearfix"></div></div><div class="panel-body"><p>Schöne Praxis</p></div></div>
+      <h3 class="panel-title pull-left">KONTAKT</h3><div class="clearfix"></div></div><div class="panel-body"><p>Herr<br>Dr. med. Albert Wicht<br>Bahnhofstraße<br>94419 Reisbach<br><br>dr@example.de<br></p></div><!-- ./ p.body --></div>`;
+    const d = parseKostaDetail(html);
+    expect(d).toMatchObject({ trainer: "Dr. med. Albert Wicht", field: "Allgemeinmedizin", institution: "Gemeinschaftspraxis", postcode: "94419", city: "Reisbach", network: undefined, organisation: undefined });
+    expect(d.authorisation).toBe("24 Monate FA Allgemeinmedizin");
+    expect(kostaEmployer(d)).toBe("Gemeinschaftspraxis Dr. med. Albert Wicht");
+    const description = detailHtml(d);
+    expect(description).toContain("Schöne Praxis");
+    expect(description).not.toContain("dr@example.de");
+  });
+
+  test("employerOf prefers an organisation named in the contact block", () => {
+    expect(kostaEmployer({ institution: "Krankenhaus", trainer: "Prof. Dr. X", organisation: "Klinikum Kulmbach" })).toBe("Klinikum Kulmbach");
+    expect(kostaEmployer({ institution: "MVZ Einrichtung", trainer: "Dr. Y" })).toBe("MVZ Dr. Y");
+  });
+});
+
+describe("hausaerzteverband", () => {
+  test("parseList pairs each card with its offer/request and topic tags", () => {
+    const card = (kind: string, topic: string, id: number, title: string) =>
+      `<div data-tag-1="${kind}" data-tag-2="${topic}" data-tag-3="Landshut"><a href="/angebote/karriere/praxis-und-stellenboerse/${id}-x"><div class="el-content uk-panel">${title}</div></a></div>`;
+    const list = parseHavList(card("Angebot", "Anstellung-als-Hausärztin/Hausarzt", 1, "Facharzt gesucht") + card("Gesuch", "Hausarztpraxis", 2, "Suche Praxis"));
+    expect(list.map((l) => [l.id, l.kind, l.title])).toEqual([["1", "Angebot", "Facharzt gesucht"], ["2", "Gesuch", "Suche Praxis"]]);
+  });
+
+  test("isJobListing keeps job offers and drops requests, sales and placements", () => {
+    const l = (kind: string, topic: string, title: string) => ({ kind, topic, title });
+    expect(isJobListing(l("Angebot", "Anstellung-als-Hausärztin/Hausarzt", "Facharzt gesucht"))).toBe(true);
+    expect(isJobListing(l("Angebot", "Hausarztpraxis", "Weiterbildungsstelle Allgemeinmedizin"))).toBe(true);
+    expect(isJobListing(l("Angebot", "Hausarztpraxis", "Allgemeinarztpraxis abzugeben"))).toBe(false);
+    expect(isJobListing(l("Angebot", "Hausarztpraxis", "Biete Allgemeinarztpraxis in Glashütten"))).toBe(false);
+    expect(isJobListing(l("Gesuch", "Anstellung-als-Hausärztin/Hausarzt", "Suche Stelle"))).toBe(false);
+    expect(isJobListing(l("Angebot", "Famulatur-/-Praktikum", "Famulatur"))).toBe(false);
+  });
+
+  test("employerOf names a doctor's practice", () => {
+    expect(havEmployer("Dr. Christopher Buhlig")).toBe("Praxis Dr. Christopher Buhlig");
+    expect(havEmployer("Gemeinschaftspraxis Harburg")).toBe("Gemeinschaftspraxis Harburg");
+  });
+});
+
+describe("kvb", () => {
+  const ad = (extra: Partial<KvbAd>): KvbAd => ({
+    businessId: 261110,
+    kind: "AD_OFFER_TRAINING_MEDICAL_SPECIALIST",
+    status: "ONLINE",
+    isAnonymous: false,
+    speciality: { id: 51, name: "Urologie" },
+    practiceAddress: { city: "Rothenburg ob der Tauber", postalCode: "91541", typeOfPractice: { id: 1, name: "Einzelpraxis" } },
+    principal: { degree: "Dr. med. ", firstName: "Thomas", secondName: "Gerlach" },
+    ...extra,
+  });
+
+  test("isJobAd keeps named doctor ads and employment offers only", () => {
+    expect(isJobAd(ad({}))).toBe(true);
+    expect(isJobAd(ad({ isAnonymous: true, principal: null }))).toBe(false);
+    expect(isJobAd(ad({ speciality: undefined, advertisementSpecialities: [{ id: 1, name: "Psychologische Psychotherapie" }] }))).toBe(false);
+    const coop = { kind: "AD_OFFER_COOPERATIVE_PRACTICE" as const, speciality: undefined, advertisementSpecialities: [{ id: 1, name: "Augenheilkunde" }] };
+    expect(isJobAd(ad({ ...coop, isInSurgery: true }))).toBe(true);
+    expect(isJobAd(ad({ ...coop, isActiveInMVZ: true, isOfficialDoctor: true }))).toBe(true);
+    expect(isJobAd(ad({ ...coop, isAttendanceBAG: true }))).toBe(false);
+  });
+
+  test("titles, employer, link and description", () => {
+    expect(titleOf(ad({}))).toBe("Weiterbildungsassistent/in Urologie");
+    expect(
+      titleOf(ad({ kind: "AD_OFFER_COOPERATIVE_PRACTICE", speciality: undefined, advertisementSpecialities: [{ id: 1, name: "Hausärztliche Medizin (Allgemeinmedizin, hausärztlich Innere Medizin)" }] })),
+    ).toBe("Fachärztin/Facharzt Allgemeinmedizin zur Anstellung");
+    expect(kvbEmployer(ad({}))).toBe("Praxis Dr. med. Thomas Gerlach");
+    expect(kvbEmployer(ad({ practiceAddress: { city: "Würzburg", typeOfPractice: { id: 7, name: "Medizinisches Versorgungszentrum" } } }))).toBe("MVZ Dr. med. Thomas Gerlach");
+    expect(adUrl(ad({}))).toBe("https://dienste.kvb.de/boerse/ad-offer-training-medical-specialist/261110");
+    const html = descriptionOf(ad({ trainingWarrantDuration: 12, beginDateAssistant: "2027-09-01", additionalInfo: "Moderne Praxis\n\nTeam" }));
+    expect(html).toContain("12 Monate");
+    expect(html).toContain("01.09.2027");
+    expect(html).toContain("<p>Moderne Praxis</p><p>Team</p>");
   });
 });

@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-02T05:04:20.449Z",
-  "finishedAt": "2026-12-02T05:11:06.667Z",
+  "startedAt": "2026-12-02T21:12:34.427Z",
+  "finishedAt": "2026-12-02T21:13:13.370Z",
   "sources": [
     {
       "company": "adobe",
@@ -364,6 +364,18 @@
       "broken": false
     },
     {
+      "company": "hausaerzteverband",
+      "source": "hausaerzteverband",
+      "status": "ok",
+      "fetched": 53,
+      "invalid": 0,
+      "open": 53,
+      "new": 53,
+      "closed": 0,
+      "fallbackStreak": 0,
+      "broken": false
+    },
+    {
       "company": "helios",
       "source": "helios",
       "status": "ok",
@@ -444,6 +456,30 @@
       "open": 127,
       "new": 2,
       "closed": 1,
+      "fallbackStreak": 0,
+      "broken": false
+    },
+    {
+      "company": "kosta",
+      "source": "kosta",
+      "status": "ok",
+      "fetched": 88,
+      "invalid": 0,
+      "open": 88,
+      "new": 88,
+      "closed": 0,
+      "fallbackStreak": 0,
+      "broken": false
+    },
+    {
+      "company": "kvb",
+      "source": "kvb",
+      "status": "ok",
+      "fetched": 359,
+      "invalid": 0,
+      "open": 359,
+      "new": 359,
+      "closed": 0,
       "fallbackStreak": 0,
       "broken": false
     },

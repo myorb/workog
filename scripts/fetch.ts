@@ -57,9 +57,12 @@ import { eightfold } from "./fetchers/eightfold.ts";
 import { eures } from "./fetchers/eures.ts";
 import { google } from "./fetchers/google.ts";
 import { greenhouse } from "./fetchers/greenhouse.ts";
+import { hausaerzteverband } from "./fetchers/hausaerzteverband.ts";
 import { helios } from "./fetchers/helios.ts";
 import { jobroom } from "./fetchers/jobroom.ts";
 import { jobtech } from "./fetchers/jobtech.ts";
+import { kosta } from "./fetchers/kosta.ts";
+import { kvb } from "./fetchers/kvb.ts";
 import { lever } from "./fetchers/lever.ts";
 import { nhs } from "./fetchers/nhs.ts";
 import { oracle } from "./fetchers/oracle.ts";
@@ -114,6 +117,9 @@ const fetchers: Record<string, Fetcher<any>> = {
   [jobtech.name]: jobtech,
   [jobroom.name]: jobroom,
   [rexx.name]: rexx,
+  [kosta.name]: kosta,
+  [kvb.name]: kvb,
+  [hausaerzteverband.name]: hausaerzteverband,
   [workingnomads.name]: workingnomads,
   [weworkremotely.name]: weworkremotely,
 };
