@@ -21,6 +21,7 @@ import { jobLanguage } from "../../lib/language.ts";
 import { shareAlt, shareImagePath } from "../../lib/share-image.ts";
 import { medicineJobShare, pageImage } from "../../lib/share-subjects.ts";
 import ShareButtons from "../../components/ShareButtons.astro";
+import CvshaAd from "../../components/CvshaAd.astro";
 
 export const getStaticPaths = (async () => {
   const jobs = await getAllJobs();
@@ -206,6 +207,7 @@ const summary = closed
 
   {!closed && <p><a class="apply" href={job.applyUrl} rel="nofollow noopener" target="_blank">{applyLabel} →<span class="sr-only"> {m.newTab}</span></a></p>}
   {!closed && <ShareButtons text={m.share.job(job.title, employer, job.locations[0] ?? "")} lang={lang} />}
+  {!closed && <CvshaAd variant="job" lang={lang} context={medicine ? "medicine" : "tech"} />}
 
   {summary.length > 0 && <section class="summary"><h2>{j.glanceTitle}</h2><p>{summary.join(" ")}</p></section>}
 

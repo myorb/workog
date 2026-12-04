@@ -28,6 +28,14 @@ export const es = {
   nav: { locations: "Ubicaciones", technologies: "Tecnologías", companies: "Empresas", analytics: "Analítica", remote: "Remoto", management: "Dirección" },
   language: "Idioma",
   newTab: "(se abre en una pestaña nueva)",
+  // house ad for cvsha.com, the CV builder (src/components/CvshaAd.astro)
+  cvshaAd: {
+    label: "Anuncio",
+    title: "Haz que tu CV destaque",
+    text: "Crea un CV profesional en minutos y adáptalo a la oferta con IA. Empieza gratis.",
+    short: "¿Vas a postularte? Crea un CV adaptado a la oferta con IA.",
+    cta: "Crea tu CV en cvsha.com",
+  },
   lastUpdated: "Última actualización",
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Última revisión ${time}: ${p(sources, { one: "fuente", other: "fuentes" })}, ${n(added)} nuevos, ${n(closed)} cerrados.`,

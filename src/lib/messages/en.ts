@@ -28,6 +28,14 @@ export const en = {
   nav: { locations: "Locations", technologies: "Technologies", companies: "Companies", analytics: "Analytics", remote: "Remote", management: "Management" },
   language: "Language",
   newTab: "(opens in a new tab)",
+  // house ad for cvsha.com, the CV builder (src/components/CvshaAd.astro)
+  cvshaAd: {
+    label: "Ad",
+    title: "Make your CV stand out",
+    text: "Build a polished CV in minutes and tailor it to the job with AI. Free to start.",
+    short: "Applying? Build a CV that fits the job with AI.",
+    cta: "Create your CV on cvsha.com",
+  },
   lastUpdated: "Last updated",
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Last check ${time}: ${p(sources, { one: "source", other: "sources" })}, ${n(added)} new, ${n(closed)} closed.`,

@@ -6,6 +6,7 @@
 import type { GetStaticPaths } from "astro";
 import Base from "../../layouts/Base.astro";
 import LineChart from "../../components/LineChart.astro";
+import CvshaAd from "../../components/CvshaAd.astro";
 import { getCompanies, getHistory, getNewJobs, getNewMedicineJobs, getMedicineSnapshots, getMedicineCounts, getOpenJobs, getOpenMedicineJobs, getRemoteCount, getTagCounts } from "../../lib/jobs.ts";
 import { cityLinks, remoteUrl, medicineCountryLinks, specialtyLinks, technologyLinks } from "../../lib/links.ts";
 import { getLang, localizePath, t, withLangs } from "../../lib/i18n.ts";
@@ -89,6 +90,7 @@ const [techSec, medSec] = sections;
       <p class="live-split">{s.heroSplit(techJobs.length, medicalJobs.length)}</p>
     </div>
   </section>
+  <CvshaAd variant="home" lang={lang} />
   <div class="panels">
     <section class="panel tech">
       <a class="label" href={u("/tech")}>

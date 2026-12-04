@@ -28,6 +28,14 @@ export const uk = {
   nav: { locations: "Локації", technologies: "Технології", companies: "Компанії", analytics: "Аналітика", remote: "Віддалено", management: "Менеджмент" },
   language: "Мова",
   newTab: "(відкривається в новій вкладці)",
+  // house ad for cvsha.com, the CV builder (src/components/CvshaAd.astro)
+  cvshaAd: {
+    label: "Реклама",
+    title: "Резюме, яке помітять",
+    text: "Створіть професійне резюме за кілька хвилин і адаптуйте його до вакансії за допомогою ШІ. Почніть безкоштовно.",
+    short: "Відгукуєтеся? Створіть резюме під вакансію за допомогою ШІ.",
+    cta: "Створити резюме на cvsha.com",
+  },
   lastUpdated: "Оновлено",
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Остання перевірка ${time}: джерел — ${n(sources)}, нових — ${n(added)}, закритих — ${n(closed)}.`,

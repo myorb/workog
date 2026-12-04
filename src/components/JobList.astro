@@ -5,6 +5,7 @@ import { isMedicine } from "../lib/medicine.ts";
 import { formatDate, formatLocations } from "../lib/format.ts";
 import { categoryName, getLang, t, type Lang } from "../lib/i18n.ts";
 import { LIST_PAGE_LIMIT } from "../lib/constants.ts";
+import CvshaAd from "./CvshaAd.astro";
 
 interface Props {
   jobs: Job[];
@@ -15,6 +16,8 @@ interface Props {
   showNew?: boolean;
   /** the "N new today" line above the list; off for short side lists */
   newSummary?: boolean;
+  /** the cvsha.com ad row after the fifth job; defaults to on for main lists (newSummary) long enough to hold it */
+  ad?: boolean;
 }
 
 const { jobs, showCompany = true, showNew = true, newSummary = true } = Astro.props;
@@ -26,12 +29,17 @@ const isNew = (job: Job) => showNew && Date.parse(job.firstSeenAt) > cutoff;
 const newCount = jobs.filter(isNew).length;
 // pages pass at most LIST_PAGE_LIMIT jobs, newest first, so a full list of new ones may have more behind it
 const more = newCount === jobs.length && jobs.length >= LIST_PAGE_LIMIT;
+const AD_AFTER = 5;
+const showAd = (Astro.props.ad ?? newSummary) && jobs.length > AD_AFTER + 2;
+const adContext = jobs.length > 0 && jobs.every(isMedicine) ? "medicine" : "tech";
 ---
 
 {newSummary && newCount > 0 && <p class="new-count"><span class="dot" aria-hidden="true" />{m.today.newCount(newCount, more)}</p>}
 <ul class="job-list">
   {
-    jobs.map((job) => (
+    jobs.map((job, i) => (
+      <>
+      {showAd && i === AD_AFTER && <CvshaAd variant="list" lang={lang} context={adContext} />}
       <li>
         <a class="title" href={`/jobs/${job.slug}`}>{job.title}</a>
         <a class="new-tab" href={`/jobs/${job.slug}`} target="_blank" rel="noopener" aria-label={`${job.title} ${m.newTab}`} title={m.newTab}>
@@ -53,6 +61,7 @@ const more = newCount === jobs.length && jobs.length >= LIST_PAGE_LIMIT;
           <span class="muted">{m.seen(formatDate(job.firstSeenAt, lang))}</span>
         </div>
       </li>
+      </>
     ))
   }
 </ul>

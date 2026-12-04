@@ -1,0 +1,111 @@
+---
+/**
+ * House ad for cvsha.com, the CV builder: shown where a reader is about to apply. "job" is the
+ * card under a job page's Apply button; "list" is a slim row inside the long job lists; "home" is
+ * a full-width strip on the dark start page. Labelled
+ * as an ad, linked with rel="sponsored", and tagged with UTM parameters so cvsha's analytics can
+ * tell which placement sent the visit.
+ */
+import { getLang, t, type Lang } from "../lib/i18n.ts";
+
+interface Props {
+  variant: "job" | "list" | "home";
+  /** for pages without a language in their route, such as job pages */
+  lang?: Lang;
+  /** names the page type in utm_content, e.g. "medicine" */
+  context?: string;
+}
+
+const { variant, context } = Astro.props;
+const lang = Astro.props.lang ?? getLang(Astro.params.lang);
+const m = t(lang);
+const a = m.cvshaAd;
+// cvsha's own locales: English at the root, Ukrainian under /ua; Spanish has no page there yet
+const cvshaPath: Record<Lang, string> = { en: "/", de: "/de", uk: "/ua", es: "/" };
+const href = new URL(cvshaPath[lang], "https://cvsha.com");
+href.searchParams.set("utm_source", "workog");
+href.searchParams.set("utm_medium", "banner");
+const campaign = { job: "job_page", list: "job_list", home: "home_page" }[variant];
+href.searchParams.set("utm_campaign", campaign);
+if (context) href.searchParams.set("utm_content", context);
+---
+
+{
+  variant === "home" ? (
+    <aside class="cvsha cvsha-home" aria-label={a.label}>
+      <span class="badge">{a.label}</span>
+      <a href={href.toString()} target="_blank" rel="sponsored noopener" data-placement={campaign}>
+        <strong>{a.short}</strong> {a.cta} →<span class="sr-only"> {m.newTab}</span>
+      </a>
+    </aside>
+  ) : variant === "job" ? (
+    <aside class="cvsha cvsha-job" aria-label={a.label}>
+      <span class="badge">{a.label}</span>
+      <div class="body">
+        <p class="title">{a.title}</p>
+        <p class="text">{a.text}</p>
+      </div>
+      <a class="cta" href={href.toString()} target="_blank" rel="sponsored noopener" data-placement={campaign}>
+        {a.cta} →<span class="sr-only"> {m.newTab}</span>
+      </a>
+    </aside>
+  ) : (
+    <li class="cvsha cvsha-list">
+      <span class="badge">{a.label}</span>
+      <a href={href.toString()} target="_blank" rel="sponsored noopener" data-placement={campaign}>
+        <strong>{a.short}</strong> {a.cta} →<span class="sr-only"> {m.newTab}</span>
+      </a>
+    </li>
+  )
+}
+
+<script is:inline>
+  // one listener for every banner on the page; the analytics notice in Base.astro decides whether gtag exists
+  if (!window.__cvshaAd) {
+    window.__cvshaAd = true;
+    document.addEventListener("click", (e) => {
+      const link = e.target instanceof Element && e.target.closest(".cvsha a[data-placement]");
+      if (link && window.gtag) window.gtag("event", "ad_click", { ad: "cvsha", placement: link.dataset.placement, item_id: location.pathname });
+    });
+  }
+</script>
+
+<style>
+  /* every banner is light green with dark text, in both colour schemes, so it reads the same on any page */
+  .cvsha {
+    --cv: #15803d; --muted: #166534; --border: #86efac;
+    color: #052e16; background: #dcfce7;
+  }
+  .badge {
+    flex: none; align-self: flex-start; padding: 1px 6px; border-radius: 4px; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.02em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--border);
+  }
+  .cvsha-job {
+    display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; max-width: 760px; margin: 20px 0;
+    padding: 14px 16px; border: 1px solid var(--border); border-radius: 8px;
+  }
+  .cvsha-job .body { flex: 1 1 260px; }
+  .cvsha-job .title { margin: 0; font-weight: 600; }
+  .cvsha-job .text { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
+  .cta {
+    flex: none; padding: 8px 14px; border-radius: 6px; font-weight: 600; text-decoration: none;
+    color: #ffffff; background: var(--cv); border: 1px solid var(--cv);
+  }
+  .cta:hover, .cta:focus-visible { background: #166534; }
+  .cvsha-list {
+    display: flex; align-items: center; gap: 10px; padding: 10px 12px; font-size: 14px; border-bottom: 1px solid var(--border);
+  }
+  .cvsha-list .badge { align-self: center; }
+  .cvsha-home {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 8px max(20px, 5vw); font-size: 14px; border-top: 1px solid #bbf7d0; border-bottom: 1px solid #bbf7d0;
+  }
+  .cvsha-home .badge { align-self: center; }
+  .cvsha-list a, .cvsha-home a { color: var(--cv); font-weight: 600; text-decoration: none; }
+  .cvsha-list a:hover, .cvsha-home a:hover { text-decoration: underline; }
+  .cvsha-list strong, .cvsha-home strong { color: #052e16; font-weight: 600; }
+  @media (max-width: 640px) {
+    .cvsha-home { justify-content: flex-start; }
+    .cvsha-job .cta { flex: 1 1 100%; text-align: center; padding: 12px 14px; }
+  }
+</style>
