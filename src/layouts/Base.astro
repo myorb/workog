@@ -168,6 +168,7 @@ const ogImage = new URL(shareImage.path, Astro.site);
                   <a href={u("/medicine/locations")}>{m.medicine.nav.locations}</a>
                   <a href={u("/medicine/levels")}>{m.medicine.nav.levels}</a>
                   <a href={u("/medicine/hospitals")}>{m.medicine.nav.hospitals}</a>
+                  <a href={u("/medicine/near")}>{m.medicine.near.nav}</a>
                   {medicineMonth && <a href={u(reportUrl("medicine", medicineMonth))}>{m.reports.nav}</a>}
                 </nav>
               </>

@@ -1,0 +1,378 @@
+---
+/**
+ * Medical jobs within a distance of a town ("10 km from München"). The site
+ * is static, so the search runs in the browser: it loads the places with
+ * coordinates, then only the map tiles the circle touches (src/lib/near.ts),
+ * and lists the jobs in it, nearest first. The home page's filters come here
+ * when a distance is picked, with ?place=area/city&km=…&specialty=…&level=….
+ * noindex: the page is a search form until the script runs.
+ */
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { getMedicineCounts } from "../../../lib/jobs.ts";
+import { levels, medicineCountries, specialties, stateName, states } from "../../../lib/medicine.ts";
+import { RADII } from "../../../lib/geo.ts";
+import { TILE_DEG } from "../../../lib/near.ts";
+import { countryName, getLang, t, withLangs } from "../../../lib/i18n.ts";
+import { intlLocale } from "../../../lib/locale.ts";
+
+export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
+
+const lang = getLang(Astro.params.lang);
+const m = t(lang);
+const md = m.medicine;
+const nm = md.near;
+const med = await getMedicineCounts();
+const byLabel = (a: { label: string }, b: { label: string }) => a.label.localeCompare(b.label, lang);
+const specialtyOptions = specialties
+  .filter((slug) => med.specialties.has(slug))
+  .map((slug) => ({ slug, label: md.specialties[slug] ?? slug }))
+  .sort(byLabel);
+const levelOptions = levels.filter((slug) => med.levels.has(slug)).map((slug) => ({ slug, label: md.levels[slug]?.replace(/ \(.*\)$/, "") ?? slug }));
+// for the town suggestions ("Neustadt · Bavaria") and the results
+const areaNames = Object.fromEntries([
+  ...states.map((s) => [s.slug, stateName(s, lang)]),
+  ...medicineCountries.map((c) => [c.slug, countryName(c, lang)]),
+]);
+const specialtyNames = Object.fromEntries(specialtyOptions.map((o) => [o.slug, o.label]));
+---
+
+<Base title={nm.title} description={nm.description} section="medicine" noindex>
+  <Breadcrumbs trail={[{ name: m.start.medicine, href: "/medicine" }]} current={nm.title} />
+  <h1>{nm.title}</h1>
+  <p class="muted">{nm.intro}</p>
+
+  <form
+    id="near"
+    class="near-form"
+    autocomplete="off"
+    data-locale={intlLocale(lang)}
+    data-tile={TILE_DEG}
+    data-areas={JSON.stringify(areaNames)}
+    data-specialties={JSON.stringify(specialtyNames)}
+    data-jobs={JSON.stringify(nm.jobs)}
+    data-found={nm.found}
+    data-none={nm.none}
+    data-loading={nm.loading}
+    data-failed={nm.failed}
+    data-pick={nm.pickTown}
+    data-away={nm.away}
+    data-in-town={nm.inTown}
+    data-seen={m.seen("%s")}
+    data-new-tab={m.newTab}
+  >
+    <div class="field town">
+      <label for="near-town">{nm.town}</label>
+      <input
+        id="near-town"
+        type="search"
+        placeholder={nm.townPlaceholder}
+        role="combobox"
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-controls="near-towns"
+        required
+      />
+      <input type="hidden" name="place" />
+      <ul id="near-towns" class="towns" role="listbox" hidden data-none={nm.noTowns}></ul>
+    </div>
+    <div class="field">
+      <label for="near-km">{nm.radius}</label>
+      <select id="near-km" name="km">
+        {RADII.map((km) => <option value={km} selected={km === 25}>{km} km</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for="near-specialty">{md.filters.specialty}</label>
+      <select id="near-specialty" name="specialty">
+        <option value="">{m.filters.any}</option>
+        {specialtyOptions.map((o) => <option value={o.slug}>{o.label}</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for="near-level">{md.filters.level}</label>
+      <select id="near-level" name="level">
+        <option value="">{nm.anyLevel}</option>
+        {levelOptions.map((o) => <option value={o.slug}>{o.label}</option>)}
+      </select>
+    </div>
+    <button type="submit">{nm.submit}</button>
+  </form>
+
+  <p class="status muted" aria-live="polite"></p>
+  <ul class="job-list results"></ul>
+  <button type="button" class="more" hidden>{nm.more}</button>
+  <p class="note muted">{nm.note}</p>
+</Base>
+
+<script is:inline>
+  (() => {
+    const form = document.getElementById("near");
+    const d = form.dataset;
+    const TILE = Number(d.tile);
+    const PAGE = 50;
+    const areas = JSON.parse(d.areas);
+    const specialtyNames = JSON.parse(d.specialties);
+    const jobForms = JSON.parse(d.jobs);
+    const plural = new Intl.PluralRules(d.locale);
+    const number = new Intl.NumberFormat(d.locale);
+    const date = new Intl.DateTimeFormat(d.locale, { day: "numeric", month: "short", year: "numeric" });
+    const input = document.getElementById("near-town");
+    const placeField = form.elements.namedItem("place");
+    const list = document.getElementById("near-towns");
+    const status = document.querySelector(".status");
+    const results = document.querySelector(".results");
+    const more = document.querySelector(".more");
+
+    // [area, city slug, name, lat, lon, jobs]
+    let places;
+    const loadPlaces = () =>
+      (places ??= fetch("/medicine/near/places.json").then((r) => (r.ok ? r.json() : Promise.reject())));
+    const tiles = new Map();
+    const loadTile = (key) => {
+      if (!tiles.has(key))
+        tiles.set(
+          key,
+          fetch(`/medicine/near/tiles/${key}.json`).then((r) => (r.ok ? r.json() : r.status === 404 ? [] : Promise.reject())),
+        );
+      return tiles.get(key);
+    };
+
+    const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/ß/g, "ss").replace(/[-.']/g, " ");
+    const keyOf = (p) => `${p[0]}/${p[1]}`;
+    const label = (p) => `${p[2]} · ${areas[p[0]] ?? p[0]}`;
+
+    // Town suggestions: names starting with the text first, then containing it; bigger places first
+    let options = [];
+    let active = -1;
+    const showList = (show) => {
+      list.hidden = !show;
+      input.setAttribute("aria-expanded", String(show));
+    };
+    const setActive = (i) => {
+      active = i;
+      [...list.children].forEach((li, j) => li.setAttribute("aria-selected", String(j === i)));
+      const li = list.children[i];
+      if (li?.id) input.setAttribute("aria-activedescendant", li.id);
+      else input.removeAttribute("aria-activedescendant");
+      li?.scrollIntoView({ block: "nearest" });
+    };
+    const choose = (p) => {
+      placeField.value = keyOf(p);
+      input.value = label(p);
+      input.setCustomValidity("");
+      showList(false);
+    };
+    async function suggest() {
+      placeField.value = "";
+      const q = fold(input.value.trim());
+      if (!q) return showList(false);
+      const all = await loadPlaces().catch(() => []);
+      const starts = [];
+      const contains = [];
+      for (const p of all) {
+        const name = fold(p[2]);
+        if (name.startsWith(q)) starts.push(p);
+        else if (name.includes(q)) contains.push(p);
+      }
+      const byJobs = (a, b) => b[5] - a[5];
+      options = [...starts.sort(byJobs), ...contains.sort(byJobs)].slice(0, 8);
+      list.replaceChildren(
+        ...(options.length
+          ? options.map((p, i) => {
+              const li = document.createElement("li");
+              li.id = `near-town-${i}`;
+              li.setAttribute("role", "option");
+              li.textContent = label(p);
+              li.addEventListener("mousedown", (e) => {
+                e.preventDefault();
+                choose(p);
+              });
+              return li;
+            })
+          : [Object.assign(document.createElement("li"), { className: "empty", textContent: list.dataset.none })]),
+      );
+      setActive(options.length ? 0 : -1);
+      showList(true);
+    }
+    input.addEventListener("input", suggest);
+    input.addEventListener("focus", loadPlaces);
+    input.addEventListener("blur", () => showList(false));
+    input.addEventListener("keydown", (e) => {
+      if (list.hidden || !options.length) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        setActive((active + (e.key === "ArrowDown" ? 1 : options.length - 1)) % options.length);
+      } else if (e.key === "Enter" && active >= 0) {
+        e.preventDefault();
+        choose(options[active]);
+      } else if (e.key === "Escape") showList(false);
+    });
+
+    // Great-circle distance in km, as in src/lib/geo.ts
+    const rad = Math.PI / 180;
+    const distance = (lat1, lon1, lat2, lon2) => {
+      const a =
+        Math.sin(((lat2 - lat1) * rad) / 2) ** 2 +
+        Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(((lon2 - lon1) * rad) / 2) ** 2;
+      return 2 * 6371 * Math.asin(Math.sqrt(a));
+    };
+    // the tiles a circle's bounding box touches
+    const tilesAround = (lat, lon, km) => {
+      const dLat = km / 111;
+      const dLon = km / (111 * Math.max(Math.cos(lat * rad), 0.01));
+      const floor = (x) => Math.floor(x / TILE) * TILE;
+      const keys = [];
+      for (let a = floor(lat - dLat); a <= floor(lat + dLat); a += TILE)
+        for (let b = floor(lon - dLon); b <= floor(lon + dLon); b += TILE) keys.push(`${a}_${b}`);
+      return keys;
+    };
+
+    let found = [];
+    let shown = 0;
+    let all = [];
+    const text = (tag, className, content) => Object.assign(document.createElement(tag), { className, textContent: content });
+    function render() {
+      const next = found.slice(shown, shown + PAGE);
+      for (const { job, km } of next) {
+        const [placeAt, slug, title, employer, specialty, , seen] = job;
+        const li = document.createElement("li");
+        const a = text("a", "title", title);
+        a.href = `/jobs/${slug}`;
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        if (employer) meta.append(text("span", "company", employer));
+        const where = all[placeAt][2] + " · " + (km < 1 ? d.inTown : d.away.replace("%s", number.format(Math.round(km))));
+        meta.append(text("span", "", where));
+        if (specialtyNames[specialty]) meta.append(text("span", "tag", specialtyNames[specialty]));
+        meta.append(text("span", "muted", d.seen.replace("%s", date.format(new Date(seen)))));
+        li.append(a, meta);
+        results.append(li);
+      }
+      shown += next.length;
+      more.hidden = shown >= found.length;
+    }
+
+    let run = 0;
+    async function search() {
+      const key = placeField.value;
+      const km = Number(form.elements.namedItem("km").value);
+      const specialty = form.elements.namedItem("specialty").value;
+      const level = form.elements.namedItem("level").value;
+      const me = ++run;
+      results.replaceChildren();
+      more.hidden = true;
+      status.textContent = d.loading;
+      try {
+        all = await loadPlaces();
+        const center = all.find((p) => keyOf(p) === key);
+        if (!center) {
+          status.textContent = d.pick;
+          return;
+        }
+        const [, , name, lat, lon] = center;
+        const rows = (await Promise.all(tilesAround(lat, lon, km).map(loadTile))).flat();
+        if (me !== run) return;
+        const dist = new Map();
+        found = [];
+        for (const job of rows) {
+          if ((specialty && job[4] !== specialty) || (level && job[5] !== level)) continue;
+          let at = dist.get(job[0]);
+          if (at === undefined) {
+            const p = all[job[0]];
+            dist.set(job[0], (at = distance(lat, lon, p[3], p[4])));
+          }
+          if (at <= km) found.push({ job, km: at });
+        }
+        // nearest first, newest first within a town (rounded, so neighbours 0.3 km apart still mix by date)
+        found.sort((a, b) => Math.round(a.km) - Math.round(b.km) || b.job[6].localeCompare(a.job[6]));
+        const jobs = `${number.format(found.length)} ${jobForms[plural.select(found.length)] ?? jobForms.other}`;
+        status.textContent = found.length ? d.found.replace("%s", jobs).replace("%km", number.format(km)).replace("%town", name) : d.none;
+        shown = 0;
+        render();
+      } catch {
+        if (me === run) status.textContent = d.failed;
+      }
+    }
+    more.addEventListener("click", render);
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!placeField.value && options.length) choose(options[Math.max(active, 0)]);
+      if (!placeField.value) {
+        status.textContent = d.pick;
+        return;
+      }
+      const params = new URLSearchParams({ place: placeField.value, km: form.elements.namedItem("km").value });
+      for (const name of ["specialty", "level"]) {
+        const value = form.elements.namedItem(name).value;
+        if (value) params.set(name, value);
+      }
+      history.replaceState(null, "", `?${params}`);
+      search();
+    });
+
+    // A search in the URL (from the home page's filters, or a shared link) runs right away
+    const params = new URLSearchParams(location.search);
+    const fromUrl = params.get("place");
+    if (fromUrl) {
+      for (const name of ["km", "specialty", "level"]) {
+        const el = form.elements.namedItem(name);
+        const value = params.get(name);
+        if (value && [...el.options].some((o) => o.value === value)) el.value = value;
+      }
+      placeField.value = fromUrl;
+      loadPlaces()
+        .then((ps) => {
+          const p = ps.find((x) => keyOf(x) === fromUrl);
+          if (p) input.value = label(p);
+        })
+        .catch(() => {});
+      search();
+    }
+  })();
+</script>
+
+<style>
+  .near-form {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr auto; gap: 12px; align-items: end;
+    margin: 20px 0 16px; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  }
+  @media (max-width: 760px) {
+    .near-form { grid-template-columns: 1fr 1fr; }
+    .town, .near-form button { grid-column: 1 / -1; }
+  }
+  .field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .town { position: relative; }
+  label { font-size: 13px; font-weight: 500; color: var(--muted); }
+  input, select, .near-form button {
+    height: 38px; padding: 0 11px; font: inherit; font-size: 15px; color: var(--text);
+    background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
+  }
+  input:focus-visible, select:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent); }
+  .near-form button { padding: 0 18px; font-weight: 600; color: #fff; background: var(--accent); border-color: var(--accent); cursor: pointer; }
+  .towns {
+    position: absolute; top: 100%; left: 0; right: 0; z-index: 10; margin: 4px 0 0; padding: 4px; list-style: none;
+    max-height: 300px; overflow-y: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    box-shadow: 0 12px 32px rgb(0 0 0 / 0.18);
+  }
+  .towns li { padding: 6px 10px; border-radius: 6px; font-size: 14px; cursor: pointer; }
+  .towns li[aria-selected="true"], .towns li:hover { background: var(--tag); }
+  .towns .empty { color: var(--muted); cursor: default; }
+  .status { margin: 0 0 10px; font-size: 14px; }
+  .job-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--border); }
+  .job-list:empty { border-top: 0; }
+  .job-list :global(li) { padding: 12px 0; border-bottom: 1px solid var(--border); }
+  .job-list :global(.title) { font-weight: 600; text-decoration: none; }
+  .job-list :global(.title:hover) { text-decoration: underline; }
+  .job-list :global(.title:visited) { color: var(--visited); }
+  .job-list :global(.meta) { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 14px; color: var(--muted); margin-top: 2px; }
+  .job-list :global(.company) { color: var(--text); font-weight: 500; }
+  .more {
+    display: block; margin: 16px auto 0; padding: 8px 18px; font: inherit; font-size: 14px; color: var(--text);
+    background: var(--surface); border: 1px solid var(--border); border-radius: 8px; cursor: pointer;
+  }
+  .more[hidden] { display: none; }
+  .note { margin-top: 24px; font-size: 13px; }
+</style>

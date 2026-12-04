@@ -16,6 +16,7 @@ import { medicineCityLinks } from "../lib/links.ts";
 import { cities, countries } from "../lib/places.ts";
 import { technologies } from "../lib/technologies.ts";
 import { employmentTypes } from "../lib/employment.ts";
+import { RADII } from "../lib/geo.ts";
 import { countryName, getLang, localizePath, t } from "../lib/i18n.ts";
 
 interface Props {
@@ -120,6 +121,15 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
                   {g.cities.map((c) => <option value={`${g.slug}/${c.slug}`}>{c.label}</option>)}
                 </optgroup>
               ))}
+            </select>
+          </div>
+
+          <!-- a distance goes to the "near a town" search; it needs a city, so it's off until one is picked -->
+          <label class="field-label" for="filter-km">{m.medicine.near.radius}</label>
+          <div class="select">
+            <select id="filter-km" name="km" disabled>
+              <option value="">{m.medicine.near.exact}</option>
+              {RADII.map((km) => <option value={km}>{m.medicine.near.within(km)}</option>)}
             </select>
           </div>
 
@@ -282,6 +292,14 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
       const specialty = field("specialty");
       const level = field("level");
       const [area = "", city = ""] = field("place").split("/"); // a German state or a country, and maybe a city
+      const km = form.elements.namedItem("km");
+      km.disabled = !city;
+      if (city && km.value) {
+        const params = new URLSearchParams({ place: `${area}/${city}`, km: km.value });
+        if (specialty) params.set("specialty", specialty);
+        if (level) params.set("level", level);
+        return { path: `/medicine/near?${params}`, note: "", empty: false, near: true };
+      }
       const tries = [
         [specialty, level, area, city],
         [specialty, "", area, city],
@@ -310,7 +328,7 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
       const r = route();
       note.textContent = r.note;
       clear.hidden = r.empty;
-      if (medicine && !r.empty) loadCombos();
+      if (medicine && !r.empty && !r.near) loadCombos();
     }
 
     form.addEventListener("change", update);
@@ -332,7 +350,7 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
     );
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      if (medicine) await loadCombos();
+      if (medicine && !route().near) await loadCombos();
       const { path } = route();
       if (path) location.href = d.base + path;
     });
@@ -541,6 +559,7 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
     transition: border-color 0.15s, box-shadow 0.15s;
   }
   select:hover { border-color: var(--control-hover); }
+  select:disabled { opacity: 0.55; cursor: not-allowed; }
   select:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--ring); }
 
   /* Chromium can style the open list too; others keep their native menu */

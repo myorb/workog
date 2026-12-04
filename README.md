@@ -135,6 +135,7 @@ bun run preview          # serve dist/ on localhost:4321
 bun test                 # pipeline unit tests
 bun run check            # type-check Astro pages and scripts
 bun run alert            # send a webhook alert for sources that fell back in the last run
+bun run geocode          # add coordinates for new medical job places to data/geo/places.json (or: --retry the misses)
 bun run snapshot         # rewrite today's data/history snapshot (or: bun run snapshot 2026-11-02)
 bun run ping             # tell search engines about the last run's job changes once it's live (or: --no-wait)
 bun run mcp:build        # rebuild the MCP server bundle after changing plugins/workog/server
@@ -204,6 +205,7 @@ To roll back, roll back to an earlier deployment in the App Platform dashboard, 
 | `src/lib/medicine.ts` | Medical-jobs taxonomy: specialties, career levels and German states, with the rules that read them from titles |
 | `src/lib/hospitals.ts` | Hospitals and hospital groups for `/medicine/hospitals`: employers merged across legal-form spellings, a page from 5 open jobs; groups are companies marked `"group": true` |
 | `src/lib/nuts-names.ts` | Generated NUTS code → EU region name table, for EURES jobs that name a region but no city |
+| `src/lib/geo.ts`, `src/lib/near.ts` | The "near a town" search at `/medicine/near`: place coordinates from `data/geo/places.json` (filled in by `scripts/geocode.ts` from GeoNames and Eurostat NUTS after each daily fetch), and the place list and 2° map tiles the page searches in the browser |
 | `src/lib/postal-states.ts` | Generated postal code → German state table, for hospital sites that give a postal code but no state |
 | `src/pages/jobs/[slug].astro` | Job pages, English only (content comes from the career sites, and per-language copies would quadruple the build) |
 | `src/lib/job-index.ts` | The open-job index under `/api/v1` that the MCP server reads |

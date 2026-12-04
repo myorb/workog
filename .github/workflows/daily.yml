@@ -43,6 +43,11 @@ jobs:
         id: fetch
         run: bun run fetch ${{ inputs.all && '--all' || '' }}
 
+      # Coordinates for new medical job places, for /medicine/near (data/geo/places.json)
+      - name: Geocode new places
+        if: steps.fetch.outputs.changed == 'true'
+        run: bun run geocode
+
       # DigitalOcean App Platform rebuilds and deploys the site on every push to
       # main (see .do/app.yaml), so this job only commits the data.
       - name: Commit data
