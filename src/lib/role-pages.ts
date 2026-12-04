@@ -3,14 +3,14 @@
  * builder. Each builder returns the props of RoleHub: title, description, jobs, the trail
  * above the page, and link groups to the narrower pages under it.
  */
-import { countTags, getJobsWhere, getOpenJobs, isExecutive, isManagement, type JobFilter, tagsOf } from "./jobs.ts";
+import { countTags, getJobsWhere, getOpenJobs, goneToday, isExecutive, isManagement, isNewJob, type JobFilter, Tally, tagsOf } from "./jobs.ts";
 import { isMarketing } from "./marketing.ts";
 import { cities, countries, getCity, getCountry, type City, type Country } from "./places.ts";
 import { cityLinks, cityUrl, countryLinks, countryUrl, executiveUrl, type RoleSlug, roleRemoteUrl, roleUrl } from "./links.ts";
 import { countryName, type Lang, t } from "./i18n.ts";
 import type { Job } from "./schema.ts";
 
-type Link = { href: string; label: string; count: number };
+type Link = { href: string; label: string; count: number; fresh?: number; gone?: number };
 
 export interface HubProps {
   title: string;
@@ -33,9 +33,12 @@ const nonEmpty = (links: Link[]) => links.filter((l) => l.count > 0);
 function moreLinks(role: RoleSlug, lang: Lang, jobs: Job[], country?: string, place?: string): Link[] {
   const tx = texts(role, lang);
   const mj = t(lang).managementJobs;
+  const remote = jobs.filter((j) => j.remote);
+  const executive = jobs.filter(isExecutive);
+  const gone = goneToday(jobs);
   return nonEmpty([
-    { href: roleRemoteUrl(role, country), label: place ? tx.remoteTitleIn(place) : tx.remoteTitle, count: jobs.filter((j) => j.remote).length },
-    ...(hasExecutive(role) ? [{ href: executiveUrl(country), label: place ? mj.executiveTitleIn(place) : mj.executiveTitle, count: jobs.filter(isExecutive).length }] : []),
+    { href: roleRemoteUrl(role, country), label: place ? tx.remoteTitleIn(place) : tx.remoteTitle, count: remote.length, fresh: remote.filter(isNewJob).length, gone: gone.filter((j) => j.remote).length },
+    ...(hasExecutive(role) ? [{ href: executiveUrl(country), label: place ? mj.executiveTitleIn(place) : mj.executiveTitle, count: executive.length, fresh: executive.filter(isNewJob).length, gone: gone.filter(isExecutive).length }] : []),
   ]);
 }
 
@@ -65,7 +68,7 @@ function pagesOf(job: Job): Set<string> {
   return pages;
 }
 
-let pageCountsCache: Promise<Map<string, number>> | undefined;
+let pageCountsCache: Promise<Tally> | undefined;
 
 /**
  * Every /management and /marketing page with its open-job count ("/marketing/germany/munich" → 52),
@@ -74,8 +77,9 @@ let pageCountsCache: Promise<Map<string, number>> | undefined;
  */
 export const getRolePageCounts = () =>
   (pageCountsCache ??= getOpenJobs().then((jobs) => {
-    const counts = new Map<string, number>();
-    for (const job of jobs) for (const page of pagesOf(job)) counts.set(page, (counts.get(page) ?? 0) + 1);
+    const counts = new Tally();
+    for (const job of jobs) for (const page of pagesOf(job)) counts.add(page, job);
+    for (const job of goneToday(jobs)) for (const page of pagesOf(job)) counts.drop(page);
     return counts;
   }));
 

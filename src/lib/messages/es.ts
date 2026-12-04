@@ -54,6 +54,8 @@ export const es = {
     medicineDescription: (k: number) => `${n(k)} empleos médicos vistos por primera vez en las últimas 24 horas, los más nuevos primero.`,
     count: (k: number) => `Vistos por primera vez en las últimas 24 horas: ${n(k)}`,
     none: "No hay empleos nuevos en las últimas 24 horas.",
+    freshTitle: (k: number) => `${n(k)} nuevos hoy`,
+    goneTitle: (k: number) => `${n(k)} cerrados hoy`,
   },
   via: (board: string) => `vía ${board}`,
   moreLocations: (k: number) => `+${n(k)} más`,

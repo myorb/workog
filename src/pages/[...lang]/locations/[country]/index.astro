@@ -44,7 +44,7 @@ const roles = [
   { href: roleUrl("marketing", country.slug), label: m.marketingJobs.title },
   { href: roleRemoteUrl("marketing", country.slug), label: m.marketingJobs.remoteTitle },
 ]
-  .map((l) => ({ ...l, count: rolePages.get(l.href) ?? 0 }))
+  .map((l) => ({ ...l, count: rolePages.get(l.href) ?? 0, fresh: rolePages.fresh.get(l.href), gone: rolePages.gone.get(l.href) }))
   .filter((l) => !isThin(l.count));
 ---
 

@@ -1,14 +1,16 @@
 ---
-import { getLang, localizePath, type Lang } from "../lib/i18n.ts";
+import { getLang, localizePath, t, type Lang } from "../lib/i18n.ts";
 
 interface Props {
-  links: { href: string; label: string; count: number }[];
+  /** fresh: how many of count are new today, shown as a green "+N"; gone: how many closed today, a red "−N" */
+  links: { href: string; label: string; count: number; fresh?: number; gone?: number }[];
   /** for pages without a language in their route, such as job pages */
   lang?: Lang;
 }
 
 const { links } = Astro.props;
 const lang = Astro.props.lang ?? getLang(Astro.params.lang);
+const m = t(lang);
 ---
 
 <ul class="tag-links">
@@ -16,12 +18,22 @@ const lang = Astro.props.lang ?? getLang(Astro.params.lang);
     links.map((l) => (
       <li>
         <a href={localizePath(l.href, lang)}>{l.label}</a> <span class="muted">{l.count}</span>
+        {!!l.fresh && <> <span class="fresh" title={m.today.freshTitle(l.fresh)}>+{l.fresh}</span></>}
+        {!!l.gone && <> <span class="gone" title={m.today.goneTitle(l.gone)}>−{l.gone}</span></>}
       </li>
     ))
   }
 </ul>
 
 <style>
+  /* green and red, lighter on dark backgrounds so they stay readable */
+  .fresh, .gone { font-weight: 600; font-size: 0.9em; }
+  .fresh { color: #2b8a3e; }
+  .gone { color: #c92a2a; }
+  @media (prefers-color-scheme: dark) {
+    .fresh { color: #69db7c; }
+    .gone { color: #ff8787; }
+  }
   .tag-links { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px 16px; }
   @media (max-width: 640px) {
     .tag-links { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0 16px; }

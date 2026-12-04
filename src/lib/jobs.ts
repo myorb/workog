@@ -27,8 +27,54 @@ let snapshotsCache: Promise<Snapshot[]> | undefined;
 let medicineSnapshotsCache: Promise<MedicineSnapshot[]> | undefined;
 
 async function loadJobs(): Promise<Job[]> {
+  newCutoffMs = await getNewCutoff();
   // the same practice job can come from several Bavarian boards; show it once
   return dropBoardDuplicates(await readAllJobs(DATA_DIR)).sort(byNewest);
+}
+
+/** Set when the jobs load, so counting them can tell new jobs without awaiting */
+let newCutoffMs = Infinity;
+
+/** Whether a job was first seen within 24 hours of the latest run (see getNewCutoff); false until the jobs have loaded */
+export const isNewJob = (job: Pick<Job, "firstSeenAt">) => Date.parse(job.firstSeenAt) > newCutoffMs;
+
+/** Whether a job closed within 24 hours of the latest run; false until the jobs have loaded */
+export const isGoneJob = (job: Pick<Job, "closedAt">) => !!job.closedAt && Date.parse(job.closedAt) > newCutoffMs;
+
+const goneOf = new WeakMap<readonly Job[], Job[]>();
+
+/**
+ * The jobs closed today that `jobs` would still list had they stayed open. Set
+ * on the lists getOpenJobs(), getJobsWhere() and the other getters here
+ * return; empty for any other list, such as one a page filtered itself.
+ */
+export const goneToday = (jobs: readonly Job[]): Job[] => goneOf.get(jobs) ?? [];
+
+function withGone(jobs: Job[], gone: Job[]): Job[] {
+  goneOf.set(jobs, gone);
+  return jobs;
+}
+
+const bump = (map: Map<string, number>, key: string) => map.set(key, (map.get(key) ?? 0) + 1);
+
+/**
+ * Open jobs per key, plus how many of them are new today in `fresh` and how
+ * many jobs closed today in `gone`. A plain Map to everything that reads
+ * counts; link builders show `fresh` as "+N" and `gone` as "−N".
+ */
+export class Tally extends Map<string, number> {
+  readonly fresh = new Map<string, number>();
+  readonly gone = new Map<string, number>();
+  /** count an open job */
+  add(key: string | undefined, job: Pick<Job, "firstSeenAt">): void {
+    if (!key) return;
+    bump(this, key);
+    if (isNewJob(job)) bump(this.fresh, key);
+  }
+  /** count a job closed today */
+  drop(key: string | undefined): void {
+    if (key) bump(this.gone, key);
+  }
 }
 
 /** Newest first by first-seen date, then by posted date, then title, then id so the order never depends on how files are split. */
@@ -53,12 +99,22 @@ let openMedicineJobsCache: Promise<Job[]> | undefined;
  * Computed once per build and shared by every page, so callers must not sort or splice it in place.
  */
 export function getOpenJobs(): Promise<Job[]> {
-  return (openJobsCache ??= getAllJobs().then((jobs) => jobs.filter((j) => !j.closedAt && !isMedicine(j))));
+  return (openJobsCache ??= getAllJobs().then((jobs) =>
+    withGone(
+      jobs.filter((j) => !j.closedAt && !isMedicine(j)),
+      jobs.filter((j) => isGoneJob(j) && !isMedicine(j)),
+    ),
+  ));
 }
 
 /** Open medical jobs, for the /medicine pages; shared like getOpenJobs(), so don't mutate it. */
 export function getOpenMedicineJobs(): Promise<Job[]> {
-  return (openMedicineJobsCache ??= getAllJobs().then((jobs) => jobs.filter((j) => !j.closedAt && isMedicine(j))));
+  return (openMedicineJobsCache ??= getAllJobs().then((jobs) =>
+    withGone(
+      jobs.filter((j) => !j.closedAt && isMedicine(j)),
+      jobs.filter((j) => isGoneJob(j) && isMedicine(j)),
+    ),
+  ));
 }
 
 /** Lists of jobs keyed by "<field>:<value>", each in the order of the list it was built from */
@@ -144,20 +200,21 @@ export async function getMedicineJobsWhere(filter: MedicineFilter): Promise<Job[
       key("city", filter.city),
     ]) ??
     (await getOpenMedicineJobs());
-  return pool.filter((j) => matchesMedicine(j, filter));
+  const gone = goneToday(await getOpenMedicineJobs()).filter((j) => matchesMedicine(j, filter));
+  return withGone(pool.filter((j) => matchesMedicine(j, filter)), gone);
 }
 
 export interface MedicineCounts {
-  specialties: Map<string, number>;
-  levels: Map<string, number>;
-  countries: Map<string, number>;
-  states: Map<string, number>;
+  specialties: Tally;
+  levels: Tally;
+  countries: Tally;
+  states: Tally;
   /** keyed by "area/city" (see Area), with the city's display name */
   cities: Map<string, MedicineCity>;
   /** keyed by "specialty/area", where the area is a state or any country (Germany too), for the specialty-in-place pages */
-  specialtyAreas: Map<string, number>;
+  specialtyAreas: Tally;
   /** keyed by "specialty/area/city"; only cities with a page of their own get a specialty page (see specialtyCityKeys) */
-  specialtyCities: Map<string, number>;
+  specialtyCities: Tally;
 }
 
 export interface MedicineCity {
@@ -166,13 +223,17 @@ export interface MedicineCity {
   slug: string;
   name: string;
   count: number;
+  /** of count, the jobs new today */
+  fresh: number;
+  /** jobs closed today, not in count */
+  gone: number;
 }
 
 /** Open medical jobs per specialty, level, country, state and city, for linking only to pages that have jobs. */
 export function countMedicine(jobs: Job[]): MedicineCounts {
-  const counts: MedicineCounts = { specialties: new Map(), levels: new Map(), countries: new Map(), states: new Map(), cities: new Map(), specialtyAreas: new Map(), specialtyCities: new Map() };
-  const add = (map: Map<string, number>, key: string | undefined) => key && map.set(key, (map.get(key) ?? 0) + 1);
+  const counts: MedicineCounts = { specialties: new Tally(), levels: new Tally(), countries: new Tally(), states: new Tally(), cities: new Map(), specialtyAreas: new Tally(), specialtyCities: new Tally() };
   for (const job of jobs) {
+    const add = (tally: Tally, key: string | undefined) => tally.add(key, job);
     add(counts.specialties, job.specialty);
     add(counts.levels, job.level);
     const { country, state, area, city } = medicinePlace(job);
@@ -184,10 +245,29 @@ export function countMedicine(jobs: Job[]): MedicineCounts {
     }
     if (area && city) {
       const key = `${area}/${city.slug}`;
-      const entry = counts.cities.get(key) ?? { area, slug: city.slug, name: city.name, count: 0 };
+      const entry = counts.cities.get(key) ?? { area, slug: city.slug, name: city.name, count: 0, fresh: 0, gone: 0 };
       entry.count++;
+      if (isNewJob(job)) entry.fresh++;
       counts.cities.set(key, entry);
       if (job.specialty) add(counts.specialtyCities, `${job.specialty}/${key}`);
+    }
+  }
+  for (const job of goneToday(jobs)) {
+    counts.specialties.drop(job.specialty);
+    counts.levels.drop(job.level);
+    const { country, state, area, city } = medicinePlace(job);
+    counts.countries.drop(country);
+    counts.states.drop(state);
+    if (job.specialty) {
+      if (country) counts.specialtyAreas.drop(`${job.specialty}/${country}`);
+      if (state) counts.specialtyAreas.drop(`${job.specialty}/${state}`);
+    }
+    if (area && city) {
+      const key = `${area}/${city.slug}`;
+      // only cities with open jobs get an entry
+      const entry = counts.cities.get(key);
+      if (entry) entry.gone++;
+      if (job.specialty) counts.specialtyCities.drop(`${job.specialty}/${key}`);
     }
   }
   return counts;
@@ -206,7 +286,7 @@ let companyJobsCache: Promise<JobIndex> | undefined;
 
 export async function getJobsByCompany(company: string): Promise<Job[]> {
   const index = await (companyJobsCache ??= getOpenJobs().then((jobs) => indexJobs(jobs, (job) => [job.company])));
-  return [...(index.get(company) ?? [])];
+  return withGone([...(index.get(company) ?? [])], goneToday(await getOpenJobs()).filter((j) => j.company === company));
 }
 
 export async function getJobsByLocation(location: string): Promise<Job[]> {
@@ -299,16 +379,24 @@ export async function getJobsWhere(filter: JobFilter): Promise<Job[]> {
       key("executive", filter.executive),
       key("marketing", filter.marketing),
     ]) ?? (await getOpenJobs());
-  return pool.filter((j) => matches(j, filter));
+  const gone = goneToday(await getOpenJobs()).filter((j) => matches(j, filter));
+  return withGone(pool.filter((j) => matches(j, filter)), gone);
 }
 
 /** Open-job counts per tag, for linking only to pages that have jobs. */
-export async function countTags(jobs?: Job[]): Promise<Record<keyof JobTags, Map<string, number>>> {
-  const counts = { countries: new Map<string, number>(), cities: new Map<string, number>(), technologies: new Map<string, number>(), employment: new Map<string, number>() };
-  for (const job of jobs ?? (await getOpenJobs())) {
+export async function countTags(jobs?: Job[]): Promise<Record<keyof JobTags, Tally>> {
+  const counts = { countries: new Tally(), cities: new Tally(), technologies: new Tally(), employment: new Tally() };
+  const list = jobs ?? (await getOpenJobs());
+  for (const job of list) {
     const tags = tagsOf(job);
     for (const key of ["countries", "cities", "technologies", "employment"] as const) {
-      for (const slug of tags[key]) counts[key].set(slug, (counts[key].get(slug) ?? 0) + 1);
+      for (const slug of tags[key]) counts[key].add(slug, job);
+    }
+  }
+  for (const job of goneToday(list)) {
+    const tags = tagsOf(job);
+    for (const key of ["countries", "cities", "technologies", "employment"] as const) {
+      for (const slug of tags[key]) counts[key].drop(slug);
     }
   }
   return counts;
@@ -319,13 +407,14 @@ let tagCountsCache: ReturnType<typeof countTags> | undefined;
 /** countTags() over all open jobs, computed once per build for pages that link by count */
 export const getTagCounts = () => (tagCountsCache ??= countTags());
 
-let companyCountsCache: Promise<Map<string, number>> | undefined;
+let companyCountsCache: Promise<Tally> | undefined;
 
 /** Open jobs per company key */
 export const getCompanyCounts = () =>
   (companyCountsCache ??= getOpenJobs().then((jobs) => {
-    const counts = new Map<string, number>();
-    for (const job of jobs) counts.set(job.company, (counts.get(job.company) ?? 0) + 1);
+    const counts = new Tally();
+    for (const job of jobs) counts.add(job.company, job);
+    for (const job of goneToday(jobs)) counts.drop(job.company);
     return counts;
   }));
 
@@ -382,8 +471,8 @@ export const getHospitalIndex = () =>
 /** Open medical jobs of one hospital's page: a group's whole feed, or one employer's jobs. */
 export async function getHospitalJobs(slug: string): Promise<Job[]> {
   const [jobs, index] = await Promise.all([getOpenMedicineJobs(), getHospitalIndex()]);
-  if (index.groups.some((g) => g.slug === slug)) return jobs.filter((j) => j.company === slug);
-  return jobs.filter((j) => hospitalSlugOf(index, j.employer) === slug);
+  const onPage = index.groups.some((g) => g.slug === slug) ? (j: Job) => j.company === slug : (j: Job) => hospitalSlugOf(index, j.employer) === slug;
+  return withGone(jobs.filter(onPage), goneToday(jobs).filter(onPage));
 }
 
 /** Keys of the medical-job sources, which the tech analytics leave out */

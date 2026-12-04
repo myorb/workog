@@ -54,6 +54,8 @@ export const uk = {
     medicineDescription: (k: number) => `Медичні вакансії, знайдені за останні 24 години: ${n(k)}. Найновіші першими.`,
     count: (k: number) => `Знайдено за останні 24 години: ${n(k)}`,
     none: "За останні 24 години нових вакансій немає.",
+    freshTitle: (k: number) => `${n(k)} нових сьогодні`,
+    goneTitle: (k: number) => `${n(k)} закрито сьогодні`,
   },
   via: (board: string) => `через ${board}`,
   moreLocations: (k: number) => `ще +${n(k)}`,

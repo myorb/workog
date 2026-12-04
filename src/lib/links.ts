@@ -4,8 +4,9 @@ import { employmentTypes } from "./employment.ts";
 import { categoryName, countryName, defaultLang, type Lang, t } from "./i18n.ts";
 import type { SnapshotDimension } from "./analytics.ts";
 import type { Messages } from "./messages/en.ts";
+import type { Job } from "./schema.ts";
 import { levels, levelUrl, medicineCountries, medicineLocationUrl, MIN_CITY_JOBS, specialties, specialtyUrl, stateName, states } from "./medicine.ts";
-import { getMedicineCounts, getOpenMedicineJobs, medicinePlace, type MedicineCity, type MedicineCounts } from "./jobs.ts";
+import { getMedicineCounts, getOpenMedicineJobs, medicinePlace, type MedicineCity, type MedicineCounts, goneToday, Tally } from "./jobs.ts";
 
 export const countryUrl = (country: string) => `/locations/${country}`;
 export const cityUrl = (country: string, city: string) => `/locations/${country}/${city}`;
@@ -22,7 +23,8 @@ export const managementRemoteUrl = (country?: string) => roleRemoteUrl("manageme
 export const executiveUrl = (country?: string) => ["/management/c-level", country].filter(Boolean).join("/");
 export const remoteTechnologyUrl = (tech: string) => `/technologies/${tech}/remote`;
 
-type Link = { href: string; label: string; count: number };
+/** `fresh`: how many of the jobs are new today; `gone`: how many closed today; where the counts tell (see Tally) */
+type Link = { href: string; label: string; count: number; fresh?: number; gone?: number };
 
 /** Links for every entry with jobs, most jobs first. Pages with no jobs are never linked. */
 function linksFor<T extends { slug: string; name: string }>(
@@ -32,7 +34,7 @@ function linksFor<T extends { slug: string; name: string }>(
   label: (item: T) => string = (item) => item.name,
 ): Link[] {
   return items
-    .map((item) => ({ href: href(item), label: label(item), count: counts.get(item.slug) ?? 0 }))
+    .map((item) => ({ href: href(item), label: label(item), count: counts.get(item.slug) ?? 0, ...(counts instanceof Tally && { fresh: counts.fresh.get(item.slug), gone: counts.gone.get(item.slug) }) }))
     .filter((l) => l.count > 0)
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
@@ -74,7 +76,7 @@ export function medicineCityLinks(cities: Map<string, MedicineCity>, areas?: str
   const inArea = (area: string) => !areas || (typeof areas === "string" ? area === areas : areas.has(area));
   return [...cities.values()]
     .filter((c) => c.count >= MIN_CITY_JOBS && c.slug !== c.area && inArea(c.area))
-    .map((c) => ({ href: medicineLocationUrl(c.area, c.slug), label: c.name, count: c.count, area: c.area, slug: c.slug }))
+    .map((c) => ({ href: medicineLocationUrl(c.area, c.slug), label: c.name, count: c.count, fresh: c.fresh, gone: c.gone, area: c.area, slug: c.slug }))
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
@@ -104,7 +106,7 @@ export function comboCityLinks(
   const pages = new Set(medicineCityLinks(all, areas).map(cityKey));
   return [...cities.values()]
     .filter((c) => pages.has(cityKey(c)))
-    .map((c) => ({ href: href(c.area, c.slug), label: c.name, count: c.count }))
+    .map((c) => ({ href: href(c.area, c.slug), label: c.name, count: c.count, fresh: c.fresh, gone: c.gone }))
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
@@ -154,9 +156,10 @@ export const getMedicineComboCounts = () =>
 export const getMedicineComboKeys = async () => new Set((await getMedicineComboCounts()).keys());
 
 /** Open jobs per company among `jobs` */
-export function companyCounts(jobs: { company: string }[]): Map<string, number> {
-  const counts = new Map<string, number>();
-  for (const job of jobs) counts.set(job.company, (counts.get(job.company) ?? 0) + 1);
+export function companyCounts(jobs: Job[]): Tally {
+  const counts = new Tally();
+  for (const job of jobs) counts.add(job.company, job);
+  for (const job of goneToday(jobs)) counts.drop(job.company);
   return counts;
 }
 
