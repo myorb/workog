@@ -371,7 +371,7 @@
     "postedAt": "2026-10-05T13:27:04.918Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
     "lastSeenAt": "2026-12-02T05:04:20.449Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-04T05:03:29.064Z",
     "source": "ashby"
   },
   {
@@ -1593,7 +1593,7 @@
     "postedAt": "2026-09-21T22:29:03.627Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
     "lastSeenAt": "2026-12-02T05:04:20.449Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-04T05:03:29.064Z",
     "source": "ashby"
   },
   {
@@ -2043,6 +2043,8 @@
     "applyUrl": "https://jobs.ashbyhq.com/Perplexity/a5b97109-222d-49e1-b2ac-e101487a5ddd",
     "postedAt": "2026-01-22T00:32:30.985Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
+    "lastSeenAt": "2026-12-03T05:02:37.869Z",
+    "missedRuns": 1,
     "source": "ashby"
   },
   {
@@ -2195,6 +2197,25 @@
     "applyUrl": "https://jobs.ashbyhq.com/Perplexity/b23d83e3-add8-48ea-b16e-65a956d1192c",
     "postedAt": "2026-11-13T16:21:54.542Z",
     "firstSeenAt": "2026-11-14T05:02:39.889Z",
+    "source": "ashby"
+  },
+  {
+    "id": "ashby:b36dddf5-83e6-465a-8009-01c32e284c44",
+    "slug": "perplexity-member-of-technical-staff-software-engineer-privacy-b36dddf5-83e6-465a-8009-01c32e284c44",
+    "company": "perplexity",
+    "title": "Member of Technical Staff (Software Engineer, Privacy)",
+    "locations": [
+      "Remote (United States)",
+      "San Francisco",
+      "New York City"
+    ],
+    "remote": true,
+    "department": "Security",
+    "category": "engineering",
+    "descriptionHtml": "<p><strong>About the Role </strong></p><p>Perplexity is seeking a hands-on Software Engineer to build and evolve the backend services that protect personal data across our products and make privacy compliance automatic as we scale. This role focuses on engineering the privacy controls behind data discovery and classification, access, retention and deletion, and privacy rights requests.</p><p><strong>Responsibilities </strong></p><ul><li><p>Build and operate the systems that fulfill access, export, deletion, and opt-out requests under GDPR, CCPA/CPRA, and similar laws, with audit-ready records.</p></li><li><p>Enforce consent, purpose limitation, and data minimization so data is collected and used only in the ways users and customers agreed to.</p></li><li><p>Develop data discovery, classification, and lineage that keep a current map of personal data and where it flows across our stores and pipelines.</p></li><li><p>Design least-privilege, role-based access to sensitive data in our databases and warehouse, with masking, audit logging, and regular access reviews.</p></li><li><p>Define retention rules with Legal and enforce them in code, including the retention controls we offer enterprise customers.</p></li><li><p>Embed privacy by design through early privacy reviews and impact assessments, and build shared libraries and defaults so teams get privacy protections without extra work.</p></li><li><p>Design privacy safeguards for our AI products and the data they use, and turn legal and contractual obligations, including the EU AI Act, into controls we can test continuously.</p></li><li><p>Evaluate and apply privacy-enhancing technologies such as de-identification, aggregation, and differential privacy to support privacy-preserving analytics and model development.</p></li></ul><p><strong>Qualifications </strong></p><ul><li><p>4+ years of software engineering experience, with significant time building and operating privacy, data protection, or data governance systems.</p></li><li><p>Proficiency in Python, Go, TypeScript, or a comparable language, and fluency in SQL.</p></li><li><p>Experience with the systems that store personal data, such as databases, object storage, cloud data warehouses, and event pipelines (AWS preferred).</p></li><li><p>Experience delivering core privacy systems end to end, such as deletion or export pipelines, data classification, or data access controls and masking.</p></li><li><p>Working knowledge of GDPR and CCPA/CPRA, and the ability to turn unclear product, security, legal, and policy needs into concrete system designs, staged plans, and measurable results.</p></li><li><p>Ability to communicate clearly with legal, audit, and engineering teams, and to judge which privacy risks matter most.</p></li><li><p>Experience with privacy-enhancing technologies such as pseudonymization, tokenization, or differential privacy is a plus.</p></li><li><p>Bonus: Experience with privacy for LLM-based products or machine-learning training data.</p></li></ul>",
+    "applyUrl": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44",
+    "postedAt": "2026-12-03T17:29:32.382Z",
+    "firstSeenAt": "2026-12-04T05:03:29.064Z",
     "source": "ashby"
   },
   {
@@ -2774,25 +2795,6 @@
     "source": "ashby"
   },
   {
-    "id": "ashby:f4d81f6b-958c-4bc0-a9aa-9850c3508ca9",
-    "slug": "perplexity-strategic-finance-lead-ai-f4d81f6b-958c-4bc0-a9aa-9850c3508ca9",
-    "company": "perplexity",
-    "title": "Strategic Finance Lead - AI",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "department": "Finance",
-    "category": "finance",
-    "descriptionHtml": "<h2>About the Role</h2><p>We are seeking a Strategic Finance Lead to help lead the economics of our AI products. In this role, you will be a key partner to our product, inference, and data teams, providing financial expertise to optimize model spend and drive pricing and margin decisions.</p><p>In this role, you'll develop deep expertise in the unit economics of AI products, from per-request serving cost to consolidated product-level margin across our portfolio. You'll build the models that inform Perplexity's pricing, packaging, and model-deployment decisions, own the product-margin methodology that reconciles revenue and inference cost from production data, and translate complex model economics into clear financial narratives for leadership.</p><p>This is a high-impact role for someone who thrives at the intersection of finance and AI product strategy, and who is energized by building frameworks from scratch in a fast-moving environment.</p><p>This position is based in San Francisco and requires in-person attendance 2-3 days per week.</p><h2>Key Responsibilities</h2><ul><li><p>Finance lead for inference and model spend, including budgeting, monthly forecasting, variance analysis, and financial plan maintenance</p></li><li><p>Build and maintain product-margin models across the product portfolio, reconciling revenue, serving cost, and gross margin from production usage data</p></li><li><p>Develop deep expertise in model provider contracts, pricing structures, and cost drivers, and surface optimization opportunities across the model portfolio and routing mix</p></li><li><p>Serve as subject matter expert for product unit economics, owning source of truth on cost per request, margin by product and tier, and customer-segment and feature-level economics</p></li><li><p>Own the consolidated model-cost forecast, translating product roadmaps and model transitions into forward-looking spend and margin trajectories</p></li><li><p>Analyze the margin impact of pricing, packaging, and model-deployment decisions, distilled into a framework for product and pricing strategy</p></li><li><p>Partner closely with product, inference, and data engineering to understand how usage and serving cost scale, and translate those technical dynamics into financial frameworks</p></li></ul><h2>You May Be a Good Fit If You Have</h2><ul><li><p>Exceptional analytical skills with an ability to synthesize data into compelling insights and develop complex financial operating models</p></li><li><p>Extraordinary problem-solving and critical thinking abilities to develop new frameworks for assessing product margin and unit economics in a rapidly evolving industry</p></li><li><p>Attention to detail and patience for getting to the source of truth on complex and interconnected usage, revenue, and cost data</p></li><li><p>Comfort working cross-functionally and are adept at communicating complex financial information to non-finance audiences</p></li><li><p>Sound commercial judgment across pricing, packaging, discounting, and the tradeoffs between growth and margin</p></li><li><p>A proven track record of partnering with technical and product teams to drive financial optimization initiatives</p></li><li><p>A bias toward action, strong work ethic, and experience driving operational outcomes under tight timelines</p></li><li><p>Background in AI, ML, or consumption-based business models with complex cost structures</p></li></ul><h2>Preferred Qualifications</h2><ul><li><p>4+ years of experience in strategic finance, private equity, growth equity, consulting, or investment banking, preferably with software or AI product experience</p></li><li><p>Experience in AI or LLM product financial management, including direct work with model providers or inference platforms</p></li><li><p>Deep expertise in usage-based pricing, subscription economics, and gross-margin and COGS attribution by customer and model family</p></li><li><p>Experience with model serving economics, including how latency, throughput, and token usage flow through to margin performance</p></li><li><p>Proficiency with financial modeling tools</p></li></ul>",
-    "applyUrl": "https://jobs.ashbyhq.com/Perplexity/f4d81f6b-958c-4bc0-a9aa-9850c3508ca9",
-    "postedAt": "2026-09-01T19:09:29.116Z",
-    "firstSeenAt": "2026-11-03T15:13:06.901Z",
-    "lastSeenAt": "2026-11-16T05:03:35.318Z",
-    "closedAt": "2026-11-20T05:03:19.201Z",
-    "source": "ashby"
-  },
-  {
     "id": "ashby:f05bd47b-bed8-4f00-9d9c-026c72578e82",
     "slug": "perplexity-writer-f05bd47b-bed8-4f00-9d9c-026c72578e82",
     "company": "perplexity",
@@ -2994,6 +2996,8 @@
     "applyUrl": "https://jobs.ashbyhq.com/Perplexity/ffa25e26-9675-4ab1-bc98-325675879e1d",
     "postedAt": "2026-10-23T19:20:19.611Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
+    "lastSeenAt": "2026-12-03T05:02:37.869Z",
+    "missedRuns": 1,
     "source": "ashby"
   }
 ]
