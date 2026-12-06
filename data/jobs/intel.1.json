@@ -138,7 +138,7 @@
     "postedAt": "2026-11-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -180,7 +180,7 @@
     "postedAt": "2026-09-11T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -714,7 +714,7 @@
     "postedAt": "2026-10-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -732,7 +732,7 @@
     "postedAt": "2026-10-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -821,7 +821,7 @@
     "postedAt": "2026-08-13T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -1037,6 +1037,8 @@
     "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Memory-Circuit-Design-Engineer_JR0286626",
     "postedAt": "2026-10-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
+    "lastSeenAt": "2026-12-05T05:03:28.934Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1493,7 +1495,7 @@
     "postedAt": "2026-09-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -1511,7 +1513,7 @@
     "postedAt": "2026-09-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -1729,7 +1731,24 @@
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:intel:JR0287218",
+    "slug": "intel-senior-cpu-rtl-design-engineer-jr0287218",
+    "company": "intel",
+    "title": "Senior CPU RTL Design Engineer",
+    "locations": [
+      "US, Texas, Austin",
+      "US, Arizona, Phoenix"
+    ],
+    "remote": false,
+    "category": "design",
+    "descriptionHtml": "<h2><b>Job Details:</b></h2><h2>Job Description: </h2><p><b>The Role and Impact</b><br />As a CPU Logic Design Engineer, you will play a critical role in designing and optimizing the logic for Intel's cutting-edge processors. You will drive the development of register transfer level (RTL) code and simulation for the CPU, enabling creation of cell libraries, functional units, and CPU IP blocks for integration into full-chip designs. Your expertise will be pivotal in defining architecture and microarchitecture features, ensuring Intel continues to deliver innovative solutions that lead the industry in performance, energy efficiency, and design integrity. By contributing to the development and optimization of logic structures, you will help create technology that enriches the lives of every person on Earth, while enabling Intel to achieve its broader mission of engineering a brighter future.</p><p><b>What You’ll Do</b></p><p><b>Key responsibilities will include but not limited to:</b></p><ul><li>Develop and optimize logic design, register transfer level (RTL) coding, and simulation for the CPU.</li></ul><ul><li>Participate in defining the architecture and microarchitecture features of the CPU design.</li><li>Write RTL and optimize logic for power, performance, area, and timing goals.</li><li>Ensure design integrity for physical implementation through effective strategies, tools, and methods.</li><li>Review verification plans to ensure design features are correctly validated and resolve failing RTL tests.</li><li>Document microarchitectural specifications (MAS) for the CPU features.</li><li>Collaborate with SoC customers to ensure seamless integration and high-quality performance of the CPU block.</li></ul><p><b>Successful Candidates Will Demonstrate</b></p><ul><li>Strong ownership of complex technical deliverables and a commitment to delivering results.</li><li>Strong problem-solving and analytical skills with a data-driven approach.</li><li>Excellent collaboration skills across architecture, design, verification, and integration teams.</li></ul><p>Intel invests in our people and offers a complete and competitive package of benefits employees and their families through every stage of life. </p><ul><li> See  <a href=\"https://www.intel.com/content/www/us/en/jobs/benefits.html\">Intel Benefits</a> for more details. </li></ul><h2><b>Qualifications:</b></h2><p>You must possess the below minimum qualifications to be initially considered for this position. Preferred qualifications are in addition to the minimum requirements and are considered a plus factor in identifying top candidates.</p><p><b>Note: </b></p><p><b>For information on Intel’s immigration sponsorship guidelines, please see</b></p><p><b><a href=\"https://www.intel.com/content/www/us/en/jobs/hiring.html\">Intel U.S. Immigration Sponsorship Information</a></b></p><p><b>Minimum Qualification and Experience:</b></p><ul><li>Bachelor's degree in electrical engineering, computer engineering, or computer science with 5+ years of relevant experience. Or a Master's degree in the same filed with 3+ years of experience.</li><li>5+ years experience in CPU RTL design using  System Verilog, with strong knowledge of logic design, simulation, and debug.</li></ul><ul><li>3+ years experience with modern energy-efficient and low-power logic design methods, including techniques applicable to high-frequency optimization.</li><li>3+ years experience in Cross-clock domain crossings and power aware design.</li><li>3+ years experience in scripting languages such as TCL, Perl, or Python.</li></ul><p><b>Preferred Qualifications and Experience:</b></p><ul><li>Knowledge on CPU power-management namely power/electrical budgeting, dynamic voltage and frequency scaling, thermal, P/C states and reset sequence handling.</li><li>Comprehensive knowledge of Intel Architecture ISA and system architecture, including x86 assembly language.</li><li>Experience with high-speed circuit design and optimization, specifically for datapath, circuits, and arrays.</li><li>Familiarity with circuit planning and timing convergence processes.</li><li>Ability to leverage broad understanding of CPU architecture to deliver impactful solutions.</li><li>Proficient with static timing analysis, UPF and lint checks.</li></ul><p><b>Why Join Intel</b></p><p>At Intel, you'll help design the CPUs that power some of the world's most advanced computing platforms. As part of our CPU Design team, you'll work alongside industry-leading engineers and architects to solve complex technical challenges, influence next-generation processor innovations, and deliver technologies that impact millions of users worldwide. This role offers the opportunity to take ownership of critical RTL and microarchitecture development, collaborate across the full product lifecycle, and see your contributions come to life in industry-leading products.</p><h2>Shift:</h2>Shift 1 (United States of America)<h2>Primary Location: </h2>US, Texas, Austin<h2>Additional Locations:</h2>US, Arizona, Phoenix<h2>Posting Statement:</h2>All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.<h2>Position of Trust</h2>N/A<h2>Benefits</h2><p>We offer a total compensation package that ranks among the best in the industry. It consists of competitive pay, stock bonuses, and benefit programs which include health, retirement, and vacation. Find out more about the <a href=\"https://intel.wd1.myworkdayjobs.com/External/page/1025c144664a100150b4b1665c750003\"><u>benefits of working at Intel</u></a>. </p>Annual Salary Range for jobs which could be performed in the US: $141,910.00-$269,100.00The range displayed on this job posting reflects the minimum and maximum target compensation for the position across all US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific compensation range for your preferred location during the hiring process.<p><b>Work Model for this Role</b></p>This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change.<p>*</p>ADDITIONAL INFORMATION: Intel is committed to Responsible Business Alliance (RBA) compliance and ethical hiring practices. We do not charge any fees during our hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you are asked to pay any fees during our hiring process, please report this immediately to your recruiter.",
+    "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Senior-CPU-RTL-Design-Engineer_JR0287218",
+    "postedAt": "2026-12-04T00:00:00.000Z",
+    "firstSeenAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -1746,6 +1765,22 @@
     "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Module-Engineer_JR0287230-1",
     "postedAt": "2026-09-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:intel:JR0287236",
+    "slug": "intel-testchip-analog-product-development-engineer-hvm-position-jr0287236",
+    "company": "intel",
+    "title": "Testchip Analog Product Development Engineer- HVM position",
+    "locations": [
+      "Malaysia, Penang"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<h2><b>Job Details:</b></h2><h2>Job Description: </h2>The Role and Impact \nAs an Analog Product Development Engineer, you will play a pivotal role in ensuring the manufacturability and testability of cutting-edge analog and RF integrated circuits from concept to production. Your work will directly contribute to the design, development, and validation of solutions that meet stringent internal and industry specifications, driving the success of Intel's innovative products. In this role, you will leverage your technical expertise on a daily basis to evaluate, debug, and optimize performance using advanced testing methods and equipment, helping to deliver high-quality devices that power the future of technology. \n\nBusiness group \nYou will be part of Intel Corporation, a global leader in semiconductor innovation, committed to creating technology that enriches lives and drives progress. Within Intel, you'll join a team focused on advancing design and manufacturing capabilities for analog and RF integrated circuits, supporting efforts to optimize product quality, yield, and performance while addressing challenges across design, validation, and production. \n\nKey Responsibilities \n- Collaborate with design teams to drive design-for-test (DFT) features, enabling efficient production testing and design validation. \n- Develop and debug complex software programs for test equipment, including automatic test equipment (ATE), scopes, and signal processing tools, to facilitate device evaluation and validation. \n- Perform circuit characterization, design specification validation, and debug functionality and performance issues to root cause. \n- Evaluate new analog IP designs using ATE systems, ensuring alignment with datasheet specifications while conducting margin-to-spec analysis and yield projections. \n- Optimize production yield by releasing efficient test solutions and resolving post-release concerns. \n- Conduct power and thermal testing, including thermal profiling and recipe tuning for production thermal control. \n- Implement tailored trimming and calibration solutions for power delivery and thermal sensing circuits while supporting power and performance binning improvements. \n- Monitor high-volume manufacturing data to identify and address production challenges.<h2><b>Qualifications:</b></h2>Minimum Qualifications \n- Bachelor's degree in Electrical Engineering, Computer Engineering, or a related field, with 0-1 years of hands-on experience in domain with demonstrated skills gained through internships, academic projects, coursework, or hands-on training OR a Master's degree in a relevant field with no prior professional experience. \n- Proficiency in developing and debugging software for complex test equipment and tools. \n- Familiarity with analog and RF circuit testing methodologies, including design-for-test (DFT) principles. \n- Knowledge of automatic test equipment (ATE) systems and digital signal processing techniques. \n- Understanding of power and thermal testing processes, including recipe tuning and thermal profiling. \n\nPreferred Qualifications \n- Strong communication skills, demonstrating the ability to collaborate across multidisciplinary teams. \n- Experience with high-volume manufacturing (HVM) environments and production yield optimization. \n- Ability to work independently and manage multiple priorities effectively. \n- A passion for innovation and a commitment to driving quality in semiconductor design and production. \n\nJoin us in shaping the future of technology by applying your expertise to develop innovative solutions that amplify performance, quality, and reliability.<h2>Shift:</h2>Shift 1 (Malaysia)<h2>Primary Location: </h2>Malaysia, Penang<h2>Additional Locations:</h2><h2>Posting Statement:</h2>All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.<h2>Position of Trust</h2>N/A<p><b>Work Model for this Role</b></p>This role will require an on-site presence. * Job posting details (such as work model, location or time type) are subject to change.<p>*</p>ADDITIONAL INFORMATION: Intel is committed to Responsible Business Alliance (RBA) compliance and ethical hiring practices. We do not charge any fees during our hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you are asked to pay any fees during our hiring process, please report this immediately to your recruiter.",
+    "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Testchip-Analog-Product-Development-Engineer--HVM-position_JR0287236-1",
+    "postedAt": "2026-12-06T00:00:00.000Z",
+    "firstSeenAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -2164,7 +2199,7 @@
     "postedAt": "2026-10-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -2318,7 +2353,7 @@
     "postedAt": "2026-11-11T00:00:00.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -2447,7 +2482,7 @@
     "postedAt": "2026-10-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -2963,6 +2998,8 @@
     "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/CPU-Clock-Design-Engineer_JR0287904",
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-05T05:03:28.934Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -3066,7 +3103,7 @@
     "postedAt": "2026-10-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -3793,7 +3830,7 @@
     "postedAt": "2026-10-20T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -3976,7 +4013,7 @@
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -4372,7 +4409,7 @@
     "postedAt": "2026-11-01T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -5003,7 +5040,7 @@
     "postedAt": "2026-11-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -5316,7 +5353,7 @@
     "postedAt": "2026-10-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -5436,7 +5473,7 @@
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -5743,7 +5780,7 @@
     "postedAt": "2026-11-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:13:33.563Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -5894,7 +5931,7 @@
     "postedAt": "2026-11-13T00:00:00.000Z",
     "firstSeenAt": "2026-11-13T15:50:24.900Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -6582,7 +6619,7 @@
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -6921,6 +6958,23 @@
     "source": "workday"
   },
   {
+    "id": "workday:intel:JR0288981",
+    "slug": "intel-senior-cpu-design-verification-engineer-jr0288981",
+    "company": "intel",
+    "title": "Senior CPU Design Verification Engineer",
+    "locations": [
+      "US, Texas, Austin",
+      "US, Arizona, Phoenix"
+    ],
+    "remote": false,
+    "category": "design",
+    "descriptionHtml": "<h2><b>Job Details:</b></h2><h2>Job Description: </h2><p><b>Do Something Wonderful</b></p><p>At Intel, we put silicon at the center of the world’s most meaningful innovations. From personal computing and AI to cloud-scale data centers and edge platforms, our processors power technologies that touch billions of lives. If you’re passionate about building world-class silicon at massive scale, we want to build the future with you.</p><br /><p><b>The Team</b></p><p>You’ll join Intel’s <b>All Cores Engineering (ACE)</b> organization, the team responsible for designing and delivering Intel’s industry‑leading CPU cores. Within ACE, the Atom group focuses on high‑efficiency, performance‑per‑watt optimized cores that enable everything from client platforms to emerging edge and scalable solutions.</p><br /><p>This is a hands‑on senior engineering role with direct impact on next‑generation CPU silicon.</p><br /><p><b>What You’ll Do</b></p><p>As a <b>Senior CPU Design Verification Engineer</b> you will play a critical role in ensuring architectural correctness, functional robustness, and power‑efficient performance of Intel’s Atom CPU designs before first silicon.</p><br /><p><b>Key responsibilities include but not limited to the following:</b></p><ul><li>Lead pre‑silicon functional verification of complex CPU and SoC logic to ensure full compliance with architectural and microarchitectural specifications.</li><li>Develop and execute verification plans, testbenches, and SystemVerilog/UVM environments, ensuring comprehensive functional and coverage closure.</li><li>Define, run, and analyze system‑level simulations to uncover functional, performance, power, and corner‑case issues.</li><li>Debug and root‑cause complex RTL, microarchitecture, and integration issues; drive issues to resolution with design teams.</li><li>Collaborate cross‑functionally with CPU architects, RTL designers, power/performance teams, and physical design engineers to improve design quality and verification effectiveness.</li><li>Influence architecture and microarchitecture definitions by providing early verification feedback and identifying design risks.</li><li>Maintain, enhance, and scale verification infrastructure, methodologies, and automation.</li><li>Document verification strategies, results, and findings; lead technical discussions and design reviews.</li></ul><br /><p><b>Behavioral Traits that we are looking;</b></p><ul><li>Analytical Problem Solver: Approaches complex issues methodically, breaking down ambiguity and driving toward clear, data-driven solutions.</li><li>Collaborative Mindset: Thrives in cross-functional environments, builds strong partnerships, and values diverse technical perspectives.</li><li>Clear Communicator: Effectively articulates technical concepts, issues, and solutions to both technical and non-technical stakeholders.</li><li>Innovation-Oriented: Continuously looks for ways to improve verification efficiency, coverage, and methodology at scale.</li><li>Adaptability: Operates effectively in a fast-paced environment with evolving priorities and technologies.</li></ul><br /><p><b>Why Intel</b></p><ul><li>Work on shipping silicon used at global scale</li><li>Influence CPU architecture and microarchitecture decisions early in the design cycle</li><li>Collaborate with some of the best silicon engineers in the industry</li><li>Competitive compensation, benefits, and long‑term career growth within a world‑class engineering organization<ul><li>See  <a href=\"https://www.intel.com/content/www/us/en/jobs/benefits.html\">Intel Benefits</a> for more details. </li></ul></li></ul><h2><b>Qualifications:</b></h2><p>You must possess the below minimum qualifications to be initially considered for this position. Preferred qualifications are in addition to the minimum requirements and are considered a plus factor in identifying top candidates.</p><br /><p><b>Note:</b></p><p><b>For information on Intel’s immigration sponsorship guidelines, please see</b></p><p><a href=\"https://www.intel.com/content/www/us/en/jobs/hiring.html\"><b><u>Intel U.S. Immigration Sponsorship Information</u></b></a></p><br /><p><b>Minimum Qualifications and Experience:</b></p><br /><p>Bachelor’s degree in Electrical Engineering, Computer Engineering, or related field with 4+ years of relevant experience.  OR a Master’s degree with 2+ years of relevant experience.</p><br /><p>Your experience listed above must be in the following:</p><ul><li>Design Verification methodologies using SystemVerilog, UVM, and industry‑standard EDA tools</li><li>Pre‑silicon verification of CPU, SoC, or complex IP designs</li></ul><br /><p><b>Preferred Qualifications and Experience:</b></p><ul><li>Debugging skills with SystemVerilog, C/C++, and Linux‑based simulation environments</li><li>Experience with Python or Perl scripting for automation and verification efficiency</li><li>Exposure to RTL development and close interaction with design teams</li><li>Understanding of CPU microarchitecture and computer architecture concepts</li><li>Experience with system boot flows, power management, and low‑power features</li><li>Familiarity with power/performance verification flows, including frequency, voltage, and low‑power state transitions</li></ul><h2>Shift:</h2>Shift 1 (United States of America)<h2>Primary Location: </h2>US, Texas, Austin<h2>Additional Locations:</h2>US, Arizona, Phoenix<h2>Posting Statement:</h2>All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.<h2>Position of Trust</h2>N/A<h2>Benefits</h2><p>We offer a total compensation package that ranks among the best in the industry. It consists of competitive pay, stock bonuses, and benefit programs which include health, retirement, and vacation. Find out more about the <a href=\"https://intel.wd1.myworkdayjobs.com/External/page/1025c144664a100150b4b1665c750003\"><u>benefits of working at Intel</u></a>. </p>Annual Salary Range for jobs which could be performed in the US: $141,910.00-$200,340.00The range displayed on this job posting reflects the minimum and maximum target compensation for the position across all US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific compensation range for your preferred location during the hiring process.<p><b>Work Model for this Role</b></p>This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change.<p>*</p>ADDITIONAL INFORMATION: Intel is committed to Responsible Business Alliance (RBA) compliance and ethical hiring practices. We do not charge any fees during our hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you are asked to pay any fees during our hiring process, please report this immediately to your recruiter.",
+    "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Senior-CPU-Design-Verification-Engineer_JR0288981",
+    "postedAt": "2026-12-04T00:00:00.000Z",
+    "firstSeenAt": "2026-12-06T05:03:12.650Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:intel:JR0288985",
     "slug": "intel-robotics-solution-architect-humanoid-robots-jr0288985",
     "company": "intel",
@@ -7085,7 +7139,7 @@
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -7593,7 +7647,7 @@
     "postedAt": "2026-11-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -7964,7 +8018,7 @@
     "postedAt": "2026-11-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -8533,7 +8587,7 @@
     "postedAt": "2026-11-20T00:00:00.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -8784,7 +8838,7 @@
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -8868,7 +8922,7 @@
     "postedAt": "2026-11-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -9245,7 +9299,7 @@
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -9531,7 +9585,7 @@
     "postedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -9794,7 +9848,7 @@
     "postedAt": "2026-11-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
