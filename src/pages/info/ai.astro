@@ -60,7 +60,7 @@ const setups = [
 ];
 
 const tools = [
-  { name: "search_jobs", does: "Finds open jobs by words in the title, company, employer, country, city, remote, technology, job function, employment type, medical specialty, career level, German state and how recently Workog first saw them. Returns up to 50 per call, with each job's Workog link." },
+  { name: "search_jobs", does: "Finds open jobs by words in the title, company, employer, country, city, remote, technology, job function, employment type, medical specialty, career level, German state and how recently Workog first saw them. A filter takes several values (berlin, munich). The text query understands “or”, other spellings (frontend, front-end) and names in other languages (Kardiologe), and when no job fits all of it, the closest ones come back. Returns up to 50 per call, with each job's Workog link." },
   { name: "get_job", does: "Reads one posting in full: description, employer, employment type, salary when stated, dates and the link to apply on the employer's or job board's site. Says so when the job has closed." },
   { name: "count_jobs", does: "Counts the jobs that match, broken down by company, city, country, technology, specialty, level and more. Also lists the values a filter accepts." },
   { name: "market_summary", does: "Today's headline numbers with 30-day changes, each linked to its Workog page for citing." },

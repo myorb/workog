@@ -175,6 +175,17 @@ export const en = {
     allTechnologies: "All technologies",
     allLocations: "All locations",
     allSpecialties: "All specialties",
+    // a prompt the reader copies into their AI app; it takes the MCP server's URL and the setup page's
+    ai: {
+      label: "AI",
+      heading: "Ask your AI to find the job",
+      text: "Paste this prompt into Claude, ChatGPT, Cursor or another AI app. It connects to Workog and searches every open job for you. Free, no account.",
+      prompt: (mcp: string, setup: string) =>
+        `Use the Workog MCP server (${mcp}) to help me find a job.\n\nIf it isn't connected yet, connect it first. It's free and needs no sign-in. Setup steps for each AI tool: ${setup}\n\nThen ask me what role, level and location I want, search the open jobs and show me the best matches with links to apply.`,
+      copy: "Copy prompt",
+      copied: "Copied",
+      setup: "Setup for each app →",
+    },
   },
   medicine: {
     nav: { specialties: "Specialties", locations: "Locations", levels: "Career levels", hospitals: "Hospitals" },

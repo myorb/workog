@@ -177,6 +177,16 @@ export const de = {
     allTechnologies: "Alle Technologien",
     allLocations: "Alle Standorte",
     allSpecialties: "Alle Fachgebiete",
+    ai: {
+      label: "KI",
+      heading: "Lass deine KI die Stelle finden",
+      text: "Füge diesen Prompt in Claude, ChatGPT, Cursor oder eine andere KI-App ein. Sie verbindet sich mit Workog und durchsucht alle offenen Stellen für dich. Kostenlos, ohne Konto.",
+      prompt: (mcp: string, setup: string) =>
+        `Nutze den Workog-MCP-Server (${mcp}), um mir bei der Jobsuche zu helfen.\n\nFalls er noch nicht verbunden ist, verbinde ihn zuerst. Er ist kostenlos und braucht keine Anmeldung. Einrichtung für jedes KI-Tool (auf Englisch): ${setup}\n\nFrag mich dann, welche Position, welches Level und welchen Ort ich suche, durchsuche die offenen Stellen und zeig mir die besten Treffer mit Links zur Bewerbung.`,
+      copy: "Prompt kopieren",
+      copied: "Kopiert",
+      setup: "Einrichtung für jede App (Englisch) →",
+    },
   },
   medicine: {
     nav: { specialties: "Fachgebiete", locations: "Standorte", levels: "Karrierestufen", hospitals: "Kliniken" },

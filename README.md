@@ -109,7 +109,7 @@ The assistant answers with each job's Workog link and the employer's link to app
 
 | Tool | What it does |
 | --- | --- |
-| `search_jobs` | Finds open jobs by words in the title, company, employer, country, city, German state, remote, technology, job function, employment type, medical specialty, career level and how new they are |
+| `search_jobs` | Finds open jobs by words in the title, company, employer, country, city, German state, remote, technology, job function, employment type, medical specialty, career level and how new they are. Understands "or", other spellings ("frontend", "front-end") and names in other languages ("Kardiologe"); a filter takes several values ("berlin, munich"); with no exact match it shows the closest jobs |
 | `get_job` | Reads one job in full: description, employer, salary, dates and the link to apply |
 | `count_jobs` | Counts open jobs by company, city, technology, specialty and more, e.g. "where are the Rust jobs" |
 | `market_summary` | Today's headline numbers with 30-day changes |

@@ -15,6 +15,7 @@ import { website } from "../../lib/structured-data.ts";
 import { reportUrl } from "../../lib/reports.ts";
 import { dailyTotals } from "../../lib/analytics.ts";
 import { TREND_MIN_DAYS } from "../../lib/constants.ts";
+import { AI_LOGOS } from "../../lib/ai-logos.ts";
 
 export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
 
@@ -79,6 +80,10 @@ const sections = [
   },
 ];
 const [techSec, medSec] = sections;
+
+// the prompt a reader pastes into their AI app; the setup page is English only
+const aiSetup = "/info/ai";
+const aiPrompt = s.ai.prompt(new URL("/mcp", Astro.site).href, new URL(aiSetup, Astro.site).href);
 ---
 
 <Base title="Workog" description={description} section="start" jsonLd={[website(Astro.site!, description)]}>
@@ -147,7 +152,50 @@ const [techSec, medSec] = sections;
       </p>
     </section>
   </div>
+  <section class="ai" aria-labelledby="ai-heading">
+    <div class="ai-intro">
+      <p class="label">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 16v4M17 18h4" /></svg>
+        {s.ai.label}
+      </p>
+      <h2 id="ai-heading">{s.ai.heading}</h2>
+      <p class="ai-text">{s.ai.text}</p>
+      <a class="browse secondary" href={aiSetup}>{s.ai.setup}</a>
+    </div>
+    <div class="prompt">
+      <pre id="ai-prompt" tabindex="0">{aiPrompt}</pre>
+      <button type="button" class="copy-prompt" data-copy={aiPrompt} data-copied={s.ai.copied}>
+        <span class="apps" aria-hidden="true">
+          {AI_LOGOS.map((app) => <svg width="20" height="20" viewBox="0 0 24 24" fill={"color" in app ? app.color : "currentColor"}><path d={app.path} /></svg>)}
+        </span>
+        <svg class="copy-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+        <span class="copy-label">{s.ai.copy}</span>
+      </button>
+    </div>
+  </section>
 </Base>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>("button.copy-prompt");
+  const text = button?.querySelector(".copy-label");
+  const prompt = document.getElementById("ai-prompt");
+  if (button && text && prompt) {
+    const label = text.textContent;
+    button.addEventListener("click", async () => {
+      let ok = await navigator.clipboard?.writeText(button.dataset.copy ?? "").then(() => true, () => false);
+      if (!ok) {
+        // the async clipboard API is refused in some embedded and older browsers; copying a selection still works there
+        getSelection()?.selectAllChildren(prompt);
+        ok = document.execCommand("copy");
+        // nothing could copy: leave the prompt selected for a copy by hand
+        if (!ok) return;
+        getSelection()?.removeAllRanges();
+      }
+      text.textContent = button.dataset.copied ?? label;
+      setTimeout(() => (text.textContent = label), 1600);
+    });
+  }
+</script>
 
 <style>
   .hero { padding: 48px max(24px, 5vw) 40px; background: #0b1730; color: #c9d6ee; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; }
@@ -188,9 +236,38 @@ const [techSec, medSec] = sections;
   .links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; }
   .browse.secondary { color: var(--accent); }
   .chart-title { margin: 0 0 8px; font-size: 14px; color: var(--muted); }
+  .ai {
+    --accent: #a9c1f2; --border: #2c4373;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: center; gap: 28px 0;
+    padding: 64px 0; background: #0b1730; color: #c9d6ee;
+  }
+  .ai-intro, .prompt { padding: 0 max(24px, 5vw); min-width: 0; }
+  .ai-intro { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+  .ai .label { color: #a9c1f2; }
+  .ai h2 { margin: 0; font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.12; color: #ffffff; text-wrap: balance; }
+  .ai-text { margin: 0; max-width: 52ch; }
+  .prompt { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+  .prompt pre {
+    margin: 0; width: 100%; max-width: 640px; padding: 18px 20px; border: 1px solid var(--border); border-radius: 12px; background: #13233f; color: #e6edfb;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere;
+  }
+  .copy-prompt {
+    display: inline-flex; align-items: center; gap: 12px;
+    font: inherit; font-size: 15px; font-weight: 600; min-height: 44px; padding: 0 20px 0 16px; border: 0; border-radius: 999px;
+    background: #ffffff; color: #0b1730; cursor: pointer;
+  }
+  .apps { display: inline-flex; align-items: center; gap: 8px; padding-right: 12px; border-right: 1px solid #c3cfe6; }
+  .apps svg { display: block; }
+  .copy-icon { flex: none; margin-right: -4px; }
+  /* the label swaps to "Copied": keep the button from changing width */
+  .copy-label { min-width: 7.5em; text-align: left; }
+  .copy-prompt:hover { background: #dbe6fb; }
+  .ai :focus-visible { outline-color: #ffffff; }
   @media (max-width: 640px) {
     .panels { min-height: 0; }
     .panel { padding: 32px 20px; gap: 14px; }
+    .ai { padding: 32px 0; }
+    .ai-intro, .prompt { padding: 0 20px; }
     .hero { padding: 32px 20px 28px; }
   }
 </style>
