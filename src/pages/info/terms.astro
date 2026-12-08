@@ -1,0 +1,69 @@
+---
+import Base from "../../layouts/Base.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { infoUrl } from "../../lib/articles.ts";
+import { formatDate } from "../../lib/format.ts";
+
+// English only. Given to app directories (ChatGPT) as the terms of service URL.
+const updated = "2026-12-08";
+const repo = "https://github.com/myorb/workog";
+const title = "Terms of use";
+const description = "The terms for using Workog's website, job data, API and MCP server.";
+---
+
+<Base title={title} description={description} section="start" translated={false}>
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: "Info", href: infoUrl }]} current={title} />
+    <h1>{title}</h1>
+    <p class="muted byline">Last updated <time datetime={updated}>{formatDate(updated, "en")}</time></p>
+
+    <p class="lede">These terms cover workog.com, its job index under <code>/api/v1</code> and the Workog MCP server at <code>https://workog.com/mcp</code>. By using any of them you agree to these terms.</p>
+
+    <section>
+      <h2>What Workog is</h2>
+      <p>Workog is a free, read-only list of open jobs, collected once a day from companies' careers sites, job boards and public job services. It doesn't take applications, sign you up for anything or contact employers. You apply on the employer's or job board's own site, under their terms.</p>
+    </section>
+
+    <section>
+      <h2>The job information</h2>
+      <ul>
+        <li>Postings are the employers' own text, shown as published. Workog doesn't check them and can't promise they're accurate, complete or still open: a job can close between daily runs.</li>
+        <li>Counts and reports describe the jobs Workog found at a given run, not the whole job market.</li>
+        <li>Nothing on Workog is career, legal or financial advice. Check the original posting before you apply.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Using the API and the MCP server</h2>
+      <ul>
+        <li>Use them at a reasonable rate. Don't try to overload, break or get around the service, and don't use it to send spam or for anything unlawful.</li>
+        <li>The service may change, slow down or stop without notice, and access can be blocked for anyone who abuses it.</li>
+        <li>The <a href={`${repo}/blob/main/LICENSE`}>code and data</a> are open under the MIT license. Job postings remain the work of the employers who published them.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>No warranty</h2>
+      <p>Workog is provided "as is", without warranties of any kind. As far as the law allows, Workog isn't liable for any loss that comes from using it or relying on its information, including a job that turns out to be closed, changed or not what it seemed.</p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>How Workog handles data is in the <a href="/info/privacy">privacy policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>Changes and contact</h2>
+      <p>New versions of these terms are published here with a new date. Questions or problems: <a href={`${repo}/issues`}>github.com/myorb/workog/issues</a>.</p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 760px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 36px; }
+  li { margin-bottom: 8px; }
+</style>

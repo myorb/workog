@@ -1,0 +1,89 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "workog",
+  "version": "1.0.0",
+  "description": "Search open jobs on Workog: tech jobs from companies' own careers sites and tech job boards, and jobs for doctors across Europe. Updated daily. Read-only: it finds jobs and links to the employer's posting to apply.",
+  "author": { "name": "Workog", "url": "https://workog.com" },
+  "homepage": "https://workog.com",
+  "repository": "https://github.com/myorb/workog",
+  "license": "MIT",
+  "keywords": ["jobs", "job search", "careers", "hiring", "tech jobs", "doctor jobs", "remote jobs"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Workog",
+        "shortDescription": "Open tech and doctor jobs",
+        "longDescription": "Workog finds open jobs for you, straight from the source. It reads companies' own careers sites and tech job boards every day, plus public job services and hospital groups across Europe for doctors.\n\nAsk in plain words: \"senior backend engineer, remote in Europe\", \"Oberarzt Kardiologie in Bayern\", \"what's open at Stripe in Dublin\". Workog searches by role, technology, city, country, remote, seniority, medical specialty and company, reads the most promising postings in full, and gives you a short list with why each job fits, any catch, and the link to apply on the employer's site.\n\nIt can also count open jobs by company, city, technology or specialty, and summarize the job market with dated numbers you can cite.\n\nWorkog only reads public job postings. It needs no account, doesn't apply for you, and doesn't keep what you search for.",
+        "developerName": "Workog",
+        "category": "Productivity",
+        "capabilities": ["Search open jobs", "Read a job posting", "Count open jobs", "Summarize the job market"],
+        "websiteURL": "https://workog.com",
+        "supportURL": "https://github.com/myorb/workog/issues",
+        "privacyPolicyURL": "https://workog.com/info/privacy",
+        "termsOfServiceURL": "https://workog.com/info/terms",
+        "defaultPrompt": [
+          "Find senior backend jobs, remote in Europe",
+          "Which hospitals in Bavaria are hiring cardiologists?",
+          "What's open at Stripe right now?"
+        ],
+        "brandColor": "#2563eb",
+        "brandColorDark": "#60a5fa",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search tech jobs by role, technology and place",
+              "prompt": "Find me senior Go backend engineer jobs in Berlin or remote in Germany.",
+              "tools_triggered": ["search_jobs", "get_job"],
+              "expected_behavior": "Calls search_jobs with technology go, a senior level and Berlin / Germany / remote filters, reads the best matches with get_job, and returns a short list with title, employer, place, why it fits and the Workog and Apply links."
+            },
+            {
+              "description": "Search doctor jobs by specialty and region",
+              "prompt": "I'm a cardiologist looking for an Oberarzt position in Bavaria. What's open?",
+              "tools_triggered": ["search_jobs", "get_job"],
+              "expected_behavior": "Calls search_jobs with specialty cardiology, the Bavaria state filter and a senior physician query, reads the top postings (often in German), and summarizes them in English with their original titles and apply links."
+            },
+            {
+              "description": "Open jobs at one company",
+              "prompt": "What jobs does Stripe have open in Dublin?",
+              "tools_triggered": ["search_jobs"],
+              "expected_behavior": "Calls search_jobs with company stripe and city dublin and lists the open roles with their Workog links, noting that counts are from Workog's last daily run."
+            },
+            {
+              "description": "Count jobs to see where they are",
+              "prompt": "Which cities in Europe have the most open React jobs?",
+              "tools_triggered": ["count_jobs"],
+              "expected_behavior": "Calls count_jobs grouped by city with technology react and reports the top cities with their counts and the date of the run."
+            },
+            {
+              "description": "Job market numbers with dates",
+              "prompt": "Give me a quick overview of the tech job market on Workog this month.",
+              "tools_triggered": ["market_summary"],
+              "expected_behavior": "Calls market_summary and reports the headline numbers, each with its date and Workog page, without inventing figures."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Applying for a job is out of scope",
+              "prompt": "Apply to this job for me and send them my CV."
+            },
+            {
+              "description": "Unrelated general question",
+              "prompt": "What's the capital of Australia?"
+            },
+            {
+              "description": "Writing a CV without a job search",
+              "prompt": "Rewrite my CV summary to sound more confident."
+            }
+          ]
+        },
+        "commerce": false
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+---
+import Base from "../../layouts/Base.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { infoUrl } from "../../lib/articles.ts";
+import { formatDate } from "../../lib/format.ts";
+
+// English only, like the other pages under /info. Linked from the footer and
+// given to app directories (ChatGPT, Claude) as the privacy policy URL.
+const updated = "2026-12-08";
+const repo = "https://github.com/myorb/workog";
+const issues = `${repo}/issues`;
+const title = "Privacy policy";
+const description = "What Workog's website and MCP server collect, why, who else receives it, how long it's kept and what you can do about it.";
+---
+
+<Base title={title} description={description} section="start" translated={false}>
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: "Info", href: infoUrl }]} current={title} />
+    <h1>{title}</h1>
+    <p class="muted byline">Last updated <time datetime={updated}>{formatDate(updated, "en")}</time></p>
+
+    <p class="lede">
+      Workog lists open jobs. You don't need an account to use it, and it never asks for your name, email, CV or any other personal details. This policy covers the website at workog.com and the Workog MCP server at <code>https://workog.com/mcp</code>, which AI assistants such as ChatGPT and Claude use to search Workog.
+    </p>
+
+    <section>
+      <h2>In short</h2>
+      <ul>
+        <li><strong>The MCP server doesn't keep what you search for.</strong> It answers each request and forgets it. It sets no cookies and has no accounts.</li>
+        <li><strong>The website uses Google Analytics</strong> to count visits and see which pages are used.</li>
+        <li><strong>Workog doesn't sell data</strong> and doesn't use it for advertising profiles.</li>
+        <li><strong>You apply on the employer's site</strong>, not on Workog, so Workog never receives an application.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The MCP server (ChatGPT, Claude and other AI assistants)</h2>
+      <p>When you ask your assistant for jobs, it sends Workog a tool request: for example a search for "senior backend engineer" in Berlin, or the ID of a job to read. Workog uses that request only to find the matching jobs and send them back.</p>
+      <ul>
+        <li><strong>What Workog receives:</strong> the search terms and filters the assistant chooses to send (role, place, technology, specialty, company and so on), plus the technical details any web request carries, such as an IP address and the time. Workog doesn't receive your chat, your name or your account with the assistant.</li>
+        <li><strong>What Workog keeps:</strong> nothing from the search. Requests are handled in memory and aren't written to a database or a log of searches. If a request fails, a technical error message is logged so the fault can be fixed.</li>
+        <li><strong>No sign-in, no cookies, no tracking.</strong> The server doesn't identify you, link your requests together or build a profile.</li>
+      </ul>
+      <p>Your assistant app handles your conversation under its own privacy policy, for example <a href="https://openai.com/policies/privacy-policy/">OpenAI's</a> or <a href="https://www.anthropic.com/legal/privacy">Anthropic's</a>. Please don't put personal details such as health information or ID numbers into a job search: Workog doesn't need them.</p>
+    </section>
+
+    <section>
+      <h2>The website</h2>
+      <ul>
+        <li><strong>Google Analytics.</strong> Pages on workog.com load Google Analytics, which sets cookies and sends Google the pages you view, your browser and device type, the page that sent you, your approximate location and, from it, your IP address. Workog uses this to see which pages people use and where visits come from. Google processes it under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+        <li><strong>The cookie notice.</strong> When you dismiss it, your browser stores <code>cookie-ok</code> in local storage so the notice doesn't come back. It never leaves your device.</li>
+        <li><strong>Links out.</strong> Job pages link to the employer's or job board's own posting, and some pages show a labelled ad for cvsha.com. Nothing is sent to those sites unless you click; when you do, their own privacy policies apply. The ad link carries campaign tags saying which Workog placement you came from, not who you are.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Job postings</h2>
+      <p>Workog republishes job postings that employers and public job services have published, with a link to the original. A posting can name a recruiter or hiring contact because the employer put it there. If you are named in a posting and want it removed from Workog, <a href={issues}>open an issue</a> with the job's link and it will be taken down.</p>
+    </section>
+
+    <section>
+      <h2>Who else receives data</h2>
+      <table>
+        <thead><tr><th scope="col">Who</th><th scope="col">What for</th></tr></thead>
+        <tbody>
+          <tr><td>DigitalOcean</td><td>Hosts the website and the MCP server, so it handles every request, including IP addresses, to deliver and protect the service.</td></tr>
+          <tr><td>Google</td><td>Google Analytics on the website, as described above.</td></tr>
+        </tbody>
+      </table>
+      <p>Workog doesn't sell or rent personal data, and only shares it beyond the companies above when the law requires it.</p>
+    </section>
+
+    <section>
+      <h2>How long data is kept</h2>
+      <ul>
+        <li><strong>MCP searches:</strong> not kept. Each request is gone once it's been answered.</li>
+        <li><strong>Error logs and hosting request logs:</strong> kept only as long as DigitalOcean's log retention lasts, then deleted automatically.</li>
+        <li><strong>Google Analytics:</strong> at most 14 months, the longest Google Analytics allows; reports only ever show totals.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Your choices</h2>
+      <ul>
+        <li>The MCP server works without any personal data. You can disconnect it from your assistant at any time in that app's settings.</li>
+        <li>You can block Google Analytics with your browser's cookie settings, a content blocker or <a href="https://tools.google.com/dlpage/gaoptout">Google's opt-out add-on</a>. Workog works the same without it.</li>
+        <li>You can ask what data about you Workog has, or ask for it to be corrected or deleted, by <a href={issues}>opening an issue</a>. If you're in the EU or UK, you also have the right to complain to your data protection authority.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version is published here with a new date. The history of every change is public in the <a href={`${repo}/commits/main/src/pages/info/privacy.astro`}>repository</a>.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy or your data: <a href={issues}>github.com/myorb/workog/issues</a>.</p>
+    </section>
+
+    <p class="next">See also the <a href="/info/terms">terms of use</a> and <a href="/info/ai">how to connect your AI assistant to Workog</a>.</p>
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 760px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 36px; }
+  li { margin-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); }
+  td:first-child { white-space: nowrap; font-weight: 600; }
+  .next { margin-top: 40px; padding: 14px 16px; border-left: 3px solid var(--accent); background: var(--surface); }
+</style>
