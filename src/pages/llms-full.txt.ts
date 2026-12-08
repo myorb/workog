@@ -19,9 +19,9 @@ const median = (values: number[]) => {
   return sorted.length % 2 ? sorted[mid]! : (sorted[mid - 1]! + sorted[mid]!) / 2;
 };
 
-/** Advertised yearly pay in pounds: the median of each posting's midpoint, over postings that state it */
+/** Advertised yearly pay in NHS postings, in pounds: the median of each posting's midpoint, over postings that state it */
 function yearlyPay(jobs: Job[]) {
-  const pay = jobs.filter((j) => j.salary?.unit === "YEAR" && j.salary.currency === "GBP").map((j) => (j.salary!.min + j.salary!.max) / 2);
+  const pay = jobs.filter((j) => j.source === "nhs" && j.salary?.unit === "YEAR" && j.salary.currency === "GBP").map((j) => (j.salary!.min + j.salary!.max) / 2);
   return pay.length ? { count: pay.length, median: Math.round(median(pay) / 100) * 100 } : undefined;
 }
 

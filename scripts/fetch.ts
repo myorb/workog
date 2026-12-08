@@ -48,6 +48,7 @@ import {
   RunSchema,
   type SourceRun,
 } from "../src/lib/schema.ts";
+import { salaryFromText } from "../src/lib/salary.ts";
 import { amazon } from "./fetchers/amazon.ts";
 import { apple } from "./fetchers/apple.ts";
 import { arbeitnow } from "./fetchers/arbeitnow.ts";
@@ -169,7 +170,10 @@ async function fetchCompany(company: CompanyConfig, previous: Job[]): Promise<Fe
   let invalid = 0;
   for (const raw of raws) {
     try {
-      jobs.push(NormalizedJobSchema.parse(fetcher.normalize(raw, company)) as NormalizedJob);
+      const job = NormalizedJobSchema.parse(fetcher.normalize(raw, company)) as NormalizedJob;
+      // most feeds have no salary field, but US pay-transparency laws put one in the posting's text
+      job.salary ??= salaryFromText(job.descriptionHtml);
+      jobs.push(job);
     } catch (err) {
       invalid++;
       const issues = err instanceof z.ZodError ? z.prettifyError(err) : String(err);

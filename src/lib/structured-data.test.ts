@@ -27,7 +27,24 @@ test("parseLocation reads city, region and country from a label", () => {
   expect(parseLocation("Nord, France")).toEqual({ region: "Nord", country: "FR" });
   expect(parseLocation("London, United Kingdom")).toEqual({ locality: "London", country: "GB" });
   expect(parseLocation("London")).toBeUndefined();
-  expect(parseLocation("Remote, United States")).toBeUndefined();
+  expect(parseLocation("Remote, United States")).toEqual({ country: "US" });
+});
+
+test("parseLocation knows countries by any common name, US states, and country-first labels", () => {
+  expect(parseLocation("Prague, Czech Republic")).toEqual({ locality: "Prague", country: "CZ" });
+  expect(parseLocation("Cairo, Egypt")).toEqual({ locality: "Cairo", country: "EG" });
+  expect(parseLocation("Istanbul, Türkiye")).toEqual({ locality: "Istanbul", country: "TR" });
+  expect(parseLocation("Utrecht, Utrecht, Nederland")).toEqual({ locality: "Utrecht", region: "Utrecht", country: "NL" });
+  expect(parseLocation("Ostrava, Moravskoslezský kraj, CZECH REPUBLIC")).toEqual({ locality: "Ostrava", region: "Moravskoslezský kraj", country: "CZ" });
+  expect(parseLocation("Foster City, CA")).toEqual({ locality: "Foster City", region: "CA", country: "US" });
+  expect(parseLocation("Atlanta, Georgia")).toEqual({ locality: "Atlanta", region: "Georgia", country: "US" });
+  expect(parseLocation("Toronto, ON")).toEqual({ locality: "Toronto", region: "ON", country: "CA" });
+  expect(parseLocation("US, CA, Santa Clara")).toEqual({ locality: "Santa Clara", region: "CA", country: "US" });
+  expect(parseLocation("India, Bengaluru")).toEqual({ locality: "Bengaluru", country: "IN" });
+  expect(parseLocation("PRC, Shanghai")).toEqual({ locality: "Shanghai", country: "CN" });
+  expect(parseLocation("Finland")).toEqual({ country: "FI" });
+  expect(parseLocation("United States of America")).toEqual({ country: "US" });
+  expect(parseLocation("Remote, Global")).toBeUndefined();
 });
 
 test("addressesOf keeps parsed places, falls back to known cities, then countries, without duplicates", () => {
@@ -36,4 +53,9 @@ test("addressesOf keeps parsed places, falls back to known cities, then countrie
     { locality: "London", country: "GB" },
   ]);
   expect(addressesOf(["Remote - Germany"])).toEqual([{ country: "DE" }]);
+  expect(addressesOf(["Germany", "Berlin, Germany"])).toEqual([{ locality: "Berlin", country: "DE" }]);
+  expect(addressesOf(["Nord, France", "Var, France"])).toEqual([
+    { region: "Nord", country: "FR" },
+    { region: "Var", country: "FR" },
+  ]);
 });
