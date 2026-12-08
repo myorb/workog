@@ -309,6 +309,8 @@
     "applyUrl": "https://jobs.lever.co/spotify/6af8894a-752f-4485-be70-a6685e5fd696",
     "postedAt": "2026-09-21T10:47:42.124Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "lever"
   },
   {
@@ -718,8 +720,6 @@
     "applyUrl": "https://jobs.lever.co/spotify/65d6caca-6d7c-4049-8256-a128e0e7249e",
     "postedAt": "2026-09-29T13:23:55.240Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
-    "lastSeenAt": "2026-11-25T05:03:13.456Z",
-    "closedAt": "2026-11-27T05:03:25.571Z",
     "source": "lever"
   },
   {
@@ -1475,7 +1475,7 @@
     "remote": false,
     "department": "Experience",
     "category": "data",
-    "descriptionHtml": "<p>We design Spotify’s consumer experience—end to end, moment to moment, across every screen, platform, and partner integration. Our mission is to make listening feel effortless, personal, and joyful for billions of users around the world. That means turning complexity into clarity across hundreds of touchpoints—from our mobile and desktop apps to the smart speakers, TVs, cars, and integrations where Spotify shows up every day. If it touches a consumer, we shape it. We bring deep insight into human behavior, design, and technology to craft experiences that feel intuitive, expressive, and unmistakably Spotify.</p>\n<p>The Content Platform team powers the full lifecycle of content across music, podcasts, audiobooks, and emerging formats at Spotify. We ensure that everything from licensed catalog to user-generated content is trusted, safe, and high quality for millions of listeners worldwide. Our systems are responsible for how content is ingested, understood, enriched, governed, and distributed across the platform. As the scale and diversity of content continues to grow—driven by advances in AI and new creation tools—we’re building intelligent systems that can evaluate, manage, and route content reliably at global scale.</p>\n<p>We’re seeking a Staff Machine Learning Engineer to build and scale foundational ML systems that power content understanding across Spotify. In this role, you’ll work on systems that generate deep, machine-readable understanding of content across audio, video, text, and images—enabling automation, improving quality, and unlocking new product experiences. This work is central to delivering safe, high-quality, and differentiated experiences for millions of listeners and creators worldwide.</p>\n<h3>What You'll Do</h3><ul>\n<li>Build and scale machine learning systems that generate deep understanding of content across modalities<br /><br /></li>\n<li>Develop models for classification, tagging, semantic understanding, and content enrichment<br /><br /></li>\n<li>Create high quality content enrichment at scale using LLMs and agentic systems<br /><br /></li>\n<li>Design systems that make content intelligence signals available to downstream teams and products<br /><br /></li>\n<li>Improve automation for content quality, safety, and metadata enrichment at scale<br /><br /></li>\n<li>Collaborate with product, policy, and engineering teams to translate content intelligence into user impact<br /><br /></li>\n<li>Contribute to evaluation frameworks, data pipelines, and annotation systems<br /><br /></li>\n<li>Support rapid experimentation to prototype and launch new types of content signals<br /><br /></li>\n<li>Help improve system reliability, scalability, and performance across large datasets</li>\n</ul><h3>Who You Are</h3><ul>\n<li>You have experience building and deploying machine learning systems in production<br /><br /></li>\n<li>You have experience working with ASR /  transcription systems<br /><br /></li>\n<li>You are comfortable working on complex problems with evolving requirements<br /><br /></li>\n<li>You are comfortable working with ML frameworks such as PyTorch, TensorFlow, or similar<br /><br /></li>\n<li>You have experience working with large datasets and care about data quality and evaluation<br /><br /></li>\n<li>You are interested in or have worked with multimodal machine learning<br /><br /></li>\n<li>You think in systems and understand how models connect to product outcomes<br /><br /></li>\n<li>You communicate clearly and work well across technical and non-technical teams</li>\n</ul><h3>Where You'll Be</h3><ul>\n<li>This role is based in London or Stockholm<br /><br /></li>\n<li>We offer you the flexibility to work where you work best! There will be some in person meetings, but still allows for flexibility to work from home.</li>\n</ul>",
+    "descriptionHtml": "<p>We design Spotify’s consumer experience—end to end, moment to moment, across every screen, platform, and partner integration. Our mission is to make listening feel effortless, personal, and joyful for billions of users around the world. That means turning complexity into clarity across hundreds of touchpoints—from our mobile and desktop apps to the smart speakers, TVs, cars, and integrations where Spotify shows up every day. If it touches a consumer, we shape it. We bring deep insight into human behavior, design, and technology to craft experiences that feel intuitive, expressive, and unmistakably Spotify.</p>\n<p>The Content Platform team powers the full lifecycle of content across music, podcasts, audiobooks, and emerging formats at Spotify. We ensure that everything from licensed catalog to user-generated content is trusted, safe, and high quality for millions of listeners worldwide. Our systems are responsible for how content is ingested, understood, enriched, governed, and distributed across the platform. As the scale and diversity of content continues to grow—driven by advances in AI and new creation tools—we’re building intelligent systems that can evaluate, manage, and route content reliably at global scale.</p>\n<p>We’re seeking a Staff Machine Learning Engineer to build and scale foundational ML systems that power content understanding across Spotify. In this role, you’ll work on systems that generate deep, machine-readable understanding of content across audio, video, text, and images—enabling automation, improving quality, and unlocking new product experiences. This work is central to delivering safe, high-quality, and differentiated experiences for millions of listeners and creators worldwide.</p>\n<h3>What You'll Do</h3><ul>\n<li>Build and scale machine learning systems that generate deep understanding of content across modalities</li>\n<li>Develop models for classification, tagging, semantic understanding, and content enrichment</li>\n<li>Create high quality content enrichment at scale using LLMs and agentic systems</li>\n<li>Design systems that make content intelligence signals available to downstream teams and products</li>\n<li>Improve automation for content quality, safety, and metadata enrichment at scale</li>\n<li>Collaborate with product, policy, and engineering teams to translate content intelligence into user impact</li>\n<li>Contribute to evaluation frameworks, data pipelines, and annotation systems</li>\n<li>Support rapid experimentation to prototype and launch new types of content signals</li>\n<li>Help improve system reliability, scalability, and performance across large datasets</li>\n</ul><h3>Who You Are</h3><ul>\n<li>You have experience building and deploying machine learning systems in production</li>\n<li>You have experience working with ASR /  transcription systems</li>\n<li>You are comfortable working on complex problems with evolving requirements</li>\n<li>You are comfortable working with ML frameworks such as PyTorch, TensorFlow, or similar</li>\n<li>You have experience working with large datasets and care about data quality and evaluation</li>\n<li>You are interested in or have worked with multimodal machine learning</li>\n<li>You think in systems and understand how models connect to product outcomes</li>\n<li>You communicate clearly and work well across technical and non-technical teams</li>\n</ul><h3>Where You'll Be</h3><ul>\n<li>This role is based in London or Stockholm</li>\n<li>We offer you the flexibility to work where you work best! There will be some in person meetings, but still allows for flexibility to work from home.</li>\n</ul>",
     "applyUrl": "https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2",
     "postedAt": "2026-12-03T15:45:52.982Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
@@ -1548,6 +1548,8 @@
     "applyUrl": "https://jobs.lever.co/spotify/b459a23c-18bd-43f6-a8fa-2a3165c8dac7",
     "postedAt": "2026-11-09T16:41:13.651Z",
     "firstSeenAt": "2026-11-13T15:50:24.900Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "lever"
   },
   {
@@ -1768,6 +1770,23 @@
     "source": "lever"
   },
   {
+    "id": "lever:ca16c516-c646-4024-a8fd-f1c897ec13ad",
+    "slug": "spotify-data-scientist-forecasting-and-performance-ca16c516-c646-4024-a8fd-f1c897ec13ad",
+    "company": "spotify",
+    "title": "Data Scientist, Forecasting & Performance",
+    "locations": [
+      "Stockholm"
+    ],
+    "remote": false,
+    "department": "Premium Business",
+    "category": "data",
+    "descriptionHtml": "We're looking for a sharp, independent and detail-oriented Data Scientist to join our Forecasting &amp; Performance team in Spotify's Business organization. You'll join an established, growing team of data scientists and analytics engineers who connect Spotify's data ecosystem and forecasting models to strategic business decisions. We forecast how Spotify's business will develop, covering subscribers, monthly active users and listening behavior. We then track performance against those forecasts and explain where and why reality differs. It's a high-impact role with a broad view across the company, and your work will go straight to the senior business and technical stakeholders who shape Spotify's direction.<h3>What You'll Do</h3><ul>\n\n<li>Lead deep dives into performance against the forecast. You'll structure ambiguous questions, find where deviations come from and work out what is causing them.</li>\n<li>Build structured spreadsheet and scenario models, alongside SQL and Python, to size the impact of changes such as product launches, pricing updates and marketing campaigns.</li>\n<li>Work across Spotify's data ecosystem, forecasting models and codebases, using SQL, Python and AI/LLM tools to understand the full customer journey and verify how metrics are produced.</li>\n<li>Find out what is driving the business and connect the numbers to real user and business behavior.</li>\n<li>Turn complex, cross-domain analyses into clear, concise slides that senior stakeholders can quickly understand and act on.</li>\n<li>Partner with technical and business stakeholders to shape strategic decisions.</li>\n\n</ul><h3>Who You Are</h3><ul>\n<li>You're fluent in SQL, strong in structured spreadsheet modeling and comfortable with Python.</li>\n<li>You have the technical intuition to use LLMs and coding tools to navigate unfamiliar codebases, data pipelines and models. </li>\n<li>You have a strong quantitative foundation and a high bar for accuracy. You double-check definitions, edge cases and reconciliations, and you notice when something is subtly off before numbers reach decision-makers.</li>\n<li>You move comfortably between technical and business domains and reason credibly with stakeholders on both sides.</li>\n<li>You think for yourself and own problems end to end. Given an ambiguous question, you structure the work and test your own hypotheses rather than waiting for a detailed brief.</li>\n<li>You build clear, compelling presentations and are confident presenting findings to senior audiences.</li>\n<li>You may have analytical experience from data science, strategy, consulting or finance, or a degree that combines engineering or quantitative training with economics or finance. Neither is a strict requirement.</li>\n</ul><h3>Where You'll Be</h3><ul>\n<li>This role is based in Stockholm.</li>\n<li>We offer you the flexibility to work where you work best! There will be some in person meetings, but still allows for flexibility to work from home. We ask that you come in 3 times per week.</li>\n</ul>",
+    "applyUrl": "https://jobs.lever.co/spotify/ca16c516-c646-4024-a8fd-f1c897ec13ad",
+    "postedAt": "2026-12-07T18:38:47.261Z",
+    "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "source": "lever"
+  },
+  {
     "id": "lever:cb29d857-395b-401d-9749-367e666ff870",
     "slug": "spotify-security-engineer-detection-and-response-cb29d857-395b-401d-9749-367e666ff870",
     "company": "spotify",
@@ -1888,6 +1907,8 @@
     "applyUrl": "https://jobs.lever.co/spotify/d174a24c-bf16-4661-9b9a-32396e883c25",
     "postedAt": "2026-08-03T02:24:29.513Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "lever"
   },
   {
@@ -2062,6 +2083,8 @@
     "applyUrl": "https://jobs.lever.co/spotify/ea20d13d-aedc-4d02-a4aa-b6d6b1400aed",
     "postedAt": "2026-11-09T15:33:48.540Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "lever"
   },
   {

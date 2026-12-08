@@ -610,6 +610,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Remote/Developer-Relations-Manager---Artificial-Intelligence_JR2007878",
     "postedAt": "2025-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1649,7 +1651,7 @@
     "postedAt": "2026-03-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-06T05:03:12.650Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   },
   {
@@ -2588,6 +2590,22 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2018261",
+    "slug": "nvidia-machine-learning-systems-engineer-networking-jr2018261",
+    "company": "nvidia",
+    "title": "Machine Learning Systems Engineer, Networking",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": false,
+    "category": "data",
+    "descriptionHtml": "<p>Join our team of innovative engineers who are building an AI Data Center AIOps platform that turns raw, high-volume telemetry into reliable, job-centric insights and automation for GPU fleets. As an ML Engineer on this team, you'll design and implement ML algorithms that run in real-time streaming pipelines, detecting anomalies and surfacing insights across massive-scale infrastructure before they impact AI training and inference.</p><p>The core challenge of this role is building ML algorithms that are simultaneously accurate and efficient —processing millions of telemetry streams in real time within tight CPU and memory budgets. You'll need both the data science depth to design and validate algorithms and the engineering discipline to implement them in production at scale.</p><p><b>What you'll be doing:</b></p><ul><li><p>Implement production ML algorithms in Go — optimized for real-time streaming pipelines operating at massive scale under strict resource constraints</p></li><li><p>Design and develop new ML algorithms where needed: anomaly detection, health scoring, and predictive analytics on high-volume time-series telemetry from GPU and network infrastructure</p></li><li><p>Improve and extend existing algorithms and experiment with new approaches suited to real-time streaming constraints</p></li><li><p>Build and maintain end-to-end ML pipelines — from data ingestion and schema design through model inference — optimized for on-premises, latency-sensitive deployments</p></li><li><p>Partner with the Data Science team on algorithm design, prototype evaluation, and translating research findings into platform requirements</p></li></ul><p><b>What we need to see:</b></p><ul><li><p>A BS (or equivalent experience) and 5+ years of experience, MS and 3+ years, or PhD with 1+ years in Computer Science, Statistics, or a related field</p></li><li><p>Strong mathematical foundation: statistics, probability, linear algebra, and algorithm analysis</p></li><li><p>Proven experience implementing and optimizing ML algorithms in production — this is a coding-first role; strong implementation skills are required</p></li><li><p>Strong programming skills in one or more of Go, C/C++, Rust, or Scala; Python working knowledge is a plus</p></li><li><p>Familiarity with time-series databases and streaming data architectures</p></li><li><p>Ability to work independently and navigate ambiguity in a fast-paced engineering environment</p></li></ul><p><b>Ways to stand out from the crowd:</b></p><ul><li><p>Data Science background with hands-on experience building and validating ML models — bridging research and production implementation</p></li><li><p>Experience implementing ML algorithms directly in systems languages for latency-sensitive or resource-constrained environments</p></li><li><p>Research experience: knowing the latest ML literature and translating advances into practical improvements</p></li><li><p>Experience with Kafka-based streaming pipelines and real-time feature engineering at scale</p></li></ul><p>With competitive salaries and a generous benefits package, we are widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our exclusive engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you.</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />157,500 USD – 299,000 USD for Level 3; and 187,500 USD – 364,000 USD for Level 4.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 11, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Machine-Learning-Systems-Engineer--Networking_JR2018261",
+    "postedAt": "2026-12-07T00:00:00.000Z",
+    "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2018328",
     "slug": "nvidia-manager-molecular-simulation-engineering-jr2018328",
     "company": "nvidia",
@@ -2942,7 +2960,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-06T05:03:12.650Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   },
   {
@@ -3661,6 +3679,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Product-Test-Hardware-Engineer_JR2020594",
     "postedAt": "2026-07-13T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -4266,19 +4286,17 @@
     "company": "nvidia",
     "title": "Senior Platform Engineer, Network Infrastructure",
     "locations": [
+      "India, Hyderabad",
       "India, Bengaluru",
       "India, Remote",
-      "India, Hyderabad",
       "India, Pune"
     ],
     "remote": true,
     "category": "engineering",
     "descriptionHtml": "Cloud Foundations Reliability (CFR) is part of NVIDIA’s Global Network Infrastructure (GNI) organization. We deploy, integrate, and operate the Kubernetes-based platform and shared services used to provision, monitor, and operate NVIDIA’s global network across data centers, colocation facilities, and cloud environments. The team owns the architecture and lifecycle of this platform, including cluster provisioning and upgrades, GitOps delivery, observability, capacity, and service enablement. We build software and automation to standardize how network platforms and services are deployed, scaled, and managed across environments.<p>We are looking for a hands-on senior engineer to own the lifecycle and automation of the Kubernetes platform supporting GNI network systems. You will also provide production support for network services running on the platform, partnering with their engineering owners when issues or changes cross the platform boundary. You will take complex problems from design through production and remain accountable for the outcome. You will bring deep Kubernetes expertise and help establish consistent engineering practices across the US and Bangalore teams. This is a senior individual contributor role with end-to-end ownership and production responsibility.</p><p><b>What You’ll Be Doing:</b></p><ul><li><p>Design, build, and operate the Kubernetes platform that powers GNI network automation, telemetry, and operations across data center, colocation, and cloud environments.</p></li><li><p>Own the lifecycle management for GNI Kubernetes environments, including cluster onboarding, upgrades, capacity, availability, and recovery.</p></li><li><p>Develop production-quality software and automation for cluster provisioning, validation, upgrades, remediation, and safe multi-cluster delivery through GitOps.</p></li><li><p>Provide production support for network services hosted on the platform, working with Network Automation and service teams that retain ownership of application architecture, code, and features.</p></li><li><p>Diagnose complex Kubernetes platform and hosted-service failures involving control-plane health, cluster networking, storage, scheduling, workload placement, and multi-cluster dependencies. Drive issues from initial signal through verified resolution.</p></li><li><p>Define production-readiness and observability standards for the platform and hosted network services, including health signals, capacity, alerts, runbooks, and recovery.</p></li><li><p>Participate in CFR’s production on-call rotation, including scheduled after-hours and weekend coverage. Lead incident response and recovery, then drive corrective actions to completion.</p></li></ul><p><b>What We Need to See:</b></p><ul><li><p>Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent experience.</p></li><li><p>8+ years of experience building or operating production Kubernetes platforms, network infrastructure, or distributed systems.</p></li><li><p>Deep experience with Kubernetes at scale, including cluster lifecycle, upgrades, networking, storage, and recovery.</p></li><li><p>Proficiency in at least one general-purpose programming language, such as Go or Python.</p></li><li><p>Experience with GitOps, infrastructure as code, CI/CD, and automated production delivery.</p></li><li><p>Experience deploying and supporting network automation or telemetry services on Kubernetes.</p></li><li><p>Experience with production on-call, incident response, root-cause analysis, and driving corrective actions to completion.</p></li></ul><p><b>Ways to Stand Out From the Crowd:</b></p><ul><li><p>Strong knowledge of IP routing, data center fabrics, and cloud networking is a great plus.</p></li><li><p>Experience designing and operating large, multi-region Kubernetes fleets, including fleet-wide upgrades and recovery.</p></li><li><p>Hands-on experience with Cluster API (CAPI) and Metal3 for bare-metal provisioning, cluster lifecycle, machine remediation, and upgrades.</p></li><li><p>Experience building Kubernetes controllers or operators in Go using custom resources and reconciliation patterns. Experience designing or operating network automation and telemetry services on Kubernetes at global scale.</p></li><li><p>Contributions to Cluster API, Metal3, or other open-source Kubernetes infrastructure projects.</p></li></ul><p>​</p><p>NVIDIA’s deep learning platforms have made major impact to various fields is broadly used across leading academic institutions, start-ups, and industry, including the world’s largest Internet companies. We need passionate, hard-working and creative people to help us take on more of these unique opportunities in deep learning cloud solutions. NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hard-working people in the world working for us. Are you creative and autonomous? Do you love a challenge? If so, we want to hear from you.</p>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Platform-Engineer--Network-Infrastructure_JR2021500",
-    "postedAt": "2026-08-07T00:00:00.000Z",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Hyderabad/Senior-Platform-Engineer--Network-Infrastructure_JR2021500",
+    "postedAt": "2026-12-07T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-04T05:03:29.064Z",
-    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "workday"
   },
   {
@@ -5928,8 +5946,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Senior-Supercomputing-and-Higher-Education-Account-Manager_JR2024073",
     "postedAt": "2026-11-09T00:00:00.000Z",
     "firstSeenAt": "2026-11-09T11:42:23.458Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
     "source": "workday"
   },
   {
@@ -6197,8 +6213,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer---AI-Inference-Performance_JR2024262",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-11-25T05:03:13.456Z",
-    "closedAt": "2026-11-27T05:03:25.571Z",
     "source": "workday"
   },
   {
@@ -6625,6 +6639,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1",
     "postedAt": "2026-09-15T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7443,7 +7459,7 @@
     "postedAt": "2026-10-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-06T05:03:12.650Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   },
   {
@@ -7496,7 +7512,7 @@
     "postedAt": "2026-09-22T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-06T05:03:12.650Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   },
   {
@@ -7786,6 +7802,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-C---Software-Engineer---AI-Developer-Tools_JR2026080",
     "postedAt": "2026-09-21T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -8431,6 +8449,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Advanced-Software-Development-Engineer_JR2026783",
     "postedAt": "2026-10-07T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -8849,7 +8869,7 @@
     "postedAt": "2026-10-16T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-06T05:03:12.650Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   },
   {
@@ -10805,6 +10825,23 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2029139",
+    "slug": "nvidia-technical-program-manager-eda-compute-infrastructure-jr2029139",
+    "company": "nvidia",
+    "title": "Technical Program Manager, EDA Compute Infrastructure",
+    "locations": [
+      "US, CA, Santa Clara",
+      "US, CA, Remote"
+    ],
+    "remote": true,
+    "category": "product",
+    "descriptionHtml": "<p>Hardware Infrastructure is seeking a Senior Technical Program Manager to lead the strategy and execution of programs to support the reliability, scalability and modernization of the infrastructure that supports NVIDIA's Hardware ecosystem. This infrastructure directly supports the development and tapeout of NVIDIA's chips, it must be highly reliable, performant and efficient for our internal users. They will partner with senior management to plan our future programs, and work with internal customers to align across the company and achieve excellent execution. They will be involved with our CSP and SW tooling partners, leading close engineering collaborations. They will develop and standardize planning, reporting and execution methodologies and metrics to enable meeting of challenging objectives in a fast-paced environment.<br /></p><h2><b>What You'll Be Doing:</b></h2><ul><li>Engage with cross-company partners to plan programs and coordinate teams to meet key business objectives.</li><li>Guide engineering programs in all aspects of program management – planning, forecasting, documenting, scheduling, effective meetings, multi-faceted prioritization, management of dependencies, reporting, and effective handling of critical and blocking issues</li><li>Guide engineering teams in the use of agile methodologies</li><li>Develop and implement metrics for measuring program effectiveness and improvement areas, collect and analyze data in support of planning and data driven decisions</li><li>Report on overall program status, providing insights and recommendations to senior management.</li><li>Drive organizational alignment and efficiency by coordinating with multi-functional leads and streamlining processes.</li><li>Guide teams designing for advanced, complex, competing and often conflicting customer requirements</li><li>Moderate technical discussions to successful conclusions</li><li>Act as liaison between developers and customers, between technical and non-technical audiences</li><li>Cultivate a culture of continuous improvement, finding opportunities for process enhancements.</li></ul><h2><b><br />What We Need To See:</b></h2><ul><li>Bachelors degree (or equivalent experience).</li><li>12+ years program management experience including proven ability managing global projects, adaptable to multiple time zones.</li><li>Demonstrated skill in engaging and moderating successful engagements with engineering partners and vendors.</li><li>Exceptional communication and presentation skills for diverse technical and non-technical audiences.</li><li>In-depth understanding of software engineering principles and quality requirements in enterprise systems.</li><li>Strong multitasking abilities with a focus on thoroughness and rapid context switching.</li><li>Knowledge of agile methodologies and tools, project planning, and task tracking tools</li><li>Proactive and enthusiastic in identifying and implementing positive changes in software engineering and release management within a fast-paced environment.</li></ul><h2><b><br />Ways To Stand Out From The Crowd:</b></h2><ul><li>Background in computer science, machine learning, deep learning, open source software, infrastructure technologies, and GPU technology.</li><li>Prior experience in infrastructure software, production application software development, software development, release and support methodology and devops</li><li>Prior experience in the management of customer workflows using large scale distributed computing and working with AI researchers or directly training AI models</li><li>Consistent track record of driving process improvements and measuring efficiency.</li><li>A passion for sharing knowledge and experience driving complex projects end-to-end.<br /> </li></ul><p>#LI-Hybrid</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />210,000 USD – 403,000 USD for Level 5; and 255,000 USD – 487,500 USD for Level 6.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 11, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Manager--EDA-Compute-Infrastructure_JR2029139",
+    "postedAt": "2026-12-07T00:00:00.000Z",
+    "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2029153",
     "slug": "nvidia-system-software-intern-embedded-power-management-2027-jr2029153",
     "company": "nvidia",
@@ -11048,7 +11085,7 @@
     "postedAt": "2026-12-01T00:00:00.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "lastSeenAt": "2026-12-06T05:03:12.650Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   },
   {
@@ -11304,7 +11341,7 @@
     "postedAt": "2026-11-11T00:00:00.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
     "lastSeenAt": "2026-12-06T05:03:12.650Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   },
   {
@@ -11321,6 +11358,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Tools-Development_JR2029508",
     "postedAt": "2026-11-13T00:00:00.000Z",
     "firstSeenAt": "2026-11-15T05:03:03.938Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -12411,6 +12450,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Material-Procurement-Manager_JR2030393-1",
     "postedAt": "2026-11-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -12819,7 +12860,7 @@
     "postedAt": "2026-12-02T00:00:00.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-06T05:03:12.650Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   },
   {
@@ -13148,6 +13189,22 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--UEFI-Firmware_JR2031189-1",
     "postedAt": "2026-12-04T00:00:00.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2031350",
+    "slug": "nvidia-senior-data-scientist-data-quality-and-ai-evaluation-jr2031350",
+    "company": "nvidia",
+    "title": "Senior Data Scientist, Data Quality and AI Evaluation",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": false,
+    "category": "data",
+    "descriptionHtml": "<p>At NVIDIA, we are building the next generation AI-native autonomous driving architecture — combining classical safety stacks, foundation models, and scalable AI systems into a unified production platform. Autonomous driving is entering a new era. Future AV systems will not be purely classical robotics stacks, nor purely end-to-end neural networks.   The future lies in the deep integration of classical safety architectures and large-scale AI-driven systems. If you want to work on problems that build the future of autonomous systems over the next decade, this is the place.</p><br /><p><b>What You’ll Be Doing:</b></p><ul><li>Define quality metrics and evaluation methods that reveal where auto-labeling pipelines succeed, fail, or regress.</li><li>Build and maintain human-verified golden datasets covering representative driving conditions, critical corner cases, historical failures, and new requirements.</li><li>Analyze large-scale sensor, camera and annotation data to identify root causes, discover systematic errors, and prioritize improvements with perception and auto-labeling engineers.</li><li>Develop automated approaches for failure clustering, similar-case discovery, and targeted selection of data for human correction.</li><li>Build statistically sound audits and experiments, establish release acceptance criteria, and communicate findings through clear dashboards and recommendations.</li><li>Partner with labeling operations to improve annotation guidelines, reviewer consistency, and the balance between quality, efficiency, and cost.</li></ul><br /><p><b>What We Need To See:</b></p><ul><li>Great foundations in statistics, experimental design, sampling, hypothesis testing, and uncertainty estimation, with practical experience evaluating machine learning systems and data quality.</li><li>Experience working on AI/LLM evaluation with proficiency in Python and SQL, including analyzing large datasets and building reproducible analytical workflows. Understanding of precision, recall, class imbalance, selection bias, data leakage, and evaluation across significant scenario groups.</li><li>Ability to distinguish reference-label defects from model errors and translate ambiguous quality concerns into measurable questions and actionable recommendations.</li><li>Strong communication and teamwork skills, with experience working across engineering, research, product, or operations teams.</li><li>12+ years of industry experience.</li><li>Bachelor degree (or equivalent experience) or Masters in statistics, mathematics, computer science, engineering, or a related quantitative field.</li></ul><br /><p><b>Ways To Stand Out from the Crowd:</b></p><ul><li>Background with autonomous driving, robotics, or computer vision, particularly camera and LiDAR data, 2D/3D annotations, multi-object tracking, occupancy, or temporal and cross-sensor consistency.</li><li>Experience designing human-in-the-loop labeling and audit workflows, measuring annotator agreement, or maintaining versioned benchmarks with protected evaluation sets.</li></ul><br /><p>#AutonomousVehicles</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />232,500 USD – 442,000 USD for Level 5; and 285,000 USD – 546,000 USD for Level 6.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until December 11, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Data-Scientist--Data-Quality-and-AI-Evaluation_JR2031350",
+    "postedAt": "2026-12-07T00:00:00.000Z",
+    "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "source": "workday"
   }
 ]

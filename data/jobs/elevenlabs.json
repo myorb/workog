@@ -7,7 +7,7 @@
     "locations": [
       "United States",
       "New York",
-      "London"
+      "San Francisco"
     ],
     "remote": true,
     "department": "Revenue",
@@ -107,28 +107,6 @@
     "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/2ae519e9-1068-423b-8e07-dfdebbdca7b4",
     "postedAt": "2026-10-04T19:09:07.422Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
-    "source": "ashby"
-  },
-  {
-    "id": "ashby:2d7f9a7c-a9e6-4877-bb38-34e4d989054c",
-    "slug": "elevenlabs-research-engineer-inference-2d7f9a7c-a9e6-4877-bb38-34e4d989054c",
-    "company": "elevenlabs",
-    "title": "Research Engineer - Inference",
-    "locations": [
-      "United Kingdom",
-      "United States",
-      "Poland",
-      "Bulgaria"
-    ],
-    "remote": true,
-    "department": "Research & Research Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<h2>About ElevenLabs</h2><p>ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p>We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.<br /><br />We have expanded from voice into three main platforms:</p><ul><li><p>ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.</p></li><li><p>ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.</p></li><li><p>ElevenAPI gives developers access to our leading AI audio foundational models.</p></li></ul><p>Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.</p><h2>How we work</h2><ul><li><p><strong>High-velocity: </strong>Rapid experimentation, lean autonomous teams, and minimal bureaucracy.</p></li><li><p><strong>Impact not job titles: </strong>We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.</p></li><li><p><strong>AI first:</strong> We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.</p></li><li><p><strong>Excellence everywhere: </strong>Everything we do should match the quality of our AI models.</p></li><li><p><strong>Global team: </strong>We prioritize your talent, not your location.</p></li></ul><h2>What we offer</h2><ul><li><p><strong>Innovative culture:</strong> You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.</p></li><li><p><strong>Growth paths: </strong>Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.</p></li><li><p><strong>Learning &amp; development</strong>: ElevenLabs proactively supports professional development through an annual discretionary stipend.</p></li><li><p><strong>Social travel</strong>: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.</p></li><li><p><strong>Annual team offsite: </strong>Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún</p></li><li><p><strong>Co-working</strong>: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.</p></li></ul><h2>About the role</h2><p>We are looking for a Research Engineer to join the research team at ElevenLabs, focused on deploying and optimizing our frontier AI models in production. The quality of our models only matters if they can be served fast, reliably, and at scale. You will own the systems that turn research breakthroughs into real-time products used by millions. You will thrive in this role if you enjoy:</p><ul><li><p>Deploying state-of-the-art models to production and owning the path from research checkpoint to serving infrastructure.</p></li><li><p>Optimizing inference performance across the stack, including latency, throughput, and cost, using techniques such as quantization, distillation, KV-cache optimization, batching strategies, and custom kernels.</p></li><li><p>Building and tuning high-performance serving systems for real-time, streaming workloads where every millisecond matters.</p></li><li><p>Creating tooling and infrastructure that lets researchers ship new models to production quickly, safely, and with confidence in their performance characteristics.</p></li></ul><h2>Requirements</h2><p>We do not require any formal certifications or degrees. Instead, we are seeking enthusiastic engineers who can showcase solving impressively hard problems with artifacts such as past projects, designs, or GitHub contributions. Ideally, you bring:</p><ul><li><p>Experience deploying and serving ML models in production, ideally for latency-sensitive or real-time applications.</p></li><li><p>Strong engineering skills in GPU programming and inference optimization (e.g., CUDA, Triton, TensorRT, or serving frameworks such as vLLM or SGLang).</p></li><li><p>The capacity to autonomously profile, diagnose, and eliminate bottlenecks across the serving stack, from model architecture to kernels to orchestration, and to build the tooling to measure it.</p></li></ul><h2>Location</h2><p>This role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.</p><p>#LI-Remote</p><p>We are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.</p>",
-    "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/2d7f9a7c-a9e6-4877-bb38-34e4d989054c",
-    "postedAt": "2026-08-28T10:12:39.272Z",
-    "firstSeenAt": "2026-11-03T15:13:06.901Z",
-    "lastSeenAt": "2026-11-21T05:03:24.558Z",
-    "closedAt": "2026-11-23T05:03:52.511Z",
     "source": "ashby"
   },
   {
@@ -921,6 +899,8 @@
     "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/70abac80-024e-4233-a7dc-667697f66976",
     "postedAt": "2026-12-03T12:54:45.641Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "ashby"
   },
   {
@@ -1129,6 +1109,8 @@
     "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/257f24da-83db-4bad-a6dc-37793a1a0bac",
     "postedAt": "2026-10-05T21:04:53.836Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "ashby"
   },
   {
@@ -1349,6 +1331,8 @@
     "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507",
     "postedAt": "2026-11-26T18:07:08.453Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "ashby"
   },
   {
@@ -1835,7 +1819,7 @@
     "category": "operations",
     "descriptionHtml": "<h2>About ElevenLabs</h2><p>ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p>We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.<br /><br />We have expanded from voice into three main platforms:</p><ul><li><p>ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.</p></li><li><p>ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.</p></li><li><p>ElevenAPI gives developers access to our leading AI audio foundational models.</p></li></ul><p>Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.</p><h2>How we work</h2><ul><li><p><strong>High-velocity: </strong>Rapid experimentation, lean autonomous teams, and minimal bureaucracy.</p></li><li><p><strong>Impact not job titles: </strong>We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.</p></li><li><p><strong>AI first:</strong> We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.</p></li><li><p><strong>Excellence everywhere: </strong>Everything we do should match the quality of our AI models.</p></li><li><p><strong>Global team: </strong>We prioritize your talent, not your location.</p></li></ul><h2>What we offer</h2><ul><li><p><strong>Innovative culture:</strong> You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.</p></li><li><p><strong>Growth paths: </strong>Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.</p></li><li><p><strong>Learning &amp; development</strong>: ElevenLabs proactively supports professional development through an annual discretionary stipend.</p></li><li><p><strong>Social travel</strong>: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.</p></li><li><p><strong>Annual team offsite: </strong>Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún</p></li><li><p><strong>Co-working</strong>: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.</p></li></ul><h2>About the role</h2><p>ElevenLabs is scaling fast – new enterprise customers, new products, new markets. The Billing Operations Specialist is the person who makes sure every deal that closes is reflected correctly in our systems.</p><p>This is an operational ownership role, sitting at the intersection of Sales, Customer Success, Finance, and Engineering – responsible for the full billing lifecycle of our enterprise accounts, from provisioning a new customer on day one to cleanly closing out a churned account. You'll resolve discrepancies before customers notice them, catch configuration drift before it becomes a revenue problem, and build the processes that make billing feel invisible to everyone else. You'll also work on projects and programs that evolve the sophistication of our billing processes and our tooling, and help with things like pricing migrations and other critical efforts.</p><p>The ideal person is someone who is obsessive about accuracy and automation, comfortable navigating ambiguity, and energized (not frustrated) by the complexity of managing billing at scale across thousands of accounts.</p><p>Provisioning</p><ul><li><p>Translate closed-won deals from Salesforce into correctly configured subscriptions in our billing platforms, such as Stripe – pricing plan, billing interval, contract start date, trial periods, discounts</p></li><li><p>Own the reconciliation between executed order forms and what's been requested for provisioning; work with Sales and Legal to resolve any gaps</p></li><li><p>Partner with Engineering to identify automation opportunities and build guardrails that make provisioning faster and more accurate over time</p></li></ul><p>Subscription &amp; account management</p><ul><li><p>Process mid-cycle changes and manage renewal mechanics – upgrades, downgrades, seat changes, plan switches, and so on.</p></li><li><p>Handle offboarding cleanly: close subscriptions, issue final invoices or credits, ensure no residual billing</p></li><li><p>Resolve invoice discrepancies raised by customers or flagged by the Customer Success team – incorrect amounts, missing credits, misapplied discounts</p></li></ul><p>Revenue integrity</p><ul><li><p>Run periodic audits of active subscriptions to verify billing matches contracted terms</p></li><li><p>Identify and remediate ghost subscriptions, duplicate customers, and orphaned invoices</p></li><li><p>Support month-end and quarter-end close by reconciling billing platforms with Finance's records</p></li><li><p>Surface pricing or configuration anomalies to relevant teams.</p></li></ul><h2>Requirements</h2><p><strong>Must-have</strong></p><ul><li><p>2-5 years in billing operations, revenue operations, finance operations or a similar role supporting B2B or enterprise customers (adjust the range for level)</p></li><li><p>Hands-on experience with a subscription billing platform, ideally Stripe Billing or similar (Chargebee, Zuora, Recurly), including subscriptions, invoices, credits, coupons and billing intervals</p></li><li><p>Experience turning closed-won deals and order forms into correct billing configurations (pricing plan, start date, trial, discounts)</p></li><li><p>Strong attention to detail and a record of catching discrepancies before customers do</p></li><li><p>Can read a contract or order form and spot gaps against what was requested for provisioning</p></li><li><p>Experience reconciling billing data to finance records, including supporting month-end or quarter-end close</p></li><li><p>Comfort working with Salesforce (or another CRM) as the source of truth for deals</p></li><li><p>Clear written communication and ability to work across Sales, Customer Success, Finance, Legal and Engineering</p></li><li><p>Comfortable with ambiguity and with managing a high volume of accounts without losing track</p></li></ul><p><strong>Strong plus</strong></p><ul><li><p>Experience with usage-based or hybrid pricing</p></li><li><p>Familiarity with SQL, spreadsheets at scale (pivots, lookups), or BI tools, for audits and reconciliation</p></li><li><p>Experience building automation or scripts, or partnering with Engineering on guardrails (APIs, webhooks, no-code tools)</p></li><li><p>Experience running subscription audits, such as finding ghost subscriptions, duplicate customers and orphaned invoices</p></li><li><p>Experience with pricing migrations or billing-system migrations</p></li><li><p>Exposure to ASC 606 or revenue recognition basics</p></li><li><p>Experience with a quote-to-cash stack (CPQ, contract management, ERP such as NetSuite)</p></li><li><p>Experience at a high-growth SaaS or AI company</p></li></ul><h2>Location</h2><p>This role is remote-first, so it can be executed from anywhere in the United States, APAC, or Europe. </p><p>#LI-remote</p><p><br />We are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.<br /><br />To find out how we use and protect your personal data during the hiring process, please see our <a href=\"https://elevenlabs.io/assets/pdf/candidate-privacy-notice.pdf\">Candidate Privacy Notice</a>.</p>",
     "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
-    "postedAt": "2026-11-30T20:13:57.547Z",
+    "postedAt": "2026-12-07T21:17:13.445Z",
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
     "source": "ashby"
   },
@@ -2288,6 +2272,8 @@
     "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/d7df0937-d88a-4cd1-8d7a-a38f176910d6",
     "postedAt": "2026-10-15T09:47:12.461Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
+    "lastSeenAt": "2026-12-07T05:03:37.194Z",
+    "missedRuns": 1,
     "source": "ashby"
   },
   {
