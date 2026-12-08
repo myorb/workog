@@ -333,6 +333,10 @@ export const es = {
     description: (k: number, name: string, cats: string[]) =>
       `${p(k, openJobs)} en ${name}${cats.length ? `: ${cats.join(", ")} y más` : ""}. Actualizado a diario.`,
     none: "No hay puestos abiertos en este momento.",
+    titleWith: (name: string, _board: boolean, tech?: string, place?: string) =>
+      `${tech ? `Empleos de ${tech}` : "Empleos"} en ${name}${place ? ` en ${place}` : ""}`,
+    descriptionWith: (k: number, name: string, _board: boolean, tech?: string, place?: string) =>
+      `${p(k, tech ? techJobs(tech) : openJobs)} en ${name}${place ? ` en ${place}` : ""}. Actualizado a diario.`,
   },
   locations: {
     title: "Empleos por ubicación",

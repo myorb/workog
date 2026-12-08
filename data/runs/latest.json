@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-08T05:03:15.413Z",
-  "finishedAt": "2026-12-08T05:05:58.198Z",
+  "startedAt": "2026-12-08T12:22:53.089Z",
+  "finishedAt": "2026-12-08T12:43:52.217Z",
   "sources": [
     {
       "company": "adobe",
@@ -738,6 +738,18 @@
       "broken": false
     },
     {
+      "company": "samsung",
+      "source": "workday",
+      "status": "ok",
+      "fetched": 586,
+      "invalid": 0,
+      "open": 586,
+      "new": 586,
+      "closed": 0,
+      "fallbackStreak": 0,
+      "broken": false
+    },
+    {
       "company": "sana",
       "source": "oracle",
       "status": "ok",
@@ -785,6 +797,18 @@
       "closed": 0,
       "fallbackStreak": 5,
       "broken": true
+    },
+    {
+      "company": "siemens",
+      "source": "avature",
+      "status": "ok",
+      "fetched": 4156,
+      "invalid": 0,
+      "open": 4156,
+      "new": 4156,
+      "closed": 0,
+      "fallbackStreak": 0,
+      "broken": false
     },
     {
       "company": "spotify",

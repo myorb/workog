@@ -13,6 +13,12 @@ export const cityUrl = (country: string, city: string) => `/locations/${country}
 export const technologyUrl = (tech: string, country?: string, city?: string) =>
   ["/technologies", tech, country, city].filter(Boolean).join("/");
 export const employmentUrl = (type: string) => `/employment/${type}`;
+export const companyUrl = (company: string) => `/companies/${company}`;
+/** A company's jobs in one city */
+export const companyCityUrl = (company: string, country: string, city: string) => `${companyUrl(company)}/locations/${country}/${city}`;
+/** A company's jobs with one technology, everywhere or in one city */
+export const companyTechnologyUrl = (company: string, tech: string, country?: string, city?: string) =>
+  [companyUrl(company), "technologies", tech, country, city].filter(Boolean).join("/");
 export const remoteUrl = (country?: string) => ["/remote", country].filter(Boolean).join("/");
 /** Sections of jobs picked by the kind of role rather than a tag: /management, /marketing */
 export type RoleSlug = "management" | "marketing";
@@ -51,8 +57,8 @@ export const technologyLinks = (counts: Map<string, number>, href: (slug: string
 export const employmentLinks = (counts: Map<string, number>, lang: Lang = defaultLang) =>
   linksFor(employmentTypes.map((slug) => ({ slug, name: t(lang).employment.types[slug] })), counts, (e) => employmentUrl(e.slug));
 
-export const companyLinks = (counts: Map<string, number>, companies: { key: string; name: string }[]) =>
-  linksFor(companies.map((c) => ({ slug: c.key, name: c.name })), counts, (c) => `/companies/${c.slug}`);
+export const companyLinks = (counts: Map<string, number>, companies: { key: string; name: string }[], href: (key: string) => string = companyUrl) =>
+  linksFor(companies.map((c) => ({ slug: c.key, name: c.name })), counts, (c) => href(c.slug));
 
 export const specialtyLinks = (counts: Map<string, number>, lang: Lang = defaultLang, href: (slug: string) => string = specialtyUrl) =>
   linksFor(specialties.map((slug) => ({ slug, name: t(lang).medicine.specialties[slug] ?? slug })), counts, (s) => href(s.slug));

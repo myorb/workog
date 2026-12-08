@@ -35,3 +35,20 @@ test("lists fallbacks and escalates broken sources", () => {
   expect(text).toContain("3 runs in a row");
   expect(text).not.toContain("healthy");
 });
+
+test("only and skip pick the sources a partial run reports", () => {
+  const run = {
+    startedAt: "2026-12-08T06:00:00.000Z",
+    sources: [source("siemens", { status: "fallback", reason: "fetch failed: HTTP 406", fallbackStreak: 1 }), source("intel", { status: "fallback", fallbackStreak: 2 })],
+  };
+  const only = formatRunAlert(run, { only: new Set(["siemens"]) })!;
+  expect(only).toContain("1 source(s) fell back");
+  expect(only).toContain("⚠️ siemens");
+  expect(only).not.toContain("intel");
+  const skip = formatRunAlert(run, { skip: new Set(["siemens"]) })!;
+  expect(skip).toContain("⚠️ intel");
+  expect(skip).not.toContain("siemens");
+  expect(formatRunAlert(run, { only: new Set(["figma"]) })).toBeUndefined();
+  // empty sets, as when neither argument is given, filter nothing
+  expect(formatRunAlert(run, { only: new Set(), skip: new Set() })).toContain("2 source(s) fell back");
+});

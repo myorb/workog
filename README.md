@@ -129,12 +129,12 @@ The rest of this file is for developers. A daily pipeline fetches open jobs from
 
 ```bash
 bun install
-bun run fetch            # fetch all companies into data/ (or: bun run fetch figma stripe)
+bun run fetch            # fetch all companies into data/ (or: bun run fetch figma stripe; --skip=siemens leaves companies out)
 bun run build            # pre-render the site into dist/
 bun run preview          # serve dist/ on localhost:4321
 bun test                 # pipeline unit tests
 bun run check            # type-check Astro pages and scripts
-bun run alert            # send a webhook alert for sources that fell back in the last run
+bun run alert            # send a webhook alert for sources that fell back in the last run (or: --only=siemens, --skip=siemens)
 bun run geocode          # add coordinates for new medical job places to data/geo/places.json (or: --retry the misses)
 bun run snapshot         # rewrite today's data/history snapshot (or: bun run snapshot 2026-11-02)
 bun run ping             # tell search engines about the last run's job changes once it's live (or: --no-wait)
@@ -148,10 +148,13 @@ EURES_MAX_DETAILS=20000 bun run fetch eures  # one-off backfill of EURES job tex
 
 | Workflow | Trigger | Does |
 | --- | --- | --- |
-| `.github/workflows/daily.yml` | 05:00 UTC daily, or "Run workflow" | fetch → commit `data/` → alert; then, in a second job, wait for the deploy → ping search engines |
+| `.github/workflows/daily.yml` | 05:00 UTC daily, or "Run workflow" | fetch every source but Siemens → commit `data/` → alert; then, in a second job, wait for the deploy → ping search engines |
+| `.github/workflows/siemens.yml` | 06:00 UTC daily, or "Run workflow" | the same for Siemens alone, whose fetch takes 10–20 minutes |
 | DigitalOcean App Platform (`.do/app.yaml`) | push to `main` | test → build → deploy, via `Dockerfile` |
 
 App Platform watches `main` through its GitHub app, so the daily data commit deploys the same way a developer push does. A failing `bun test` fails the App Platform build, and the previous deployment keeps serving.
+
+**Two workflows.** The daily update runs `bun run fetch --skip=siemens` and the Siemens update `bun run fetch siemens`, so the other sources are committed and deployed without waiting for Siemens. They share one concurrency group: the Siemens update waits until the daily one, its deploy and its ping are done, and the two never push at once. Each commit deploys the site, so most days deploy twice. A run of some companies keeps the last status of the others in `data/runs/latest.json`, so each workflow alerts only for its own sources (`bun run alert --skip=siemens`, `bun run alert --only=siemens`). To move another slow source out, add it to `--skip` and give it a workflow like `siemens.yml`.
 
 **Stopping early.** `scripts/fetch.ts` sets the step output `changed`, ignoring `lastSeenAt` because it moves on every run. When nothing else changed, the run stops before committing, so nothing is deployed. On those days the committed `data/runs/seen.json` and the site's "last updated" time stay at the last run that changed something.
 
@@ -197,7 +200,7 @@ To roll back, roll back to an earlier deployment in the App Platform dashboard, 
 | `data/history/<date>.json` | Snapshot of open jobs at the end of each day, by company, function, country, city, technology and employment type; feeds the movers, remote-share and per-function trends on `/analytics` and one permanent page per day under `/analytics/history` |
 | `data/history/medicine/<date>.json` | The same for medical jobs, by specialty, career level, country, German state and hospital; feeds the 30-day changes on the `/medicine` pages and the medical reports |
 | `scripts/fetch.ts` | Pipeline: fetch → normalize → validate → merge → write |
-| `scripts/fetchers/` | One module per source: `greenhouse.ts`, `ashby.ts`, `lever.ts`, `smartrecruiters.ts`, `workday.ts`, `eightfold.ts`, `amazon.ts`, `arbeitnow.ts`, `arbeitsagentur.ts` and `workingnomads.ts` (JSON APIs), `weworkremotely.ts` (RSS), `apple.ts` and `google.ts` (read the JSON their search pages embed); `http.ts` has the shared retrying client and `mapLimit` for bounded parallel requests |
+| `scripts/fetchers/` | One module per source: `greenhouse.ts`, `ashby.ts`, `lever.ts`, `smartrecruiters.ts`, `workday.ts`, `eightfold.ts`, `amazon.ts`, `arbeitnow.ts`, `arbeitsagentur.ts` and `workingnomads.ts` (JSON APIs), `weworkremotely.ts` (RSS), `apple.ts` and `google.ts` (read the JSON their search pages embed), `avature.ts` (reads the search and job pages' HTML); `http.ts` has the shared retrying client and `mapLimit` for bounded parallel requests |
 | `src/lib/schema.ts` | zod schemas for Job, CompanyConfig and runs |
 | `src/lib/jobs.ts` | The only data-access module pages use |
 | `src/lib/job-files.ts` | Reads and writes `data/jobs` and `data/runs/seen.json`, for the pipeline and the site |
@@ -223,6 +226,7 @@ Search results have no description, so the fetcher reads each new job's details 
 - `/sitemap.xml` is a sitemap index. `/sitemap-pages-<n>.xml` lists the browse pages in every language, each with `hreflang` alternates; `/sitemap-jobs-<n>.xml` lists the open job pages. Each file holds at most 10,000 URLs.
 - Job pages carry JobPosting markup with `validThrough` set to 30 days after the job was last seen, so postings expire from Google for Jobs if the pipeline stops or stops checking a job (a capped company's job outside its newest `maxJobs`).
 - Crosslinks: hub pages list only the newest 50 jobs, so each job page links to the next 5 open jobs on its team (same company and category) and in its place (first city, else country, else remote), wrapping around (`src/lib/related.ts`). Every open job is then linked from at least one other page. Job pages also link to their technology, place and employment hubs; hub pages link to the companies hiring there, related technologies and the country's other cities.
+- Company filter pages: a company's jobs in one city, with one technology, or both, at `/companies/<key>/locations/<country>/<city>`, `/companies/<key>/technologies/<tech>` and `/companies/<key>/technologies/<tech>/<country>/<city>` (`src/lib/company-pages.ts`). Only combinations with open jobs get a page, about 7,500 per language, and the ones with fewer than 5 jobs are `noindex`. The company page links its cities and technologies to them, and a city or technology page links each company hiring there to that company's page for it.
 - `scripts/ping.ts` polls `/version.json` until the site serves the new run, then sends the changed job URLs to IndexNow (key file `public/bf6f1d24d876292da4961a3ae984ea98.txt`) and to the Google Indexing API. Google's default quota is 200 URLs a day: new jobs go first, then closed ones (`URL_UPDATED`, since the page is now `noindex`), then ones dropped after the 14-day retention, whose pages are gone and whose records are in the archive (`URL_DELETED`). A failed ping is logged and doesn't fail the workflow.
 
 ### MCP server
@@ -263,6 +267,7 @@ Add an entry to `data/companies.json`, then run `bun run fetch <key>`. Each sour
 | `smartrecruiters` | `boardToken` | `jobs.smartrecruiters.com/<CompanyIdentifier>`, case-sensitive |
 | `workday` | `careersUrl` | the public site, e.g. `https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite` |
 | `eightfold` | `careersUrl` | the public site with its domain, e.g. `https://explore.jobs.netflix.net/careers?domain=netflix.com` |
+| `avature` | `careersUrl` | the portal up to its name, e.g. `https://jobs.siemens.com/en_US/externaljobs` |
 
 | `arbeitnow`, `weworkremotely`, `workingnomads` | `"board": true` | none; see below |
 
@@ -273,6 +278,8 @@ Three open job boards are fetched as well: Arbeitnow (its free JSON API, about 4
 Most other boards, such as Indeed, LinkedIn, StepStone and XING, have no public feed or forbid scraping. Adzuna, Jooble and Careerjet need an API key. Remotive's free API forbids passing its jobs on to Google Jobs, which the JobPosting markup does. A job a board lists may also be on a tracked company's own board; such duplicates aren't merged.
 
 SmartRecruiters, Workday and Eightfold leave descriptions out of their search results, so these fetchers make one request per job, a few at a time (`mapLimit`). Workday counts no more than 2,000 results per search, so a bigger site is fetched one value of a facet (job family, location) at a time, picking the facet that covers the most jobs with every value under 2,000.
+
+Avature (Siemens) has no API: the fetcher reads the portal's search pages, 6 jobs each, and one page per new job. The portal answers a burst of a few thousand requests with HTTP 406 for every page, so requests go out 2–3 at a time and a run reads at most 600 new job pages; the first runs leave the rest listed without text for the next ones to fill (`AVATURE_MAX_DETAILS=5000 bun run fetch siemens` for a one-off backfill, at the risk of being refused). A search stops at about 2,000 results, and its filters only work through the page's scripts, so a bigger portal is searched once per combination of keywords ("experience AND NOT engineering", "NOT experience AND NOT engineering", …). Each job matches exactly one combination, and a combination that still reaches the cap gets one more keyword from `SPLIT_WORDS`. As a check, the jobs on the first and last pages of the plain search must be among the ones found; if not, or if the keywords run out, the fetch fails and Siemens falls back to yesterday's data. Avature portals are themed per customer, so another one may need its own page patterns. The Siemens portal also lists Siemens Energy's jobs, about 1 in 20; they are filed under Siemens too.
 
 Microsoft and Meta aren't covered: their careers APIs refuse anonymous requests.
 

@@ -337,6 +337,10 @@ export const de = {
     description: (k: number, name: string, cats: string[]) =>
       `${p(k, openJobs)} bei ${name}${cats.length ? ` in ${cats.join(", ")} und mehr` : ""}. Täglich aktualisiert.`,
     none: "Derzeit keine offenen Stellen.",
+    titleWith: (name: string, board: boolean, tech?: string, place?: string) =>
+      `${tech ? `${tech}-Jobs` : "Jobs"} ${board ? "auf" : "bei"} ${name}${place ? ` in ${place}` : ""}`,
+    descriptionWith: (k: number, name: string, board: boolean, tech?: string, place?: string) =>
+      `${p(k, tech ? techJobs(tech) : openJobs)} ${board ? "auf" : "bei"} ${name}${place ? ` in ${place}` : ""}. Täglich aktualisiert.`,
   },
   locations: {
     title: "Jobs nach Standort",

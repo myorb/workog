@@ -294,6 +294,8 @@ export async function getJobsByLocation(location: string): Promise<Job[]> {
 }
 
 export interface JobFilter {
+  /** a company's key */
+  company?: string;
   country?: string;
   city?: string;
   technology?: string;
@@ -336,6 +338,7 @@ export function tagsOf(job: Job): JobTags {
 export function matches(job: Job, filter: JobFilter): boolean {
   const tags = tagsOf(job);
   return (
+    (!filter.company || job.company === filter.company) &&
     (!filter.country || tags.countries.has(filter.country)) &&
     (!filter.city || tags.cities.has(filter.city)) &&
     (!filter.technology || tags.technologies.has(filter.technology)) &&
@@ -354,6 +357,7 @@ const getTagIndex = () =>
     indexJobs(jobs, (job) => {
       const tags = tagsOf(job);
       return [
+        `company:${job.company}`,
         ...[...tags.countries].map((s) => `country:${s}`),
         ...[...tags.cities].map((s) => `city:${s}`),
         ...[...tags.technologies].map((s) => `technology:${s}`),
@@ -370,6 +374,7 @@ const getTagIndex = () =>
 export async function getJobsWhere(filter: JobFilter): Promise<Job[]> {
   const pool =
     candidates(await getTagIndex(), [
+      key("company", filter.company),
       key("country", filter.country),
       key("city", filter.city),
       key("technology", filter.technology),

@@ -7,7 +7,7 @@ import JobList from "../../../../components/JobList.astro";
 import TagLinks from "../../../../components/TagLinks.astro";
 import { countTags, getCompanies, getJobsWhere } from "../../../../lib/jobs.ts";
 import { technologies } from "../../../../lib/technologies.ts";
-import { cityLinks, companyCounts, companyLinks, countryLinks, remoteTechnologyUrl, technologyLinks, technologyUrl } from "../../../../lib/links.ts";
+import { cityLinks, companyCounts, companyLinks, companyTechnologyUrl, countryLinks, remoteTechnologyUrl, technologyLinks, technologyUrl } from "../../../../lib/links.ts";
 import { getLang, localizePath, t, withLangs } from "../../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT, isThin } from "../../../../lib/constants.ts";
 
@@ -23,7 +23,8 @@ const countries = countryLinks(counts.countries, (c) => technologyUrl(tech.slug,
 const cities = cityLinks(counts.cities, (country, city) => technologyUrl(tech.slug, country, city)).slice(0, 24);
 // technologies that appear in the same jobs
 const related = technologyLinks(new Map([...counts.technologies].filter(([slug]) => slug !== tech.slug))).slice(0, 12);
-const companies = companyLinks(companyCounts(jobs), await getCompanies());
+// each company's jobs with this technology, which is what its count says
+const companies = companyLinks(companyCounts(jobs), await getCompanies(), (key) => companyTechnologyUrl(key, tech.slug));
 const remote = jobs.filter((j) => j.remote).length;
 ---
 

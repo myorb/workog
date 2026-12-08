@@ -336,6 +336,11 @@ export const en = {
     description: (k: number, name: string, cats: string[]) =>
       `${p(k, openJobs)} at ${name}${cats.length ? ` in ${cats.join(", ")}` : ""} and more. Updated daily.`,
     none: "No open positions right now.",
+    // a company's jobs narrowed by technology, city or both; one of the two is always set, and a job board takes "on"
+    titleWith: (name: string, board: boolean, tech?: string, place?: string) =>
+      tech ? `${tech} jobs ${board ? "on" : "at"} ${name}${place ? ` in ${place}` : ""}` : `${name} jobs in ${place}`,
+    descriptionWith: (k: number, name: string, board: boolean, tech?: string, place?: string) =>
+      `${p(k, tech ? { one: `open ${tech} job`, other: `open ${tech} jobs` } : openJobs)} ${board ? "on" : "at"} ${name}${place ? ` in ${place}` : ""}. Updated daily.`,
   },
   locations: {
     title: "Jobs by location",

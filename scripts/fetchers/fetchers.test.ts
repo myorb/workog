@@ -4,6 +4,7 @@ import { arbeitnow } from "./arbeitnow.ts";
 import { arbeitsagentur, hasOwnSource, textToHtml } from "./arbeitsagentur.ts";
 import { ashby } from "./ashby.ts";
 import { asklepios, asklepiosLocations } from "./asklepios.ts";
+import { avature, parseDate, parseDetail as parseAvatureDetail, parseList as parseAvatureList, parsePaging, queryOf, splitTerms } from "./avature.ts";
 import { parsePosting } from "./jobposting.ts";
 import { eightfold } from "./eightfold.ts";
 import { applyLinkOf, euresLocations, searchCountry, type Search } from "./eures.ts";
@@ -715,5 +716,85 @@ describe("kvb", () => {
     expect(html).toContain("12 Monate");
     expect(html).toContain("01.09.2027");
     expect(html).toContain("<p>Moderne Praxis</p><p>Team</p>");
+  });
+});
+
+describe("avature", () => {
+  const row = (id: string, title: string, place: string) => `<article class="article article--result 1" id="article--1">
+    <h3 class="title"><a class="link" href="https://jobs.x.com/en_US/externaljobs/JobDetail/${id}" data-au="ag-a-10">
+      ${title}
+    </a></h3>
+    <span class="list-item-location">${place}</span> <span class="list-item-jobId">Job ID: ${id}</span> <span class="list-item-family">Research & Development</span>
+    <a href="https://wa.me?text=https%3A%2F%2Fjobs.x.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F${id}">Share</a></article>`;
+  const city = `<span class="list-item-jobCity">Gurugram</span><span class="separator">, </span><span class="list-item-jobState">Haryana</span><span class="separator">, </span><span class="list-item-jobCountry">India</span>`;
+  const list = `${row("532028", "Gas Turbine R&amp;D - Mechanical Engineer", city)}${row("531996", "Werkstudent (w/m/d)", "")}${row("532028", "Again", city)}
+    <a href="https://jobs.x.com/en_US/externaljobs/SearchJobs/?folderRecordsPerPage=6&amp;folderOffset=6">Next</a>`;
+
+  const detail = `<article class="article article--details regular-fields--cols-2Z" ><div class="article__content__view">
+      <div class="article__content__view__field "><div class="article__content__view__field__label" >\nPosted since\n</div>
+        <div class="article__content__view__field__value">\n08-Dec-2026\n</div></div>
+      <div class="article__content__view__field "><div class="article__content__view__field__label" >Work mode</div>
+        <div class="article__content__view__field__value">Remote only</div></div>
+      <div class="article__content__view__field tf_locations"><div class="article__content__view__field__label" >Location(s)</div>
+        <div class="article__content__view__field__value"><ul class="list"><li class="list__item">\nGurugram - Haryana - India\n</li><li class="list__item">Baden-Baden - Germany</li></ul></div></div>
+    </div></article>
+    <article class="article article--details " ><div class="article__content__view__field__value"><div style="display: inline;"><p><strong>Your role</strong></p><p>Design it.</p></div></div></article>
+    <article class="article article--actions"><a href="/apply">Apply</a></article>`;
+
+  test("parseList reads each job once, with its place and field of work", () => {
+    expect(parseAvatureList(list)).toEqual([
+      { id: "532028", title: "Gas Turbine R&D - Mechanical Engineer", url: "https://jobs.x.com/en_US/externaljobs/JobDetail/532028", location: "Gurugram, Haryana, India", family: "Research & Development" },
+      { id: "531996", title: "Werkstudent (w/m/d)", url: "https://jobs.x.com/en_US/externaljobs/JobDetail/531996", location: undefined, family: "Research & Development" },
+    ]);
+  });
+
+  test("parsePaging reads the parameter names and page size from the next-page link", () => {
+    expect(parsePaging(list)).toEqual({ prefix: "folder", size: 6 });
+    expect(parsePaging(row("1", "Only page", ""))).toBeUndefined();
+  });
+
+  test("parseDetail reads the fields, the places and the text", () => {
+    expect(parseAvatureDetail(detail)).toEqual({
+      fields: { "Posted since": "08-Dec-2026", "Work mode": "Remote only" },
+      locations: ["Gurugram, Haryana, India", "Baden-Baden, Germany"],
+      descriptionHtml: "<p><strong>Your role</strong></p><p>Design it.</p>",
+    });
+  });
+
+  test("parseDate reads the portal's day-month-year dates", () => {
+    expect(parseDate("08-Dec-2026")).toBe("2026-12-08T00:00:00.000Z");
+    expect(parseDate("soon")).toBeUndefined();
+    expect(parseDate(undefined)).toBeUndefined();
+  });
+
+  test("splitTerms starts with two words, then adds one at a time, until none is left", () => {
+    const words = ["a", "b", "c"];
+    expect(splitTerms([], words)!.map(queryOf)).toEqual(["a AND b", "a AND NOT b", "NOT a AND b", "NOT a AND NOT b"]);
+    const deeper = splitTerms([{ word: "a", has: true }, { word: "b", has: false }], words)!;
+    expect(deeper.map(queryOf)).toEqual(["a AND NOT b AND c", "a AND NOT b AND NOT c"]);
+    expect(splitTerms(deeper[0]!, words)).toBeUndefined();
+    expect(splitTerms([], ["a"])).toBeUndefined();
+  });
+
+  test("normalize uses the job's page when it was read, and the stored job when it wasn't", () => {
+    const siemens = company({ key: "siemens", name: "Siemens" });
+    const listing = parseAvatureList(list)[0]!;
+    const job = avature.normalize({ ...listing, detail: parseAvatureDetail(detail) }, siemens);
+    expect(job).toMatchObject({
+      id: "avature:siemens:532028",
+      originalId: "532028",
+      title: "Gas Turbine R&D - Mechanical Engineer",
+      locations: ["Gurugram, Haryana, India", "Baden-Baden, Germany"],
+      remote: true,
+      department: "Research & Development",
+      category: "engineering",
+      applyUrl: "https://jobs.x.com/en_US/externaljobs/JobDetail/532028",
+      postedAt: "2026-12-08T00:00:00.000Z",
+    });
+    const previous = { ...job, slug: "siemens-x-532028", firstSeenAt: "2026-12-08T05:00:00.000Z", lastSeenAt: "2026-12-08T05:00:00.000Z" };
+    const again = avature.normalize({ ...listing, title: "Design Engineer II", previous }, siemens);
+    expect(again).toMatchObject({ title: "Design Engineer II", locations: job.locations, remote: true, descriptionHtml: job.descriptionHtml, postedAt: job.postedAt });
+    // listed, but its page failed: no text yet, and the place the results show
+    expect(avature.normalize(listing, siemens)).toMatchObject({ descriptionHtml: "", locations: ["Gurugram, Haryana, India"], remote: false });
   });
 });

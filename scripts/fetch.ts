@@ -9,6 +9,7 @@
  *   bun scripts/fetch.ts            # all companies
  *   bun scripts/fetch.ts figma      # only the listed company keys
  *   bun scripts/fetch.ts --all      # ignore maxJobs and fetch every job
+ *   bun scripts/fetch.ts --skip=siemens  # every company but these keys, which have a workflow of their own
  *
  * A source that fails or fails a sanity check keeps yesterday's file and is
  * reported as "fallback"; that never fails the process. Every write is staged
@@ -52,6 +53,7 @@ import { apple } from "./fetchers/apple.ts";
 import { arbeitnow } from "./fetchers/arbeitnow.ts";
 import { arbeitsagentur } from "./fetchers/arbeitsagentur.ts";
 import { ashby } from "./fetchers/ashby.ts";
+import { avature } from "./fetchers/avature.ts";
 import { asklepios } from "./fetchers/asklepios.ts";
 import { eightfold } from "./fetchers/eightfold.ts";
 import { eures } from "./fetchers/eures.ts";
@@ -72,6 +74,7 @@ import { weworkremotely } from "./fetchers/weworkremotely.ts";
 import { workday } from "./fetchers/workday.ts";
 import { workingnomads } from "./fetchers/workingnomads.ts";
 import { mapLimit, requestStats } from "./fetchers/http.ts";
+import { listArg } from "./args.ts";
 import { writeSnapshot } from "./snapshot.ts";
 import type { Fetcher, NormalizedJob } from "./fetchers/types.ts";
 
@@ -107,6 +110,7 @@ const fetchers: Record<string, Fetcher<any>> = {
   [smartrecruiters.name]: smartrecruiters,
   [workday.name]: workday,
   [eightfold.name]: eightfold,
+  [avature.name]: avature,
   [arbeitnow.name]: arbeitnow,
   [arbeitsagentur.name]: arbeitsagentur,
   [helios.name]: helios,
@@ -366,13 +370,19 @@ async function fetchAllWithProgress(
 
 const statusKey = (s: SourceRun | undefined) => (s ? `${s.status}|${s.fallbackStreak}|${s.broken}` : "");
 
+/** The companies a run fetches: the keys the arguments list, or every company, without the ones in --skip. */
+export function selectCompanies<T extends { key: string }>(companies: T[], args: string[]): T[] {
+  const only = new Set(args.filter((a) => !a.startsWith("--")));
+  const skip = listArg(args, "skip");
+  return companies.filter((c) => (only.size === 0 || only.has(c.key)) && !skip.has(c.key));
+}
+
 async function main() {
   const startedAt = new Date().toISOString();
   const args = process.argv.slice(2);
   const all = args.includes("--all");
-  const only = new Set(args.filter((a) => !a.startsWith("--")));
   const allCompanies = z.array(CompanyConfigSchema).parse(await readJson(join(DATA_DIR, "companies.json"), []));
-  const companies = allCompanies.filter((c) => only.size === 0 || only.has(c.key));
+  const companies = selectCompanies(allCompanies, args);
 
   const leftovers = await clearStaged(DATA_DIR);
   if (leftovers.length) console.warn(`Removed ${leftovers.length} staged file(s) left by a run that didn't finish`);

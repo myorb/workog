@@ -7,7 +7,7 @@ import TagLinks from "../../../../components/TagLinks.astro";
 import { countTags, getCompanies, getJobsWhere, getTagCounts } from "../../../../lib/jobs.ts";
 import { getRolePageCounts } from "../../../../lib/role-pages.ts";
 import { cities, getCountry } from "../../../../lib/places.ts";
-import { cityLinks, cityUrl, companyCounts, companyLinks, countryUrl, roleUrl, technologyLinks, technologyUrl } from "../../../../lib/links.ts";
+import { cityLinks, cityUrl, companyCityUrl, companyCounts, companyLinks, countryUrl, roleUrl, technologyLinks, technologyUrl } from "../../../../lib/links.ts";
 import { countryName, getLang, t, withLangs } from "../../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT, isThin } from "../../../../lib/constants.ts";
 
@@ -27,7 +27,8 @@ const name = countryName(country, lang);
 const jobs = await getJobsWhere({ city: city.slug });
 const counts = await countTags(jobs);
 const techs = technologyLinks(counts.technologies, (t) => technologyUrl(t, country.slug, city.slug));
-const companies = companyLinks(companyCounts(jobs), await getCompanies());
+// each company's jobs in this city, which is what its count says
+const companies = companyLinks(companyCounts(jobs), await getCompanies(), (key) => companyCityUrl(key, country.slug, city.slug));
 // the country's other cities, so city pages link to each other and not only up to the country
 const nearby = cityLinks((await getTagCounts()).cities, undefined, country.slug)
   .filter((l) => l.href !== cityUrl(country.slug, city.slug))

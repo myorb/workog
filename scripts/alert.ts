@@ -3,6 +3,8 @@
  *
  *   bun scripts/alert.ts                  # report fallback sources from runs/latest.json
  *   bun scripts/alert.ts "Build failed"   # send this message instead
+ *   bun scripts/alert.ts --only=siemens   # report these sources only, after a run of just them
+ *   bun scripts/alert.ts --skip=siemens   # leave these out: a run that skipped them still carries their last status
  *
  * Telegram: use https://api.telegram.org/bot<token>/sendMessage?chat_id=<id>
  * Without ALERT_WEBHOOK_URL the alert is only printed.
@@ -10,9 +12,16 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { type Run, RunSchema } from "../src/lib/schema.ts";
+import { listArg } from "./args.ts";
 
-export function formatRunAlert(run: Pick<Run, "startedAt" | "sources">): string | undefined {
-  const fallbacks = run.sources.filter((s) => s.status === "fallback");
+/** Which sources an alert covers; a partial run's runs/latest.json also holds the last status of the sources it skipped. */
+export interface AlertFilter {
+  only?: ReadonlySet<string>;
+  skip?: ReadonlySet<string>;
+}
+
+export function formatRunAlert(run: Pick<Run, "startedAt" | "sources">, { only, skip }: AlertFilter = {}): string | undefined {
+  const fallbacks = run.sources.filter((s) => s.status === "fallback" && (!only?.size || only.has(s.company)) && !skip?.has(s.company));
   if (!fallbacks.length) return undefined;
   const lines = fallbacks.map((s) => {
     const label = s.broken ? `🚨 BROKEN ${s.company}` : `⚠️ ${s.company}`;
@@ -48,14 +57,15 @@ async function send(text: string): Promise<void> {
 }
 
 async function main() {
-  const message = process.argv.slice(2).join(" ");
+  const args = process.argv.slice(2);
+  const message = args.filter((a) => !/^--(only|skip)=/.test(a)).join(" ");
   let text: string | undefined;
   if (message) {
     text = message;
   } else {
     const file = join(import.meta.dirname, "..", "data", "runs", "latest.json");
     const run = RunSchema.parse(JSON.parse(await readFile(file, "utf8")));
-    text = formatRunAlert(run);
+    text = formatRunAlert(run, { only: listArg(args, "only"), skip: listArg(args, "skip") });
   }
   if (!text) {
     console.log("All sources ok, no alert.");

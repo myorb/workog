@@ -330,6 +330,10 @@ export const uk = {
     description: (k: number, name: string, cats: string[]) =>
       `${name}: ${p(k, openJobs)}${cats.length ? ` (${cats.join(", ")} та інше)` : ""}. Щоденне оновлення.`,
     none: "Наразі відкритих вакансій немає.",
+    titleWith: (name: string, _board: boolean, tech?: string, place?: string) =>
+      tech ? `Вакансії з ${tech}: ${[name, place].filter(Boolean).join(", ")}` : `Вакансії ${name}: ${place}`,
+    descriptionWith: (k: number, name: string, _board: boolean, tech?: string, place?: string) =>
+      `${[tech, name, place].filter(Boolean).join(", ")}: ${p(k, openJobs)}. Щоденне оновлення.`,
   },
   locations: {
     title: "Вакансії за локацією",

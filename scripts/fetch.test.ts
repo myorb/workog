@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 import type { Job, SourceRun } from "../src/lib/schema.ts";
 import type { NormalizedJob } from "./fetchers/types.ts";
 import { partOf } from "../src/lib/job-files.ts";
-import { CLOSE_AFTER_MISSES, fetchOrder, jobsChanged, mergeJobs, recordHistory, sanityCheck } from "./fetch.ts";
+import { CLOSE_AFTER_MISSES, fetchOrder, jobsChanged, mergeJobs, recordHistory, sanityCheck, selectCompanies } from "./fetch.ts";
 
 const day = (n: number) => new Date(Date.UTC(2026, 10, n)).toISOString();
 
@@ -223,5 +223,23 @@ describe("fetchOrder", () => {
     );
     const order = fetchOrder(["small", "brand-new", "mid", "amazon", "another-new"].map(company), prev);
     expect(order.map((c) => c.key)).toEqual(["amazon", "mid", "small", "another-new", "brand-new"]);
+  });
+});
+
+describe("selectCompanies", () => {
+  const companies = [{ key: "figma" }, { key: "siemens" }, { key: "stripe" }];
+  const keys = (args: string[]) => selectCompanies(companies, args).map((c) => c.key);
+
+  test("fetches every company, or only the listed ones", () => {
+    expect(keys([])).toEqual(["figma", "siemens", "stripe"]);
+    expect(keys(["--all"])).toEqual(["figma", "siemens", "stripe"]);
+    expect(keys(["stripe", "figma"])).toEqual(["figma", "stripe"]);
+  });
+
+  test("--skip leaves companies out", () => {
+    expect(keys(["--skip=siemens", "--all"])).toEqual(["figma", "stripe"]);
+    expect(keys(["--skip=siemens,figma"])).toEqual(["stripe"]);
+    expect(keys(["--skip=siemens", "siemens", "stripe"])).toEqual(["stripe"]);
+    expect(keys(["--skip="])).toEqual(["figma", "siemens", "stripe"]);
   });
 });

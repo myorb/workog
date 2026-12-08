@@ -1,0 +1,86 @@
+name: Siemens update
+
+# Siemens' careers site has no API and answers slowly: a run takes 10-20
+# minutes for about 1,300 requests (scripts/fetchers/avature.ts). It runs apart
+# from the daily update, which skips it, so the other sources don't wait for it.
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # 06:00 UTC, after the daily update; waits for it if it is still running
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Shared with daily.yml, so the two never fetch, commit or wait for a deploy at the same time
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      changed: ${{ steps.fetch.outputs.changed }}
+    env:
+      ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+
+      - run: bun install --frozen-lockfile
+
+      - name: Fetch Siemens jobs
+        id: fetch
+        run: bun run fetch siemens
+
+      # DigitalOcean App Platform rebuilds and deploys the site on every push to
+      # main (see .do/app.yaml), so this job only commits the data.
+      - name: Commit data
+        if: steps.fetch.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "data: siemens update $(date -u +%F)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Alert on a Siemens fallback
+        if: always() && steps.fetch.outcome == 'success'
+        run: bun run alert --only=siemens
+
+      - name: Alert on workflow failure
+        if: failure()
+        run: bun run alert "🚨 Workog Siemens update failed; the site keeps serving the previous Siemens jobs."
+
+  # Separate job so waiting for the deploy doesn't count against the fetch's timeout
+  ping:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+
+      - run: bun install --frozen-lockfile
+
+      - name: Notify search engines once the deploy is live
+        run: bun run ping
