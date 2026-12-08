@@ -27,7 +27,7 @@ const description = "What Workog's website and MCP server collect, why, who else
       <h2>In short</h2>
       <ul>
         <li><strong>The MCP server doesn't keep what you search for.</strong> It answers each request and forgets it. It sets no cookies and has no accounts.</li>
-        <li><strong>The website uses Google Analytics</strong> to count visits and see which pages are used.</li>
+        <li><strong>The website uses Google Analytics only if you accept it</strong> in the cookie notice. It counts visits and shows which pages are used.</li>
         <li><strong>Workog doesn't sell data</strong> and doesn't use it for advertising profiles.</li>
         <li><strong>You apply on the employer's site</strong>, not on Workog, so Workog never receives an application.</li>
       </ul>
@@ -47,8 +47,8 @@ const description = "What Workog's website and MCP server collect, why, who else
     <section>
       <h2>The website</h2>
       <ul>
-        <li><strong>Google Analytics.</strong> Pages on workog.com load Google Analytics, which sets cookies and sends Google the pages you view, your browser and device type, the page that sent you, your approximate location and, from it, your IP address. Workog uses this to see which pages people use and where visits come from. Google processes it under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
-        <li><strong>The cookie notice.</strong> When you dismiss it, your browser stores <code>cookie-ok</code> in local storage so the notice doesn't come back. It never leaves your device.</li>
+        <li><strong>Google Analytics, only with your consent.</strong> The cookie notice asks before anything is loaded. If you accept, Google Analytics sets cookies and sends Google the pages you view, your browser and device type, the page that sent you, your approximate location and, from it, your IP address. Workog uses this to see which pages people use and where visits come from. Google processes it under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+        <li><strong>Your choice.</strong> Your browser stores your answer as <code>analytics-consent</code> in local storage so the notice doesn't come back. It never leaves your device. If you decline, Google Analytics isn't loaded at all.</li>
         <li><strong>Links out.</strong> Job pages link to the employer's or job board's own posting, and some pages show a labelled ad for cvsha.com. Nothing is sent to those sites unless you click; when you do, their own privacy policies apply. The ad link carries campaign tags saying which Workog placement you came from, not who you are.</li>
       </ul>
     </section>
@@ -83,7 +83,7 @@ const description = "What Workog's website and MCP server collect, why, who else
       <h2>Your choices</h2>
       <ul>
         <li>The MCP server works without any personal data. You can disconnect it from your assistant at any time in that app's settings.</li>
-        <li>You can block Google Analytics with your browser's cookie settings, a content blocker or <a href="https://tools.google.com/dlpage/gaoptout">Google's opt-out add-on</a>. Workog works the same without it.</li>
+        <li>Google Analytics runs only if you accept it. You can change your answer at any time with <strong>Cookie settings</strong> at the bottom of every page; withdrawing consent stops it from loading again. Workog works the same without it.</li>
         <li>You can ask what data about you Workog has, or ask for it to be corrected or deleted, by <a href={issues}>opening an issue</a>. If you're in the EU or UK, you also have the right to complain to your data protection authority.</li>
       </ul>
     </section>

@@ -65,12 +65,20 @@ const ogImage = new URL(shareImage.path, Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZBM19V93R"></script>
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag("js", new Date());
-      gtag("config", "G-CZBM19V93R");
+      // Google Analytics loads only after the visitor accepts it in the cookie notice
+      window.loadAnalytics = () => {
+        if (window.gtag) return;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag("js", new Date());
+        gtag("config", "G-CZBM19V93R");
+        const s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=G-CZBM19V93R";
+        document.head.append(s);
+      };
+      try { if (localStorage.getItem("analytics-consent") === "granted") window.loadAnalytics(); } catch {}
     </script>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -198,7 +206,7 @@ const ogImage = new URL(shareImage.path, Astro.site);
     <footer class="wrap site-footer">
       {lastCheck && <p>{lastCheck}</p>}
       <p>{m.footerNote}</p>
-      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={infoUrl}>Info</a> · <a href="/info/ai">Use with AI</a> · <a href="/llms.txt">llms.txt</a> · <a href="/info/privacy">Privacy</a> · <a href="/info/terms">Terms</a></p>
+      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={infoUrl}>Info</a> · <a href="/info/ai">Use with AI</a> · <a href="/llms.txt">llms.txt</a> · <a href="/info/privacy">Privacy</a> · <a href="/info/terms">Terms</a> · <button type="button" class="cookie-settings">{m.cookieSettings}</button></p>
     </footer>
     <div class="cookie-notice" role="region" aria-label="Cookies" hidden>
       <span>
@@ -209,18 +217,29 @@ const ogImage = new URL(shareImage.path, Astro.site);
           </>
         ))}
       </span>
-      <button type="button">{m.cookieOk}</button>
+      <span class="cookie-actions">
+        <button type="button" data-consent="denied">{m.cookieNo}</button>
+        <button type="button" data-consent="granted">{m.cookieOk}</button>
+      </span>
     </div>
     <script is:inline>
-      // one-line analytics notice, shown until dismissed
+      // cookie notice: asks before Google Analytics loads; the footer button reopens it
       (() => {
         const el = document.querySelector(".cookie-notice");
-        try { if (localStorage.getItem("cookie-ok")) return; } catch {}
-        el.hidden = false;
-        el.querySelector("button").addEventListener("click", () => {
-          el.hidden = true;
-          try { localStorage.setItem("cookie-ok", "1"); } catch {}
-        });
+        let choice = null;
+        try { localStorage.removeItem("cookie-ok"); choice = localStorage.getItem("analytics-consent"); } catch {}
+        el.hidden = choice === "granted" || choice === "denied";
+        for (const b of el.querySelectorAll("button[data-consent]")) {
+          b.addEventListener("click", () => {
+            const value = b.dataset.consent;
+            try { localStorage.setItem("analytics-consent", value); } catch {}
+            el.hidden = true;
+            if (value === "granted") window.loadAnalytics();
+            // withdrawing consent: reload so the analytics script is gone
+            else if (window.gtag) location.reload();
+          });
+        }
+        document.querySelector(".cookie-settings")?.addEventListener("click", () => { el.hidden = false; });
       })();
     </script>
   </body>
@@ -355,6 +374,9 @@ const ogImage = new URL(shareImage.path, Astro.site);
     box-shadow: 0 6px 20px rgb(0 0 0 / 0.12); font-size: 13px; line-height: 1.4;
   }
   .cookie-notice[hidden] { display: none; }
+  .cookie-actions { display: flex; gap: 6px; flex: none; }
+  .cookie-notice button[data-consent="denied"] { background: var(--tag); color: var(--text); }
+  .cookie-settings { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
   .cookie-notice button {
     flex: none; padding: 4px 12px; border: 0; border-radius: 6px; cursor: pointer;
     background: var(--accent); color: var(--accent-text); font: inherit; font-weight: 600;
