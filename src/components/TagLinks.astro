@@ -13,10 +13,10 @@ const lang = Astro.props.lang ?? getLang(Astro.params.lang);
 const m = t(lang);
 ---
 
-<ul class="tag-links">
+<ul class="tag-links" data-sort data-sort-az={m.sort.az} data-sort-az-title={m.sort.azTitle} data-sort-count={m.sort.count} data-sort-count-title={m.sort.countTitle} data-sort-label={m.sort.label}>
   {
     links.map((l) => (
-      <li>
+      <li data-label={l.label} data-count={l.count}>
         <a href={localizePath(l.href, lang)}>{l.label}</a> <span class="muted">{l.count}</span>
         {!!l.fresh && <> <span class="fresh" title={m.today.freshTitle(l.fresh)}>+{l.fresh}</span></>}
         {!!l.gone && <> <span class="gone" title={m.today.goneTitle(l.gone)}>−{l.gone}</span></>}

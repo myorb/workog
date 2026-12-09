@@ -40,11 +40,13 @@ export const es = {
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Última revisión ${time}: ${p(sources, { one: "fuente", other: "fuentes" })}, ${n(added)} nuevos, ${n(closed)} cerrados.`,
   footerNote: "Los anuncios enlazan a la oferta oficial de cada empresa o al portal de empleo que la publica. Postúlate allí.",
-  cookieNotice: "¿Podemos usar Google Analytics para contar las visitas?",
+  cookieNotice: "¿Usar cookies?",
+  cookieLink: "Consentimiento de cookies",
   cookieOk: "Aceptar",
   cookieNo: "Rechazar",
   cookieSettings: "Configuración de cookies",
   remote: "Remoto",
+  sort: { az: "A–Z", azTitle: "Alfabético", count: "∑", countTitle: "Más empleos", label: "Ordenar lista" },
   seen: (date: string) => `Visto el ${date}`,
   today: {
     badge: "Nuevo",

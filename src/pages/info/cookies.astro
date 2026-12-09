@@ -1,0 +1,87 @@
+---
+import Base from "../../layouts/Base.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { infoUrl } from "../../lib/articles.ts";
+import { formatDate } from "../../lib/format.ts";
+
+// English only, like the other pages under /info. Linked from the cookie
+// notice and the footer. Keep the table in step with what the site stores:
+// the consent script in src/layouts/Base.astro and src/scripts/sort-lists.ts.
+const updated = "2026-12-09";
+const repo = "https://github.com/myorb/workog";
+const issues = `${repo}/issues`;
+const title = "Cookie consent";
+const description = "Which cookies and browser storage Workog uses, what each one is for, how long it lasts and how to change your choice.";
+---
+
+<Base title={title} description={description} section="start" translated={false}>
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: "Info", href: infoUrl }]} current={title} />
+    <h1>{title}</h1>
+    <p class="muted byline">Last updated <time datetime={updated}>{formatDate(updated, "en")}</time></p>
+
+    <p class="lede">
+      Workog works without cookies. It stores a couple of small settings in your browser so the site remembers your choices, and it uses Google Analytics cookies only if you allow them in the cookie notice.
+    </p>
+
+    <section>
+      <h2>Your choice</h2>
+      <ul>
+        <li><strong>Accept</strong> loads Google Analytics, which sets the cookies listed under "Analytics" below.</li>
+        <li><strong>Decline</strong> keeps Google Analytics off. Nothing is sent to Google and the site works the same.</li>
+        <li>You can change your answer at any time: <button type="button" class="cookie-settings inline">open cookie settings</button>, or use <strong>Cookie settings</strong> at the bottom of every page.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Necessary: always on</h2>
+      <p>These only remember settings you chose. They never leave your device except as part of normal requests to workog.com, and they don't identify you.</p>
+      <table>
+        <thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">What for</th><th scope="col">Lasts</th></tr></thead>
+        <tbody>
+          <tr><td><code>analytics-consent</code></td><td>Local storage</td><td>Your answer to the cookie notice, so it doesn't ask again.</td><td>Until you clear it</td></tr>
+          <tr><td><code>list-sort</code></td><td>Cookie</td><td>Whether lists are sorted by most jobs (∑) or A–Z, so every page uses your choice.</td><td>1 year</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Analytics: only if you accept</h2>
+      <p>Google Analytics counts visits and shows which pages are used and where visitors come from. Workog only ever looks at totals. Google processes the data under <a href="https://policies.google.com/privacy">Google's privacy policy</a>; see also <a href="https://policies.google.com/technologies/cookies">how Google uses cookies</a>.</p>
+      <table>
+        <thead><tr><th scope="col">Name</th><th scope="col">Set by</th><th scope="col">What for</th><th scope="col">Lasts</th></tr></thead>
+        <tbody>
+          <tr><td><code>_ga</code></td><td>Google</td><td>Tells visits from the same browser apart.</td><td>2 years</td></tr>
+          <tr><td><code>_ga_&lt;id&gt;</code></td><td>Google</td><td>Keeps track of the current visit.</td><td>2 years</td></tr>
+        </tbody>
+      </table>
+      <p>If you decline, or later withdraw consent, Google Analytics isn't loaded and doesn't set these cookies. Cookies it set before you withdrew stay in your browser until they expire or you delete them in your browser's settings.</p>
+    </section>
+
+    <section>
+      <h2>No advertising cookies</h2>
+      <p>Workog doesn't use advertising or social media cookies. Some pages show a labelled ad for cvsha.com; it's a plain link, and nothing is sent to cvsha.com unless you click it.</p>
+    </section>
+
+    <section>
+      <h2>Changes and contact</h2>
+      <p>If the cookies Workog uses change, this page is updated with a new date; every change is public in the <a href={`${repo}/commits/main/src/pages/info/cookies.astro`}>repository</a>. Questions: <a href={issues}>github.com/myorb/workog/issues</a>.</p>
+    </section>
+
+    <p class="next">See also the <a href="/info/privacy">privacy policy</a> and <a href="/info/terms">terms of use</a>.</p>
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 760px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 36px; }
+  li { margin-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); }
+  td:first-child { white-space: nowrap; }
+  .next { margin-top: 40px; padding: 14px 16px; border-left: 3px solid var(--accent); background: var(--surface); }
+  .inline { font: inherit; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; cursor: pointer; }
+</style>

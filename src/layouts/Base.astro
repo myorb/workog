@@ -206,17 +206,10 @@ const ogImage = new URL(shareImage.path, Astro.site);
     <footer class="wrap site-footer">
       {lastCheck && <p>{lastCheck}</p>}
       <p>{m.footerNote}</p>
-      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={infoUrl}>Info</a> · <a href="/info/ai">Use with AI</a> · <a href="/llms.txt">llms.txt</a> · <a href="/info/privacy">Privacy</a> · <a href="/info/terms">Terms</a> · <button type="button" class="cookie-settings">{m.cookieSettings}</button></p>
+      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={infoUrl}>Info</a> · <a href="/info/ai">Use with AI</a> · <a href="/llms.txt">llms.txt</a> · <a href="/info/privacy">Privacy</a> · <a href="/info/terms">Terms</a> · <a href="/info/cookies">Cookies</a> · <button type="button" class="cookie-settings">{m.cookieSettings}</button></p>
     </footer>
     <div class="cookie-notice" role="region" aria-label="Cookies" hidden>
-      <span>
-        {m.cookieNotice.split("Google Analytics").map((part, i) => (
-          <>
-            {i > 0 && <a href={`https://policies.google.com/technologies/cookies?hl=${lang}`} target="_blank" rel="noopener noreferrer">Google Analytics</a>}
-            {part}
-          </>
-        ))}
-      </span>
+      <span>{m.cookieNotice} – <a href="/info/cookies">{m.cookieLink}</a></span>
       <span class="cookie-actions">
         <button type="button" data-consent="denied">{m.cookieNo}</button>
         <button type="button" data-consent="granted">{m.cookieOk}</button>
@@ -239,13 +232,21 @@ const ogImage = new URL(shareImage.path, Astro.site);
             else if (window.gtag) location.reload();
           });
         }
-        document.querySelector(".cookie-settings")?.addEventListener("click", () => { el.hidden = false; });
+        for (const b of document.querySelectorAll(".cookie-settings")) b.addEventListener("click", () => { el.hidden = false; });
       })();
+    </script>
+    <script>
+      import "../scripts/sort-lists.ts";
     </script>
   </body>
 </html>
 
 <style is:global>
+  /* A–Z / Most toggle that src/scripts/sort-lists.ts puts above sortable lists */
+  .sort-toggle { display: flex; justify-content: flex-end; gap: 4px; margin: 0 0 6px; font-size: 13px; }
+  .sort-toggle button { font: inherit; padding: 2px 10px; border: 1px solid var(--tag); border-radius: 999px; background: none; color: var(--muted); cursor: pointer; }
+  .sort-toggle button:hover { color: var(--text); }
+  .sort-toggle button[aria-pressed="true"] { background: var(--tag); color: var(--text); font-weight: 600; }
   :root {
     --bg: #fafaf9;
     --surface: #ffffff;

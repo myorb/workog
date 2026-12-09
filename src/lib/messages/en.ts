@@ -40,11 +40,13 @@ export const en = {
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Last check ${time}: ${p(sources, { one: "source", other: "sources" })}, ${n(added)} new, ${n(closed)} closed.`,
   footerNote: "Listings link to each company's official posting, or to the job board that lists it. Apply there.",
-  cookieNotice: "May we use Google Analytics to count visits?",
+  cookieNotice: "Use cookies?",
+  cookieLink: "Cookie consent",
   cookieOk: "Accept",
   cookieNo: "Decline",
   cookieSettings: "Cookie settings",
   remote: "Remote",
+  sort: { az: "A–Z", azTitle: "Alphabetical", count: "∑", countTitle: "Most jobs", label: "Sort list" },
   seen: (date: string) => `Seen ${date}`,
   today: {
     badge: "New",

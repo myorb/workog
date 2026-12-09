@@ -6,7 +6,7 @@ import { formatDate } from "../../lib/format.ts";
 
 // English only, like the other pages under /info. Linked from the footer and
 // given to app directories (ChatGPT, Claude) as the privacy policy URL.
-const updated = "2026-12-08";
+const updated = "2026-12-09";
 const repo = "https://github.com/myorb/workog";
 const issues = `${repo}/issues`;
 const title = "Privacy policy";
@@ -49,6 +49,7 @@ const description = "What Workog's website and MCP server collect, why, who else
       <ul>
         <li><strong>Google Analytics, only with your consent.</strong> The cookie notice asks before anything is loaded. If you accept, Google Analytics sets cookies and sends Google the pages you view, your browser and device type, the page that sent you, your approximate location and, from it, your IP address. Workog uses this to see which pages people use and where visits come from. Google processes it under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
         <li><strong>Your choice.</strong> Your browser stores your answer as <code>analytics-consent</code> in local storage so the notice doesn't come back. It never leaves your device. If you decline, Google Analytics isn't loaded at all.</li>
+        <li><strong>Settings.</strong> A <code>list-sort</code> cookie remembers whether you sort lists by most jobs or A–Z. It holds only that choice. Every cookie and stored setting is listed on the <a href="/info/cookies">cookie consent</a> page.</li>
         <li><strong>Links out.</strong> Job pages link to the employer's or job board's own posting, and some pages show a labelled ad for cvsha.com. Nothing is sent to those sites unless you click; when you do, their own privacy policies apply. The ad link carries campaign tags saying which Workog placement you came from, not who you are.</li>
       </ul>
     </section>
@@ -98,7 +99,7 @@ const description = "What Workog's website and MCP server collect, why, who else
       <p>Questions about this policy or your data: <a href={issues}>github.com/myorb/workog/issues</a>.</p>
     </section>
 
-    <p class="next">See also the <a href="/info/terms">terms of use</a> and <a href="/info/ai">how to connect your AI assistant to Workog</a>.</p>
+    <p class="next">See also the <a href="/info/terms">terms of use</a>, the <a href="/info/cookies">cookie consent</a> page and <a href="/info/ai">how to connect your AI assistant to Workog</a>.</p>
   </div>
 </Base>
 

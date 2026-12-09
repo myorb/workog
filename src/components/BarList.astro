@@ -11,16 +11,17 @@ interface Props {
 
 const { bars, share = false } = Astro.props;
 const lang = getLang(Astro.params.lang);
+const m = t(lang);
 const max = Math.max(1, ...bars.map((b) => b.count));
 const width = (b: Props["bars"][number]) => (share ? (b.share ?? 0) * 100 : (b.count / max) * 100);
 const value = (b: Props["bars"][number]) =>
   share ? `${Math.round((b.share ?? 0) * 100)}%` : formatNumber(b.count, lang);
 ---
 
-<ul class="bar-list">
+<ul class="bar-list" data-sort data-sort-az={m.sort.az} data-sort-az-title={m.sort.azTitle} data-sort-count={m.sort.count} data-sort-count-title={m.sort.countTitle} data-sort-label={m.sort.label}>
   {
     bars.map((b) => (
-      <li title={share ? t(lang).shareOf(b.label, value(b), b.count) : undefined}>
+      <li data-label={b.label} data-count={share ? (b.share ?? 0) : b.count} title={share ? m.shareOf(b.label, value(b), b.count) : undefined}>
         <span class="label">{b.href ? <a href={localizePath(b.href, lang)}>{b.label}</a> : b.label}</span>
         <span class="track" class:list={{ "has-track": share }}>
           <span class="bar" style={`width: ${width(b)}%`} />

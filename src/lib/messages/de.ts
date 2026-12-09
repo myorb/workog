@@ -42,11 +42,13 @@ export const de = {
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Letzte Prüfung ${time}: ${p(sources, { one: "Quelle", other: "Quellen" })}, ${n(added)} neu, ${n(closed)} geschlossen.`,
   footerNote: "Die Einträge verlinken auf die offizielle Ausschreibung des Unternehmens oder auf die Jobbörse, die sie listet. Bewirb dich dort.",
-  cookieNotice: "Dürfen wir Google Analytics nutzen, um Besuche zu zählen?",
+  cookieNotice: "Cookies verwenden?",
+  cookieLink: "Cookie-Einwilligung",
   cookieOk: "Akzeptieren",
   cookieNo: "Ablehnen",
   cookieSettings: "Cookie-Einstellungen",
   remote: "Remote",
+  sort: { az: "A–Z", azTitle: "Alphabetisch", count: "∑", countTitle: "Meiste Jobs", label: "Liste sortieren" },
   seen: (date: string) => `Gesehen am ${date}`,
   today: {
     badge: "Neu",

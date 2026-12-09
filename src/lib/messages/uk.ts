@@ -40,11 +40,13 @@ export const uk = {
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Остання перевірка ${time}: джерел — ${n(sources)}, нових — ${n(added)}, закритих — ${n(closed)}.`,
   footerNote: "Оголошення ведуть на офіційні сторінки вакансій компаній або на сайт пошуку роботи, де їх опубліковано. Подавайте заявку там.",
-  cookieNotice: "Чи можемо ми використовувати Google Analytics, щоб рахувати відвідування?",
+  cookieNotice: "Використовувати cookie?",
+  cookieLink: "Згода на cookie",
   cookieOk: "Прийняти",
   cookieNo: "Відхилити",
   cookieSettings: "Налаштування cookie",
   remote: "Віддалено",
+  sort: { az: "А–Я", azTitle: "За алфавітом", count: "∑", countTitle: "Найбільше", label: "Сортувати список" },
   seen: (date: string) => `Знайдено ${date}`,
   today: {
     badge: "Нова",
