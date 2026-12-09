@@ -206,7 +206,7 @@ const ogImage = new URL(shareImage.path, Astro.site);
     <footer class="wrap site-footer">
       {lastCheck && <p>{lastCheck}</p>}
       <p>{m.footerNote}</p>
-      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={infoUrl}>Info</a> · <a href="/info/ai">Use with AI</a> · <a href="/llms.txt">llms.txt</a> · <a href="/info/privacy">Privacy</a> · <a href="/info/terms">Terms</a> · <a href="/info/cookies">Cookies</a> · <button type="button" class="cookie-settings">{m.cookieSettings}</button></p>
+      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={infoUrl}>Info</a> · <a href="/info/ai">Use with AI</a> · <a href="/llms.txt">llms.txt</a> · <a href="/info/privacy">Privacy</a> · <a href="/info/terms">Terms</a> · <a href="/info/cookies">Cookies</a> · <a href="mailto:support@workog.com">support@workog.com</a> · <button type="button" class="cookie-settings">{m.cookieSettings}</button></p>
     </footer>
     <div class="cookie-notice" role="region" aria-label="Cookies" hidden>
       <span>{m.cookieNotice} – <a href="/info/cookies">{m.cookieLink}</a></span>
