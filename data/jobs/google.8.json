@@ -358,7 +358,7 @@
     "postedAt": "2026-11-24T07:07:33.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -723,6 +723,28 @@
     "source": "google"
   },
   {
+    "id": "google:76105198384095942",
+    "slug": "google-software-engineer-bigquery-dynamic-query-execution-76105198384095942",
+    "company": "google",
+    "title": "Software Engineer, BigQuery Dynamic Query Execution",
+    "locations": [
+      "Kirkland, WA, USA"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 147000,
+      "max": 210000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.</p>\n<p>Google BigQuery is a fast, serverless, and highly scalable multi-cloud data warehouse that powers critical data analytics for enterprises across retail, finance, technology, and gaming. The Dynamic Query Execution (DQE) team is at the core of BigQuery's execution engine, owning distributed query processing and adaptive execution—dynamically optimizing in-flight query plans in real time based on the data being processed.</p><p>Our mission is to deliver peak performance and maximum efficiency for every query, no matter the scale. This presents technical challenges spanning distributed systems, query processing, algorithmic optimization, and operating hyper-scale services with reliability and correctness guarantees. You will have experience in distributed systems and high-performance backend services (database or query processing experience).</p><p>Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $147000 - $210000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Write product or system development code.</li>\n<li>Participate in, or lead design reviews with peers and stakeholders to decide amongst available technologies.<br /></li>\n<li>Review code developed by other developers and provide feedback to ensure best practices (e.g., style guidelines, checking code in, accuracy, testability, and efficiency).<br /></li>\n<li>Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.<br /></li>\n<li>Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality.<br /></li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.<br /></li>\n<li>2 years of experience with software development or 1 year of experience with an advanced degree in an industry setting.</li>\n<li>2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies or storage.</li>\n<li>Experience programming in C++.</li>\n<li>Experience with the following: Distributed Systems, Distributed Computing, SQL, Performance Optimization.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree or PhD in Computer Science or related technical fields.<br /></li>\n<li>Experience analyzing and tuning database systems, compilers, operating systems, or networking subsystems.</li>\n<li>Domain knowledge in SQL database query processing, query execution, or query optimization.</li>\n<li>Proven track record of landing and maintaining high-throughput, low-latency distributed systems in production.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/76105198384095942-software-engineer-bigquery-dynamic-query-execution",
+    "postedAt": "2026-12-11T07:38:41.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
     "id": "google:76233263839879878",
     "slug": "google-scaled-abuse-analyst-trust-and-safety-youtube-76233263839879878",
     "company": "google",
@@ -872,7 +894,7 @@
     "postedAt": "2026-11-18T07:39:42.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -965,9 +987,9 @@
     ],
     "remote": false,
     "category": "data",
-    "descriptionHtml": "<p>As the Data Cloud Sales Specialists team, we work together with Field Sales Representatives (Account Managers), Customer Engineers, and our partners to help our customers modernize their operational and analytical data foundations on GCP. We enable them to transition to modern, unified cloud architectures that position data as the absolute foundation for AI success and power next-generation AI and intelligent applications. As a master of complex lakehouse solutions, data governance, and AI, you are the exact sales expert we need to translate technical capabilities into business outcomes.</p><p>You will be at the forefront of driving Google Cloud's most critical data and AI growth. In this role, you will drive growth by securing net-new greenfield logos and identify untapped, uncommitted workloads. You will partner with Field Sales Representatives, Customer Engineers, and Partners to execute joint Data+AI plays that establish long-term data platform standardization. </p><p>You will be a master of value-selling and engage with Line-of-Business (LoB) leaders, CDO, CAIO, and CFO to discover critical pain points, build business cases (ROI/TCO reduction), and demonstrate the quantifiable business value of modernizing data estates on GCP.</p><p>Additionally, you will guide technical stakeholders and position Google Cloud's Agentic Data Cloud suite (BigQuery, Knowledge Catalog, Borderless Lakehouse, Spanner, AlloyDB) as the premium data intelligence platform for AI. You will present demos that showcase how unified, well-governed data foundations power secure, hallucination-free AI agents and real-time experiences.</p><p>Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.</p><h3>Responsibilities</h3><ul>\n<li>Deliver against quota and achieve or exceed strategic business and growth goals. Drive net-new greenfield logos and workloads in existing accounts through proactive campaigns.</li>\n<li>Run complex, multi-threaded business cycles from initial discovery and value hypothesis to ROI business case creation and commercial close.</li>\n<li>Engage Line of Business leaders, Chief Data Officer, Chief Financial Officer, Chief Marketing Officer, Chief AI Officer, through value-selling, tying modern Data &amp; AI capabilities to quantified business outcomes.</li>\n<li>Align cross-functionally with FSRs and partners to execute joint Data+AI plays, driving platform standardization and co-sell motions.</li>\n<li>Whiteboard modern architectures (BigQuery, Spark, Spanner, AlloyDB) to demonstrate how unified data foundations power high-performance, hallucination-free AI agents.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li> Bachelor's degree or equivalent practical experience.</li>\n<li>7 years of quota-carrying enterprise sales experience.</li>\n<li>Experience building business cases through workshops or product demos to business executives.</li>\n<li>Experience developing partnerships with technical stakeholders (e.g., Enterprise Architects, Data Engineers, Data Scientists).</li>\n<li>Experience positioning and selling technical solutions in data management, analytics, infrastructure, or AI/ML.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience positioning modern cloud data platforms, lakehouses, real-time streaming, or GenAI platforms against legacy or other proprietary enterprise systems.</li>\n<li>Experience working with Global System Integrators, hyperscalers, or ISVs to co-sell and accelerate pipeline.</li>\n<li>Experience closing large-scale data and AI transformation deals within specific regulated or high-growth enterprise verticals (e.g., Financial Services, Healthcare/Life Sciences, Retail, or Manufacturing).</li>\n<li>Practical understanding of how modern cloud architectures, data governance (e.g., cataloging, lineage, compliance), and clean data estates enable AI and real-time analytics.</li>\n</ul>",
+    "descriptionHtml": "<p>As the Data Cloud Sales Specialists team, we work together with Field Sales Representatives (Account Managers), Customer Engineers, and our partners to help our customers modernize their operational and analytical data foundations on GCP. We enable them to transition to modern, unified cloud architectures that position data as the absolute foundation for AI success and power next-generation AI and intelligent applications. As a master of complex lakehouse solutions, data governance, and AI, you are the exact sales expert we need to translate technical capabilities into business outcomes.</p><p>You will be at the forefront of driving Google Cloud's most critical data and AI growth. In this role, you will drive growth by securing net-new greenfield logos and identify untapped, uncommitted workloads. You will partner with Field Sales Representatives, Customer Engineers, and Partners to execute joint Data+AI plays that establish long-term data platform standardization. </p><p>You will be a master of value-selling and engage with Line-of-Business (LoB) leaders, CDO, CAIO, and CFO to discover critical pain points, build business cases (ROI/TCO reduction), and demonstrate the quantifiable business value of modernizing data estates on GCP.</p><p>Additionally, you will guide technical stakeholders and position Google Cloud's Agentic Data Cloud suite (BigQuery, Knowledge Catalog, Borderless Lakehouse, Spanner, AlloyDB) as the premium data intelligence platform for AI. You will present demos that showcase how unified, well-governed data foundations power secure, hallucination-free AI agents and real-time experiences.</p><p>Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.</p><h3>Responsibilities</h3><ul>\n<li>Deliver against consumption and revenue quota and exceed strategic growth goals. Generate pipeline and expand net-new workloads within large, under-penetrated enterprise accounts through proactive campaigns while accelerating time to revenue.<br /></li><li>Run complex, multi-threaded sales cycles from discovery and value hypothesis to ROI business case creation, commercial close, and workload realization.<br /></li><li>Engage business leaders (Chief Data, Financial, Marketing, and AI Officers) through value-selling, tying modern Data &amp; AI capabilities to quantified business outcomes.<br /></li><li>Align cross-functionally with FSRs and Partners to execute joint Data+AI plays, driving platform standardization and co-sell motions.<br /></li><li>Whiteboard five-layer Agentic Data Cloud architectures (BigQuery, Spark, Spanner, AlloyDB, Knowledge Catalog, conversational analytics) to demonstrate how unified data foundations power reliable, grounded AI agents.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li> Bachelor's degree or equivalent practical experience.</li>\n<li>7 years of quota-carrying enterprise sales experience.</li>\n<li>Experience building business cases through workshops or product demos to business executives.</li>\n<li>Experience developing partnerships with technical stakeholders (e.g., Enterprise Architects, Data Engineers, Data Scientists).</li>\n<li>Experience positioning and selling technical solutions in data management, analytics, infrastructure, or AI/ML.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience positioning cloud data platforms, open-format lakehouses (e.g., Apache Iceberg, Spark), operational/transactional databases, real-time streaming, or GenAI platforms against legacy systems, articulating speed, openness, and price-performance.<br /></li><li>Experience working with Global System Integrators, hyperscalers, or ISVs to co-sell and accelerate pipeline and time to revenue.<br /></li><li>Experience closing large-scale data and AI transformation deals in regulated or high-growth verticals (e.g., Financial Services, Healthcare/Life Sciences, Retail, Manufacturing).<br /></li><li>Understanding of how Agentic Data Cloud architecture, unified governance (e.g., cataloging, lineage, compliance), conversational analytics, and data estates enable reliable, grounded AI and real-time analytics.</li>\n</ul>",
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/77362366450148038-data-cloud-sales-specialist-google-cloud-uk-i-retail",
-    "postedAt": "2026-11-16T22:38:28.000Z",
+    "postedAt": "2026-12-11T22:39:52.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "source": "google"
   },
@@ -1243,24 +1265,6 @@
     "source": "google"
   },
   {
-    "id": "google:79469932672099014",
-    "slug": "google-technical-program-manager-gemini-large-scale-reinforcement-learning-deepmind-79469932672099014",
-    "company": "google",
-    "title": "Technical Program Manager, Gemini Large-Scale Reinforcement Learning, DeepMind",
-    "locations": [
-      "Mountain View, CA, USA"
-    ],
-    "remote": false,
-    "category": "product",
-    "descriptionHtml": "<p>The Large-Scale RL (Reinforcement Learning) team is at the frontier of RL research for large models, driving the reasoning, multimodal, and agentic capabilities that define the next generation of Gemini models. Our work directly improves the core Gemini model family, turning RL research into capabilities that ship in Gemini releases.</p><p>As a Technical Program Manager, you will independently drive execution for critical RL research workstreams, partnering directly with research scientists and research engineers. You will operationalize scaling experiments, coordinate RL training pipeline work with the engineers who own it, and drive efficient use of compute resources. Your work spans cutting-edge research and large-scale distributed systems, and it moves research breakthroughs into frontier Gemini releases faster. </p><p>Artificial intelligence will be one of humanity’s most transformative inventions. At Google DeepMind, we are a pioneering AI lab with exceptional interdisciplinary teams focused on advancing AI development to solve complex global challenges and accelerate high-quality product innovation for billions of users. We use our technologies for widespread public benefit and scientific discovery, ensuring safety and ethics are always our highest priority.</p>We are pushing the boundaries across multiple domains. Our global teams offer diverse learning opportunities and varied career pathways for those driven to achieve exceptional results through collective effort.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $163000 - $236000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Scope, plan, and lead execution for RL research workstreams in collaboration with tech leads, turning research hypotheses into structured roadmaps, experiment plans, and model milestones.</li>\n<li>Partner with engineering and infrastructure leads to track experiments and compute allocations, support prioritization, monitor training efficiency, and unblock runs.</li>\n<li>Identify and resolve cross-functional dependencies across the RL research ecosystem (data pipelines, evaluations, distributed infrastructure) and partner teams.</li>\n<li>Establish reliable operating rhythms (experiment status dashboards, launch criteria, retrospectives, milestone reviews), and turn complex training dynamics into clear updates for tech leads and leadership.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in Computer Science, a related technical field or equivalent practical experience.</li>\n<li>5 years of experience in technical program management.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>8 years of experience in technical program management.</li>\n<li>Experience running programs with teams that build large-scale model training pipelines or distributed training infrastructure.</li>\n<li>Deep familiarity with the AI model development lifecycle and experience with reinforcement learning.</li>\n<li>Ability to bring lightweight structure to fast-moving research, reprioritize quickly when the path forward isn't fully defined, and build trust and alignment across research, engineering, and leadership.</li>\n<li>A collaborative, team-first working style, with excellent communication skills and the ability to influence without authority.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/79469932672099014-technical-program-manager-gemini-large-scale-reinforcement-learning-deepmind",
-    "postedAt": "2026-11-24T18:08:08.000Z",
-    "firstSeenAt": "2026-11-25T05:03:13.456Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
-    "source": "google"
-  },
-  {
     "id": "google:79527502413734598",
     "slug": "google-technical-program-manager-data-center-construction-79527502413734598",
     "company": "google",
@@ -1280,6 +1284,28 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/79527502413734598-technical-program-manager-data-center-construction",
     "postedAt": "2026-11-26T08:08:33.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
+    "source": "google"
+  },
+  {
+    "id": "google:79717094081340102",
+    "slug": "google-senior-associate-executive-office-youtube-79717094081340102",
+    "company": "google",
+    "title": "Senior Associate, Executive Office, YouTube",
+    "locations": [
+      "San Bruno, CA, USA",
+      "Los Angeles, CA, USA"
+    ],
+    "remote": false,
+    "salary": {
+      "currency": "USD",
+      "min": 152000,
+      "max": 221000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>The Executive Office partners closely with leadership across YouTube’s business organization to foster organizational alignment, operational excellence, and a high-performing, culture. Sitting at the center of our organizational effectiveness and culture strategy, this role ensures leadership has the operational insights, frameworks, and programs needed to scale high-performing teams across the organization.</p><p>As the Senior Associate, Executive Office, you will coordinate and lead strategic initiatives across the business—aligning leadership inputs, operational priorities, and team-wide readiness initiatives for 2027 and beyond. You will act as the central pulse-check on organizational strategy while partnering cross-functionally to strengthen leadership capability and team development.</p><p>In addition to your core mandate, you will own and evolve high-impact enablement and culture moments across the Business Organization (BizOrg)—including onboarding experiences and central operational resources. You will also lead rapid-response, cross-functional initiatives and support critical executive moments.</p><p>At YouTube, we believe that everyone deserves to have a voice, and that the world is a better place when we listen, share, and build community through our stories. We work together to give everyone the power to share their story, explore what they love, and connect with one another in the process. Working at the intersection of cutting-edge technology and boundless creativity, we move at the speed of culture with a shared goal to show people the world. We explore new ideas, solve real problems, and have fun — and we do it all together.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $152000 - $221000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Coordinate and drive annual organizational planning cycles, aligning leadership inputs, team-wide priorities, and operational readiness.</li>\n<li>Lead rapid-response, cross-functional initiatives and support key organizational moments.</li>\n<li>Partner closely with People Operations to monitor organizational health, sentiment, and feedback channels to surface friction points and inform leadership priorities.</li>\n<li>Analyze engagement and retention trends and partner with cross-functional stakeholders to support leadership capability and team health.</li>\n<li>Partner on capability-building frameworks, training, and development programs across the BizOrg.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>6 years of experience in a management consulting, sales operations, business strategy or corporate advisory role.</li>\n<li>4 years of experience working with executive stakeholders.</li>\n<li>Experience driving organizational change and managing transformations globally.</li>\n<li>Experience in operations management (e.g., process improvement, operational reviews, optimizing workflows).</li>\n<li>Experience with design thinking, change management and project management methodologies.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>MBA.</li>\n<li>Experience in executive office support or program management.</li>\n<li>Experience analyzing organizational health, operational, and engagement data to develop action plans.</li>\n<li>Experience managing cross-functional programs end-to-end across multiple teams or leadership groups.</li>\n<li>Experience preparing executive briefings and managing central knowledge resources.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/79717094081340102-senior-associate-executive-office-youtube",
+    "postedAt": "2026-12-11T11:40:57.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -1812,7 +1838,7 @@
     "postedAt": "2026-11-26T08:38:17.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -1981,7 +2007,7 @@
     "postedAt": "2026-11-10T06:37:17.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -2206,24 +2232,6 @@
     "source": "google"
   },
   {
-    "id": "google:88397651409543878",
-    "slug": "google-data-center-technician-weekend-shift-88397651409543878",
-    "company": "google",
-    "title": "Data Center Technician (Weekend Shift)",
-    "locations": [
-      "Salt Lake City, UT, USA"
-    ],
-    "remote": false,
-    "category": "data",
-    "descriptionHtml": "Google isn't just a software company. The Hardware Operations team is responsible for monitoring the state-of-the-art physical infrastructure behind Google's powerful search technology. As an Operations Technician, you'll install, configure, test, troubleshoot and maintain hardware (like servers and its components) and server software (like Google's Linux cluster). You'll also take on the configuration of more complex components such as networks, routers, hubs, bridges, switches and networking protocols. You'll participate in or lead small project teams on larger installations and develop project contingency plans. A typical day involves manual movement and installation of racks, and while it can sometimes be physically demanding, you are excited to work with infrastructure that is at the cutting-edge of computer technology.<p>The AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide. </p><p>We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $86000 - $118000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Deploy and operate new data center infrastructure across projects or functions.<br /></li>\n<li>Report issues and follow data center procedures to troubleshoot and diagnose straightforward issues with equipment or infrastructure as they arise, and applying the resources needed to resolve identified issues.<br /></li>\n<li>Maintain the security and integrity of data, track various forms of media to check for standard data security issues (e.g., data was not properly erased) handled in accordance with Google security standards.<br /></li>\n<li>Disassemble specific equipment that has reached its end-of-life via part replacement or maintenance, in a team setting.<br /></li>\n<li>Repair, fix, and perform preventative maintenance on equipment, servers, machines, or infrastructure based on identified issues with defined solutions and limited guidance.<br /></li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Experience with performing component-level repairs and troubleshooting on technical equipment.</li>\n<li>Experience diagnosing and troubleshooting one of the following: operating systems, computer/server hardware, or networking protocols.</li>\n<li>Ability to lift/move 50lb (23kg) of equipment and ability to exert yourself physically over extended periods of time, including frequent bending, kneeling, climbing, pushing/pulling and lifting. <br /></li>\n<li>Must have the ability to work non-standard hours, including working weekends, night shifts, holidays and on shift-based schedules as required.</li>\n<li>Must be available to travel to support business priorities as operationally required.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>Completion of the online Google IT Support Professional Certificate program. <br /></li>\n<li>2 years of experience diagnosing and troubleshooting one of the following: operating systems and computer/server hardware or networking protocols. <br /></li>\n<li>Experience with performing component-level repairs and troubleshooting on IT equipment or in a similar role (e.g., Systems Administration, Network Deployment Engineer, Help Desk Technician, etc.).</li>\n<li>Experience working within a data center or network operation center environment. <br /></li>\n<li>Ability to collaborate and partner with teams to overcome challenges, and to adapt to changes in a dynamic work environment.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/88397651409543878-data-center-technician-weekend-shift",
-    "postedAt": "2026-10-29T07:12:02.000Z",
-    "firstSeenAt": "2026-11-02T18:51:23.567Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
-    "source": "google"
-  },
-  {
     "id": "google:88479872115974854",
     "slug": "google-collections-associate-cash-and-accounts-receivable-management-88479872115974854",
     "company": "google",
@@ -2255,6 +2263,22 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/88486192428786374-part-time-research-scientist-phd-intern-2027",
     "postedAt": "2026-10-19T13:08:15.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "source": "google"
+  },
+  {
+    "id": "google:88672478850622150",
+    "slug": "google-field-sales-representative-media-and-entertainment-google-cloud-japanese-english-88672478850622150",
+    "company": "google",
+    "title": "Field Sales Representative, Media and Entertainment, Google Cloud (Japanese, English)",
+    "locations": [
+      "Tokyo, Japan"
+    ],
+    "remote": false,
+    "category": "sales",
+    "descriptionHtml": "<p>The Google Cloud Media and Entertainment (M&amp;E) team empowers Japan’s leading media, entertainment, broadcasting, and content enterprises to transform and build what's next. The mission goes beyond delivering cloud infrastructure - we partner with industry leaders to unlock new business frontiers through cutting-edge AI and data innovations.</p><p>As an Enterprise Field Sales Representative (FSR) in the M&amp;E sector, you will lead high-impact strategic engagements with the most influential organizations shaping Japan's creative and media landscape. Working closely with C-level executives and key stakeholders across lines of business, you will drive deep account penetration, identify strategic imperatives, and orchestrate tailored, AI-centric business transformations. </p><p>In this role, you will be at the forefront of redefining how content is created, distributed, and generated, empowering the premier customers to connect with audiences worldwide in unprecedented ways.</p><p>Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.</p><h3>Responsibilities</h3><ul>\n<li>Build and leverage trusted relationships with C-level executives and decision-makers across Japan’s premier Media and Entertainment enterprises to influence strategic direction and co-create digital futures as a partner.</li>\n<li>Orchestrate and lead complex, high-value commercial negotiations and transformation cycles, delivering AI-centric strategic proposals to C-suite leadership of major domestic and global media conglomerates.</li>\n<li>Define and execute account strategies to drive business growth, partnering with Customer Engineers, Product Specialists, and strategic partners to pioneer next-generation AI and data solutions for M&amp;E.</li>\n<li>Analyze each M&amp;E customer’s content lifecycle, technology footprint, business drivers, and growth plans to identify high-impact opportunities where Google Cloud’s AI technologies revolutionize their business.</li>\n<li>Accelerate top-line business development, maintain forecasting accuracy, and achieve strategic targets by leading key accounts through multi-year business cycles that catalyze industry transformation.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>10 years of experience in technology sales, enterprise account management, or business development at a Business-to-Business (B2B) software or cloud technology company.</li>\n<li>Experience in leading and delivering cloud (IaaS/PaaS/SaaS) or enterprise Information Technology (IT) solutions.</li>\n<li>Ability to communicate in Japanese and English fluently, as this is a customer-facing role that requires close interactions with local stakeholders, executive sponsors, and to communicate at a business level to collaborate with global product and engineering teams.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience driving strategic sales and account management for premier enterprises within the Media and Entertainment industry (e.g., broadcasting, streaming, content distribution).</li>\n<li>Experience negotiating commercial and legal agreements with enterprise Procurement, Legal, and Business teams.</li>\n<li>Experience collaborating with strategic partners, including global system integrators (GSIs) and software vendors, on implementation projects.</li>\n<li>Experience with driving business growth through modern cloud technologies, specifically Generative AI, machine learning, and data analytics.</li>\n<li>Ability to build trusted relationships and negotiating complex digital transformation/AI agreements with C-level executives.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/88672478850622150-field-sales-representative-media-and-entertainment-google-cloud-japanese-english",
+    "postedAt": "2026-12-11T09:10:26.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -2339,6 +2363,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/89182713449194182-community-development-manager-strategic-partnerships-office",
     "postedAt": "2026-11-17T11:07:34.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -2415,6 +2441,28 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/89793616712475334-ai-solution-security-engineer",
     "postedAt": "2026-11-16T08:40:22.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "source": "google"
+  },
+  {
+    "id": "google:90053602894062278",
+    "slug": "google-software-engineer-bigquery-core-lakehouse-90053602894062278",
+    "company": "google",
+    "title": "Software Engineer, BigQuery Core Lakehouse",
+    "locations": [
+      "Seattle, WA, USA"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 147000,
+      "max": 210000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.</p>\n<p>Our mission is to provide scalable, reliable, and high-performance metadata services for all BigQuery operations, enabling efficient data management and empowering users with enterprise-grade features. The team will ensure the accuracy, durability, and resilience of all metadata, including both BigQuery and Iceberg Managed Table resources, through continuous innovation and collaboration.</p><p>In this role, you'll join the Logical Metadata Team, a core pillar within the BigQuery Metadata organization, responsible for the metadata management and infrastructure that powers all user-facing resources across Native and BigLake use cases. A major part of your work involves the continued evolution of Cross-Region Replication (CRR) and Disaster Recovery (DR), a high-impact feature set that serves as a critical differentiator for our largest enterprise customers. </p><p>Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $147000 - $210000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Write product or system development code.</li>\n<li>Participate in, or lead design reviews with peers and stakeholders to decide amongst available technologies.<br /></li>\n<li>Review code developed by other developers and provide feedback to ensure best practices (e.g., style guidelines, checking code in, accuracy, testability, and efficiency).<br /></li>\n<li>Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.<br /></li>\n<li>Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality.<br /></li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.<br /></li>\n<li>2 years of experience with software development or 1 year of experience with an advanced degree in an industry setting.</li>\n<li>2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies or storage.</li>\n<li>Experience with the following: storage systems, databases, SQL, data analytics.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree or PhD in Computer Science or related technical fields.<br /></li>\n<li>Experience with C++ and Java.</li>\n<li>Experience building infrastructure in Google Cloud or other Cloud providers.</li>\n<li>Experience with high-performance scalable storage and distributed systems backends.</li>\n<li>Experience building or operating large-scale database systems.</li>\n<li>Passionate about delighting enterprise customers, and an excellent understanding of enterprise workloads.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/90053602894062278-software-engineer-bigquery-core-lakehouse",
+    "postedAt": "2026-12-11T09:10:23.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -3374,7 +3422,7 @@
     "postedAt": "2026-11-11T07:39:30.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -3456,6 +3504,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/96277956472513222-customer-solutions-consultant-platform-strategic-pursuits-google-cloud-english-b",
     "postedAt": "2026-11-12T10:06:18.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -4478,6 +4528,21 @@
     "source": "google"
   },
   {
+    "id": "google:101644448315646662",
+    "slug": "google-industry-manager-multi-category-omnichannel-101644448315646662",
+    "company": "google",
+    "title": "Industry Manager, Multi-Category Omnichannel",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": false,
+    "descriptionHtml": "<p>Businesses of all shapes and sizes rely on Google’s unparalleled advertising solutions to help them grow in today's dynamic marketing environment. You bring a passion for sales, knowledge of online media, and commitment to maximize customer success. You act like an owner, move with velocity through change, finding innovative and strategic ways to consistently deliver extraordinary and incremental outcomes for both Google and your customers. You build trusted relationships with customers, uncovering their business needs and translating them into powerful solutions to achieve their most ambitious goals. You achieve as a team with sellers, shape the future of advertising in the AI-era, and make a real impact on the millions of companies and billions of users that trust Google with their most important goals.</p>\n<p>As a Multi-Category Omnichannel Industry Manager, you will lead on some of the team’s most sophisticated, and significant customers. You will leverage your understanding of the industry and Google's advertising solutions to help this client achieve their business objectives and drive meaningful growth in the dynamic digital landscape. </p>We are at a defining moment. AI is transforming how people search, shop, and connect with brands, with Google at the heart of this shift. Search is smarter, YouTube is a virtual storefront, and the lines between content, commerce, and creators are blurring. You will help clients make sense of this landscape to drive meaningful growth.Google's Large Customer Sales (LCS) teams are strategic partners and industry thought leaders to the world's leading brands and agencies. We continuously challenge how customers think about their business and how Google can support growth. We focus on helping these players navigate profound industry shifts and drive outsized business performance by competitively selling Google's full suite of advertising solutions across Search, YouTube, Measurement, and more. As a member of our LCS team, you'll have the unique opportunity to sell at the forefront of technology, collaborating with executives, influencing market-shaping strategies, and delivering tangible results that significantly impact major global businesses and drive the growth of Google.<h3>Responsibilities</h3><ul>\n<li>Build and manage relationships with C-level clients and executive partner stakeholders. Develop a comprehensive understanding of their business challenges, marketing objectives, and success metrics.</li>\n<li>Structure a clear, long-term joint strategy between Google and clients, and lead a cross-functional team within Google to collaborate on projects and drive client success.</li>\n<li>Plan for and achieve growth goals through the presentation of Google advertising products/solutions that will help clients to meet their marketing objectives.</li>\n<li>Develop forward thinking, data-driven analyses and consultative recommendations that align with customer goals, and quantify opportunities with clear recommendations to present to customers.</li>\n<li>Build an in-depth knowledge of how Google Advertising products work and can be used to help meet a wide range of marketing objectives.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>11 years of experience in digital advertising, consultative sales, business development, or digital marketing, or 8 years of experience with an advanced degree.</li>\n<li>Experience working with media and marketing measurement solutions and approaches, including Media Mix Modeling (MMM), incrementality studies and brand measurement.</li>\n<li>Experience collaborating with media agencies across various departments, including communications planning and strategy, AV, and digital teams.</li>\n<li>Experience building relationships with internal stakeholders and external partners (e.g., agencies, clients).</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>2 years of experience working in a cross-functional organization.</li>\n<li>Experience influencing executive-level clients and stakeholders and delivering results in complex, agile environments.</li>\n<li>Experience in media sales or brand management.</li>\n<li>Experience in a leadership role.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/101644448315646662-industry-manager-multi-category-omnichannel",
+    "postedAt": "2026-12-11T16:39:20.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
     "id": "google:101762470795715270",
     "slug": "google-data-cloud-sales-specialist-manager-iii-google-cloud-101762470795715270",
     "company": "google",
@@ -4572,7 +4637,7 @@
     "postedAt": "2026-11-10T16:13:08.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -4749,6 +4814,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/104038789503951558-hr-consultant-onsite-data-centre",
     "postedAt": "2026-12-10T07:06:45.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -4984,6 +5051,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/105218557964362438-staff-security-engineer-security-research",
     "postedAt": "2026-11-10T13:09:43.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -5095,6 +5164,21 @@
     "source": "google"
   },
   {
+    "id": "google:105722880540451526",
+    "slug": "google-chuyen-gia-tu-van-ve-chien-luoc-tang-truong-nhanh-nhom-giai-phap-khach-hang-cua-105722880540451526",
+    "company": "google",
+    "title": "Chuyên gia tư vấn về chiến lược Tăng trưởng nhanh, Nhóm Giải pháp khách hàng của Google",
+    "locations": [
+      "Ho Chi Minh, Vietnam"
+    ],
+    "remote": false,
+    "descriptionHtml": "Doanh nghiệp thuộc mọi loại hình và quy mô tin tưởng vào các giải pháp quảng cáo vượt trội của Google để giúp họ tăng trưởng trong môi trường tiếp thị năng động hiện nay. Bạn mang đến niềm đam mê bán hàng, am hiểu về truyền thông trực tuyến và cam kết giúp khách hàng đạt được thành công lớn nhất. Bạn hành động với tinh thần làm chủ, nhanh nhạy thích ứng với thay đổi, tìm kiếm những cách thức sáng tạo và mang tính chiến lược để liên tục đem đến kết quả ấn tượng và ngày một tốt hơn cho cả Google lẫn khách hàng. Bạn xây dựng mối quan hệ đáng tin cậy với khách hàng, tìm hiểu nhu cầu kinh doanh của họ và dựa vào đó để xây dựng các giải pháp hiệu quả giúp khách hàng đạt được những mục tiêu lớn lao nhất. Bạn gặt hái thành công cùng đội ngũ bán hàng, định hình tương lai của ngành quảng cáo trong kỷ nguyên AI và tạo dấu ấn thực sự đối với hàng triệu công ty cũng như hàng tỷ người dùng đặt trọn niềm tin vào Google cho những mục tiêu quan trọng nhất.<br /><br />Nhóm Tăng trưởng nhanh (AGT) là đội ngũ bán hàng chuyên hỗ trợ phát triển các doanh nghiệp vừa và nhỏ tại Việt Nam với nhiều tiềm năng mở rộng quy mô. Nhóm Tăng trưởng nhanh chuyên tạo dựng các chiến lược toàn phễu nhằm tăng lợi tức đầu tư và mở rộng quy mô kinh doanh của khách hàng, sau cùng là giúp doanh nghiệp tăng lợi nhuận.<br /><br />Là Chuyên gia tư vấn về chiến lược Tăng trưởng nhanh, bạn sẽ thiết lập các mối quan hệ chiến lược quan trọng và tư vấn để đẩy nhanh tốc độ tăng trưởng cho mọi loại hình doanh nghiệp từ công ty khởi nghiệp đến thương hiệu đã có tên tuổi. Bạn cung cấp dịch vụ khách hàng, nghiên cứu và phân tích thị trường đạt chuẩn Google, giúp các công ty này vươn lên dẫn đầu thị trường. Bạn sẽ không ngừng nỗ lực khám phá và nắm bắt được nhu cầu kinh doanh của những khách hàng tiềm năng nhất của Google, cũng như hiểu rõ cách các giải pháp đa dạng có thể giúp họ phát triển hoạt động kinh doanh.<p>Đội ngũ bán hàng thuộc Nhóm Giải pháp khách hàng của Google (GCS) gồm những chuyên viên tư vấn đáng tin cậy và đại diện bán hàng có năng lực cạnh tranh, họ không ngừng theo đuổi mục tiêu hỗ trợ khách hàng gặt hái thành công bằng cách mang những điều tốt nhất của Google đến với các doanh nghiệp vừa và nhỏ (SMB) — một trụ cột quan trọng trong cộng đồng. Khi gia nhập đội ngũ của chúng tôi, bạn sẽ có cơ hội đồng hành cùng các chủ công ty, góp phần tạo nên giá trị thiết thực cho hoạt động kinh doanh của họ bằng cách hỗ trợ họ tăng trưởng. Cùng nhau, chúng ta sẽ giúp định hình tương lai đổi mới cho các khách hàng, đối tác và đại diện bán hàng, cũng như tận hưởng hành trình đó.</p><h3>Responsibilities</h3><ul><li>Đạt được các chỉ tiêu đầy thử thách về mức tăng trưởng kinh doanh và sản phẩm hằng quý, đồng thời ưu tiên và mang đến trải nghiệm vượt trội cho các nhà quảng cáo của Google tại Việt Nam.</li><li>Thiết lập và quản lý phễu cơ hội kinh doanh bằng cách chủ động xác định các doanh nghiệp giàu tiềm năng, đồng thời phối hợp chặt chẽ với các đội ngũ tiếp thị.</li><li>Thiết lập mối quan hệ bằng cách gọi điện thoại hoặc tiếp thị qua email, thiết kế các chiến lược tiếp thị hiệu quả, đồng thời mang đến trải nghiệm dịch vụ bán hàng vượt trội nhằm thúc đẩy sự thành công lâu dài cho khách hàng.</li><li>Thiết lập và quản lý phễu cơ hội kinh doanh bằng cách chủ động xác định các doanh nghiệp giàu tiềm năng, đồng thời phối hợp chặt chẽ với các đội ngũ tiếp thị của chúng tôi.</li><li>Tư vấn cho những khách hàng là quản lý cấp cao cách đạt được các mục tiêu kinh doanh và tiếp thị trực tuyến ở trong nước cũng như quốc tế, thông qua việc sử dụng trọn bộ giải pháp tiếp thị của Google như các nền tảng YouTube, Google Tìm kiếm và Mạng Hiển thị.</li></ul><h3>Minimum qualifications:</h3><ul><li>Bằng cử nhân hoặc kinh nghiệm thực tế tương đương.</li><li>5 năm kinh nghiệm trong lĩnh vực quảng cáo, tư vấn bán hàng, phát triển kinh doanh, môi trường truyền thông trực tuyến hoặc tiếp thị.</li><li>Có thể đi công tác để gặp gỡ khách hàng và tham gia đào tạo khi có yêu cầu.</li></ul><br /><h3>Preferred qualifications:</h3><ul><li>5 năm kinh nghiệm trong lĩnh vực công nghệ, quản lý khách hàng và đạt chỉ tiêu kinh doanh để thúc đẩy sự tăng trưởng của khách hàng.</li><li>Có khả năng đánh giá và đáp ứng các nhu cầu của khách hàng thông qua kỹ năng đặt câu hỏi hiệu quả, xử lý trường hợp phản đối và bán hàng cạnh tranh.</li><li>Có khả năng quản lý nhiều dự án nhưng vẫn luôn chú ý tỉ mỉ đến từng chi tiết, đồng thời có thể làm việc độc lập cũng như phối hợp với người khác.</li><li>Có khả năng khai thác dữ liệu để rút ra thông tin chuyên sâu nhằm hỗ trợ các đề xuất và phân tích mức tác động.</li><li>Có kỹ năng xuất sắc trong việc nghiên cứu, thuyết trình và giao tiếp với đồng nghiệp, cấp quản lý, các phòng ban liên ngành cũng như khách hàng.</li></ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/105722880540451526-chuyen-gia-tu-van-ve-chien-luoc-tang-truong-nhanh-nhom-giai-phap-khach-hang-cua",
+    "postedAt": "2026-12-11T11:40:51.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
     "id": "google:105778685318963910",
     "slug": "google-senior-strategic-agency-manager-google-customer-solutions-105778685318963910",
     "company": "google",
@@ -5132,14 +5216,14 @@
     "postedAt": "2026-12-07T09:38:43.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
     "id": "google:105842675768271558",
     "slug": "google-group-product-manager-deepmind-105842675768271558",
     "company": "google",
-    "title": "Group Product Manager, DeepMind",
+    "title": "Group Product Manager, Gemini API, DeepMind",
     "locations": [
       "Mountain View, CA, USA",
       "San Francisco, CA, USA"
@@ -5152,9 +5236,9 @@
       "max": 333000,
       "unit": "YEAR"
     },
-    "descriptionHtml": "<p>Artificial intelligence will be one of humanity’s most transformative inventions. At DeepMind, we are a pioneering AI lab with exceptional interdisciplinary teams focused on advancing AI development to solve complex global challenges and accelerate high-quality product innovation for billions of users. We use our technologies for widespread public benefit and scientific discovery, ensuring safety and ethics are always our highest priority.</p>We are pushing the boundaries across multiple domains. Our global teams offer diverse learning opportunities and varied career pathways for those driven to achieve exceptional results through collective effort.\nIndividual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $240000 - $333000 (USD) + 25% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Define the product strategy and next wave of bets for the Core Gemini API platform, grounded in direct customer feedback, competitive shifts, and research advances.</li>\n<li>Own core developer-facing primitives, platform economics, and scale capabilities (including caching, latency and WebSockets, batch, tools, billing and metering, and reliability) that let teams run high-throughput production workloads and custom agents directly on Gemini.</li>\n<li>Lead API design governance and SDK coherence across the Core API surface, mentoring peer PMs and driving alignment across the Gemini API and Vertex AI.</li>\n<li>Partner directly with DeepMind research to influence new model capabilities and controls that improve production developer workflows.</li>\n<li>Pioneer agent experience across the platform, making our APIs, schemas, error messages, and SDKs effortless for AI coding agents to discover, integrate, and debug.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>10 years of experience in product management or related technical role.</li>\n<li>5 years of experience taking technical products from conception to launch.</li>\n<li>Experience with Generative AI (e.g., Large Language Models (LLMs), diffusion models), development workflows, and use cases.</li>\n<li>Experience in product management within Software as a Service (SaaS), developer tools, or cloud businesses.</li>\n<li>Experience with API design and development for distributed systems.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>7 years of experience working cross-functionally with engineering, UX/UI, sales finance, and other stakeholders.</li>\n<li>5 years of experience in software development or engineering.</li>\n<li>Experience with frontier LLMs, tool use, agentic workflows, and modern AI developer ecosystems.</li>\n<li>Experience partnering with ML or AI research teams to co-design model capabilities and developer-facing controls.</li>\n<li>Experience as a software engineer, technical founder, or senior API platform Product Manager (PM) taking developer products to production adoption.</li>\n<li>Experience shaping multi-language SDKs, API design standards, or cross-organizational platform governance.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/105842675768271558-group-product-manager-deepmind",
-    "postedAt": "2026-12-09T14:08:00.000Z",
+    "descriptionHtml": "The Gemini API and Google AI Studio serve millions of developers and process trillions of tokens, powering production applications, coding agents, and open-source frameworks across the industry. As models become more capable and developers build increasingly sophisticated agentic systems directly on top of them, the quality of our API platform is just as critical as the intelligence of the underlying model.<br /><br />We are hiring an L7 Group Product Manager to shape the strategy, platform economics, developer and agent experience, and technical direction of the Core Gemini API platform. Your mission is to make Gemini the best platform for human developers, AI coding agents, libraries, and frameworks to get the most out of our models, whether they are scaling high-throughput production workloads or building custom agents directly on our primitives.<br /><br />This is an individual contributor role. You will own critical platform capabilities, mentor peer PMs across the Core API surface, guide API design governance, and partner closely with Google DeepMind research to shape where our models and developer platform go next.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $240000 - $333000 (USD) + 25% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Define the product strategy and next wave of bets for the Core Gemini API platform, grounded in direct customer feedback, competitive shifts, and research advances.</li>\n<li>Own core developer-facing primitives, platform economics, and scale capabilities (including caching, latency and WebSockets, batch, tools, billing and metering, and reliability) that let teams run high-throughput production workloads and custom agents directly on Gemini.</li>\n<li>Lead API design governance and SDK coherence across the Core API surface, mentoring peer PMs and driving alignment across the Gemini API and Vertex AI.</li>\n<li>Partner directly with DeepMind research to influence new model capabilities and controls that improve production developer workflows.</li>\n<li>Pioneer agent experience across the platform, making our APIs, schemas, error messages, and SDKs effortless for AI coding agents to discover, integrate, and debug.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>10 years of experience in product management or related technical role.</li>\n<li>5 years of experience taking technical products from conception to launch.</li>\n<li>Experience with Generative AI (e.g., Large Language Models (LLMs), diffusion models), development workflows, and use cases.</li>\n<li>Experience in product management within Software as a Service (SaaS), developer tools, or cloud businesses.</li>\n<li>Experience with API design and development for distributed systems.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>7 years of experience working cross-functionally with engineering, UX/UI, sales finance, and other stakeholders.</li>\n<li>5 years of experience in software development or engineering.</li>\n<li>Experience with frontier LLMs, tool use, agentic workflows, and modern AI developer ecosystems.</li>\n<li>Experience partnering with ML or AI research teams to co-design model capabilities and developer-facing controls.</li>\n<li>Experience as a software engineer, technical founder, or senior API platform Product Manager (PM) taking developer products to production adoption.</li>\n<li>Experience shaping multi-language SDKs, API design standards, or cross-organizational platform governance.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/105842675768271558-group-product-manager-gemini-api-deepmind",
+    "postedAt": "2026-12-11T07:38:50.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "source": "google"
   },
@@ -5180,6 +5264,22 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/105901087323497158-technical-program-manager-data-center-risk-and-compliance-csrm-strategic-policy",
     "postedAt": "2026-12-10T15:38:53.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "source": "google"
+  },
+  {
+    "id": "google:105983189918327494",
+    "slug": "google-product-solutions-consultant-gtech-ads-cx-fixed-term-contract-105983189918327494",
+    "company": "google",
+    "title": "Product Solutions Consultant, gTech Ads CX (Fixed-Term Contract)",
+    "locations": [
+      "Singapore"
+    ],
+    "remote": false,
+    "category": "sales",
+    "descriptionHtml": "<p>gTech Ads is responsible for all support and media and technical services for  customers big and small across our entire Ad products stack. We help our  customers get the most out of our Ad and Publisher products and guide them when they need help. We provide a range of services from enabling better self help and in-product support, to providing better support through interactions, setting up accounts and implementing ad campaigns, and providing media solutions for customers business and marketing needs and providing complex technical and measurement solutions along with consultative support for our large customers. These solutions range from bespoke and customized ones for our customers to scalable support for millions of customers worldwide. Based on the evolving needs of our ads customers, we partner with Sales, Product and Engineering teams within Google to develop better solutions, tools, and services to improve our products and enhance our client experience. As a cross-functional and global team, we ensure our customers get the best return on investment with Google and we remain a trusted partner.<br /></p>\n<p>gTech Ads Customer Experience (CX) is a customer-centric, solution-generating team helping advertisers and sales teams make the most of our products (e.g., Search, Apps, Video, DV3, Policy, Billing). </p><p>As a Solutions Consultant, you will have deep product knowledge, provide high-quality customer experience, and 'own' end-to-end customer solutioning. You will manage troubleshooting, use analytical and problem-solving skills to proactively detect and resolve issues, and liaise with internal/external stakeholders to communicate on customer escalations, high-priority events, and scaled proactive efforts.</p><p>Google creates products and services that make the world a better place, and gTech’s role is to help bring them to life. Our teams of trusted advisors support customers globally. Our solutions are rooted in our technical skill, product expertise, and a thorough understanding of our customers’ complex needs. Whether the answer is a bespoke solution to solve a unique problem, or a new tool that can scale across Google, everything we do aims to ensure our customers benefit from the full potential of Google products.<br /><br />To learn more about gTech, check out our <a href=\"https://www.youtube.com/watch?v=HcjR6ZngQcw\">video</a>.</p><h3>Responsibilities</h3><ul>\n<li>Prioritize and deliver outstanding customer service throughout the customer journey, troubleshooting and resolving complex issues with Google's advertisers, Sales teams, agencies, and partners.</li>\n<li>Learn Ads products like Display and Demand Gen. Apply deep product expertise solving complex technical customer issues and escalations, and carry out strategic projects.</li>\n<li>Develop tools and automation for better diagnostics, data fixes, and debugging, either independently or in partnership with Product Engineering teams.</li>\n<li>Partner with Sales and cross-functional teams to own and continuously improve customer journey and product feature offerings by providing partner feedback to Product Management, Engineering, and Business Solutions.</li>\n<li>Analyze data and insights to solve issues at the root cause, liaise with stakeholders on escalations, high-priority events and scaled proactive efforts, and drive collaborative team culture and mentorship globally.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.<br /></li>\n<li>5 years of experience working in technical product management, cloud support, quality engineering, or Site Reliability Engineering (SRE).</li>\n<li>Experience in technical troubleshooting or customer support within a technology organization.<br /></li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience using Google Ads or other online advertising platforms and ad tech solutions.</li>\n<li>Experience translating technical concepts and solutions to non-technical and executive audiences.</li>\n<li>Ability to own end-to-end customer solutions, with a customer-first and empathetic mindset.</li>\n<li>Ability to work well in a dynamic environment, solve problems, and think critically.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/105983189918327494-product-solutions-consultant-gtech-ads-cx-fixed-term-contract",
+    "postedAt": "2026-12-11T08:37:24.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -5243,6 +5343,23 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/106098364835078854-content-strategist-gtech-users-and-products",
     "postedAt": "2026-11-16T08:07:12.000Z",
     "firstSeenAt": "2026-11-14T05:02:39.889Z",
+    "source": "google"
+  },
+  {
+    "id": "google:106382243919733446",
+    "slug": "google-data-center-operations-management-apac-106382243919733446",
+    "company": "google",
+    "title": "Data Center Operations Management, APAC",
+    "locations": [
+      "Sydney NSW, Australia",
+      "Melbourne VIC, Australia"
+    ],
+    "remote": false,
+    "category": "data",
+    "descriptionHtml": "A problem isn’t truly solved until it’s solved for all. That’s why Googlers build products that help create opportunities for everyone, whether down the street or across the globe. As a Program Manager at Google, you’ll lead complex, multi-disciplinary projects from start to finish — working with stakeholders to plan requirements, manage project schedules, identify risks, and communicate clearly with cross-functional partners across the company. Your projects will often span offices, time zones, and hemispheres. It's your job to coordinate the players and keep them up to date on progress and deadlines.  <br /><br />We are evolving our global network through breakthrough innovation and a relentless focus on the customer journey. By combining operational rigor with an agile, high-speed supply chain, we establish a gold standard for service that fuels growth and ensures the seamless global deployment of Tensor Processing Unit On-Premises (TPU-on-Prem) infrastructure.<br /><br />In this role, you will be the leader of how Google optimizes logistics processes while incorporating current industry standards and best practices. You will be responsible for process improvement recommendations, change management, standardization of user documentation, creating processes that drive action and interacting with all partner teams.\nThe AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide.<br />We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.<h3>Responsibilities</h3><ul>\n<li>Manage daily logistics operations, material flow, and Third-Party Logistics (3PL) warehouse/data center vendors, including overseeing budgets, invoices, and capital improvements.</li>\n<li>Design and execute comprehensive forward and reverse logistics strategies aligned with the organization's long-term business goals.</li>\n<li>Drive technology-motivated automation, reduce Mean Time to Repair (MTTR), optimize capacity, and eliminate obstacles in material flow to lower operational costs.</li>\n<li>Partner with internal Google teams, carriers, and external vendors to align priorities, reduce delivery cycle times, and scale operations efficiently.</li>\n<li>Monitor Service Level Agreements (SLAs), Key Performance Indicators (KPIs), and vendor scorecards to ensure business continuity and build business cases for process and logistics improvements.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>7 years of experience developing operational process solutions, and working with cross-functional teams to drive these changes.</li>\n<li>7 years of experience in a customer or client-facing role supporting logistics.</li>\n<li>7 years of experience analyzing data and generating business insights.</li>\n<li>Ability to travel up to 50% of the time within Europe, the Middle East, and Africa (EMEA) and Asia-Pacific (APAC).<br /></li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Lean Six Sigma or Project Management Professional (PMP) certification, with success in process re-engineering, quality frameworks, or capacity modeling.</li>\n<li>Experience in data analytics, capacity modeling, and leveraging data to solve operational challenges.</li>\n<li>Experience influencing cross-functional leadership and written and verbal communication skills.</li>\n<li>Experience in capacity planning, Operational Expenditure (OpEx) budget management, and vendor agreement performance governance.</li>\n<li>Experience in Trust and Safety, content moderation, risk management, or high-volume customer support operations.</li>\n<li>Problem-solving and critical thinking skills with attention to detail in an ever-changing environment.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/106382243919733446-data-center-operations-management-apac",
+    "postedAt": "2026-12-11T15:07:45.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -5442,6 +5559,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/108032878234739398-field-sales-representative-enterprise-growth-google-cloud-english-swedish",
     "postedAt": "2026-11-11T13:38:30.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -5466,6 +5585,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/108131559403332294-senior-technical-program-manager-i-electrical-operations-data-centers",
     "postedAt": "2026-11-11T10:38:56.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -5611,6 +5732,51 @@
     "source": "google"
   },
   {
+    "id": "google:109934284952740550",
+    "slug": "google-group-product-manager-ai-ml-youtube-recommendations-109934284952740550",
+    "company": "google",
+    "title": "Group Product Manager, AI/ML, YouTube Recommendations",
+    "locations": [
+      "San Bruno, CA, USA",
+      "Mountain View, CA, USA"
+    ],
+    "remote": false,
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 240000,
+      "max": 333000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>YouTube is where billions of people come to discover, learn, and be entertained every day. Behind that experience sits one of the world's largest production machine learning ecosystems, continuously pushing the frontier of personalization and long-term viewer engagement.</p>Most recommender systems optimize for immediate clicks or short-term sessions. On YouTube Recommendations, we increasingly optimize for long-term viewer value and return habits, turning ranking, exploration, and notifications into a unified sequential decision problem with delayed, noisy rewards at global scale.<br />As Group Product Manager for Long-Horizon Modeling and Re-Engagement, you will set product direction for this space and manage a team of Product Managers. Your scope spans multi-day recommendation models, personalized interest exploration powered by large language and foundation models, and reinforcement-learning-based notification and sharing systems across billions of daily interactions. Partnering closely with executive Engineering and AI research leaders, you will navigate complex multi-objective metric trade-offs (balancing immediate engagement, long-term retention, and viewer satisfaction) to shape how billions of people build lasting habits on YouTube.<br />Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $240000 - $333000 (USD) + 25% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Lead product strategy for long-horizon recommendation models, shaping reinforcement learning objectives and balancing short-term engagement with long-term viewer value and retention.</li>\n<li>Drive ML-powered re-engagement across notifications and sharing at global scale, advancing learned send policies, delivery timing models, foundation model integration, and notification experiences.<br /></li>\n<li>Advance interest exploration, personalized variety, and routine modeling using large language models and ML systems to help viewers discover lasting interests.</li>\n<li>Partner with senior Engineering and research leaders to define multi-objective metric trade-offs, guide training data quality, and resolve cross-surface algorithmic trade-offs.<br /></li>\n<li>Manage, mentor, and grow a team of technical Product Managers, setting multi-team strategy and advocating AI workflows to accelerate experimentation velocity.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>10 years of experience in product management or related technical role.</li>\n<li>5 years of experience taking technical products from conception to launch (e.g., ideation to execution, end-to-end, 0 to 1, etc.).</li>\n<li>2 years of experience in people management, with technical leadership.<br /></li>\n<li>Experience with products using AI/ML for ranking, personalization, ads, or recommendations.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Deep technical experience across production ML stacks, including large-scale recommendation, ranking, or reinforcement learning systems.<br /></li>\n<li>Experience applying LLMs, multimodal foundation models, or agentic experimentation workflows to improve model quality and iteration velocity.<br /></li>\n<li>Experience guiding ML teams through delayed-reward attribution, long-term holdbacks, and trade-offs across engagement, retention, and user fatigue.<br /></li>\n<li>Track record hiring, mentoring, and scaling high-performing technical Product Managers while building a high-velocity, AI-native team culture.</li>\n<li>Ability to translate complex algorithmic dynamics into crisp product narratives and align executives across matrixed organizations.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/109934284952740550-group-product-manager-ai-ml-youtube-recommendations",
+    "postedAt": "2026-12-11T09:38:27.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
+    "id": "google:110022245882962630",
+    "slug": "google-senior-security-engineer-data-security-and-supply-chain-110022245882962630",
+    "company": "google",
+    "title": "Senior Security Engineer, Data Security and Supply Chain",
+    "locations": [
+      "Austin, TX, USA"
+    ],
+    "remote": false,
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 174000,
+      "max": 252000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers to proactively identify and fix security flaws and vulnerabilities.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $174000 - $252000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Create risk/threat models for first-party and third-party data center security concerns, especially for third-party partnerships.</li>\n<li>Interact with partner teams to align on mitigations or formal risk acceptance and understand/influence forward-looking plans and strategies to get ahead of upcoming security needs.</li>\n<li>Design and execute on-site and remote inspection/validation programs to ensure mitigations are being implemented properly and inline with compliance standards.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>5 years of experience with security assessments or security design reviews or threat modeling.</li>\n<li>5 years of coding experience in one or more general purpose languages.</li>\n<li>3 years of data center security experience.</li>\n<li>Experience with program management and stakeholder management to lead security engagements.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>8 years of experience with security assessments or security design reviews or threat modeling.<br /></li>\n<li>Experience with the domain area of NPI launch, Hardware Manufacturing, Supply Chain operations, Material Management, and Technical Operations.</li>\n<li>Experience with physical security systems and their impacts with logical security, including the \"Chain of Custody\" for storage media (shredding/degaussing), encryption, and network hardware protection.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/110022245882962630-senior-security-engineer-data-security-and-supply-chain",
+    "postedAt": "2026-12-11T08:37:21.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
     "id": "google:110038412139864774",
     "slug": "google-software-developer-iii-site-reliability-engineering-110038412139864774",
     "company": "google",
@@ -5630,6 +5796,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/110038412139864774-software-developer-iii-site-reliability-engineering",
     "postedAt": "2026-12-09T15:13:47.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -5720,7 +5888,7 @@
     "postedAt": "2026-11-10T06:10:26.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -5823,7 +5991,7 @@
     "postedAt": "2026-11-16T13:40:37.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -5904,6 +6072,34 @@
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "lastSeenAt": "2026-12-08T05:03:15.413Z",
     "closedAt": "2026-12-10T05:04:00.093Z",
+    "source": "google"
+  },
+  {
+    "id": "google:112250681074557638",
+    "slug": "google-strategy-and-operations-senior-associate-gtech-strategy-and-operations-112250681074557638",
+    "company": "google",
+    "title": "Strategy and Operations Senior Associate, gTech Strategy and Operations",
+    "locations": [
+      "New York, NY, USA",
+      "Atlanta, GA, USA",
+      "Boulder, CO, USA",
+      "Chicago, IL, USA",
+      "Los Angeles, CA, USA",
+      "San Francisco, CA, USA",
+      "Sunnyvale, CA, USA"
+    ],
+    "remote": false,
+    "category": "operations",
+    "salary": {
+      "currency": "USD",
+      "min": 124000,
+      "max": 177000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>gTech’s Strategy and Operations team (gSO) is made up of strategic partners and trusted advisors that drive success and transformative changes for gTech. We create value through deep functional and business expertise combined with analytical excellence to formulate and deliver strategies. Using core capabilities ― strategy, analytics, and communications ― we empower gTech to do amazing things to land the present, and build for the future.</p><p>As a Strategy and Operations Senior Associate, you will be part of a team providing deep project leadership to solve strategic questions in the gTech organization. This role will require you to develop solutions to complex, ambiguous, and high-visibility business problems and opportunities.<br /><br />You will work in close partnership with gTech teams and Strategy and Operations colleagues. You’re a collaborative, data-driven, and analytical problem solver who is able to effectively lead and manage multiple workstreams, projects, and stakeholders across time zones on a global scale. You will drive structured analyses, business cases, and operational excellence for scaled support tooling, helping land OKR goals and drive measurable efficiency gains across global support teams. You will be working with key partners across gTech to lead and support a mix of strategic and operational projects. </p><p>The Go-to-Market Operations (GtM) team ensures Google's complex and ever-evolving Ads business runs smoothly. We are instrumental in setting go-to-market strategy, and ensuring flawless execution and operations against the strategy. We have teams embedded in each of the major Ads business areas as well as global teams that work across the business areas. Team members are analytical and strategic, with a pragmatic sense of how to get things done.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $124000 - $177000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Act as a trusted advisor to the business, supporting senior leaders on key strategic initiatives and building operational excellence - helping chart out and fulfill big bets for the business in line with leadership’s strategic goal.</li>\n<li>Project-manage major strategic initiatives across multiple gTech teams and proactively engage Google-wide stakeholders when needed (e.g., projects that cross Product, Sales, Marketing, and Policy).</li>\n<li>Problem-solve with senior leaders to deliver strategic insights and recommendations based on business analyses to drive projects and initiatives forward.</li>\n<li>Launch and land organizational change management plans for mid- to long-term transformational initiatives.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>4 years of experience in a management consulting, sales operations, business strategy or corporate advisory role.</li>\n<li>Experience in business strategy and stakeholder management.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience executing strategic and operational initiatives.</li>\n<li>Experience designing processes and implementing strategic projects to solve business problems.</li>\n<li>Experience implementing strategic initiatives in a change-oriented environment requiring deadline-driven execution.</li>\n<li>Experience managing technology and analytics programs, particularly related to applications of artificial intelligence.</li>\n<li>Experience structuring strategic analysis and messaging using spreadsheets and presentations.</li>\n<li>Knowledge of service operations, customer support operations, and online media.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/112250681074557638-strategy-and-operations-senior-associate-gtech-strategy-and-operations",
+    "postedAt": "2026-12-11T12:38:20.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -6212,7 +6408,7 @@
     "postedAt": "2026-11-10T08:39:57.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -6533,7 +6729,28 @@
     "postedAt": "2026-10-26T20:10:21.000Z",
     "firstSeenAt": "2026-11-02T18:51:23.567Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
+    "id": "google:116420785081328326",
+    "slug": "google-electrical-technician-ii-elektro-technicus-technicus-elektro-dutch-116420785081328326",
+    "company": "google",
+    "title": "Electrical Technician II (Elektro Technicus/Technicus Elektro) (Dutch)",
+    "locations": [
+      "Eemshaven, Netherlands"
+    ],
+    "remote": false,
+    "salary": {
+      "currency": "EUR",
+      "min": 68000,
+      "max": 69500,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>The Data Center team designs and operates some of the most sophisticated electrical engineering, mechanical engineering and HVAC systems in the world. Facilities Technicians at Google data centers operate, monitor and support physical facilities conditions. Some of these duties will include heating and cooling of air and water, power supply, generators, UPS systems, electrical distribution and control and monitoring systems. You regularly help inspect, maintain and repair various data center systems such as piping and non-critical electrical or mechanical system components). You provide daily assistance to senior technicians as you read blueprints/schematics, conduct tours of systems and assess their working order.<br /><br />As an advocate for best practices, you develop creative approaches to reducing operational costs while improving overall data center efficiency. You ensure that environmental and safety standards are consistently met, identifying problems and making repairs quickly. In emergency situations or abnormal conditions, you manage data center performance issues and outages to minimize the recovery time from failures.</p>\n<p>As an Facilities Technician, you will ensure 24/7 reliability of our physical infrastructure. Your duties will involve operating, monitoring, and supporting electrical systems critical to data center performance, including: high/medium voltage distribution, uninterruptible power supplies (UPS), standby generators, and the power interfaces for mechanical cooling systems (heating, ventilation, and air conditioning (HVAC)/chillers). You will regularly inspect, maintain, and repair these systems. Google commits to your professional growth, offering access to certifications and limitless opportunities to realize your full potential in this rapidly evolving field.</p><p>The AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide. </p><p>We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />Netherlands: €68000 - €69500 (EUR) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Inspect, maintain, and repair various data center systems.</li>\n<li>Provide daily assistance to technicians by reading blueprints, schematics, and sequence of operations, conduct system tours, and assess their working order.</li>\n<li>Manage the uptime and maintenance of UPS, generators, electrical distribution, and control and monitoring systems.</li>\n<li>Operate, monitor, maintain, and respond to abnormal conditions in the data center facilities systems and equipment.</li>\n<li>Support startup, commissioning, and integration of new electrical equipment and systems into facilities infrastructure.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Associate's degree, trade school certification, or other certified training in a related technical field, or equivalent practical experience.</li>\n<li>2 years of electrical experience (e.g., electrical testing equipment or electrical distribution) in an industrial or commercial environment.</li>\n<li>Ability to participate in material handling tasks such as lifting, carrying or moving up to 23 kg of equipment, required use of safety equipment such as limited weight bearing work platforms, ladders, step stools and personal protective equipment (PPE) like safety harnesses in accordance with safety and ergonomic guidelines and assessments.</li>\n<li>Ability to work non-standard hours and work rotations/shifts.</li>\n<li>Ability to communicate in Dutch fluently to engage in day-to-day operations, and with colleagues.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>2 years of experience in maintenance of electrical distribution systems or construction/technical environment or a related field.</li>\n<li>Experience in data centers, hospitals, power plants, power transmission/distribution, industrial production and manufacturing.</li>\n<li>Knowledge of electrical systems used in a data center environment (e.g., Feeders, Transformers, Generators, Switchgear, UPS systems, ATS/STS units, PDU/PMM units, protection relays).</li>\n<li>Knowledge of meters, devices, sensors, and troubleshooting utilizing standard hand tools, digital metering, or calibration/diagnostic equipment.</li>\n<li>Ability to communicate with contractors who perform maintenance or upgrade work on the data center systems.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/116420785081328326-electrical-technician-ii-elektro-technicus-technicus-elektro-dutch",
+    "postedAt": "2026-12-11T14:06:38.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -6804,6 +7021,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/118736486492185286-staff-hardware-engineer-climate-and-energy",
     "postedAt": "2026-11-11T15:40:07.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -6951,6 +7170,31 @@
     "source": "google"
   },
   {
+    "id": "google:119889950425391814",
+    "slug": "google-practice-architect-agentic-data-cloud-119889950425391814",
+    "company": "google",
+    "title": "Practice Architect, Agentic Data Cloud",
+    "locations": [
+      "Sunnyvale, CA, USA",
+      "Kirkland, WA, USA",
+      "New York, NY, USA",
+      "Seattle, WA, USA"
+    ],
+    "remote": false,
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 224000,
+      "max": 311000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>As a Global GTM Practice Architect for Agentic Data Cloud within Google Cloud, you will bring technical depth, commercial GTM mastery, and a proven track record to drive and scale the Go-To-Market (GTM) motion. Your goal is to own the global strategy and business goals for this business, and support execution in partnership with Sales Specialists, Customer Engineering, and Forward Deployed Engineer (FDE) leaders. You will function at the core of numerous contributing teams and GTM stakeholder organizations, regionally and globally, to drive the design, implementation, and business results of the overall strategy.</p><p>As a member of this team, you will showcase technical credibility, executive presence, commercial judgment, and a relentless bias for execution in architecting and landing the right model for Google Cloud’s business objectives and the engaged market landscape. You will engage directly with customers, both whiteboarding and demonstrating Google Cloud’s data and AI architecture, and converting their feedback into product and play adaptations.</p><p>Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $224000 - $311000 (USD) + 25% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Define and influence annual and quarterly GTM strategy and planning for Agentic Data Cloud (Data Analytics, Databases, and Knowledge Catalog), shaping organization design, talent and capacity models, account segmentation, commercial incentives, and field priorities.</li>\n<li>Define, design, build, and execute a unified, full-funnel sales motion with cross-functional teams that threads Product, Sales, Customer Engineering (CE), Forward Deployed Engineers (FDEs), Marketing, and the partner ecosystem from pipeline generation through consumption.</li>\n<li>Drive executive alignment and decision-making across a matrixed global organization, partnering with executive leaders across Sales, Technical Field, Product, Engineering, Finance, and Operations to translate strategy into field execution.</li>\n<li>Architect industry and platform-led sales plays, propensity targeting models, commercial offers, and business value frameworks that equip field teams to win engaged workloads and attach data to AI.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.</li>\n<li>15 years of experience in enterprise cloud, data, or AI architecture and GTM leadership, with experience scaling $1B+ businesses.</li>\n<li>Experience designing and executing global consumption GTM motions, commercial commit, quota models, or specialist plays.</li>\n<li>Experience with architecture across modern data platforms and C-suite engaged agreements.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master’s degree in Computer Science, Engineering or Business (MBA), with cloud data architecture experience.</li>\n<li>Experience implementing multi-year GTM operating models for consumption businesses, including organizational design, capacity planning, and incentive structures.</li>\n<li>Experience building enterprise data and AI solutions using BigQuery, Iceberg lakehouses, Spanner, AlloyDB, Knowledge Catalog, and agentic AI.</li>\n<li>Experience applying quantitative analysis, propensity modeling, and pipeline telemetry to support executive resource allocation.</li>\n<li>Experience converting executive narratives, value frameworks, and category positioning into business wins with enterprise buyers.</li>\n<li>Experience in cloud-native architecture (e.g., database administration and solutions, Machine Learning model development and deployment, modernizing legacy applications).</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/119889950425391814-practice-architect-agentic-data-cloud",
+    "postedAt": "2026-12-11T08:07:21.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
     "id": "google:119897353875268294",
     "slug": "google-privacy-and-security-technical-assurance-risk-compliance-and-integrity-119897353875268294",
     "company": "google",
@@ -7088,6 +7332,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/120859952683066054-technical-program-manager-iii-network-deployment-optimization-cloud-networking",
     "postedAt": "2026-11-11T18:38:25.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -7282,6 +7528,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/121628144896484038-customer-growth-associate-google-customer-solutions-university-graduate-2027-sta",
     "postedAt": "2026-09-25T20:36:58.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -7298,6 +7546,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/121801399850672838-ai-sales-specialist-manager-public-sector-google-cloud-english-portuguese",
     "postedAt": "2026-12-10T09:38:37.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -7366,6 +7616,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/122464602930717382-northam-executive-internal-and-field-communications-manager-google-cloud",
     "postedAt": "2026-11-30T10:09:42.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -7389,6 +7641,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/122899881760039622-senior-product-manager",
     "postedAt": "2026-11-12T11:37:57.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -7592,7 +7846,7 @@
     "postedAt": "2026-11-10T05:40:05.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -8290,6 +8544,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/127457591532888774-generative-ai-forward-deployed-engineer-google-cloud",
     "postedAt": "2026-11-02T07:07:37.000Z",
     "firstSeenAt": "2026-11-02T18:51:23.567Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -8312,6 +8568,28 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/127769617685717702-data-center-technician",
     "postedAt": "2026-12-07T16:38:33.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "source": "google"
+  },
+  {
+    "id": "google:127906283545076422",
+    "slug": "google-silicon-engineering-manager-emir-and-power-grid-ai-ml-127906283545076422",
+    "company": "google",
+    "title": "Silicon Engineering Manager, EMIR and Power Grid, AI/ML",
+    "locations": [
+      "Sunnyvale, CA, USA"
+    ],
+    "remote": false,
+    "category": "management",
+    "salary": {
+      "currency": "USD",
+      "min": 256000,
+      "max": 278000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>In this role, you’ll work to shape the future of AI/ML hardware acceleration. You will have an opportunity to drive cutting-edge TPU (Tensor Processing Unit) technology that powers Google's most demanding AI/ML applications. You’ll be part of a team that pushes boundaries, developing custom silicon solutions that power the future of  Google's TPU. You'll contribute to the innovation behind products loved by millions worldwide, and leverage your design and verification expertise to verify complex digital designs, with a specific focus on TPU architecture and its integration within AI/ML-driven systems.</p>\n<p>As a Silicon Engineering Manager, you will directly manage and drive the team collaborating with physical design, circuits, technology, and package leads to overcome the slowing of Moore’s Law in advanced technology nodes and deliver ASICs and SoCs. You will drive competitive and reliable products by optimizing, analyzing, customizing, and verifying the power delivery network to meet performance and integrity specifications. You will manage technical evaluations of EDA tools, process nodes, and IPs and provide recommendations. You will develop new and novel power delivery and reliability solutions and methodologies that co-optimize across the entire design space, then see these through from inception to maturity and tapeout.</p><p>The AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide. </p><p>We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $256000 - $278000 (USD) + 20% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Lead a team of silicon engineers focused on EMIR analysis and power grid design for AI/ML accelerators.</li>\n<li>Manage the development of robust power delivery networks for high-performance ASIC and SoC designs.</li>\n<li>Guide the execution of static and dynamic IR drop analysis across advanced process nodes.</li>\n<li>Define methodologies for electromigration and power integrity verification of large-scale AI chips.</li>\n<li>Collaborate with physical design and architecture teams to optimize chip-level power distribution.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Experience with Electromigration and IR Drop (EMIR) analysis.</li>\n<li>Experience leading silicon development programs, including ASIC, CPU, GPU, or FPGA technologies.</li>\n<li>Experience managing hardware engineering teams and projects.</li>\n<li>Experience with design closure on advanced process nodes.</li>\n<li>Experience in full-chip or block-level physical design.</li>\n<li>Experience with physical verification tools (e.g., DRC, LVS).</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience in electromigration and IR Drop (EMIR) analysis.</li>\n<li>Experience in managing hardware engineering teams and projects.</li>\n<li>Experience in leading a physical design team.</li>\n<li>Experience in the ASIC design flow.</li>\n<li>Experience in power management and power optimization.</li>\n<li>Experience in design closure on advanced process nodes.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/127906283545076422-silicon-engineering-manager-emir-and-power-grid-ai-ml",
+    "postedAt": "2026-12-11T15:37:49.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -8861,24 +9139,6 @@
     "source": "google"
   },
   {
-    "id": "google:131861240828830406",
-    "slug": "google-gsoc-operational-support-team-associate-131861240828830406",
-    "company": "google",
-    "title": "GSOC Operational Support Team Associate",
-    "locations": [
-      "Mountain View, CA, USA"
-    ],
-    "remote": false,
-    "category": "support",
-    "descriptionHtml": "Within GSRS, the Operational Support Team (OST) serves as the primary GSOC (Google Security Operations Center) team for threat intake and triage. This role bridges the gap between frontline security operations and GSOC leadership.From keeping Googlers safe and secure to managing disruptive events, the ability to anticipate, deter, detect, and act are the pillars of Google’s Global Security and Resilience Services (GSRS) team. As a member of GSRS you will help develop a culture where safety, security and resiliency are integrated into every facet of Google, including the creative process. You will help us continually identify, evaluate and monitor enterprise risks that could affect business activities and provide business leaders the information they need to make critical decisions. You'll collaborate with cross-functional teams to create innovative strategies and develop programs that drive sustainable effectiveness.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $105000 - $151000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Lead incident management, response, and support. Manage sensitive, escalated, high-priority tasks. Provide escalation support for GSOC vendor operators. Provide escalation support to the network of Global Security Service Centers.</li>\n<li>Manage email monitoring, response, and assignment. Manage ticket monitoring and assignment. Collect, evaluate, escalate, and disseminate intelligence to support action plans based on credibility and likelihood.</li>\n<li>Provide intelligence support to the Global Security and Resilience Services (GSRS) in incident response, crisis management, and global travel management. Create GSOC incident report writing in line with existing GSOC processes.</li>\n<li>Provide global coverage when needed. Provide supervisor backup coverage (when no supervisor is on shift/available) when needed.<br /></li>\n<li>Work 12-hour shifts with a cadence of 4 days on and 4 days off.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.<br /></li>\n<li>4 years of experience in law enforcement, intelligence, or a military role or equivalent private sector experience.<br /></li>\n<li>Experience with security technologies including CCTV, Access Control, and Incident Management Systems.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience applying drone/UAS solutions to enterprise security operations.<br /></li>\n<li>Experience in dynamic, high-stakes environments—remaining calm, empathetic, and professional, while being able to triage incidents and adapt to fluid priorities.<br /></li>\n<li>Experience upholding strict confidentiality and high ethical standards, exercising excellent judgment, diplomacy, and tact with sensitive information.<br /></li>\n<li>Ability to apply strong problem-solving thinking and geopolitical risk awareness to monitor emerging threats and evaluate complex enterprise security scenarios.<br /></li>\n<li>Ability to make sound decisions under pressure, maintain clear cross-functional communication, and deliver concise, accurate operational reports via digital and written channels.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/131861240828830406-gsoc-operational-support-team-associate",
-    "postedAt": "2026-11-17T07:39:24.000Z",
-    "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
-    "source": "google"
-  },
-  {
     "id": "google:131910729589498566",
     "slug": "google-senior-leadership-technical-program-manager-search-security-131910729589498566",
     "company": "google",
@@ -8912,6 +9172,29 @@
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-02T05:04:20.449Z",
     "closedAt": "2026-12-04T05:03:29.064Z",
+    "source": "google"
+  },
+  {
+    "id": "google:131962862976279238",
+    "slug": "google-staff-research-scientist-gemini-multilinguality-deepmind-131962862976279238",
+    "company": "google",
+    "title": "Staff Research Scientist, Gemini Multilinguality, DeepMind",
+    "locations": [
+      "Mountain View, CA, USA",
+      "San Diego, CA, USA"
+    ],
+    "remote": false,
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 207000,
+      "max": 300000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "Artificial intelligence will be one of humanity’s most transformative inventions. At Google DeepMind, we are a pioneering AI lab with exceptional interdisciplinary teams focused on advancing AI development to solve complex global challenges and accelerate high-quality product innovation for billions of users. We use our technologies for widespread public benefit and scientific discovery, ensuring safety and ethics are always our highest priority.<br /><br />We are pushing the boundaries across multiple domains. Our global teams offer varied learning opportunities and career pathways for those driven to achieve exceptional results through collective effortIndividual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $207000 - $300000 (USD) + 20% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Drive an ambitious research agenda in post-training, reinforcement learning, and agentic modeling to improve Gemini's reasoning, tool use, factuality and multimodal performance across global languages, dialects, and locales.</li>\n<li>Develop scalable algorithms for cross-lingual capability transfer, synthetic data generation, reward modeling, and self-improvement flywheels that close the quality gap for both major global languages and low-resource languages.</li>\n<li>Improve local and cultural grounding, factuality, naturalness, and language consistency across long-horizon multi-turn and multimodal interactions (text, speech, image, and video).</li>\n<li>Design trustworthy evaluation methodologies, evaluations, and human-grounded reward signals to measure and steer complex agentic and culturally nuanced model behaviors.</li>\n<li>Partner closely with core Gemini post-training, agentic, and pretraining/mid-training teams—as well as product partners across Google—to land research breakthroughs directly into flagship Gemini models.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Ph.D. in Computer Science, Machine Learning, Artificial Intelligence, Mathematics, or a related technical field, or equivalent practical experience.</li>\n<li>4 years of research experience or equivalent industry experience in machine learning, NLP, or foundation models.</li>\n<li>Experience with research in one or more of the following areas: Large Language Model (LLM) post-training and alignment, reinforcement learning, multilingual benchmarking, reasoning and agentic systems, or foundation model training.</li>\n<li>Experience training, post-training, or evaluating foundation models.<br /></li>\n<li>Experience conducting research in NLP, cross-lingual capability transfer, or multilingual model evaluation.</li>\n<li>First-author publications in premier machine learning or NLP conferences (e.g., NeurIPS, ICML, ICLR, ACL, EMNLP).</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Ability to translate open-ended research ideas into landed improvements in frontier models across multi-team collaborations.</li>\n<li>Excellent communication and collaboration skills, and a genuine passion for human languages and building AI that works for people everywhere.</li>\n<li>Professional or academic background in computational linguistics or multilingual benchmarking.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/131962862976279238-staff-research-scientist-gemini-multilinguality-deepmind",
+    "postedAt": "2026-12-11T07:08:40.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -8987,7 +9270,7 @@
     "postedAt": "2026-11-12T14:38:26.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -9026,6 +9309,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/132747857370194630-customer-engineer-platform-enterprise-google-cloud",
     "postedAt": "2026-11-04T07:40:11.000Z",
     "firstSeenAt": "2026-11-04T08:38:28.126Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -9561,6 +9846,30 @@
     "source": "google"
   },
   {
+    "id": "google:135423850702611142",
+    "slug": "google-software-engineer-manager-ii-ai-ml-google-cloud-storage-135423850702611142",
+    "company": "google",
+    "title": "Software Engineer Manager II, AI/ML, Google Cloud Storage",
+    "locations": [
+      "Seattle, WA, USA",
+      "Kirkland, WA, USA",
+      "Sunnyvale, CA, USA"
+    ],
+    "remote": false,
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 207000,
+      "max": 300000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Like Google's own ambitions, the work of a Software Engineer goes beyond just Search. Software Engineering Managers have not only the technical expertise to take on and provide technical leadership to major projects, but also manage a team of Engineers. You not only optimize your own code but make sure Engineers are able to optimize theirs. As a Software Engineering Manager you manage your project goals, contribute to product strategy and help develop your team. Teams work all across the company, in areas such as information retrieval, artificial intelligence, natural language processing, distributed computing, large-scale system design, networking, security, data compression, user interface design; the list goes on and is growing every day. Operating with scale and speed, our exceptional software engineers are just getting started -- and as a manager, you guide the way.<br /><br />With technical and leadership expertise, you manage engineers across multiple teams and locations, a large product budget and oversee the deployment of large-scale projects across multiple sites internationally.</p>\nIndividual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $207000 - $300000 (USD) + 20% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Set and communicate team priorities that support the broader organization's goals. Align strategy, processes, and decision-making across teams. </li>\n<li>Set clear expectations with individuals based on their level and role and aligned to the broader organization's goals. Meet regularly with individuals to discuss performance and development and provide feedback and coaching. </li>\n<li>Develop the mid-term technical goals and roadmap within the scope of your (often multiple) team(s). Evolve the roadmap to meet anticipated future requirements and infrastructure needs. </li>\n<li>Design, guide and vet systems designs within the scope of the broader area, and write product or system development code to solve ambiguous problems. </li>\n<li>Engage directly with enterprise and AI/ML customers through face-to-face technical discussions, escalations, and post-mortems, translating operational feedback into systemic engineering improvements.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.</li>\n<li>8 years of experience in software development.</li>\n<li>3 years of experience in a technical leadership role; overseeing projects.</li>\n<li>Experience managing globally dispersed technical teams.</li>\n<li>Experience designing, building, and operating large-scale distributed systems, with a focus on scalability, fault tolerance, and reliability.</li>\n<li>Experience with cloud infrastructure (e.g., compute, storage, networking).</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master’s degree or PhD in Engineering, Computer Science, or a related technical field.</li>\n<li>3 years of experience working in a complex, matrixed organization.</li>\n<li>Experience in managing and leading engineering teams and partnerships with Engineering, Product, and Operations teams.</li>\n<li>Experience in site reliability engineering, system archiecture, and distributed systems.</li>\n<li>Experience designing, building, and operating large-scale distributed systems, with a focus on scalability, fault tolerance, and reliability.</li>\n<li>Experience in containerization and orchestration frameworks (e.g., Kubernetes, Docker).</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/135423850702611142-software-engineer-manager-ii-ai-ml-google-cloud-storage",
+    "postedAt": "2026-12-11T08:07:24.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
     "id": "google:135459402562839238",
     "slug": "google-staff-software-engineer-135459402562839238",
     "company": "google",
@@ -9634,7 +9943,7 @@
     "postedAt": "2026-11-10T06:10:26.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -9828,6 +10137,22 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/137073204043621062-tvpo-performance-lead-youtube",
     "postedAt": "2026-12-09T14:39:38.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "source": "google"
+  },
+  {
+    "id": "google:137271030237274822",
+    "slug": "google-ai-sales-specialist-manager-google-cloud-english-portuguese-137271030237274822",
+    "company": "google",
+    "title": "AI Sales Specialist Manager, Google Cloud (English, Portuguese)",
+    "locations": [
+      "São Paulo, Brazil"
+    ],
+    "remote": false,
+    "category": "sales",
+    "descriptionHtml": "As an Artificial Intelligence (AI) Sales Specialist Manager, you will lead a team responsible for growing our AI business within LATAM Public Sector customers. You will ensure your team has the necessary selling skills to demonstrate product functionality and close business. You will support a positive, high-performing team culture, while leading with empathy and identifying innovative ways to multiply the impact of the team as a whole to drive overall value for Google Cloud.It's an exciting time to join Google Cloud’s Go-To-Market team, leading the AI revolution for businesses worldwide. You’ll excel by leveraging Google's brand credibility—a legacy built on inventing foundational technologies and proven at scale. We’ll provide you with the world's most advanced AI portfolio, including frontier Gemini models, and the complete Vertex AI platform, helping you to solve business problems. We’re a collaborative culture providing direct access to DeepMind's engineering and research minds, empowering you to solve customer challenges. Join us to be the catalyst for our mission, drive customer success, and define the new cloud era—the market is yours.<h3>Responsibilities</h3><ul>\n<li>Support your team to drive pipeline, manage sales cycles from lead generation to customer onboarding, and meet and exceed sales goals.<br /></li>\n<li>Partner cross-functionally to understand customers’ voice, impact messaging and collateral, and provide excellent prospect and customer experience.<br /></li>\n<li>Develop and own the go-to-market plan to scale and impact your business in key areas: business, net new customer growth, customer expansion and conservation, customer referenceability.</li>\n<li>Build and maintain relationships to influence long-term direction and be a trusted advisor to your team and their accounts. Manage CXO relationships with top customers and inspire executives by identifying AI use cases for Google Cloud products and solutions and demonstrating opportunities for transformation.<br /></li>\n<li>Represent your business in forecasts, town halls, and meetings; report forecasts and business performance in Salesforce and other tools.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.<br /></li>\n<li>12 years of experience in a sales role in the enterprise software, cloud or AI space.<br /></li>\n<li>Experience in a leadership role within a quota-carrying team, such as people management, team lead, mentorship or coaching.</li>\n<li>Experience identifying AI use cases to solve customer challenges or selling AI technology to clients.<br /></li>\n<li>Experience in, or supporting public sector customers.</li>\n<li>Ability to communicate in English and Portuguese fluently to support client relationship management in this region.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>People and business management experience, supporting career development of a high performing sales team and business growth.<br /></li>\n<li>Experience planning and organizing go-to-market strategies, business programs, and sales activity within your team and territory.<br /></li>\n<li>Experience influencing cross-functional teams to impact business goals, customer experience, and customer expansion.<br /></li>\n<li>Experience with Google Cloud, relevant AI offerings, and selling an AI technology stack.<br /></li>\n<li>Experience leveraging knowledge of relevant products, solutions, and market trends, with the investigative abilities to analyze sales performance data or market changes, to drive direction.<br /></li>\n<li>Problem-solving, communication, presentation, active listening, and program management skills.<br /></li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/137271030237274822-ai-sales-specialist-manager-google-cloud-english-portuguese",
+    "postedAt": "2026-12-11T09:10:24.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -10056,6 +10381,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/138612220748538566-manager-youtube-business-public-policy",
     "postedAt": "2026-11-11T11:38:58.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -10397,7 +10724,7 @@
     "postedAt": "2026-11-10T10:07:44.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
   {
@@ -10805,6 +11132,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/142677552249348806-key-account-executive-strategic-accounts-google-cloud",
     "postedAt": "2026-12-10T13:08:29.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {

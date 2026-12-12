@@ -360,7 +360,7 @@
     "postedAt": "2025-09-10T19:53:58.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -497,6 +497,8 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=7370967",
     "postedAt": "2026-07-09T17:25:51.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -561,7 +563,7 @@
     "remote": false,
     "department": "8612 Security Infrastructure",
     "category": "engineering",
-    "descriptionHtml": "<h2>Who we are</h2>\n<h3>About Stripe</h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3>About the team</h3>\n<p>The Secrets Infrastructure team provides the cryptographic identity and secrets management foundation for Stripe. We build and operate the internal certificate authority that authenticates every person and service at Stripe, and the secrets platform that manages everything from financial partner credentials to infrastructure access keys.</p>\n<p>We build foundational security infrastructure at scale: our certificate authority issues mTLS client certificate identities for thousands of services and engineers, and our secrets platform and libraries protect access to critical financial systems and external partners across all of Stripe’s codebases, services, and platforms. The technical challenges include building systems with 99.99%+ availability, implementing TLS workload identity and attestation logic for new platforms, and designing secret management tools that are both secure and user-friendly. Our infrastructure must be both reliable and developer-friendly—we maintain libraries in Go, Java, Ruby, and Python. As a small team responsible for critical systems, engineers take on meaningful ownership. Through collaboration with teams across Stripe, you'll build and set direction for the authentication and secrets management underpin identity in distributed systems at scale. </p>\n<p>Secrets Infrastructure is a fully remote team, with a small presence in the Seattle and New York City offices. We pride ourselves on a friendly, technically rigorous, and supportive team culture.</p>\n<h3>What you'll do</h3>\n<p>You'll be responsible for TLS identity and secrets infrastructure that every Stripe service depends on. You'll build infrastructure, developer tools, and guide partner teams on architecture decisions; we regularly need to help other teams reason about cryptographic primitives and PKI, transitive trust, potential failure modes and threat models. </p>\n<p>Since our infrastructure and libraries are used across the entire Stripe codebase, you'll work in Go, Java, Ruby, and Python. The services we own are written in Go, so most of your hands-on work will be in Go. The typical balance of hands-on work is about 60% coding, 20% infrastructure work, and 20% security design/guidance with partner teams.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Design and implement significant features in our certificate authority and secrets management systems</li>\n<li>Work across Go, Java, Ruby, and Python to implement authentication and secrets infrastructure used by every service at Stripe</li>\n<li>Work with with other engineering teams to understand their needs and design secrets and identity integrations</li>\n<li>Develop certificate provisioning and secret management integrations for various compute platforms (Kubernetes, EC2, developer workstations)</li>\n<li>Work on reliability improvements to maintain 99.99%+ availability for critical infrastructure; we take pride in making failure modes impossible instead of reacting to them</li>\n<li>Participate in on-call rotation for critical infrastructure, working alongside senior engineers to debug and resolve production issues</li>\n</ul>\n<h3>Who you are</h3>\n<p>We’re looking for a senior candidate who has enough prior experience in security, backend API development, and infrastructure to quickly take responsibility for significant projects. We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. </p>\n<h3>Minimum requirements</h3>\n<ul>\n<li>5+ years of professional software development experience. Strong programming skills in Go, with significant experience in other similar system programming languages (C++, Rust, C#, etc) as a potential alternative.</li>\n<li>3+ years of infrastructure and security experience (can overlap with other experience)</li>\n<li>Experience in cryptography, PKI, secret management, or other security topics</li>\n<li>Familiarity with infrastructure tools like Kubernetes, Terraform, and cloud platforms</li>\n<li>Interest in security, infrastructure, and software development</li>\n<li>Enthusiasm for learning new technologies and working across multiple programming languages</li>\n<li>Strong debugging and problem-solving skills; the team maintains and troubleshoots integrations across all Stripe languages and infrastructure</li>\n<li>Clear verbal and written communication skills and ability to collaborate effectively with other engineers</li>\n<li>Experience leading cross-team projects and building alignment on multi-team technical direction</li>\n<li>Strong technical writing skills to write design documents</li>\n<li>On-call experience</li>\n</ul>\n<h3>Preferred qualifications</h3>\n<ul>\n<li>Prior experience building PKI or secret management infrastructure (as an SWE - not just provisioning a 3rd party tool or service)</li>\n<li>Experience in Java, Ruby, or Python</li>\n<li>Experience building developer tools, libraries, or platform services</li>\n<li>Experience with kubernetes internals (how the platform works, not just as a user)</li>\n<li>Experience operating complex services on AWS</li>\n<li>Experience in fully remote work environments</li>\n</ul>",
+    "descriptionHtml": "<h2>Who we are</h2>\n<h3>About Stripe</h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3>About the team</h3>\n<p>The Secrets Infrastructure team provides the cryptographic identity and secrets management foundation for Stripe. We build and operate the internal certificate authority that authenticates every person and service at Stripe, and the secrets platform that manages everything from financial partner credentials to infrastructure access keys. </p>\n<p>We build foundational security infrastructure at scale: our certificate authority issues mTLS client certificate identities for thousands of services and engineers, and our secrets platform and libraries protect access to critical financial systems and external partners across all of Stripe’s codebases, services, and platforms. The technical challenges include building systems with 99.99%+ availability, implementing TLS workload identity and attestation logic for new platforms, and designing secret management tools that are both secure and user-friendly. Our infrastructure must be both reliable and developer-friendly—we maintain libraries in Go, Java, Ruby, and Python. As a small team responsible for critical systems, engineers take on meaningful ownership. Through collaboration with teams across Stripe, you'll build and set direction for the authentication and secrets management underpin identity in distributed systems at scale. </p>\n<p>Secrets Infrastructure is a fully remote team, with a small presence in the Seattle and New York City offices. We pride ourselves on a friendly, technically rigorous, and supportive team culture.</p>\n<h3>What you'll do</h3>\n<p>You'll be responsible for TLS identity and secrets infrastructure that every Stripe service depends on. You'll build infrastructure, developer tools, and guide partner teams on architecture decisions; we regularly need to help other teams reason about cryptographic primitives and PKI, transitive trust, potential failure modes and threat models. </p>\n<p>Since our infrastructure and libraries are used across the entire Stripe codebase, you'll work in Go, Java, Ruby, and Python. The services we own are written in Go, so most of your hands-on work will be in Go. The typical balance of hands-on work is about 60% coding, 20% infrastructure work, and 20% security design/guidance with partner teams.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Design and implement significant features in our certificate authority and secrets management systems</li>\n<li>Work across Go, Java, Ruby, and Python to implement authentication and secrets infrastructure used by every service at Stripe</li>\n<li>Work with with other engineering teams to understand their needs and design secrets and identity integrations</li>\n<li>Develop certificate provisioning and secret management integrations for various compute platforms (Kubernetes, EC2, developer workstations)</li>\n<li>Work on reliability improvements to maintain 99.99%+ availability for critical infrastructure; we take pride in making failure modes impossible instead of reacting to them</li>\n<li>Participate in on-call rotation for critical infrastructure, working alongside senior engineers to debug and resolve production issues</li>\n</ul>\n<h3>Who you are</h3>\n<p>We’re looking for a senior candidate who has enough prior experience in security, backend API development, and infrastructure to quickly take responsibility for significant projects. We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. </p>\n<h3>Minimum requirements</h3>\n<ul>\n<li>2+ years of professional software development experience. Strong programming skills in Go, with significant experience in other similar system programming languages (C++, Rust, C#, etc) as a potential alternative.</li>\n<li>Infrastructure and security experience (can overlap with other experience)</li>\n<li>Experience in cryptography, PKI, secret management, or other security topics</li>\n<li>Familiarity with infrastructure tools like Kubernetes, Terraform, and cloud platforms</li>\n<li>Interest in security, infrastructure, and software development</li>\n<li>Enthusiasm for learning new technologies and working across multiple programming languages</li>\n<li>Strong debugging and problem-solving skills; the team maintains and troubleshoots integrations across all Stripe languages and infrastructure</li>\n<li>Clear verbal and written communication skills and ability to collaborate effectively with other engineers</li>\n<li>Strong technical writing skills to write design documents</li>\n<li>On-call experience</li>\n</ul>\n<h3>Preferred qualifications</h3>\n<ul>\n<li>Prior experience building PKI or secret management infrastructure (as an SWE - not just provisioning a 3rd party tool or service)</li>\n<li>Experience in Java, Ruby, or Python</li>\n<li>Experience building developer tools, libraries, or platform services</li>\n<li>Experience with kubernetes internals (how the platform works, not just as a user)</li>\n<li>Experience operating complex services on AWS</li>\n<li>Experience in fully remote work environments</li>\n</ul>",
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=7396679",
     "postedAt": "2025-11-14T07:04:52.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
@@ -837,8 +839,6 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=7554002",
     "postedAt": "2026-01-26T06:25:51.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-12-04T05:03:29.064Z",
-    "closedAt": "2026-12-06T05:03:12.650Z",
     "source": "greenhouse"
   },
   {
@@ -1116,7 +1116,7 @@
     "postedAt": "2026-09-01T12:32:46.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -1395,7 +1395,7 @@
     "postedAt": "2026-04-29T19:26:26.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -1866,25 +1866,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:7978915",
-    "slug": "stripe-mobile-engineer-treasury-7978915",
-    "company": "stripe",
-    "title": "Mobile Engineer, Treasury",
-    "locations": [
-      "United Kingdom"
-    ],
-    "remote": false,
-    "department": "8546 Treasury for Platforms - Eng",
-    "category": "engineering",
-    "descriptionHtml": "<h2>Who we are</h2>\n<h3>About Stripe</h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h3>About the team</h3>\n<p>The Direct Surfaces Team's mission is to make it delightful for users to manage their money. We're rebuilding and unbundling the core of Stripe so that no matter what the business, the location, or the use case there is a single place that can fulfill all financial needs: Stripe Treasury. This is a 0 → 1 new business at Stripe, so if that sounds exciting we'd love to hear from you.</p>\n<h2>What you'll do</h2>\n<p>Engineers at Stripe are comfortable working on new products under fluid conditions, seamlessly balancing tactical and strategic considerations all in service of our users.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Deliver a world-class mobile experience for Treasury users, including working with our partners to design and launch new features and capabilities</li>\n<li>Scope and lead technical projects, laying the groundwork for our products to iteratively evolve and scale </li>\n<li>Design, build, expand, and maintain mobile-specific view cross-platform components, backing APIs and their services </li>\n<li>Align our technical decisions with the broad strategic initiatives at Stripe, while also advocating for needs specific to emerging new businesses </li>\n<li>Work with engineers across the company to understand when to leverage existing infrastructure versus when building a bespoke solution is prudent </li>\n<li>Make effective tradeoffs that consider business priorities, user experience, and a sustainable technical foundation</li>\n</ul>\n<h2>Who you are</h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3>Minimum requirements</h3>\n<ul>\n<li>2-12+ years of industry software engineering experience (does not include internships or co-ops)</li>\n<li>Have experience building mobile applications including working beyond just the client</li>\n<li>Understand good practices when building and working with UIs and APIs</li>\n<li>Measure your success in terms of business impact, not lines of code</li>\n<li>Internalise the best ideas from across the organisation, humbly setting a vision that others are excited to get behind</li>\n<li>Work well cross-functionally and earn trust from coworkers at all levels. You are often cited as the inspiration for engineers who join your team</li>\n<li>Care deeply about mentorship and growing engineers • Prefer simple solutions and designs over complex ones, and have a good intuition for what will last and scale</li>\n<li>Thrive in a collaborative environment</li>\n<li>Enjoy working with a diverse group of people with different areas of expertise. Engineering works closely with a variety of teams including Sales and Support to better understand our customers' needs, Legal and Accounting to understand how global policies influence our money-moving infrastructure, and more</li>\n</ul>\n<h3>Preferred qualifications</h3>\n<ul>\n<li>Have experience using React Native</li>\n<li>Have experience in ensuring great user experience and ease of use of features for products you build</li>\n<li>Have experience with financial product companies and interest in financial products and markets</li>\n</ul>",
-    "applyUrl": "https://stripe.com/jobs/search?gh_jid=7978915",
-    "postedAt": "2026-06-03T17:34:19.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:7980578",
     "slug": "stripe-product-designer-dashboard-7980578",
     "company": "stripe",
@@ -2159,7 +2140,7 @@
     "postedAt": "2026-06-18T20:31:14.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -2389,7 +2370,7 @@
     "postedAt": "2026-07-10T15:42:29.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -2426,25 +2407,6 @@
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
     "lastSeenAt": "2026-12-07T05:03:37.194Z",
     "closedAt": "2026-12-09T05:03:27.941Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8049722",
-    "slug": "stripe-people-operations-associate-centralized-operations-8049722",
-    "company": "stripe",
-    "title": "People Operations Associate (Centralized Operations)",
-    "locations": [
-      "Mexico City"
-    ],
-    "remote": false,
-    "department": "6514 People Operations SDC",
-    "category": "people",
-    "descriptionHtml": "<h2>What you'll do</h2>\n<p>The Stripe Delivery Center (SDC) strategy will provide operational leverage and expand Stripe’s portfolio of operational capabilities to support the scaled needs of external users and internal Stripe teams. Stripe’s Global People Operations team will sit within the SDC and is a highly collaborative, cross-functional team that drives key support for the People function. We work with many different teams at Stripe. We are nimble and flexible individuals who can wear many different hats. We don’t mind working through ambiguity and love adding organization to chaos. We believe that success is not defined by any one individual, but by the collective work of the entire team.</p>\n<p>As a People Operations Associate in Mexico City, you’ll be part of the new Centralized Operations team within the Global People Operations organization. You’ll process People transactions, respond to inquiries, maintain accurate People data, and work with teams across Stripe to provide timely and reliable support to Stripes worldwide.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Process People transactions accurately and on time across the worker lifecycle, including hiring, manager, cost center, team, and location changes.</li>\n<li>Respond to inquiries with clear, accurate, and timely information, escalating complex cases to the appropriate specialist.</li>\n<li>Maintain the accuracy and integrity of People data through careful data entry, audits, and issue resolution.</li>\n<li>Support employment verification requests, candidate documentation, background checks, and other core operational processes.</li>\n<li>Follow standard operating procedures while applying sound judgment to ambiguous cases and protecting sensitive information.</li>\n<li>Partner with Specialized Operations, People Systems, and other teams to resolve issues and provide a consistent experience for Stripes.</li>\n<li>Identify recurring issues and suggest practical improvements to workflows, documentation, and team practices.</li>\n<li>Demonstrate AI fluency by using approved AI and automation tools to support research, analysis, and operational efficiency, while verifying outputs, protecting sensitive data, and applying human judgment.</li>\n</ul>\n<h2>Who you are</h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3>Minimum requirements</h3>\n<ul>\n<li>2-4 years of experience in People Operations, Shared Services, Human Resources Information Systems, or a related field.</li>\n<li>Strong written and verbal communication skills in both <strong>English and Spanish</strong>, including experience supporting users and collaborating with partners across teams or regions.</li>\n<li>Experience processing high-volume People transactions or operational requests accurately and within defined service levels.</li>\n<li>Experience working across core People processes, such as hiring, worker data changes, organizational changes, employment verification, or offboarding.</li>\n<li>Experience managing cases or inquiries through a ticketing or case-management system, including escalating issues to the appropriate team. Experience with Salesforce is preferred.</li>\n<li>Experience applying company policies, standard operating procedures, and controls to operational work while using judgment in ambiguous situations.</li>\n<li>Experience handling sensitive People data with discretion and following established privacy and data-handling requirements.</li>\n<li>Familiarity with People systems or comparable enterprise platforms. Experience with Workday is preferred.</li>\n</ul>\n<h3>Preferred qualifications</h3>\n<ul>\n<li>A creative and process-oriented mindset, with an interest in improving workflows and the candidate experience</li>\n<li>Experience partnering with internal stakeholders in a collaborative, service-oriented environment</li>\n</ul>",
-    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8049722",
-    "postedAt": "2026-07-17T09:03:17.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
     "source": "greenhouse"
   },
   {
@@ -2609,25 +2571,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:8076108",
-    "slug": "stripe-head-of-risk-programs-apac-8076108",
-    "company": "stripe",
-    "title": "Head of Risk Programs, APAC",
-    "locations": [
-      "Singapore"
-    ],
-    "remote": false,
-    "department": "4892 Risk Operations Enablement",
-    "category": "management",
-    "descriptionHtml": "<h2><strong>Who we are </strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h2>About the team</h2>\n<p>The Risk Program Management Office is a global team that leads complex, cross-functional programs across Operations, Product, Engineering, GTM, Partnerships, and Risk teams. We are a team of program management allstars who work to make it as seamless as possible for our users to navigate an evolving regulatory environment.</p>\n<p>We are expanding our scope into one of Stripe's most consequential strategic priorities and launching in new markets. This work is new, fast-moving, and highly ambiguous — and we're looking for a leader who thrives in exactly that environment. In APAC, our portfolio spans established operations and GTM priorities as well as new licensing, market expansion, and product launches. The work ranges from strengthening and scaling existing programs to building entirely new capabilities from 0→1.</p>\n<h2>What you’ll do</h2>\n<p>This is a leadership role with the responsibility for defining the vision and scaling the portfolio of Risk Programs across APAC. You will develop and lead a high-performing team, determine where it should focus, and lead a broad mix of work from initial problem framing through implementation.</p>\n<p>Working as part of the global Risk Programs team, you will represent our team in regional and global forums. You will serve as a trusted partner to senior leaders, build alignment across cross-functional teams, and establish the operating models, playbooks, and programs needed to deliver durable outcomes at scale.</p>\n<h2>Responsibilities</h2>\n<h3>Build and inspire an exceptional team</h3>\n<ul>\n<li>Develop, lead, and retain a senior program managers, helping them grow into strategic leaders who can shape decisions and mobilize organizations</li>\n<li>Set a compelling vision for the APAC Risk Programs team and connect its work to Stripe’s topline priorities</li>\n</ul>\n<h3>Build from 0&gt;1 a broad and consequential APAC portfolio</h3>\n<ul>\n<li>Take on the region’s most important and ambiguous Risk challenges—developing a point of view, defining the path forward, and leading the work from strategy through execution</li>\n<li>Identify emerging needs, make thoughtful tradeoffs, and focus the team on the opportunities and problems that matter most</li>\n</ul>\n<h3>Deliver Operational and GTM programs </h3>\n<ul>\n<li>Manage an existing suite of programs and partner with Operations to forecast demand, manage capacity, and prepare teams to support users as requirements, products, and volumes change</li>\n<li>Enable GTM teams to guide users through complex and evolving compliance programs with clear guidance, effective tools, and strong escalation paths</li>\n</ul>\n<h3>Mobilize Stripe and model execution excellence</h3>\n<ul>\n<li>Serve as a trusted advisor to senior regional and global leaders, bringing clarity, judgment, and a strong understanding of APAC to important decisions</li>\n<li>Build durable partnerships across cross-functional teams to resolve tradeoffs and deliver shared outcomes</li>\n</ul>\n<h2>Who you are</h2>\n<p>You are an inspiring people leader and strategic operator who builds trusted relationships and brings out the best in others. You develop a clear point of view amid ambiguity, influence without authority, and turn complex challenges into action. </p>\n<h2>Minimum requirements</h2>\n<ul>\n<li>10+ years of experience in strategy and operations, business operations, program management, management consulting, or a related field</li>\n<li>5+ years of people leadership, with a track record of developing and retaining high-performing teams</li>\n<li>Experience owning a broad portfolio of complex, cross-functional programs from strategy through execution</li>\n<li>Demonstrated success building from 0→1 and strengthening established programs at scale</li>\n<li>Strong executive communication and presence</li>\n<li>Experience leading across cultures, geographies, and time zones</li>\n<li>Fluency with AI tools and examples of using them to improve your own or your team’s effectiveness</li>\n</ul>\n<h2>Preferred qualifications</h2>\n<ul>\n<li>Prior experience at a leading technology company or consulting firm</li>\n<li>Prior experience working in Singapore and across APAC markets</li>\n</ul>\n<h2>Nice to have</h2>\n<ul>\n<li>Payments, fintech, or financial-services experience</li>\n<li>Experience with licensing, market entry, or global expansion</li>\n</ul>",
-    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8076108",
-    "postedAt": "2026-07-21T07:15:30.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:8076626",
     "slug": "stripe-software-engineer-stripe-tax-8076626",
     "company": "stripe",
@@ -2730,7 +2673,7 @@
     "postedAt": "2026-08-10T10:49:09.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -2946,7 +2889,7 @@
     "postedAt": "2026-08-13T13:08:45.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -2964,7 +2907,7 @@
     "postedAt": "2026-08-14T12:27:42.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -3225,7 +3168,7 @@
     "postedAt": "2026-08-18T09:46:54.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -3268,7 +3211,7 @@
     "company": "stripe",
     "title": "Account Executive, Existing Business (Central Eastern Europe)",
     "locations": [
-      "Poland OR Romania"
+      "Poland OR Romania OR Dublin"
     ],
     "remote": false,
     "department": "1185 Account Executives (EMEA)",
@@ -3500,25 +3443,6 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8129954",
     "postedAt": "2026-08-18T10:47:04.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8129956",
-    "slug": "stripe-account-executive-enterprise-grower-platforms-israel-8129956",
-    "company": "stripe",
-    "title": "Account Executive, Enterprise Grower, Platforms (Israel)",
-    "locations": [
-      "Israel"
-    ],
-    "remote": false,
-    "department": "1185 Account Executives (EMEA)",
-    "category": "sales",
-    "descriptionHtml": "<h2><strong>Who we are </strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>The Platform Sales team works with B2B Software Platforms to help them facilitate payments for their customers using our Stripe Connect product. Software Platforms, also known as B2B Indirect, are software platform businesses who serve other businesses. Platforms already using Stripe include Shopify, Treatwell, Sage &amp; Wix. </p>\n<p>As a key member to the Stripe Platforms team, you will create, manage and elevate relationships with a named account list while identifying new growth opportunities and ways Stripe can exceed expectations. </p>\n<p>If you’re motivated, smart, persistent, and a great teammate, we want to hear from you!</p>\n<p><strong>What you’ll do</strong></p>\n<p>As an Account Executive, you will create partnerships between Stripe and the most innovative and fastest-growing software platforms in the world by helping them to understand how Stripe’s online commerce infrastructure can make payments and financial services a competitive advantage for their businesses.</p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Directly prospect, manage and nurture a named account list and develop account plans for winning and expanding business with upper middle market and enterprise SaaS Platform companies</li>\n<li>Develop and orchestrate key relationships with C-level executive</li>\n<li>Own the full sales cycle from lead to close to activate to ramp</li>\n<li>Work with company leaders from multiple functions (e.g., Engineering, Product, and Finance) to lead complex product workshops and financial analysis</li>\n<li>Craft and lead complex, bespoke commercial &amp; contractual negotiations</li>\n<li>Contribute to shaping our platform partnership strategy and building repeatable processes and scaled engagement models</li>\n<li>Lead and contribute to team projects to develop and refine our sales process</li>\n<li>Engage with Product and Engineering teams to help drive product strategy</li>\n</ul>\n<p><strong>Who you are</strong></p>\n<p>You are an adept salesperson and relationship manager capable of engaging in business-level and technical conversations at multiple levels of the organization, including the CTO, COO, and CFO. You have experience working with fast moving SaaS and ambitious SaaS companies and a deep understanding of the Israel market. You have an in-depth understanding of the buyer journey and can lead a complex, multi-party sale in a highly consultative manner. You are used to building value in competitive situations and enjoy working on products that require deep product understanding, combined with technical knowledge. You are naturally analytical and enjoy digging into business models and helping customers quantify their investment decisions. You get excited about prospecting, and are capable of independently leading a sales cycle from start to finish. Finally, you enjoy building – you like to actively participate in the development of our sales process, the articulation of our value proposition, and the creation of key tools and assets.</p>\n<p>If you’re motivated, smart, persistent, and a great teammate, we want to hear from you!</p>\n<p><strong>Minimum requirements</strong></p>\n<ul>\n<li>10+ years of sales experience, preferably selling a technical product, with a track record of top performance</li>\n<li>Extensive experience directly selling a technology product or service, preferably at an API-first company, with a record of top performance</li>\n<li>A proven track record of moving sales processes forward from inception to close by leading complex, multi-party sales in a highly consultative manner, understanding strategies and applying value proposition</li>\n<li>Great listening skills and ability to quickly become a trusted resource for decision-makers across technology and finance orgs within software companies</li>\n<li>An ability to understand complex technical problems and understand how Stripe’s solutions can address them</li>\n<li>A positive attitude and tireless work ethic when encountering blockers to success, whether external or internal</li>\n<li>Strong presentation skills</li>\n<li>Proven ability to lead complex negotiations involving bespoke commercial agreements</li>\n<li>Superior verbal and written communication skills in Hebrew and English</li>\n<li>Ability to operate in a highly ambiguous and fast-paced environment</li>\n<li>Strong interest in technology and a deep understanding of the space</li>\n<li>Experience in or excitement in learning about financial technology infrastructure</li>\n<li>Fastidious approach to CRM hygiene and experience utilizing thorough sales forecasting metrics on a weekly/quarterly basis and communicating them in a succinct manner</li>\n</ul>",
-    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8129956",
-    "postedAt": "2026-08-24T09:00:55.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
     "source": "greenhouse"
   },
   {
@@ -3957,6 +3881,23 @@
     "source": "greenhouse"
   },
   {
+    "id": "greenhouse:8144172",
+    "slug": "stripe-specialist-solutions-architect-crypto-and-stablecoin-8144172",
+    "company": "stripe",
+    "title": "Specialist Solutions Architect, Crypto & Stablecoin",
+    "locations": [
+      "US-NY"
+    ],
+    "remote": false,
+    "department": "1154 Specialized Solutions Architecture",
+    "category": "engineering",
+    "descriptionHtml": "<h2>Who We Are</h2>\n<h3>About Stripe</h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h3>About The Team</h3>\n<p>Specialist Solutions Architects (SSA) are domain experts aligned to specific Stripe solutions and customer buying centers. We have in-depth knowledge of specific solution offerings and a deep understanding of customer challenges. We align with specialist product sellers on deals, advise the broader pre-sales team on complex opportunities, support pipeline development and revenue attainment, serve as an advisor on go-to-market sales plays, and provide critical insights to our product and engineering teams.</p>\n<h2>What You'll Do</h2>\n<p>You will collaborate closely with sales and pre-sales teams to drive pipeline and revenue targets, while also educating the product and engineering teams on market trends and strongly influencing the product roadmap. You will develop deep relationships with senior customer business leaders and grow Stripe's solution offerings with new and existing customers. As a subject matter expert, you will scale the broader organization by creating reusable assets and coaching others on complex, high-value opportunities.</p>\n<p>As a Specialist Solutions Architect for Crypto and Stablecoins, you will lead in-depth product discussions with Stripe's top users and prospects and execute against our go-to-market strategy for Stripe's crypto and stablecoin products, including Bridge and Privy. You will serve as a trusted advisor for business and technical stakeholders—CTOs, CFOs, Heads of Digital Assets, and Treasury teams—helping them understand how stablecoin infrastructure can power faster, cheaper, and more programmable money movement globally.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Act as a subject matter expert on Stripe's crypto and stablecoin products—including Bridge and Privy—to accelerate opportunities globally</li>\n<li>Demonstrate a deep understanding of money movement use cases and how Stripe's crypto and stablecoin products address customer needs</li>\n<li>Understand the regulatory landscape and compliance requirements for crypto and stablecoin implementations across jurisdictions (MiCA, US regulatory landscape, and beyond)</li>\n<li>Define, share, and learn best practices and reusable assets with the broader GTM organization to enhance the quality and efficiency of the team</li>\n<li>Create reference architectures to uplevel the team and refine reference solutions based on product enhancements and customer feedback</li>\n<li>Partner closely with the crypto product sales team on Stripe's largest crypto opportunities, leading solution strategy and owning key customer relationships</li>\n<li>Partner closely with the product teams to get early exposure to new products and features</li>\n<li>Serve as a \"Voice of the Customer\" internally to drive product and feature request prioritization</li>\n<li>Identify and summarize trends in the stablecoin and digital asset ecosystem, and provide actionable insights to product stakeholders and sales</li>\n<li>Act as an escalation point to drive complex technical issues to resolution with Stripe's engineering team</li>\n<li>Stay current on competitive analysis and market differentiation in the digital asset space</li>\n<li>Support marketing events including executive briefings, conferences, and trade shows focused on crypto and blockchain technology</li>\n</ul>\n<h2>Who You Are</h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3>Minimum Requirements</h3>\n<ul>\n<li>7+ years of technical sales or solutions engineering experience, ideally within fintech, crypto, or blockchain companies.</li>\n<li>Deep experience designing or implementing solutions in at least one of two domains: fiat payments and money movement, such as payment processing, cross-border payments, remittances, or banking-as-a-service; or blockchain and digital assets, such as blockchain platforms, wallets, custody, or digital asset applications.</li>\n<li>Experience working with APIs and integrating financial or blockchain infrastructure into customers’ existing systems.</li>\n<li>Ability and willingness to build expertise in the complementary domain. Prior experience in both fiat and crypto money movement is not required.</li>\n<li>Exceptional communication, presentation, and interpersonal skills, comfortable explaining complex financial and technical concepts to both technical and non-technical audiences.</li>\n<li>A proven ability to build strong collaborative working relationships with business partners.</li>\n<li>Ability to deal effectively with ambiguity and thrive in an unstructured, fast-moving environment.</li>\n</ul>\n<h3>Preferred Qualifications</h3>\n<ul>\n<li>3+ years of hands-on experience with crypto and stablecoin financial services, particularly payments, cross-border transfers, settlement, or fiat-to-crypto on- and off-ramps.</li>\n<li>Strong knowledge of regulatory frameworks across the Americas governing digital assets, cross-border payments, and international money movement, particularly the US regulatory landscape.</li>\n<li>Experience designing and deploying complex applications that integrate blockchain infrastructure with traditional financial and payment systems.</li>\n<li>Experience enabling and scaling a GTM team in the crypto or fintech space.</li>\n<li>Background in treasury management, corporate finance, or digital asset custody solutions.</li>\n<li>Experience establishing a new regional capability, launching a new solution in-market, or building repeatable customer engagement practices in an early-stage environment.</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8144172",
+    "postedAt": "2026-12-11T23:32:24.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "greenhouse"
+  },
+  {
     "id": "greenhouse:8144185",
     "slug": "stripe-solutions-architect-enterprise-8144185",
     "company": "stripe",
@@ -4112,7 +4053,7 @@
     "postedAt": "2026-08-21T23:35:53.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -4459,7 +4400,7 @@
     "postedAt": "2026-08-28T18:26:48.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -4755,25 +4696,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:8170920",
-    "slug": "stripe-senior-mechanical-and-industrial-design-engineer-8170920",
-    "company": "stripe",
-    "title": "Senior Mechanical and Industrial Design Engineer",
-    "locations": [
-      "Taipei,Taiwan"
-    ],
-    "remote": false,
-    "department": "8512 Terminal - Eng",
-    "category": "design",
-    "descriptionHtml": "<h2><strong>Who we are</strong></h2>\n<h2><strong>About Stripe</strong></h2>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h2><strong>About the team</strong></h2>\n<p>Stripe Terminal helps businesses extend their online presence into the physical world. Our mission is to make it as easy for businesses to accept in-person payments as the Stripe API has made it for online payments. With Terminal, businesses can create flagship retail experiences, extend their websites to pop-up stores, or enable mobile point-of-sale payments at their next event. All of this is built on the Stripe Payments Platform, so businesses can maintain a single view of customers and sales across online and offline channels.</p>\n<p>Our hardware engineering team in Taiwan designs and builds the physical payment devices at the heart of that experience, including products such as the Stripe Reader S700 and Stripe Reader M2. We are expanding the team and seeking an experienced Senior Mechanical and Industrial Design Engineer who can own both the structural engineering and aesthetic form language of our next generation of payment terminals. This is a blended role. You will be equally comfortable driving design for manufacturability (DFM) for a plastic enclosure and sketching form concepts that express Stripe's design identity in hardware.</p>\n<h2><strong>What you'll do</strong></h2>\n<p>You will lead the industrial and mechanical design of next-generation Stripe Terminal payment devices, shaping their form, feel, usability, and structural performance from early concepts through mass production. You will partner with cross-functional teams and suppliers to deliver manufacturable, high-quality hardware, including enclosure design, color, material, and finish specifications, packaging, validation, and production readiness.</p>\n<h2><strong>Responsibilities</strong></h2>\n<h3><strong>Industrial design</strong></h3>\n<ul>\n<li>Lead ideation and concept development through rapid hand sketching, digital sketching, and physical foam or 3D-printed models to explore form factors early in the product lifecycle.</li>\n<li>Define the visual and tactile design language of Terminal hardware, including proportion, form, surface transitions, button feel, and overall product character.</li>\n<li>Produce photorealistic product renders using KeyShot or similar tools to communicate design intent to cross-functional teams and executive stakeholders.</li>\n<li>Define and manage color, material, and finish (CMF) specifications. Work directly with suppliers to qualify target surfaces, textures, and coatings.</li>\n<li>Manage packaging design, working directly with suppliers to qualify final deliverables and the unboxing experience.</li>\n<li>Apply ergonomics and human factors principles to ensure products are intuitive and comfortable for a diverse range of users and environments.</li>\n<li>Maintain visual consistency and brand coherence across the Terminal hardware product family, in alignment with Stripe's design identity.</li>\n</ul>\n<h3><strong>Mechanical engineering</strong></h3>\n<ul>\n<li>Design mechanical components and assemblies using SolidWorks or Creo, following professional engineering standards.</li>\n<li>Hands on experience in mechanical designs and drawings, assess manufacturability, and resolve technical problems.</li>\n<li>Lead and plan problem-solving activities using scientific approaches, such as tolerance analysis, computer-aided engineering (CAE) and finite element method (FEM) simulations, design of experiments (DOE), and physical prototyping.</li>\n<li>Independently analyze and verify mechanical designs, identify risks, and propose mitigations.</li>\n<li>Manage bill of materials (BOM) cost and design schedules from a mechanical engineering perspective.</li>\n<li>Prepare mechanical engineering deliverables, including BOMs, component specifications, and support for failure mode and effects analysis (FMEA) activities.</li>\n<li>Review Design fixtures and calibration processes for high-precision mechanical assemblies.</li>\n<li>Verify and qualify components in first-article builds from suppliers, and participate in pilot production.</li>\n<li>Produce and maintain engineering documents, including specifications, design-for-excellence (DFx) guidelines, technical reports, and gate-review packages.</li>\n<li>Partner with Quality and Reliability teams to support successful validation outcomes and improve hardware durability standards.</li>\n<li>Support product compliance and certification activities, including Payment Card Industry (PCI) and regulatory certifications.</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We're looking for someone who meets the minimum requirements listed below. If you meet these requirements, we strongly encourage you to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>Bachelor's degree in Mechanical Engineering, Industrial Design, or a closely related field.</li>\n<li>8+ years of hands-on product design experience spanning mechanical engineering and industrial design, with a portfolio of consumer or commercial hardware products. This includes experience designing consumer-grade plastic enclosures for handheld products, such as smartphones, tablets, or payment terminals, from concept through mass production.</li>\n<li>Ability to communicate design concepts through hand or digital sketching at the pace of a design conversation, and experience defining CMF specifications with suppliers.</li>\n<li>Solid understanding of manufacturing and mechanical production processes, with direct experience taking industrial design concepts through DFM, tooling, and production.</li>\n<li>Proficiency in mechanical CAD software. Creo is required, and SolidWorks is a plus. Expertise in creating detailed 2D drawings and performing geometric dimensioning and tolerancing (GD&amp;T) and tolerance analysis.</li>\n<li>Familiarity with mold design, first-article inspection (FAI) processes, and process capability (Cpk) analysis, along with experience managing supplier and factory relationships.</li>\n<li>Strong written and spoken English and Mandarin communication skills to collaborate directly with suppliers in Taiwan, Hong Kong, and mainland China throughout product development and production. Willingness to travel internationally, including to Hong Kong and mainland China, as needed.</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<ul>\n<li>Proficiency in rendering software, with KeyShot strongly preferred. VRED or Blender experience is also valued.</li>\n<li>Experience maintaining a coherent design language across a multi-SKU hardware product family or accessory ecosystem.</li>\n<li>Familiarity with ergonomics methodologies, including grip studies, anthropometric data, and usability evaluations, applied to handheld device design.</li>\n<li>Experience with point-of-sale hardware, payment terminals, or consumer electronics peripherals.</li>\n<li>Knowledge of PCI hardware requirements, material properties, and associated manufacturing processes.</li>\n<li>Proficiency in thermal calculations and an understanding of plastic material properties.</li>\n<li>Experience with mechanical simulation tools and metal-part design.</li>\n<li>Ability to create compelling design presentations for cross-functional and executive audiences, clearly articulating the rationale behind design decisions.</li>\n</ul>",
-    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8170920",
-    "postedAt": "2026-09-04T10:33:08.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:8171095",
     "slug": "stripe-strategy-and-operations-infrastructure-8171095",
     "company": "stripe",
@@ -5035,7 +4957,7 @@
     "postedAt": "2026-09-10T00:41:43.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -5281,7 +5203,7 @@
     "postedAt": "2026-09-11T12:19:17.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -5419,7 +5341,7 @@
     "postedAt": "2026-09-09T17:35:24.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -5546,7 +5468,7 @@
     "postedAt": "2026-09-15T20:54:32.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -5843,7 +5765,7 @@
     "postedAt": "2026-10-01T09:25:33.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -5983,7 +5905,7 @@
     "postedAt": "2026-09-17T18:04:16.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -6157,7 +6079,7 @@
     "postedAt": "2026-09-25T16:46:47.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -6425,6 +6347,8 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8202836",
     "postedAt": "2026-09-17T14:21:48.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -6495,6 +6419,23 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8203649",
     "postedAt": "2026-09-21T08:36:03.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8203653",
+    "slug": "stripe-operations-program-manager-8203653",
+    "company": "stripe",
+    "title": "Technical Operations Program Manager",
+    "locations": [
+      "Bengaluru"
+    ],
+    "remote": false,
+    "department": "4138 SDC - Tech Ops",
+    "category": "product",
+    "descriptionHtml": "<h2>About Stripe</h2>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and pursue new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h2>About the team</h2>\n<p>As Stripe’s user base and global footprint grow dramatically, we face unique support problems resulting from our scale and the types of businesses we partner with. The Stripe Delivery Center (SDC) strategy will provide operational support and expand Stripe’s portfolio of operational capabilities to meet the growing needs of external users and internal Stripe teams. Our support experience draws on a deep understanding of our products, the financial industry, money movement, and our customers’ products and users. Building this experience requires us to invest significant resources in talented teams of Stripes.</p>\n<h2>What you’ll do</h2>\n<p>We’re looking for dynamic and entrepreneurial leaders who will define our strategy for scaling the Core Payments team, improve operational workflows, and maintain a best-in-class <strong>Operations program</strong>. If you like hard problems, are analytical, are comfortable operating with ambiguity, and enjoy finding creative solutions, we want to hear from you.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Lead end-to-end product launches across multiple regions as an integrated program. Develop and maintain detailed launch plans that serve as the central point of coordination across globally distributed and highly cross-functional teams, including Engineering, Product Management, go-to-market, cross-functional review, Support, and other key partner teams.</li>\n<li>Drive operational excellence across the product launch lifecycle by designing, improving, and implementing scalable processes that strengthen stakeholder coordination, clarify dependencies, maintain alignment, and support consistent execution across regions.</li>\n<li>Monitor and report on progress through biweekly status updates to senior leadership while maintaining transparent documentation throughout.</li>\n<li>Support cross-functional collaboration by identifying and documenting teams’ responsibilities for product launches, proactively communicating blockers, and providing transparent status updates and relevant documentation, such as product launch Gantt charts, program plans, and scope details.</li>\n<li>Define and improve operating rhythms that support efficient collaboration across teams. Manage operational cadences for product launches and business reviews, and track Stripe Objectives and Key Results (SOKRs).</li>\n<li>Establish scalable launch frameworks and operational structures to simplify execution, improve cross-functional alignment, and support efficient multi-region product rollouts.</li>\n</ul>\n<h2>Minimum requirements</h2>\n<ul>\n<li>More than 7 years of total work experience, including 4 to 5 years in program management, consulting, or a similar role within a high-growth technology company, with a strong focus on managing strategic product initiatives from conception through implementation.</li>\n<li>A proven track record in process and project management, including creating operational processes, leading product roadmap reviews, and designing scalable systems in fast-paced environments.</li>\n<li>Skill in scheduling, prioritizing tasks, and meeting deadlines to support the timely delivery of products and features.</li>\n<li>Comfort operating with ambiguity and executing complex projects while building collaboration across diverse teams and functions.</li>\n<li>Strong stakeholder engagement skills, including high-level planning and ongoing communication to align project goals with operations.</li>\n<li>The ability to present ideas, product updates, and roadmaps clearly and persuasively to a range of stakeholders, including executives, to build alignment and understanding of project objectives.</li>\n</ul>\n<h2>Preferred qualifications</h2>\n<ul>\n<li>Experience in program management, consulting, or a similar role within payments or fintech.</li>\n<li>Familiarity with roadmap management tools and planning frameworks, and knowledge of how to apply them to manage projects effectively.</li>\n<li>The ability to understand the company’s strategic goals and align the product roadmap accordingly.</li>\n<li>Skill in helping stakeholders prioritize product features and initiatives based on business value, customer needs, and resource availability.</li>\n<li>A deep understanding of global markets and the ability to contextualize decisions and processes to account for regional nuances.</li>\n<li>Experience implementing process improvements and change-management strategies to scale operations effectively.</li>\n<li>Experience with managing licensing as a program manager for a program. </li>\n</ul>\n<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, we encourage you to apply. The preferred qualifications are a bonus, not a requirement.</p>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8203653",
+    "postedAt": "2026-09-18T06:08:55.000Z",
+    "firstSeenAt": "2026-11-24T05:03:30.764Z",
     "source": "greenhouse"
   },
   {
@@ -6847,7 +6788,7 @@
     "postedAt": "2026-09-21T12:39:58.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -7216,24 +7157,6 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8222459",
     "postedAt": "2026-09-30T09:47:45.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8222642",
-    "slug": "stripe-payments-f-and-s-specialist-8222642",
-    "company": "stripe",
-    "title": "Payments F&S Specialist",
-    "locations": [
-      "Bengaluru"
-    ],
-    "remote": false,
-    "department": "6451 COE F&S (SDC)",
-    "descriptionHtml": "<h2><strong>Who we are</strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>We are building an elite team to drive financial insight and strategy at Stripe. The Finance &amp; Strategy team brings understanding and predictability to Stripe’s financials, and we work together with our key business partners to accelerate long term growth for Stripe.</p>\n<h2><strong>What you’ll do</strong></h2>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Partner with F&amp;S and Business Leaders to drive the long-term success of Stripe</li>\n<li>Work cross functionally to identify important strategy questions and answer them with data</li>\n<li>Build financial forecasts and targets, track performance, and understand deviations from actuals to drive strategy and operational rigor</li>\n<li>Gain deep knowledge and understanding of Stripe's business performance across geographies and user segments</li>\n<li>Define metrics and leading indicators of business performance and partner with the Analytics team to develop tools and dashboards to make these metrics widely accessible across Stripe</li>\n</ul>\n<p><strong>Who you are</strong></p>\n<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>7–14 years of experience in a relevant analytical or finance role</li>\n<li>Intermediate (at a minimum) or advanced knowledge of SQL or Python is required - you must be well versed working with extremely large and complex datasets + extracting insights</li>\n<li>Experience with financial analysis, financial forecasting, BvA (variance analysis), and other financial concepts</li>\n<li>Experience working on ambiguous problems and driving solutions/projects independently</li>\n<li>Ability to automate and use AI to streamline recurring tasks/analyses, in order to free up time to work on more strategic and higher impact work</li>\n<li>Experience building dashboards and data visualization tools from scratch</li>\n<li>A proven ability to build strong collaborative working relationships with business partners and department leads. You are seen as a trusted and objective advisor</li>\n<li>An enthusiastic \"roll up your sleeves\" mentality</li>\n<li>A proven ability to be a self-starter capable of driving business results without significant supervision</li>\n<li>Experience working in a global capacity (this team will work will all regions)</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<p><em>Experience in a strategic finance function at a high-growth tech company, preferably in the payments/fintech space</em></p>",
-    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8222642",
-    "postedAt": "2026-11-05T16:31:21.000Z",
-    "firstSeenAt": "2026-11-06T05:03:01.973Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
     "source": "greenhouse"
   },
   {
@@ -7875,7 +7798,7 @@
     "postedAt": "2026-10-05T09:44:45.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -8031,6 +7954,23 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8240148",
     "postedAt": "2026-09-30T22:18:52.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8240576",
+    "slug": "stripe-social-media-lead-8240576",
+    "company": "stripe",
+    "title": "Social Media Lead",
+    "locations": [
+      "SF"
+    ],
+    "remote": false,
+    "department": "2413 Communications",
+    "category": "marketing",
+    "descriptionHtml": "<h2><strong>Who we are </strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>The Communications team builds and protects Stripe’s brand and influence across the world. And, sure, that’s what most comms teams do. But we do it with a small team of folks dedicated to <strong>creativity and rigor</strong>. We’re looking for unconstrained but strategic thinking, not smooth execution of a rote playbook. Design a microsite, launch a podcast, rebuild how we think about social media from the ground up. Get to know the products and our users well, and wield that knowledge wisely. Move from idea to execution quickly. Collaborate openly and egolessly. Along the way, provide strategic counsel to Stripe’s executives, help leaders across the company articulate Stripe’s views on fast-changing areas like agentic commerce and crypto, and produce a video or two. You’ll have a remit with clear goals; how you go about advancing those goals will be up to you.</p>\n<h2><strong>What you’ll do</strong></h2>\n<p>We’re looking for a high-agency leader to pioneer what’s next for social media at Stripe. You’ll build a unique, best-in-class social media presence to help founders, developers, and business leaders understand what we’re building, how it’s being used, and why it matters. The goal isn’t to optimize today’s playbook: there’s an opportunity to rethink our channel strategy, formats, and ways of working. You’ll own the social operation fully while setting the standards for social media content created across the company. You’ll partner closely with product managers, engineers, and program leads to augment launches and announcements, increase awareness of products and features, and tell the stories of the companies building on Stripe.</p>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Act as a hands-on editor-in-chief across social media channels: determine strategy, uphold quality bar, commission and create content, elevate ambitions.</li>\n<li>Develop, execute, and advise on campaigns and content to amplify product, corporate, and brand news and announcements to our community, spanning developers and founders at startups to payment decision makers at the largest enterprises.</li>\n<li>Mine within Stripe for stories and nuggets likely to enhance awareness of what we’re building and why, and build rapport with Stripe builders.</li>\n<li>Pair closely with product, engineering, and other cross-functional teams.</li>\n<li>Create and commission outstanding visual social content (e.g. videos, GIFs, demos) that aid awareness and/or understanding of our products.</li>\n<li>Scale social: enable others across the communications team and company to become excellent at social media content creation.</li>\n<li>Where helpful, build systems and processes to increase efficiency across the team and company.</li>\n<li>Take accountability for progress and improvement in all of the above.</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>7+ years of relevant work experience (in social media, communications, tech)</li>\n<li>Superlative writer; someone who has been recognized by their peers as a truly exceptional writer, with a particular knack for making technically sophisticated topics interesting and memorable, has the ability to quickly grasp the Stripe voice and tone </li>\n<li>Creative flair and an aversion to the hackneyed and obvious, a sharp eye for design</li>\n<li>Incredibly online, with a passion for social media channels (particularly X) and an unusual interest in the intricacies of their cultures and dynamics and where the zeitgeist is heading next</li>\n<li>Exceptional judgment and ability to navigate ambiguity with urgency; comfortable turning things around on tight timetables and pivoting quickly in response to new data</li>\n<li>Experience collaborating effectively with product teams, partnership leads, marketing colleagues, and other senior executives on outstanding social media content</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<ul>\n<li>Experience telling the story of a company or its products</li>\n<li>Experience in technology, B2B, or financial services </li>\n<li>Passionate about Stripe’s mission and/or the quality of tools that founders, developers, and business leaders around the world have access to</li>\n<li>An excellent understanding of Stripe's technology and the developer community we are building for</li>\n<li>A basic or hobbyist understanding of coding</li>\n<li>Already embedded in the startup and developer community on X</li>\n<li>Highest quality bar of anyone you know when it comes to great writing, stories, and content</li>\n<li>Your first instinct with new ideas or content is to test them with the people they reach</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8240576",
+    "postedAt": "2026-12-12T04:55:26.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -8307,6 +8247,8 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8245638",
     "postedAt": "2026-10-01T19:45:09.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -8448,6 +8390,23 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8248415",
     "postedAt": "2026-10-30T13:13:31.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8248499",
+    "slug": "stripe-risk-partnerships-manager-8248499",
+    "company": "stripe",
+    "title": "Risk Partnerships Manager",
+    "locations": [
+      "Singapore"
+    ],
+    "remote": false,
+    "department": "6483 Risk Partnerships",
+    "category": "sales",
+    "descriptionHtml": "<h2><strong>Who we are </strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>Stripe continues to develop innovative products that serve businesses of all sizes around the world, risk will increase in complexity and scale. Joining the Risk Partnerships team, you will play a critical role in the company’s financial and partnership health, enabling Stripe’s growth while partnering with internal and external stakeholders to understand, manage and mitigate against key risks related to financial partners.</p>\n<h2><strong>What you’ll do</strong></h2>\n<p>Stripe is seeking a Risk Partnerships Manager covering our most important financial partners including bank sponsors, Local Payment methods and other key partners. This role will be instrumental in enabling new products and payment methods to help Stripe scale for the future. It’s expected that the Risk Partnerships Manager will be a subject matter expert in card network and bank sponsor programs and requirements. You will develop expertise on Stripe’s risk policies in areas including fraud, credit, and brand risks. You will be relied upon to keep pace with emerging trends in the payments and fintech industries.</p>\n<p>You will build strategic relationships with Risk counterparts at major financial partners to help drive Stripe’s risk and commercial initiatives. It is equally crucial for you to develop trusting and collaborative relationships with internal stakeholders that will provide subject matter expertise, and be able to execute across multiple programs and initiatives in parallel. Your work will be highly visible to Risk leadership and will be instrumental to driving our future growth.</p>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Manage key risk relationships with financial partners including bank sponsors, local payment method, and key partners that enable new products and payment methods </li>\n<li>Build relationships, understand financial partner requirements, and advocate for Stripe’s users and product teams with external stakeholders</li>\n<li>Effectively communicate complex financial partner risk requirements to Stripe leadership. Ensure these are understood and correctly prioritized by Risk and the broader Global Partnerships team, as well as other cross-functional teams within the organization</li>\n<li>Represent Stripe’s risk controls and processes to bank partners, card networks, regulators and other external parties. Develop expertise in Stripe’s risk management systems and maintain a strong understanding of Stripe’s risk posture and evolving technical foundations</li>\n<li>Contribute to Stripe risk strategy objectives by proposing process improvements, new risk policies, capabilities, and other areas of thought leadership to drive the company vision.</li>\n<li>Collaborate with our Financial Partnerships team to drive and advocate for risk objectives in balance with business objectives</li>\n<li>Cultivate strong working relationships with colleagues across Risk, Product, Engineering and Operations teams to prioritize, scope and roll out product launches and enhancements</li>\n<li>Manage top priority user escalations and incident remediations, as needed</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>8+ years of professional experience, including 2+ years in the payments industry (Risk Management experience preferred)</li>\n<li>Partner-facing experience with APAC Payment methods, acquiring bank sponsors, or additional relevant payment methods in APAC</li>\n<li>A strong sense of ownership, resilience, and a drive to have an impact</li>\n<li>Experience in managing day to day risk initiatives, requirements and incidents across a variety of internal and external partners</li>\n<li>Strong stakeholder management skills including navigating difficult situations, negotiating timelines, and influencing internal and external stakeholders across organizations and borders</li>\n<li>An analytical, data-driven approach to decision-making – you understand how to partner with Data Science to build metrics and track progress across various monitoring programs</li>\n<li>Demonstrated project/program management skills and a proven track record for building and scaling programs from the ground up</li>\n<li>Excellent collaboration, communication, and relationship building skills. Must have the ability to convey complex ideas succinctly to all audiences</li>\n<li>Ability to prioritize work appropriately and stay focused on the most important and most impactful initiatives at any given time</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<ul>\n<li>Have an in-depth understanding of product and payment risk platforms</li>\n<li>Effective program management skills and a proven track record for building and scaling programs from the ground up</li>\n<li>Familiarity with SQL and working with large datasets</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8248499",
+    "postedAt": "2026-12-11T23:37:07.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -8836,7 +8795,7 @@
     "postedAt": "2026-10-09T16:50:09.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -9008,7 +8967,7 @@
     "postedAt": "2026-10-19T22:05:28.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -9189,25 +9148,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:8273855",
-    "slug": "stripe-employment-counsel-emea-8273855",
-    "company": "stripe",
-    "title": "Employment Counsel, EMEA",
-    "locations": [
-      "Dublin, London"
-    ],
-    "remote": false,
-    "department": "6340 Employment Legal",
-    "category": "legal",
-    "descriptionHtml": "<h2>Who we are</h2>\n<h3>About Stripe</h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3>About the team</h3>\n<p>Stripe’s legal team works on complex technical and legal issues to help protect our growing business. In this role, you’ll join the legal team supporting Stripe’s People team and other business partners across Europe, the Middle East, and Africa (EMEA).</p>\n<h2>What you’ll do</h2>\n<p>As Employment Counsel, you’ll advise our People team and other business partners on employment law across EMEA and proactively manage employment-related risks.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Partner with our People team to provide subject-matter expertise on employment issues, including recruiting, hiring, performance management, compensation and benefits, leaves of absence, people data privacy, internal investigations, working time, and HR best practices</li>\n<li>Proactively review employment policies to support legal compliance and consistency with best practices</li>\n<li>Collaborate with cross-functional teams to support and maintain employment compliance</li>\n<li>Draft and negotiate employment-related agreements, including offer letters, contractor agreements, and vendor agreements</li>\n<li>Handle pre-litigation and litigation matters</li>\n<li>Monitor developments in employment, AI, and data protection law and advise on developments that may affect Stripe</li>\n</ul>\n<h2>Who you are</h2>\n<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3>Minimum requirements</h3>\n<ul>\n<li>4+ years of specialist, post-qualification employment law experience at a law firm or in-house legal department</li>\n<li>Qualification to practice law in Ireland or England and Wales</li>\n<li>Ability to analyse employment law matters of varying complexity, exercise sound judgment, and make well-reasoned decisions amid ambiguity and incomplete information</li>\n<li>Excellent written and verbal communication skills, with the ability to work effectively with multiple stakeholders while maintaining discretion, confidentiality, and professionalism</li>\n<li>Strong organisational and project-management skills, with the ability to manage multiple long- and short-term workstreams, collaborate across teams, and support international employment law matters outside EMEA when needed</li>\n</ul>\n<h3>Preferred qualifications</h3>\n<ul>\n<li>In-house experience or experience advising technology clients as external counsel</li>\n<li>Experience advising on employee representative bodies, works councils, and European works councils</li>\n<li>Experience advising on jurisdictions outside Ireland and the United Kingdom</li>\n</ul>",
-    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8273855",
-    "postedAt": "2026-10-14T17:28:48.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:8274580",
     "slug": "stripe-sox-business-controls-specialist-8274580",
     "company": "stripe",
@@ -9366,6 +9306,8 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8275558",
     "postedAt": "2026-10-28T14:28:34.000Z",
     "firstSeenAt": "2026-11-07T05:03:05.315Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -9725,6 +9667,23 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8284978",
     "postedAt": "2026-10-28T16:45:25.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8284983",
+    "slug": "stripe-enterprise-account-executive-hunter-french-speaking-8284983",
+    "company": "stripe",
+    "title": "Enterprise Account Executive: Hunter - French Speaking",
+    "locations": [
+      "Paris"
+    ],
+    "remote": false,
+    "department": "1185 Account Executives (EMEA)",
+    "category": "sales",
+    "descriptionHtml": "<h2>Who we are</h2>\n<h3>About Stripe</h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h2>What you'll do</h2>\n<p>As an Enterprise Account Executive: Hunter at Stripe, you'll drive Stripe's future growth engine by building new relationships with prospective companies, turning them into happy Stripe users. You'll own the full sales cycle, from prospecting and closing to managing existing relationships and identifying new opportunities to expand Stripe's footprint within existing accounts. Specifically, we're looking for someone who can execute on long-term sales strategies, engage with internal and external stakeholders, align on technical and business requirements with product teams, build value in competitive situations, lead commercial negotiations, and close deals.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Own a named account list and develop account plans for winning new business with digital native and enterprise companies</li>\n<li>Build and maintain key relationships with C-level executives, while orchestrating the right executive touchpoints as well</li>\n<li>Develop outbound strategies to create and nurture opportunities</li>\n<li>Own the full sales cycle from prospecting to close, to go live</li>\n<li>Own and lead commercial negotiations to increase and retain customer revenue and Stripe market share</li>\n<li>Develop relationships with executive stakeholders at prospective users</li>\n<li>Work with company leaders from multiple functions (e.g., Engineering, Product, and Finance) to lead complex product workshops and develop financial analyses</li>\n<li>Lead and contribute to team projects to develop and refine our sales process</li>\n<li>Engage with cross-functional teams (Solutions Architects, Partners, Post Sales, Product and Engineering) to help drive and iterate Stripe's strategy</li>\n</ul>\n<h2>Who you are</h2>\n<p>You are an adept salesperson, capable of selling value into prospective customers, engaging in business-level and technical conversations at multiple levels of the organization, including the CTO, COO, and CFO. You have experience working with upper middle market and enterprise companies. You have an in-depth understanding of the buyer journey and can lead a complex, multi-party sale in a highly consultative manner. You are used to building value in competitive situations and enjoy working on products that require deep product understanding, combined with technical knowledge. You are detail-oriented and enjoy digging into business models and helping businesses quantify their investment decisions. You get excited about prospecting, and are capable of independently leading a sales cycle from start to finish. Finally, you enjoy building – you like to actively participate in the development of our sales process, the articulation of our value proposition, and the creation of key tools and assets. If you're motivated, smart, persistent, resilient, and a great teammate, we want to hear from you.</p>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3>Minimum requirements</h3>\n<ul>\n<li>7+ years of sales experience, preferably at a technology company, with a track record of top performance</li>\n<li>Extensive experience directly selling a technology product or service, preferably at an API-first company, with a record of top performance</li>\n<li>A proven track record of moving sales processes forward from inception to close by leading complex, multi-party sales in a highly consultative manner, understanding strategies and applying value proposition</li>\n<li>A positive attitude and tireless work ethic when encountering blockers to success, whether external or internal</li>\n<li>Used to driving high activity with a goal of building and executing a healthy pipeline of qualified deals to close</li>\n<li>Ability to understand complex business problems companies face today, and craft solutions across multiple products</li>\n<li>Ability to develop and execute account plans spanning multiple business units across complex organizations</li>\n<li>Strong presentation skills, particularly for in-person meetings with multiple stakeholders</li>\n<li>Proven ability to lead complex negotiations involving bespoke commercial agreements</li>\n<li>Superior verbal and written communication skills in both French and English</li>\n<li>Ability to operate in a highly ambiguous and fast-paced environment</li>\n<li>Strong interest in technology</li>\n</ul>\n<h3>Preferred qualifications</h3>\n<ul>\n<li>Prior experience at a growth-stage internet and software company</li>\n<li>Experience in fintech and payments is a plus</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8284983",
+    "postedAt": "2026-12-11T13:46:52.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -10181,7 +10140,7 @@
     "postedAt": "2026-11-06T15:36:16.000Z",
     "firstSeenAt": "2026-11-07T05:03:05.315Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -11114,6 +11073,8 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8328116",
     "postedAt": "2026-11-17T16:33:48.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-11T05:03:56.977Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -12422,25 +12383,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:8352238",
-    "slug": "stripe-account-executive-smb-southeast-asia-8352238",
-    "company": "stripe",
-    "title": "Account Executive, SMB (Southeast Asia)",
-    "locations": [
-      "Singapore"
-    ],
-    "remote": false,
-    "department": "1195 Account Executives (APAC)",
-    "category": "sales",
-    "descriptionHtml": "<h2><strong>Who we are</strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>The Account Executive, SMB Grower team is a highly consultative sales team that is responsible for the growth and retention of Stripe’s largest and fastest growing SMB customers. As an Account Executive, SMB Grower team member, you’ll identify new opportunities for our clients to get the most out of Stripe by quickly understanding our clients’ needs, execute scaled sales strategies to close upsell and renewals with existing Stripe customers, and drive end-to-end campaigns to increase adoption of Stripe’s offerings.</p>\n<p><strong>What you’ll do</strong></p>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Own contract renewals and lead negotiations to increase and retain existing customer revenue and Stripe market share</li>\n<li>Develop and implement full sales cycle strategies for driving product adoption, net new product sales, and client retention at scale among existing Stripe customers in Southeast Asia region</li>\n<li>Solve complex client needs and work across product, sales, risk, and operations teams to improve our product</li>\n<li>Own the full sales cycle from lead to close for small/medium businesses</li>\n<li>Generate your own leads through cold calling, blitzing, research, networking, and driving your territory.</li>\n<li>Make every potential Stripe user happy with every interaction, regardless of deal size</li>\n<li>Identify and understand users’ pain points to propose Stripe solutions</li>\n<li>Make sure that internal teams are set up for users’ success by coordinating with other Stripe teams<br /><br /></li>\n</ul>\n<h3><strong>Who you are</strong></h3>\n<p>We’re looking for a well-rounded strategic seller who can build strong relationships with Stripe’s users and manage high velocity deal cycles. If you’re hungry, smart, persistent, and a great teammate, we want to hear from you!<br /><br /></p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>5+ years experience in client facing/sales roles supporting customers in Southeast Asia</li>\n<li>Ability to understand complex technical ecosystems and build great relationships with technical users</li>\n<li>Ability to drive and close upsell opportunities for additional Stripe products in long-term, consultative engagements</li>\n<li>Analytical ability to manage complex pricing and cost considerations</li>\n<li>Experience managing projects with input from cross-functional teams</li>\n<li>A knack for working well with a wide range of stakeholders, both internally and externally</li>\n<li>Ability and motivation to operate in a highly ambiguous and fast-paced environment</li>\n<li>Superior verbal and written communication skills</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<ul>\n<li>Prior experience in a sales and/or customer-facing role at a high growth technology company</li>\n</ul>",
-    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8352238",
-    "postedAt": "2026-11-05T03:46:57.000Z",
-    "firstSeenAt": "2026-11-05T05:03:16.544Z",
-    "lastSeenAt": "2026-11-26T05:03:42.870Z",
-    "closedAt": "2026-11-28T05:03:12.153Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:8352485",
     "slug": "stripe-operations-associate-financial-crimes-aml-investigations-8352485",
     "company": "stripe",
@@ -12986,7 +12928,7 @@
     "remote": false,
     "department": "6451 COE F&S (SDC)",
     "category": "data",
-    "descriptionHtml": "<h2><strong>Who we are</strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>We are building an elite team to drive financial insight and strategy at Stripe. The Corporate Finance &amp; Strategy team brings understanding and predictability to Stripe’s financials, and we work together with our key business partners to accelerate long term growth for Stripe.</p>\n<h2><strong>What you’ll do</strong></h2>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Partner with F&amp;S and the Business to drive the long-term success of Stripe</li>\n<li>Ensure month close processes get done efficiently, accurately, and on time</li>\n<li>Partner across Finance, eg. Strategic Sourcing </li>\n<li>Work cross functionally to identify important strategy questions and answer them with data</li>\n<li>Build financial forecasts and targets, track performance, and understand deviations from actuals to drive strategy and operational rigor</li>\n<li>Gain deep knowledge and understanding of Stripe's business performance across geographies and user segments</li>\n<li>Automating away recurring work by utilizing AI</li>\n</ul>\n<p><strong>Who you are</strong></p>\n<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>Experience in month end close processes and have demonstrated experience working closely and successfully across the other functions of the Finance Org (eg., Accounting, Tax, Treasury)</li>\n<li>Experience running recurring processes and organizing cross-functional partners and stakeholders to deliver materials on time (e.g. enabling, tracking, monitoring status, problem solving the month end close process; driving successful continuous improvement initiatives as it relates to domain of expertise)</li>\n<li>A strong understanding of accounting, accruals, and opex management</li>\n<li>Experience with financial analysis, financial forecasting, BvA (variance analysis), and other financial concepts</li>\n<li>Experience working on ambiguous problems and driving solutions/projects independently</li>\n<li>Ability to automate and use AI to streamline recurring tasks/analyses, in order to free up time to work on more strategic and higher impact work</li>\n<li>Experience building dashboards and data visualization tools from scratch</li>\n<li>A proven ability to build strong collaborative working relationships with business partners and department leads. You are seen as a trusted and objective advisor</li>\n<li>An enthusiastic \"roll up your sleeves\" mentality</li>\n<li>A proven ability to be a self-starter capable of driving business results without significant supervision</li>\n<li>Experience working in a global capacity (this team will work will all regions)</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<ul>\n<li>Experience in a strategic finance function at a high-growth tech company, preferably in the payments/fintech space</li>\n</ul>",
+    "descriptionHtml": "<h2><strong>Who we are</strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>We are building an elite team to drive financial insight and strategy at Stripe. The Corporate Finance &amp; Strategy team brings understanding and predictability to Stripe’s financials, and we work together with our key business partners to accelerate long term growth for Stripe.</p>\n<h2><strong>What you’ll do</strong></h2>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Partner with F&amp;S and the Business to drive the long-term success of Stripe</li>\n<li>Ensure month close processes get done efficiently, accurately, and on time</li>\n<li>Partner across Finance, eg. Strategic Sourcing </li>\n<li>Work cross functionally to identify important strategy questions and answer them with data</li>\n<li>Build financial forecasts and targets, track performance, and understand deviations from actuals to drive strategy and operational rigor</li>\n<li>Gain deep knowledge and understanding of Stripe's business performance across geographies and user segments</li>\n<li>Automating away recurring work by utilizing AI</li>\n</ul>\n<p><strong>Who you are</strong></p>\n<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>7+ years of experience in corporate finance, financial planning and analysis (FP&amp;A), or a related finance role</li>\n<li>Experience in month end close processes and have demonstrated experience working closely and successfully across the other functions of the Finance Org (eg., Accounting, Tax, Treasury)</li>\n<li>Experience running recurring processes and organizing cross-functional partners and stakeholders to deliver materials on time (e.g. enabling, tracking, monitoring status, problem solving the month end close process; driving successful continuous improvement initiatives as it relates to domain of expertise)</li>\n<li>A strong understanding of accounting, accruals, and opex management</li>\n<li>Experience with financial analysis, financial forecasting, BvA (variance analysis), and other financial concepts</li>\n<li>Experience working on ambiguous problems and driving solutions/projects independently</li>\n<li>Ability to automate and use AI to streamline recurring tasks/analyses, in order to free up time to work on more strategic and higher impact work</li>\n<li>Experience building dashboards and data visualization tools from scratch</li>\n<li>A proven ability to build strong collaborative working relationships with business partners and department leads. You are seen as a trusted and objective advisor</li>\n<li>An enthusiastic \"roll up your sleeves\" mentality</li>\n<li>A proven ability to be a self-starter capable of driving business results without significant supervision</li>\n<li>Experience working in a global capacity (this team will work will all regions)</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<ul>\n<li>Experience in a strategic finance function at a high-growth tech company, preferably in the payments/fintech space</li>\n</ul>",
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8364868",
     "postedAt": "2026-11-11T12:40:40.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
@@ -13941,7 +13883,7 @@
     "remote": false,
     "department": "6425 Finance Operations",
     "category": "product",
-    "descriptionHtml": "<h2><strong>Who we are  </strong></h2>\n<p><strong>About Stripe</strong></p>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<p><strong>About the team</strong></p>\n<p>You'll be joining the Finance Operational Excellence team, reporting to the Head of Finance Operational Excellence. We are finance transformation and AI experts working side-by-side with Finance, Product, and Engineering teams to redefine processes and build the finance organization of the future. This is an opportunity for someone who enjoys working across disciplines: part solution developer, part data architect, part workflow designer, and part coach. You’ll have room to shape how applied AI is built and scaled both from a technical and end-user perspective.</p>\n<h2><strong>What you’ll do</strong></h2>\n<p>You'll work side-by-side with Finance subject matter experts to understand how work gets done, identify the highest impact opportunities, and partner with domain teams to chart a transformation plan which balances future ambitions with rapid impact.  You'll work independently to automate manual processes, design and build agents and required data solutions using internal platforms, and enable Finance teams to maintain these solutions long-term. </p>\n<p>You’ll build with your partner teams, not simply deliver solutions to them. You’ll help colleagues move from a manual workflow, to a first AI-enabled win, to a reliable solution they can confidently operate and improve themselves. Success means the workflow stays transformed after the initial build, the team trusts the output, and the people closest to the process can own what comes next. </p>\n<p>You’ll favor learning through building. When possible, you’ll put a useful prototype in front of a Finance user, test it against a real deliverable, and improve it quickly rather than spend weeks describing a theoretical future state. When you encounter platform limitations—which you will—you’ll find creative, supportable approaches, collaborate with Engineering to scope and test custom tools, and escalate strategically when needed.</p>\n<p>This role requires a blend of process automation, data operations, technical problem-solving, and stakeholder enablement. You'll spend your time building agents, optimizing data pipelines that feed them, creating knowledge layers that make them more accurate, and training Finance teams to use and maintain them. Success means Finance teams can independently run agents you've built while you provide light support and focus on the next automation opportunity.</p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Embed with Finance teams to diagnose workflows, identify high-leverage opportunities, and translate business, data, and control requirements into practical AI and automation solutions.</li>\n<li>Build and operationalize AI agents for Finance use cases, delivering end-to-end solutions from prototype through validation, monitoring, documentation, and handoff.</li>\n<li>Write and optimize SQL for data extraction, transformation, calculation, and validation, ensuring Finance-facing outputs are accurate, explainable, and reliable.</li>\n<li>Design reusable knowledge layers, evaluation methods, validation patterns, data-quality frameworks, and components that improve agent accuracy and accelerate future use cases.</li>\n<li>Identify agentic limitations and new possibilities; determine when to use existing capabilities, develop an alternative approach, or partner with Engineering to scope and test custom tools and integrations, including tools using Model Context Protocol where appropriate.</li>\n<li>Build alongside users, gather feedback through real deliverables, and iterate until the solution fits the workflow and earns user trust.</li>\n<li>Enable long-term ownership through clear SOPs, runbooks, training, and self-service tooling; coach Finance teams to operate, maintain, and evolve what has been built.</li>\n<li>Establish monitoring and observability for deployed agents, including metrics, alerting, and incident-response processes that support reliable operation.</li>\n<li>Diagnose technical and data issues, resolve problems independently where possible, and collaborate with Engineering when solutions require deeper platform changes.</li>\n<li>Measure adoption and impact, share lessons and wins, and turn successful implementations into standards, components, and playbooks for the broader Finance AI portfolio.</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<p><strong>Minimum requirements</strong></p>\n<ul>\n<li>5+ years of experience in data analytics, technical operations, business intelligence, automation, solutions delivery, or a related field.</li>\n<li>Of which, 2+ years of experience in program management, working directly alongside business leaders to develop and execute process transformation programs</li>\n<li>Hands-on experience building AI-enabled tools, agents, automations, or workflows that changed a real business process—not solely using AI as a conversational tool, </li>\n<li>Strong SQL proficiency, including experience writing complex queries using CTEs, window functions, and joins for data analysis, transformation, or pipeline logic.</li>\n<li>A track record of independently scoping and delivering technical solutions for process improvement, demonstrating ownership from problem definition through adoption.</li>\n<li>Strong analytical and investigative skills, including the ability to identify root causes, debug complex data problems, and resolve inconsistencies.</li>\n<li>Strong written and verbal communication skills, with the ability to explain technical concepts to non-technical audiences and work effectively with domain experts and Engineering partners.</li>\n<li>Experience teaching, coaching, enabling users, or transferring ownership of a solution through documentation, training, or self-service tools.</li>\n<li>Working knowledge of development practices such as version control, testing, code review, and iterative delivery.</li>\n<li>Experience using low-code tools, scripting, workflow automation, AI-assisted development, or custom integrations, paired with curiosity and the ability to learn evolving technologies.</li>\n</ul>\n<p><strong>You will also likely have (not required):</strong></p>\n<ul>\n<li>Domain experience in Finance Operations, Financial Planning &amp; Analysis (FP&amp;A), Accounting, Treasury, Tax, Payments, or other areas.</li>\n<li>CPA qualification and working experience as an Accountant.</li>\n<li>Familiarity with modern data tools and practices, such as Python, Databricks, ETL/ELT processes, data pipelines, and data-quality controls.</li>\n<li>Experience with Model Context Protocol or another extensibility or integration framework.</li>\n<li>Experience navigating financial systems and understanding how data flows through accounting, reporting, reconciliation, forecasting, or payments processes.</li>\n<li>Experience with change management, organizational transformation, or large-scale enablement programs.</li>\n<li>Experience building internal tools, templates, components, or playbooks that were adopted beyond the original team or use case.</li>\n<li>Experience working in a high-growth technology company with rapidly evolving processes and tools.</li>\n</ul>\n<p><strong>Note on technical depth</strong>: This role involves working at the intersection of no-code AI tools and custom development. While software engineering expertise is not required, you should be comfortable applying technical concepts, collaborating closely with Engineering teams, and using AI-assisted development tools to extend platform capabilities when needed.</p>",
+    "descriptionHtml": "<h2><strong>Who we are  </strong></h2>\n<p><strong>About Stripe</strong></p>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<p><strong>About the team</strong></p>\n<p>You'll be joining the Finance Operational Excellence team, reporting to the Head of Finance Operational Excellence. We are finance transformation and AI experts working side-by-side with Finance, Product, and Engineering teams to redefine processes and build the finance organization of the future. This is an opportunity for someone who enjoys working across disciplines: part solution developer, part data architect, part workflow designer, and part coach. You’ll have room to shape how applied AI is built and scaled both from a technical and end-user perspective.</p>\n<h2><strong>What you’ll do</strong></h2>\n<p>You'll work side-by-side with Finance subject matter experts to understand how work gets done, identify the highest impact opportunities, and partner with domain teams to chart a transformation plan which balances future ambitions with rapid impact.  You'll work independently to automate manual processes, design and build agents and required data solutions using internal platforms, and enable Finance teams to maintain these solutions long-term. </p>\n<p>You’ll build with your partner teams, not simply deliver solutions to them. You’ll help colleagues move from a manual workflow, to a first AI-enabled win, to a reliable solution they can confidently operate and improve themselves. Success means the workflow stays transformed after the initial build, the team trusts the output, and the people closest to the process can own what comes next. </p>\n<p>You’ll favor learning through building. When possible, you’ll put a useful prototype in front of a Finance user, test it against a real deliverable, and improve it quickly rather than spend weeks describing a theoretical future state. When you encounter platform limitations—which you will—you’ll find creative, supportable approaches, collaborate with Engineering to scope and test custom tools, and escalate strategically when needed.</p>\n<p>This role requires a blend of process automation, data operations, technical problem-solving, and stakeholder enablement. You'll spend your time building agents, optimizing data pipelines that feed them, creating knowledge layers that make them more accurate, and training Finance teams to use and maintain them. Success means Finance teams can independently run agents you've built while you provide light support and focus on the next automation opportunity.</p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Embed with Finance teams to diagnose workflows, identify high-leverage opportunities, and translate business, data, and control requirements into practical AI and automation solutions.</li>\n<li>Build and operationalize AI agents for Finance use cases, delivering end-to-end solutions from prototype through validation, monitoring, documentation, and handoff.</li>\n<li>Write and optimize SQL for data extraction, transformation, calculation, and validation, ensuring Finance-facing outputs are accurate, explainable, and reliable.</li>\n<li>Design reusable knowledge layers, evaluation methods, validation patterns, data-quality frameworks, and components that improve agent accuracy and accelerate future use cases.</li>\n<li>Identify agentic limitations and new possibilities; determine when to use existing capabilities, develop an alternative approach, or partner with Engineering to scope and test custom tools and integrations, including tools using Model Context Protocol where appropriate.</li>\n<li>Build alongside users, gather feedback through real deliverables, and iterate until the solution fits the workflow and earns user trust.</li>\n<li>Enable long-term ownership through clear SOPs, runbooks, training, and self-service tooling; coach Finance teams to operate, maintain, and evolve what has been built.</li>\n<li>Establish monitoring and observability for deployed agents, including metrics, alerting, and incident-response processes that support reliable operation.</li>\n<li>Diagnose technical and data issues, resolve problems independently where possible, and collaborate with Engineering when solutions require deeper platform changes.</li>\n<li>Measure adoption and impact, share lessons and wins, and turn successful implementations into standards, components, and playbooks for the broader Finance AI portfolio.</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<p><strong>Minimum requirements</strong></p>\n<ul>\n<li>5+ years of experience in data analytics, technical operations, business intelligence, automation, solutions delivery, or a related field.</li>\n<li>2+ years of experience in program management, working directly alongside business leaders to develop and execute transformation programs.</li>\n<li>Hands-on experience building AI-enabled tools, agents, automations, or workflows that changed a real business process—not solely using AI as a conversational tool.</li>\n<li>Strong SQL proficiency, including experience writing complex queries using CTEs, window functions, and joins for data analysis, transformation, or pipeline logic.</li>\n<li>A track record of independently scoping and delivering technical solutions for process improvement, demonstrating ownership from problem definition through adoption.</li>\n<li>Strong analytical and investigative skills, including the ability to identify root causes, debug complex data problems, and resolve inconsistencies.</li>\n<li>Strong written and verbal communication skills, with the ability to explain technical concepts to non-technical audiences and work effectively with domain experts and Engineering partners.</li>\n<li>Experience teaching, coaching, enabling users, or transferring ownership of a solution through documentation, training, or self-service tools.</li>\n<li>Working knowledge of development practices such as version control, testing, code review, and iterative delivery.</li>\n<li>Experience using low-code tools, scripting, workflow automation, AI-assisted development, or custom integrations, paired with curiosity and the ability to learn evolving technologies.</li>\n</ul>\n<p><strong>You will also likely have (not required):</strong></p>\n<ul>\n<li>Domain experience in Finance Operations, Financial Planning &amp; Analysis (FP&amp;A), Accounting, Treasury, Tax, Payments, or other areas.</li>\n<li>Familiarity with modern data tools and practices, such as Python, Databricks, ETL/ELT processes, data pipelines, and data-quality controls.</li>\n<li>Experience with Model Context Protocol or another extensibility or integration framework.</li>\n<li>Experience navigating financial systems and understanding how data flows through accounting, reporting, reconciliation, forecasting, or payments processes.</li>\n<li>Experience with change management, organizational transformation, or large-scale enablement programs.</li>\n<li>Experience building internal tools, templates, components, or playbooks that were adopted beyond the original team or use case.</li>\n<li>Experience working in a high-growth technology company with rapidly evolving processes and tools.</li>\n</ul>\n<p><strong>Note on technical depth</strong>: This role involves working at the intersection of no-code AI tools and custom development. While software engineering expertise is not required, you should be comfortable applying  technical concepts, collaborating closely with Engineering teams, and using AI-assisted development tools to extend platform capabilities when needed.</p>",
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8404118",
     "postedAt": "2026-12-03T20:24:00.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
@@ -14202,7 +14144,7 @@
     "postedAt": "2026-12-03T21:10:50.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -14453,7 +14395,7 @@
     "postedAt": "2026-11-24T17:31:26.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -15123,6 +15065,22 @@
     "source": "greenhouse"
   },
   {
+    "id": "greenhouse:8441873",
+    "slug": "stripe-enterprise-services-manager-8441873",
+    "company": "stripe",
+    "title": "Enterprise Services Manager",
+    "locations": [
+      "Berlin, Munich"
+    ],
+    "remote": false,
+    "department": "1144 Enterprise Services Managers",
+    "descriptionHtml": "<h2><strong>Who we are</strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>Stripe’s Professional Services Sales team works with our most strategic users; You will help customers accelerate their growth and adoption on Stripe. This role is responsible for leading strategic conversations during pre-sales that will transform the payments and financial infrastructure for leading enterprises, ultimately driving revenue growth through our professional service offerings.</p>\n<h2><strong>What you’ll do</strong></h2>\n<p>As a Enterprise Services Manager, you will sell large Professional Services engagements to strategic clients and drive Stripe’s future growth engine by building relationships with prospective users and turning them into happy Stripe users.</p>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Own the entire Professional Services sales cycle for enterprise companies.</li>\n<li>Partner with Account Executives on named account lists to develop account plans aimed at winning and expanding Professional Services business with enterprise clients.</li>\n<li>Drive the success of Professional Services by managing and forecasting bookings.</li>\n<li>Craft custom proposals that align with clients' business outcomes, utilizing services across Professional Services and partner offerings.</li>\n<li>Advise senior leadership in customer organizations on building business cases for digital transformation.</li>\n<li>Lead pre-sales workshops with customers, focusing on strategy, vision, discovery, and assessment.</li>\n<li>Shape Professional Services deals, and build and negotiate contracts/Statements of Work.</li>\n<li>Engage with Product and Engineering teams to influence product strategy for large clients.</li>\n<li>Collaborate effectively with GTM partners to integrate complementary strategies and drive mutual growth objectives.</li>\n<li>Prepare the delivery team with user insights to ensure that the delivery aligns with the desired business outcomes.</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>10+ years of professional services sales experience, preferably at a technology company or a consulting firm, with a track record of top performance.</li>\n<li>Proven experience in pre-sales and sales of sizable service engagements, as well as in contract and Statement of Work (SOW) development.</li>\n<li>Demonstrated ability to lead large transformational engagements using disruptive technologies.</li>\n<li>Thrives on the urgency and importance of working with our largest customers, achieving set objectives while balancing competing priorities.</li>\n<li>Ability to understand complex business requirements and develop tailored solutions.</li>\n<li>Demonstrated ability to navigate ambiguity to produce strategic insights and identify opportunities.</li>\n<li>Excellent communication both in German and English.</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<ul>\n<li>Knowledge of the sales cycles associated with a SaaS product or technology platform for strategic enterprise customers.</li>\n<li>An in-depth understanding of the buyer journey and the ability to lead complex, multi-party sales in a highly consultative manner.</li>\n<li>Experience working with upper middle market and enterprise companies.</li>\n<li>A proven track record of driving cross-functional alignment among a broad set of stakeholders, including engineering, sales, support, product, marketing, data science, and senior leadership, to achieve growth targets.</li>\n<li>Experience in building and scaling a go-to-market (GTM) growth discipline, including the development of strategy, processes, and operating models.</li>\n<li>Proven ability to create a strong growth culture within a team.</li>\n<li>Background in a growth-stage internet/software company and/or the payments industry.</li>\n<li>Familiarity with APIs and their role in digital solutions.</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8441873",
+    "postedAt": "2026-12-11T09:19:05.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "greenhouse"
+  },
+  {
     "id": "greenhouse:8442867",
     "slug": "stripe-administrative-coordinator-8442867",
     "company": "stripe",
@@ -15154,8 +15112,6 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8443028",
     "postedAt": "2026-12-07T21:01:17.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
-    "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -15361,7 +15317,7 @@
     "postedAt": "2026-12-08T21:36:19.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -15415,6 +15371,23 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8464634",
     "postedAt": "2026-12-08T20:16:47.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8465131",
+    "slug": "stripe-partner-solutions-architect-8465131",
+    "company": "stripe",
+    "title": "Partner Solutions Architect",
+    "locations": [
+      "Dublin"
+    ],
+    "remote": false,
+    "department": "1160 Partner Solution Engineering",
+    "category": "engineering",
+    "descriptionHtml": "<h2><strong>Who we are</strong></h2>\n<h3><strong>About Stripe</strong></h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h3><strong>About the team</strong></h3>\n<p>As a member of the Partner Solutions Architecture (PSA) team, you will be responsible for providing technical guidance to Stripe’s partners. Our goal is to drive growth through co-solutioning, education and enablement with our partner organisation. The right candidate will be a critical technical liaison to the Stripe Partner Development Manager. This will involve creating comprehensive technical business plans for Partners, including identifying, incubating and bringing to market service/solution offerings built on or with Stripe. A Partner Solution Architect is someone who is intellectually curious, motivated to win, open and entrepreneurial.</p>\n<h2><strong>What you’ll do</strong></h2>\n<p>As a member of the team, PSAs build highly consultative trusted relationships with executives and technical decision makers in the customer’s organisation to provide business and technical thought leadership, and become a trusted advisor in solving mission-critical business challenges. We architect business models with them so they can drive new monetization opportunities and growth.</p>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Work with key partners to build out their Stripe capabilities and solutions to grow their business and drive non-linear growth in Stripe’s AUNZ business</li>\n<li>Develop and execute enablement plans</li>\n<li>Be at the forefront of technical discussions &amp; solution deep-dives with partners on the value Stripe can provide to their clients</li>\n<li>Engage with CTOs, engineering &amp; other technical leads at key partners to share technology roadmaps, demonstrate the latest innovations, and define a solution strategy to expand the partnership revenue</li>\n<li>Communicate success internally through QBRs, etc.</li>\n<li>Provide oversight, guidance, and assistance during the partners sales process to ensure mutual success in joint opportunities</li>\n<li>Educate the Stripe sales team on key partner solutions and capabilities</li>\n<li>Serve as an advocate for key partners within specific sales regions and identify areas for sales partnership</li>\n<li>Provide thought leadership via webinars and conferences across the financial and AI industry.</li>\n<li>Collaborate on technical content (sample code, demos, etc.) to show partners how to implement specific use cases or best practices</li>\n<li>Provide Partner-focused guidance on Stripe’s product through feedback</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3><strong>Minimum requirements</strong></h3>\n<ul>\n<li>8+ years of experience in a similar customer-facing engineering role such as solution consultant, solutions architect, sales engineer, for a global software enterprise.</li>\n<li>Experience with customers and partners such as GSI and SI’s in the EMEA region.</li>\n<li>Executive engagement skills and presence, with an ability to establish strong relationships with key decision makers and build credibility at all levels.</li>\n<li>Effective group-facilitation skills and confidence in proposing and leading customer meetings to gain strategic footing and pursue opportunities.</li>\n<li>Have an advanced level of AI Fluency, including but not limited to Agentic commerce and Agents.</li>\n<li>Thorough understanding of the software development lifecycle and API architecture.</li>\n<li>Outstanding spoken and written communication skills, presentation skills, and confidence in explaining complex concepts to both technical and non-technical audiences.</li>\n<li>Ability to learn Stripe solutions such as Payments, Billing, Connect, and more.</li>\n<li>Ability to understand how a wide variety of applications such as ERP, CRM, Billing, Tax and legacy systems interact with each other in an enterprise technology ecosystem. </li>\n<li>Strong organisational and time management skills and the ability to juggle competing priorities while working with multiple strategic opportunities and customers.</li>\n<li>Strategic and creative thinker who can proactively identify challenges and maintain a positive approach when facing difficult obstacles.</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8465131",
+    "postedAt": "2026-12-11T14:57:21.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   },
   {
@@ -15533,6 +15506,74 @@
     "applyUrl": "https://stripe.com/jobs/search?gh_jid=8469389",
     "postedAt": "2026-12-09T16:40:27.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8469541",
+    "slug": "stripe-people-systems-recruiting-administrator-8469541",
+    "company": "stripe",
+    "title": "People Systems Recruiting Administrator",
+    "locations": [
+      "US - Remote"
+    ],
+    "remote": true,
+    "department": "6513 People Systems & Solutions",
+    "category": "people",
+    "descriptionHtml": "<h2>Who we are</h2>\n<h3>About Stripe</h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3>About the team</h3>\n<p>Stripe’s People Systems team sits at the intersection of technology and human experience. We’re internal consultants who turn ambiguous problems into solutions that work at scale. As part of People Solutions, we partner with Internal Systems, Employment Legal, Compliance, and the wider People team, including Recruiting, to improve the experience for candidates and Stripes. We start with strategy and hold ourselves to a high standard in delivery. We value technical rigor, adaptability in solving problems, and empathy for the Stripes we support.</p>\n<h2>What you’ll do</h2>\n<p>You’ll administer, maintain, and improve Stripe’s recruiting systems, processes, and tools. You’ll work with Recruiting to keep those systems running reliably and manage a portfolio of tools from selection and day-to-day operations through retirement.</p>\n<p>For example, you might:</p>\n<ul>\n<li>Partner with People Solutions and Recruiting Operations to improve existing applicant tracking and sourcing tools</li>\n<li>Roll out new artificial intelligence (AI) tools and processes, support their adoption, and measure efficiency gains in candidate sourcing, screening, and communication</li>\n<li>Plan and deliver recruiting technology projects as part of the People Solutions portfolio</li>\n</ul>\n<h3>Responsibilities</h3>\n<ul>\n<li>Partner with People Solutions and leaders across Recruiting, People Operations, People Analytics, and Internal Systems to improve how recruiting systems work for users and candidates and identify where workflows and integrations can be more efficient</li>\n<li>Work with recruiting vendors on new engagements, ongoing support, maintenance, and contracts</li>\n<li>Deliver the recruiting systems roadmap by building and testing new tools, improving existing tools and processes, and coordinating internal and external resources from discovery through implementation</li>\n<li>Build a working knowledge of recruiting systems and processes, analyze reports to track recruiting metrics, and monitor system performance to identify where to invest or make improvements</li>\n<li>Own configuration and improvements for systems such as Greenhouse to support accuracy, automation, efficiency, and self-service in line with Stripe’s approach to digital experiences</li>\n<li>Implement, improve, and maintain security controls and documentation, and ensure teams follow them to meet security and compliance requirements</li>\n<li>Provide daily technical support and troubleshooting, and support integrations that allow data to flow reliably between recruiting platforms and other human resources systems</li>\n</ul>\n<h2>Who you are</h2>\n<h3>Minimum requirements</h3>\n<ul>\n<li>8+ years of experience in recruiting technology operations, product management, or technology consulting</li>\n<li>Experience partnering with software development teams to design solutions to business problems</li>\n<li>Expertise in recruiting or human resources, with hands-on experience improving third-party platforms such as Greenhouse, GoodTime, or Gem</li>\n<li>Strong organizational and operational skills, a focus on improving the user experience, and experience working across functions in a fast-paced environment, managing complexity, and building new processes</li>\n<li>Experience administering ticketing systems such as Jira or Salesforce to manage requests and track workflows, plus the ability to design and maintain workflows that meet compliance requirements</li>\n</ul>\n<h3>Preferred qualifications</h3>\n<ul>\n<li>Experience in a high-growth or technology environment</li>\n</ul>\n<p>You’ll be successful in this role if you:</p>\n<ul>\n<li>Work with functional specialists, technical teams, and analysts to design solutions from first principles, and get into the details with project teams</li>\n<li>Take ownership of problems from definition through delivery and bring experience across the full technology project lifecycle, from problem identification and solution design through development, testing, and deployment</li>\n<li>Know the recruiting technology vendor landscape and are willing to keep learning about it</li>\n<li>Identify operational bottlenecks early and take the initiative to build solutions that work at scale</li>\n<li>Build agreement across business functions on complex systems projects</li>\n<li>Use evidence and sound judgment to evaluate existing workflows and design reliable system improvements</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8469541",
+    "postedAt": "2026-12-11T14:28:03.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8474306",
+    "slug": "stripe-staff-software-engineer-terminal-developer-productivity-8474306",
+    "company": "stripe",
+    "title": "Staff Software Engineer, Terminal Developer Productivity",
+    "locations": [
+      "San Francisco, Seattle"
+    ],
+    "remote": false,
+    "department": "8512 Terminal - Eng",
+    "category": "engineering",
+    "descriptionHtml": "<ul>\n<li>\n<h2>Who we are</h2>\n<h2>About Stripe</h2>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>\n<h2>About the team</h2>\n<p>Stripe Terminal helps our users extend their online presence to the physical world. The Terminal team's mission is to make accepting in-person payments as easy as the Stripe API has made online payments. With Terminal, businesses can unify their in-person and online experiences, whether that means creating a modern retail experience, extending a website to a pop-up store, or enabling a mobile point of sale at an event.</p>\n<br />\n<p>Within Terminal, the Developer Productivity team helps mobile, full-stack, and embedded/firmware engineers ship high-quality products quickly and safely. A Terminal release is more than an app: it spans firmware, the device operating system image, SDKs, and the reader applications, all of which have to work together on physical payment hardware. We own the tooling that makes that possible, including release tooling across SDKs, Android apps, and firmware, plus device test automation and release qualification.</p>\n<br />\n<p>We work closely with Stripe's central Mobile Development Productivity team, which owns the shared mobile development platform. Our team builds on that platform and extends it to the parts that are unique to Terminal: real payment devices, firmware, and the full reader software stack.</p>\n<h2>What you'll do</h2>\n<p>As a Staff engineer, you will set the technical direction for how Terminal software is tested, qualified, and released. You will own two outcomes: shorter, safer releases, and higher engineering throughput with less manual verification. You will also make AI agents effective contributors to Terminal development, which requires giving them a way to build, provision, and verify changes against the full reader stack.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Lead the technical roadmap for Terminal test automation and release qualification. Decide which checks belong in continuous integration, which need physical readers, and where hands-on testing still adds value. Align Terminal engineering teams and partner teams on that direction.</li>\n<li>Build reproducible workflows that let engineers and AI coding agents provision compatible SDK, application, and firmware versions in remote development environments, continuous integration, simulators, and physical device labs.</li>\n<li>Expand automated coverage for behaviors that span software and hardware, such as reader connectivity and over-the-air updates. Make failures easier to reproduce and diagnose. Extend simulation infrastructure so new reader platforms can be developed and tested before hardware is widely available.</li>\n<li>Own release and hotfix lead time for SDKs, reader applications, and firmware: automate repeatable qualification checks and make the results easy for engineers and release owners to review.</li>\n<li>Build workflows that help engineers and AI coding agents reproduce reported issues, run relevant tests, and collect evidence that a fix works.</li>\n<li>Partner with Mobile Development Productivity to reuse shared tooling and extend it where Terminal has distinct needs.</li>\n<li>Operate the systems you build, and use measures such as pull request throughput, release lead time, test reliability, manual qualification effort, and release-related incidents to guide priorities.</li>\n<li>Mentor engineers and raise engineering standards across Terminal.</li>\n</ul>\n<h2>Who you are</h2>\n<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h2>Minimum requirements</h2>\n<ul>\n<li>10+ years of software engineering experience, including hands-on work designing, building, and operating reliable software systems.</li>\n<li>Experience building or substantially improving developer infrastructure that multiple teams depend on, in at least one area such as continuous integration, automated testing, release engineering, or development environments.</li>\n<li>Experience diagnosing failures across multiple layers of a system, such as application code, build and test infrastructure, operating systems, or devices.</li>\n<li>A track record of scoping and leading large, ambiguous technical projects across teams, explaining tradeoffs, and helping partner teams adopt the resulting tools or practices.</li>\n<li>Experience setting technical direction for a team or area and building alignment with partners and leaders.</li>\n<li>Experience mentoring engineers and improving engineering practices through design reviews, code reviews, or hands-on collaboration.</li>\n</ul>\n<h2>Preferred qualifications</h2>\n<ul>\n<li>Experience with mobile SDKs, embedded software, firmware, over-the-air updates, or other products where software interacts with physical devices.</li>\n<li>Experience with device labs, hardware-in-the-loop testing, simulators, or emulators.</li>\n<li>Experience automating release qualification, including for urgent fixes, or reducing flaky tests and repetitive manual validation.</li>\n<li>Experience building tools that let engineers or AI coding agents run tests remotely and verify changes against realistic environments.</li>\n</ul>\n</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8474306",
+    "postedAt": "2026-12-11T19:32:15.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8475690",
+    "slug": "stripe-gtm-territory-operations-senior-lead-8475690",
+    "company": "stripe",
+    "title": "GTM Territory Operations, Senior Lead",
+    "locations": [
+      "Chicago, Remote"
+    ],
+    "remote": true,
+    "department": "1520 Sales Operations (SS&O)",
+    "category": "operations",
+    "descriptionHtml": "<h2><strong>Who we are</strong></h2>\n<h2><strong>About Stripe</strong></h2>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h2><strong>About the team</strong></h2>\n<p>Central Policy and Operations helps Stripe’s go-to-market teams plan for the year and adapt as the business changes. We partner with Sales, Strategy and Operations, Product, and technical teams to:</p>\n<ol>\n<li>Build tools and processes for the in-year administration and planning cycles.</li>\n<li>Put annual territory, target, and reporting foundations into operation.</li>\n<li>Manage in-year account, territory, and quota changes. </li>\n</ol>\n<h2><strong>What you’ll do</strong></h2>\n<p>You’ll own the strategy and execution of territory design across Core Sales, Product Sales, and cross-functional teams. You’ll lead the work from annual design through rollout, set the cadence for reviewing how territories are performing, and drive improvements that help sales and operations leaders make better decisions with less manual work. This is an individual contributor role that leads through cross-functional partnership. </p>\n<h2><strong>Responsibilities</strong></h2>\n<ul>\n<li>Set territory design priorities and lead execution across Core Sales, Product Sales, and cross-functional teams, from annual planning through rollout and in-year changes</li>\n<li>Lead recurring territory reviews that use coverage, hierarchy, account distribution, and assignment data to identify risks, prioritize fixes, and track them through resolution</li>\n<li>Provide excellent partnership with annual planning, sales operations, and field leaders to evaluate design trade-offs, recommend changes, and translate approved decisions into accurate territory assignments</li>\n<li>Define business requirements for improvements to territory design, validation, and rollout tools; test changes with technical partners and drive adoption</li>\n<li>Strengthen controls and automate routine work so teams catch issues earlier, make fewer manual corrections, and spend more time on material territory decisions</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h2><strong>Minimum Requirements</strong></h2>\n<ul>\n<li>5+ years of work experience in business or sales operations, finance, data science, or business analytics (or 4+ years work experience with Masters degree)</li>\n<li>Bachelor's degree in Business, Mathematics, Statistics, a relevant technical field, or equivalent practical experience.</li>\n<li>Intermediate SQL and Excel modeling experience</li>\n<li>Experience using account, seller, or coverage data to identify operational risks, evaluate options, and recommend action</li>\n<li>Experience independently leading a complex cross-functional change, from defining requirements through rollout and adoption</li>\n<li>Experience explaining design trade-offs and recommendations to technical teams and business leaders </li>\n<li>Experience developing territory or sales-planning strategies that balance coverage, capacity, and business priorities</li>\n</ul>\n<h2><strong>Preferred Qualifications</strong></h2>\n<ul>\n<li>\n<ul>\n<li>Experience with Enterprise-scale territory rollouts, quota deployment, or ongoing territory reviews</li>\n<li>Experience using SQL or spreadsheet models to analyze and validate territory designs</li>\n<li>Experience with sales planning or CRM platforms such as Anaplan or Salesforce</li>\n<li>Experience with Agentic/Artificial Intelligence to drive insights, actions, automation, and support territory design</li>\n<li>Experience people management, developing direct reports, including setting goals, coaching, and providing performance feedback</li>\n</ul>\n</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8475690",
+    "postedAt": "2026-12-11T19:44:37.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8477185",
+    "slug": "stripe-staff-software-engineer-core-infrastructure-8477185",
+    "company": "stripe",
+    "title": "Staff Software Engineer, Core Infrastructure",
+    "locations": [
+      "Seattle, San Francisco, New York"
+    ],
+    "remote": false,
+    "department": "8134 Operations Platform",
+    "category": "engineering",
+    "descriptionHtml": "<h2>Who we are</h2>\n<h3>About Stripe</h3>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>\n<h3><strong>About the Organization </strong></h3>\n<p>Exact team matching for one of the subteams within the following orgs will begin during final stages.<em> If you have a strong preference for a specific org, please flag this to your recruiter during your recruiter screen.</em></p>\n<ul>\n<li><strong>Compute</strong> organization manages the core cloud infrastructure that powers Stripe’s products. We are responsible for managing the server fleet, containers, and resource automation to enable thousands of Stripe services. </li>\n<li><strong>Data Warehouse Analytics </strong>is responsible for offering data warehouse analytics capabilities for Stripe and the stack is supported by a collection of internally developed services and several popular open source technologies like Trino/Presto, Hive Metastore, etc.</li>\n<li><strong>DocumentDB</strong> provides a fully-managed, highly available, secure, performant, and efficient database-as-a-service (DBaaS), enabling all of Stripe’s products. We run a massive fleet of databases at 5.5 9s of availability, with our offering being one of the largest MongoDB deployments on the planet.</li>\n<li><strong>Distributed Caching</strong> has built a sophisticated, highly scalable, and ultra-low latency tier-0 caching platform. The platform adeptly manages over 25 million requests per second, maintaining an impressively low latency of less than 3 ms, and upholding a stellar five 9's of reliability</li>\n<li><strong>Reliability Insights and Excellence </strong>we build tools for experimenting on distributed systems and run our company wide scale validation game day program.</li>\n</ul>\n<h2>What you’ll do</h2>\n<p>We are building the next generation of document-based database infrastructure to enable the next phase of Stripe’s growth. We are looking for Staff engineers who thrive at solving hard problems in distributed systems and databases. The ideal candidate is excited about database technology, eager to solve challenging distributed systems problems, and to partner with other Stripe engineering teams to establish empathy and understand their use-cases. This is a great opportunity to have tremendous impact across Stripe.Our technologies include AWS Aurora, Mongo, ETCD, Kafka, Kubernetes, Go, Ruby, Java, and others.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Design, build, and maintain distributed cloud infrastructure and platform services</li>\n<li>Work on scaling, automation, reliability and observability of infrastructure services</li>\n<li>Operate your service, debug issues, and support customers</li>\n<li>Lead roadmap planning and prioritization</li>\n<li>Support the engineering team in achieving a high level of technical quality, reliability, and ease-of-use</li>\n<li>Solve complicated problems that only exist at very high scale</li>\n<li>Debug production issues across services and levels of the stack</li>\n<li>Develop tooling and automate processes to provide a resilient and flexible platform for other engineers</li>\n<li>Build a great customer experience for people using your infrastructure</li>\n</ul>\n<h2><strong>Who you are</strong></h2>\n<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>\n<h3>Minimum requirements</h3>\n<ul>\n<li>10+ years of professional experience in a software development role</li>\n<li>Proven track record of building large scale, cloud based complex distributed systems; identifying shortcomings and optimization opportunities; and making data driven cost performance tradeoffs to influence design decisions</li>\n<li>Experience building and operating infrastructure and tools that empower developers/product teams to deliver business value</li>\n<li>Experience leading and creating strong technical teams that balance operational excellence, collaboration and user needs</li>\n<li>Experience with operational excellence and a deep understanding of metrics, alarms and dashboards</li>\n<li>Experience handling critical incidents for production systems</li>\n</ul>\n<h3><strong>Preferred qualifications</strong></h3>\n<ul>\n<li>Experience working with globally replicated, sharded database platforms</li>\n<li>Built and scaled infrastructure platforms to millions of QPS</li>\n</ul>",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8477185",
+    "postedAt": "2026-12-11T18:02:22.000Z",
+    "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "greenhouse"
   }
 ]
