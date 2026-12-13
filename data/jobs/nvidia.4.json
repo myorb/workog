@@ -479,6 +479,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Mixed-Signal-Design-Validation-Engineer_JR2002943",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-12T05:04:03.352Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -2254,6 +2256,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/GPU-Verification-Engineer_JR2015943",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-12T05:04:03.352Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -4420,7 +4424,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -7817,7 +7821,7 @@
     "postedAt": "2026-09-15T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -10871,7 +10875,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -11865,24 +11869,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Level-Test-Operator---Quality-Control_JR2028837-1",
     "postedAt": "2026-12-08T00:00:00.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2028864",
-    "slug": "nvidia-principal-engineer-software-defined-networking-jr2028864",
-    "company": "nvidia",
-    "title": "Principal Engineer, Software Defined Networking",
-    "locations": [
-      "UK, Remote"
-    ],
-    "remote": true,
-    "category": "engineering",
-    "descriptionHtml": "<p>We are looking for a Principal System Software Engineer, Software Defined Networking to design, build, and operate highly performant and scalable SDN solutions for NVIDIA's AI Clouds hosting GPU-accelerated workloads — including hyperscale multi-node training, inference, cloud gaming, and cloud functions. This role spans the full lifecycle of our SDN stack — from designing and developing new control and data plane software to ensuring operational excellence in production through reliability engineering, CI/CD, observability, and incident response.</p><br /><p><b>What you'll be doing:</b></p><ul><li>Design and develop next-generation multi-tenant cloud SDN control and data plane software (OVS, OVN, OpenFlow)</li><li>Build Infrastructure-as-a-Service virtual network orchestration and services using gRPC and REST to support tenant workload security and performance SLAs for BMaaS, VMaaS, and Kubernetes</li><li>Drive upstream contributions to OVN-Kubernetes and related open-source projects</li><li>Develop software for network observability — monitoring, telemetry, intelligent metering, and performance analysis</li><li>Operate and support OVS-OVN based SDN solutions in large-scale NVIDIA AI Cloud environments</li><li>Own end-to-end observability for the SDN stack — build and maintain monitoring, alerting, distributed tracing, and dashboarding to ensure real-time insight into network health, performance, and tenant SLAs</li><li>Design, enhance, and maintain CI/CD pipelines (GitLab) across Linux host networking, OVS, OVN, and Kubernetes CNIs</li><li>Implement GitOps approaches or related experience for secure, seamless integration with cloud infrastructure</li><li>Collaborate with SRE, DevOps, and network engineering teams on production readiness and operational tooling</li></ul><br /><p><b>What we need to see:</b></p><ul><li>BS/MS in Computer Science or related technical field, or a comparable blend of education and relevant experience</li><li>15+ years of proven experience in software development for large-scale distributed environments</li><li>Expert-level knowledge of OVN, OVS, OpenFlow, and modern network protocols</li><li>Strong programming skills in C and Go; advanced scripting in Bash and Python</li><li>Deep knowledge of Kubernetes, practical experience deploying and supporting CNIs (OVN-Kubernetes)</li><li>Hands-on experience with Infrastructure-as-Code and deployment tools (Ansible, Terraform, ArgoCD, Flux)</li><li>Experience designing and operating complex, multi-stage CI/CD pipelines</li><li>Hands-on experience developing secure, high-performance services using gRPC and REST with TLS and strong authentication</li><li>Strong knowledge of datacenter routing, switching, and Linux host/VM networking</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>Contributions to open-source projects (especially OVS, OVN, OVN-Kubernetes, or other Kubernetes networking projects)</li><li>Experience with hardware acceleration (GPU, DPU or equivalent experience) for networking </li><li>Practical experience with major cloud providers (AWS, Azure, GCP) and hybrid/multi-cloud deployments</li><li>SRE/DevOps top-level expertise — on-call, incident management, operations focused on service reliability targets, production ownership</li><li>Experience with observability platforms and tools (Prometheus, Grafana, Jaeger, OpenTelemetry, ELK)</li></ul>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Remote/Principal-Engineer--Software-Defined-Networking_JR2028864",
-    "postedAt": "2026-10-29T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-11-27T05:03:25.571Z",
-    "closedAt": "2026-11-29T05:03:29.282Z",
     "source": "workday"
   },
   {
@@ -13170,24 +13156,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:nvidia:JR2029661",
-    "slug": "nvidia-senior-software-engineer-autonomous-driving-jr2029661",
-    "company": "nvidia",
-    "title": "Senior Software Engineer — Autonomous Driving",
-    "locations": [
-      "Germany, Remote"
-    ],
-    "remote": true,
-    "category": "engineering",
-    "descriptionHtml": "<p>NVIDIA is driving the autonomous vehicle revolution, delivering AI-powered visual  computing platforms that define tomorrow’s mobility. As vehicles become  supercomputers on wheels, our challenge is to build the software foundation that makes advanced driver assistance and safety features truly intelligent. </p><br /><p>We are looking for a <b>highly motivated Machine Learning Engineer based in Stuttgart, Germany</b> to join our autonomous driving team. This role focuses on both classical prediction, decision-making, planning, and control components, as well as cutting-edge end-to-end solutions powered by Vision Language Models (VLMs). You’ll collaborate with teams to deliver robust, high-performance software solutions tailored to the competitive demands of the different markets in the world.</p><br /><p><b>What You Will Be Doing:</b></p><ul><li>Collaborate with engineers across NDAS teams to perform simulation and in-vehicle testing and troubleshoot issues in end-to-end Vision Language Model (E2E VLM) and classical Planning &amp; Control (PnC) components.</li><li>Optimize classical decision-making, planning algorithms and advanced E2E VLMs for NDAS functions in complex traffic scenarios.</li><li>Integrate, adapt, and fine-tune NDAS solutions across various OEM platforms to enhance competitiveness and reliability.</li><li>Take function-owner responsibility for selected advanced driving functions, coordinating algorithm development, OEM integration, and functional validation from initial implementation through production readiness.</li><li>Drive system-level issue resolution across prediction, decision-making, planning, control, and E2E ML components: use logs, recorded-data replay, simulation, and vehicle testing to isolate root causes and coordinate fixes with customer and NVIDIA engineering teams.</li><li>Perform hands-on in-vehicle testing to evaluate driving behavior and measure functional performance in complex traffic scenarios, translating test findings and corner-case analysis into prioritized algorithm improvements and actionable feedback for model-training teams.</li><li>Stay current with the latest academic research in E2E LLM domain in autonomous driving and quickly apply new findings to practical implementations.</li></ul><br /><p><b>What We Need to See:</b></p><ul><li>Master’s or Ph.D. in Computer Science, Robotics, Automotive Engineering, Electrical Engineering, Mechanical Engineering, or a related field.</li><li>8+ years of hands-on experience with at least 3 years of end-to-end learning models, especially vision-language models (VLMs) and large language models (LLMs).</li><li>Solid understanding of trajectory generation, motion control, and decision-making in complex traffic environments.</li><li>Proficiency in classical PnC algorithms such as Dijkstra, A*, RRT, DDP, MCTS, and ILQR.</li><li>Strong programming and debugging skills, with expertise in C++ and Python, and a solid foundation in data structures and advanced algorithms.</li><li>Willingness to travel for customer collaboration, vehicle integration, and in-vehicle testing.</li><li>Valid driver's license or T1 prototype driving license for in-vehicle testing.</li><li>Excellent teamwork and communication skills.</li></ul><br /><p><b>Ways to Stand Out from the Crowd:</b></p><ul><li>Extensive experience in autonomous vehicles or robotics competitions, with awards as a plus.</li><li>Deep expertise in at least one of the following areas: LLM-based robotics research, motion planning, trajectory optimization, planning under uncertainty, probabilistic robotics, large-scale data analysis, or scalable machine learning.</li><li>Customer-facing experience working directly with automotive OEMs or Tier 1 suppliers on ADAS integration, vehicle testing, and technical issue resolution, with the ability to communicate findings, tradeoffs, and next steps clearly.</li><li>Experience owning ADAS functions through customer vehicle integration and production validation, including data-driven performance improvement and coordination across distributed engineering teams.</li></ul>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 112,200 EUR – 194,480 EUR.",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Senior-Software-Engineer---Autonomous-Driving_JR2029661",
-    "postedAt": "2026-11-17T00:00:00.000Z",
-    "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-11-27T05:03:25.571Z",
-    "closedAt": "2026-11-29T05:03:29.282Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:nvidia:JR2029683",
     "slug": "nvidia-senior-software-engineer-platform-engineering-eda-infrastructure-jr2029683",
     "company": "nvidia",
@@ -13335,24 +13303,6 @@
     "firstSeenAt": "2026-11-16T05:03:35.318Z",
     "lastSeenAt": "2026-12-08T05:03:15.413Z",
     "closedAt": "2026-12-10T05:04:00.093Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2029728",
-    "slug": "nvidia-senior-product-manager-omniverse-sensor-simulation-jr2029728",
-    "company": "nvidia",
-    "title": "Senior Product Manager - Omniverse Sensor Simulation",
-    "locations": [
-      "Germany, Berlin"
-    ],
-    "remote": false,
-    "category": "product",
-    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.</p><br /><p>Become part of NVIDIA's groundbreaking team in Berlin, Germany, as a Senior Product Manager for Omniverse Sensor Simulation! NVIDIA has driven innovation for over 25 years in computer graphics, PC gaming, and accelerated computing. Today, we are changing the future of AI by improving how computers, robots, and autonomous vehicles interpret their surroundings. This position presents an outstanding opportunity to engage with real-time rendering, physically based simulation, and synthetic data generation, advancing robotics and autonomous technologies.</p><br /><h2><b>What you'll be doing:</b></h2><ul><li>Lead the product vision and planning for Omniverse sensor simulation capabilities, including lidar, radar, time-of-flight, and others.</li><li>Develop AI-prepared simulation workflows for synthetic data generation, perception model evaluation, robotics simulation, autonomous systems validation, and digital twin testing.</li><li>Translate customer needs into clear product requirements for sensor fidelity, performance, scalability, usability, and workflow integration.</li><li>Partner with engineering teams on sensor models, fidelity, testing and validation, and simulation pipeline architecture.</li><li>Coordinate sensor simulation capabilities alongside AI, robotics, computer vision, and simulation teams for model training, inference, testing, and evaluation needs.</li><li>Drive roadmap requirements for scenario coverage, domain randomization, sensor configuration, sim-to-real validation, dataset generation, and automated quality checks.</li><li>Explore AI-assisted workflows for scene generation, material authoring, sensor configuration, scenario creation, and developer efficiency.</li><li>Prioritize features across developer APIs, SDKs, tools, documentation, examples, integrations, and reference workflows.</li><li>Collaborate closely with customers, field teams, and ecosystem partners to understand production problems, adoption blockers, and emerging use cases.<br /></li></ul><h2><b>What we need to see:</b></h2><ul><li>BS or MS degree in Computer Science (or equivalent experience) with 12+ years of overall experience.</li><li>5+ years of product management, technical product management, engineering, solution architecture, or related experience.</li><li>Proven knowledge of lidar, radar, time-of-flight, and ultrasonic sensors, their application in robotics suites, and techniques for simulating them.</li><li>Proven knowledge of AI/ML workflows including model training, inference, evaluation, perception pipelines, or synthetic data generation.</li><li>Capability to convert AI, robotics, and autonomous systems needs into priorities for rendering, sensor simulation, and developer platforms.</li><li>Experience working with APIs, SDKs, developer tools, technical customers, and engineering-led product teams.</li><li>Strong technical communication skills, including writing product requirements, roadmap narratives, workflow documentation, and launch materials.</li><li>Consistent record to prioritize across complex technical domains and drive execution with multi-functional teams.<br /></li></ul><h2><b>Ways to stand out from the crowd:</b></h2><ul><li>Experience with Omniverse, OpenUSD, RTX, ovrtx, Isaac Sim, Cosmos, CUDA, or related NVIDIA simulation and rendering technologies!</li><li>Familiarity with camera, LiDAR, radar, depth, segmentation, optical flow, event camera, or other simulated sensor modalities.</li><li>Background in robotics, simulation, or high-performance computing.</li><li>Familiarity with AI-assisted development workflows, coding agents, automated testing, evaluation harnesses, or workflow automation.</li></ul><br /><p>Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family <a href=\"http://www.nvidiabenefits.com/\">www.nvidiabenefits.com/</a> </p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />131,175 EUR – 227,370 EUR for Level 5; and 159,225 EUR – 275,990 EUR for Level 6.",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Berlin/Senior-Product-Manager---Omniverse-Sensor-Simulation_JR2029728-1",
-    "postedAt": "2026-11-10T00:00:00.000Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-27T05:03:25.571Z",
-    "closedAt": "2026-11-29T05:03:29.282Z",
     "source": "workday"
   },
   {
@@ -14222,7 +14172,7 @@
     "postedAt": "2026-12-02T00:00:00.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -15253,7 +15203,7 @@
     "postedAt": "2026-12-04T00:00:00.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -15348,7 +15298,7 @@
     "postedAt": "2026-12-10T00:00:00.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {

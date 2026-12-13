@@ -1919,6 +1919,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/HPC-Operations-Engineer_JR2014178",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-12T05:04:03.352Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -2649,24 +2651,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:nvidia:JR2016293",
-    "slug": "nvidia-senior-test-development-engineer-datacenter-system-software-jr2016293",
-    "company": "nvidia",
-    "title": "Senior Test Development Engineer - DataCenter System Software",
-    "locations": [
-      "Taiwan, Taipei"
-    ],
-    "remote": false,
-    "category": "data",
-    "descriptionHtml": "<p>At NVIDIA, our innovation knows no bounds. Our team is at the forefront of groundbreaking technologies, and we are looking for an exceptionally dedicated Test Development Engineer to join us in Taipei, Taiwan. If you are passionate about automation, quality, and innovation, this could be the perfect opportunity for you!</p><p><b>What You’ll Be Doing:</b></p><ul><li><p>Design, develop, and maintain automated test frameworks and pipelines for server firmware and software.</p></li><li><p>Implement and enhance end-to-end test automation to improve coverage, efficiency, and reliability.</p></li><li><p>Collaborate closely with PM, development, tools, and AE teams to understand requirements and ensure comprehensive test coverage.</p></li><li><p>Complete tests for server firmware and software to ensure high product quality and meet project schedules and customer needs.</p></li><li><p>Support factory test processes (MODs and Diag) to ensure firmware is robust enough for manufacturing.</p></li><li><p>Analyze test results, debug failures, and provide actionable insights to improve product quality and reliability.</p></li><li><p>Contribute to the continuous improvement of testing strategies, tools, and processes to drive innovation and quality.</p></li><li><p>Work with AI tools to faciliate the automation process.</p></li></ul><p><b>What We Need to See:</b></p><ul><li><p>Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field, or equivalent experience.</p></li><li><p>5+ years of hands-on experience in test development, firmware development, automation, or software engineering.</p></li><li><p>Strong experience with server firmware and corresponding test methodologies.</p></li><li><p>Proven understanding of server hardware, BIOS/UEFI, BMC, and related firmware components.</p></li><li><p>Familiar with server board manufacturing process from PCB, SMT, ICT to L6/L10/L11. </p></li><li><p>Experience with AI coding tools (e.g., Cursor, Claude Code, GitHub Copilot, Antigravity) and integrating them with MCP to test workflows.</p></li><li><p>Excellent problem-solving, communication, and collaboration skills.</p></li><li><p>Passion for quality, automation, and innovation in a fast-paced, dynamic environment.</p></li></ul><p><b>Ways to Stand Out from the Crowd:</b></p><ul><li><p>Track record of driving automation initiatives or process improvements within a technical team.</p></li><li><p>Ability to communicate technical findings and recommendations clearly to both technical and non-technical collaborators.</p></li><li><p>Experience with multi-functional collaboration and working in distributed or global teams.</p></li><li><p>Demonstrated ability to apply AI/ML techniques to optimize or innovate test automation workflows and improve testing efficiency.</p></li></ul>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Test-Development-Engineer---DataCenter-System-Software_JR2016293",
-    "postedAt": "2026-05-18T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-11-27T05:03:25.571Z",
-    "closedAt": "2026-11-29T05:03:29.282Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:nvidia:JR2016309",
     "slug": "nvidia-system-design-power-validation-engineer-jr2016309",
     "company": "nvidia",
@@ -2877,6 +2861,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-High-Performance-LLM-Training-Engineer_JR2017016",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-12T05:04:03.352Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -3043,7 +3029,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -3366,25 +3352,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:nvidia:JR2018291",
-    "slug": "nvidia-full-stack-solution-engineer-sensorized-human-jr2018291",
-    "company": "nvidia",
-    "title": "Full-Stack Solution Engineer - Sensorized Human",
-    "locations": [
-      "China, Shanghai",
-      "China, Beijing"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p>At NVIDIA, we are closing the \"embodiment gap.\" We don’t just build robots; we build digital and physical nervous systems that allow humans to teach robots. You will lead the development of DexUMI (Dexterous Universal Manipulation Interface), a framework that leverages human-worn hardware and advanced computer vision to transfer complex skills from human hands to robotic actuators.</p><p>This is a True Full-Stack role in Solutions Architecture Team: you will touch everything from the tactile sensor firmware on a wearable exoskeleton to the cloud-based data pipelines that train our diffusion policies.</p><p><b>What you'll be doing:</b></p><ul><li><p>Hardware-Software Co-Design: Maintain and iterate on the DexUMI wearable exoskeleton. You will bridge the kinematics gap between human hands and diverse robot end-effectors (e.g., XHand, Inspire Hand).</p></li><li><p>Sensor Fusion &amp; Integration: Integrate high-fidelity tactile sensors and IMUs into wearable interfaces. Ensure low-latency data streaming.</p></li><li><p>Vision &amp; Perception Pipelines: Implement and optimize the \"software adaptation\" layer—using tools to segment human operators out of training data and robot embodiments.</p></li><li><p>Data Engineering for AI: Build robust pipelines to collect, clean, and replay dexterous manipulation data for Imitation Learning and Diffusion Policies.</p></li><li><p>Optimization: Solve bi-level optimization problems to parameterize exoskeleton designs that maximize human wearability while preserving robot-equivalent fingertip workspaces.</p></li></ul><p><b>What we need to see:</b></p><ul><li><p>A MS/PhD in Robotics, Machine Learning, Computer Science, Electrical Engineering, Mechanical Engineering, or a related field (or equivalent experience) with at least 1 years of research and engineering experience.</p></li><li><p><b>The \"Body\" (Hardware/Embedded):</b> Proficiency in C/C++ for embedded systems and ROS2, with hands-on experience in tactile sensing, force-feedback (haptics), and motor control.</p></li><li><p><b>Mechatronics &amp; Prototyping:</b> Experience with CAD (SolidWorks/Fusion360) and rapid prototyping, including 3D printing and PCB design.</p></li><li><p><b>The \"Brain\" (Software/AI):</b> Expertise in Python and deep learning frameworks (PyTorch), with familiarity in computer vision (CV) models.</p></li><li><p><b>Advanced AI Techniques (Plus):</b> Understanding of Imitation Learning or Reinforcement Learning (RL) is a strong plus.</p></li><li><p><b>The \"Bridge\" (Integration):</b> Experience with Record3D or iPhone-based spatial tracking, enabling integration between perception and physical systems.</p></li><li><p><b>Systems &amp; Infrastructure:</b> Experience working in Ubuntu/Linux environments with high-performance data serialization tools such as Protobuf and MQTT.</p></li></ul>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Full-Stack-Solution-Engineer---Sensorized-Human_JR2018291",
-    "postedAt": "2026-06-02T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-11-27T05:03:25.571Z",
-    "closedAt": "2026-11-29T05:03:29.282Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:nvidia:JR2018350",
     "slug": "nvidia-senior-chip-design-verification-engineer-jr2018350",
     "company": "nvidia",
@@ -3540,7 +3507,7 @@
     "postedAt": "2026-08-14T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -4204,7 +4171,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -4238,25 +4205,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Senior-Mixed-Signal-Design-Engineer_JR2020083",
     "postedAt": "2026-06-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2020098",
-    "slug": "nvidia-cloud-sales-enablement-manager-jr2020098",
-    "company": "nvidia",
-    "title": "Cloud Sales Enablement Manager",
-    "locations": [
-      "US, CA, Santa Clara",
-      "US, CA, Remote"
-    ],
-    "remote": true,
-    "category": "sales",
-    "descriptionHtml": "<p>NVIDIA seeks a Cloud Sales Enablement Manager to guide strategic collaboration and joint go-to-market initiatives with Google Cloud. The role centers on boosting NVIDIA AI adoption by coordinating across Google Cloud’s developer, product, and field teams. It combines technical partnership, ecosystem expansion, field enablement, and co-selling approaches. You will operate at the crossroads of engineering integration and revenue growth to drive adoption of NVIDIA technologies within Google Cloud and enable field teams to scale GPU-accelerated AI workloads. The ideal candidate offers expertise in cloud AI architectures and experience uniting product, sales, and marketing teams.</p><p><b>What You’ll Be Doing:</b></p><ul><li><p>Manage the entire GTM cycle, including delivering wide-reaching 1:many developer activations and events, crafting GTM playbooks, and supporting targeted account interactions.</p></li><li><p>Lead 1:many developer activations through technical workshops, webinars, and presentations at events.</p></li><li><p>Own the technical GTM assets for enablement, ensuring a catalog of demos, hands-on labs, and workshops remain current and highly functional.</p></li><li><p>Own the conversion of samples to developer assets, including demos, codelabs, tutorials, and structured workshops.</p></li><li><p>Develop strong relationships with Google Cloud field and technical teams. Collaborate with external end-customers and independent developers to accelerate NVIDIA AI and GPU-accelerated technology integration.</p></li><li><p>Collaborate with Google Cloud and NVIDIA enablement teams to provide sales audiences with the technical confidence and unified messaging required to advance pipeline growth.</p></li><li><p>Translate developer and engineering feedback from customer activities into actionable product insights and roadmap input for NVIDIA internal teams.</p></li><li><p>Act as an expert on NVIDIA offerings on Google Cloud, clearly communicating its value proposition to Google Cloud field teams and customers.</p></li></ul><p><b>What We Need to See:</b></p><ul><li><p>Bachelor’s degree or equivalent experience is required; an advanced degree is preferred.</p></li><li><p>8+ years of proven experience in enterprise technology, cloud platforms, AI/ML, scalable applications, or GPU technologies.</p></li><li><p>Strong understanding of AI infrastructure, Generative AI, machine learning, and cloud-native architectures on Google Cloud.</p></li><li><p>Technical proficiency to read and write code, paired with the strong capability to project manage cross-functional technical teams and SMEs.</p></li><li><p>Experience driving the full GTM lifecycle—from large-scale event delivery and developer activations to strategic playbooks and account engagements.</p></li><li><p>Proven track record to build strategic partnerships and deliver technical enablement within a major cloud ecosystem.</p></li><li><p>Excellent communication and presentation skills, with the ability to adjust easily between deeply technical developer audiences and high-level business leaders.</p></li></ul><p><b>Ways to Stand Out from the Crowd:</b></p><ul><li><p>Existing relationships within the Google Cloud sales, partnership, or developer organizations.</p></li><li><p>Familiarity with NVIDIA's product portfolio and ecosystem.</p></li><li><p>Google Cloud Certifications.</p></li></ul><p>NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you!</p>Your cash compensation will be determined based on your location, experience, and other objective job-related factors, with 85% paid through base salary and 15% through variable compensation. The expected cash compensation ranges for this position are:<br />200,000 USD – 304,750 USD for Level 4; and 224,000 USD – 356,500 USD for Level 5.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until November 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cloud-Sales-Enablement-Manager_JR2020098",
-    "postedAt": "2026-10-30T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-11-27T05:03:25.571Z",
-    "closedAt": "2026-11-29T05:03:29.282Z",
     "source": "workday"
   },
   {
@@ -4500,7 +4448,7 @@
     "postedAt": "2026-11-03T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T05:02:43.218Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -6606,7 +6554,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -7739,7 +7687,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -9300,7 +9248,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -9825,6 +9773,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Storage-Infrastructure-Software-Engineer_JR2026658",
     "postedAt": "2026-11-03T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-12T05:04:03.352Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -10068,25 +10018,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2026971",
-    "slug": "nvidia-ai-agent-development-engineer-rdss-intern-jr2026971",
-    "company": "nvidia",
-    "title": "AI Agent Development Engineer (RDSS Intern)",
-    "locations": [
-      "Taiwan, Taipei",
-      "Taiwan, Hsinchu"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p><i><b>By submitting your resume, you’re expressing interest in our 2027 RDSS (Research and Development Substitute Services) program. Please confirm your eligibility with the local district office before applying for the role.</b></i></p><br /><p>For over 25 years, NVIDIA has been revolutionizing computer graphics, PC gaming, and accelerated computing. It’s an outstanding legacy of innovation that’s motivated by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be part of a diverse, encouraging environment where everyone is motivated to perform at their highest level. Come join the team and see how you can make a lasting impact on the world. </p><br /><p>Join NVIDIA as an AI Infrastructure Tools Engineer and help build the tools that power the future of AI computing. Our engineering role in Taiwan offers an outstanding opportunity to work with modern technology and experienced individuals. You will play a pivotal role in driving innovation and flawless execution in our projects. This is your chance to contribute to groundbreaking advancements and make a significant impact on the industry's future.</p><p><b>What you'll be doing:</b></p><ul><li>Build and deploy AI agent tools that help engineering teams accelerate software development.</li><li>Continuously oversee the latest AI agent, LLM, and auto-coding technologies, and apply them to improve tool capabilities.  </li><li>Optimize AI-assisted coding workflows to improve usability, code quality, reliability, and development efficiency.</li><li>Work closely with engineers to understand real-world development problems and turn feedback into practical tool improvements.</li><li>Analyze, debug, and resolve sophisticated toolchain issues to ensure a smooth developer experience.</li><li>Create guidelines, documentation, and guidance to support successful adoption across engineering teams.</li></ul><p><b>What we need to see:</b></p><ul><li>MS in Computer Science, Electrical Engineering, Computer Engineering, Artificial Intelligence, or a related field.</li><li>Strong hands-on experience in AI agents, LLM-based applications, prompt engineering, RAG, tool calling, or AI workflow automation.</li><li>Practical experience building AI-powered applications, coding assistants, automation tools, or developer productivity solutions.</li><li>Solid understanding of software development workflows, including coding, debugging, testing, version control, code review, and CI/CD.</li><li>Ability to continuously supervise the latest AI agent and LLM technologies, evaluate their practical value, and apply them to improve tool usability, reliability, and output quality.</li><li>Strong analytical and problem-solving skills, with the ability to understand engineering problems and deliver effective AI-based solutions.</li></ul><p><b>Ways to stand out from the crowd</b></p><ul><li>Strong programming skills in Tcl/C++/Python, with the ability to design, implement, debug, and maintain high-quality tools.</li><li>Excellent communication and teamwork abilities, with strong ownership and a passion for innovation.</li></ul><p>Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family <a href=\"https://www.nvidiabenefits.com/\">www.nvidiabenefits.com/</a></p>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/AI-Agent-Development-Engineer--RDSS-Intern-_JR2026971",
-    "postedAt": "2026-10-05T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-11-27T05:03:25.571Z",
-    "closedAt": "2026-11-29T05:03:29.282Z",
     "source": "workday"
   },
   {
@@ -10746,7 +10677,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -12510,7 +12441,7 @@
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-05T14:04:53.510Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -13864,7 +13795,7 @@
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
@@ -15423,7 +15354,7 @@
     "postedAt": "2026-12-09T00:00:00.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "workday"
   },
   {
