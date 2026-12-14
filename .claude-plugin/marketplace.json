@@ -9,6 +9,13 @@
       "category": "productivity",
       "tags": ["jobs", "job-search", "careers"],
       "source": { "source": "git-subdir", "url": "https://github.com/myorb/workog.git", "path": "plugins/workog" }
+    },
+    {
+      "name": "job-autopilot",
+      "description": "Finds new jobs on Workog that fit you, tailors your cvsha resume and cover letter to each, and fills in the employer's application form for you to submit.",
+      "category": "productivity",
+      "tags": ["jobs", "job-search", "resume", "apply"],
+      "source": { "source": "git-subdir", "url": "https://github.com/myorb/workog.git", "path": "plugins/job-autopilot" }
     }
   ]
 }
