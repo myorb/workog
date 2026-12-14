@@ -16,11 +16,15 @@ Nothing is ever submitted to an employer without you. `job-apply` fills the form
 
 ## Install
 
+For personal use it isn't listed in the public Workog marketplace yet. Install the `workog` plugin as usual, then load this one from a checkout of the repo:
+
 ```bash
 claude plugin marketplace add https://workog.com/claude/marketplace.json
 claude plugin install workog@workog
-claude plugin install job-autopilot@workog
+claude --plugin-dir /path/to/workog/plugins/job-autopilot
 ```
+
+To publish it later, add an entry for `plugins/job-autopilot` to `.claude-plugin/marketplace.json`.
 
 Then:
 
