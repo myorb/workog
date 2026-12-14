@@ -78,6 +78,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/G0001-26-0003",
     "postedAt": "2026-12-11T20:31:36.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -202,6 +204,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0073-26-0030",
     "postedAt": "2026-12-10T11:03:24.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -264,8 +268,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4143-26-0006",
     "postedAt": "2026-08-04T14:41:23.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -760,6 +762,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3900-26-0002",
     "postedAt": "2026-12-04T09:35:39.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -888,8 +892,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3216-26-0018",
     "postedAt": "2026-10-06T13:44:54.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -934,6 +936,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9186-26-0726",
     "postedAt": "2026-10-08T13:52:04.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -1028,7 +1032,7 @@
     "postedAt": "2026-10-14T10:29:17.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -1049,7 +1053,7 @@
     "postedAt": "2026-10-15T07:28:13.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -1093,6 +1097,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0215-GPSSOCT-2026",
     "postedAt": "2026-10-16T11:44:09.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -1191,8 +1197,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2735-26-0008",
     "postedAt": "2026-10-19T16:25:16.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -1252,7 +1256,7 @@
     "postedAt": "2026-10-20T14:42:59.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -1300,7 +1304,7 @@
     "postedAt": "2026-10-21T14:39:59.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -1326,33 +1330,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0085-26-2927",
     "postedAt": "2026-10-23T17:38:06.000Z",
     "firstSeenAt": "2026-11-04T22:03:18.224Z",
-    "source": "nhs"
-  },
-  {
-    "id": "nhs:5684742",
-    "slug": "the-royal-wolverhampton-nhs-trust-consultant-cellular-pathologists-c9225-26-0770",
-    "company": "nhs",
-    "employer": "The Royal Wolverhampton NHS Trust",
-    "title": "Consultant Cellular Pathologists",
-    "locations": [
-      "Wolverhampton, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "laboratory-medicine",
-    "level": "senior",
-    "salary": {
-      "currency": "GBP",
-      "min": 113565,
-      "max": 150569,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>We are looking to appoint 3 Cellular Pathology Consultants to join our friendly, well-established team.</p> <p>Applicants should have completed Specialist Training and be entered on the Specialist Register of the GMC, or have a CCT or equivalent date in Histopathology within 6 months of the date of interview.</p> <p>All reporting specialties will be considered however we are looking for candidates who have a keen interest in, Dermatopathology, Gynaecological pathology, Urology, Lung and Hematopathology.</p><p>The BCPS Cellular Pathology service is a fully consolidated service with the hub laboratory at Wolverhampton and Essential Service Laboratories (ESL) at the other sites. The only cellular pathology service provided at the ESLs is a frozen section facility. The combined surgical pathology workload for BCPS is anticipated to be approximately 92,000 surgical pathology requests per annum. The successful candidate will be based at the hub laboratory at the New Cross Hospital, Wolverhampton, but will be responsible for all relevant cellular pathology material for the whole BCPS (from all 4 trusts). </p>  <p>The Black Country Pathology Service (BCPS) has been formed by four Trusts looking to collaborate to optimise the use of resources. These Trusts are: The Dudley Group NHS Foundation Trust, (DGFT), The Royal Wolverhampton NHS Trust, (RWT), Sandwell and West Birmingham Hospitals NHS Trust, (SWBH) and Walsall Healthcare NHS Trust, (WHT).The BCPS provides a comprehensive pathology service to a population of approximately 1.76 million.</p>\n<p>Applications are invited for a suitably qualified Consultant Cellular Pathologists to join the team of 31 consultants based at RWT. We are seeking colleagues who would like to work in our friendly department with shared responsibilities and special interests. The existing team of consultants have a close collaborative working relationship, meeting daily to discuss difficult cases and management matters.</p>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9225-26-0770",
-    "postedAt": "2026-10-26T09:06:57.000Z",
-    "firstSeenAt": "2026-11-04T22:03:18.224Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
     "source": "nhs"
   },
   {
@@ -1462,6 +1439,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9218-26-1330",
     "postedAt": "2026-11-30T11:17:53.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -1690,6 +1669,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4729-26-0002",
     "postedAt": "2026-10-29T20:18:19.000Z",
     "firstSeenAt": "2026-11-04T22:28:01.524Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -2573,7 +2554,7 @@
     "postedAt": "2026-11-06T13:36:09.000Z",
     "firstSeenAt": "2026-11-07T05:03:05.315Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -2825,7 +2806,7 @@
     "postedAt": "2026-11-05T15:13:06.000Z",
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -2851,6 +2832,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9259-26-1915",
     "postedAt": "2026-11-06T09:22:49.000Z",
     "firstSeenAt": "2026-11-06T10:50:31.526Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -2878,26 +2861,6 @@
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
     "lastSeenAt": "2026-11-30T05:03:38.998Z",
     "closedAt": "2026-12-02T05:04:20.449Z",
-    "source": "nhs"
-  },
-  {
-    "id": "nhs:5710850",
-    "slug": "garswood-surgery-pcn-gp-a0592-26-0005",
-    "company": "nhs",
-    "employer": "Garswood Surgery",
-    "title": "PCN GP",
-    "locations": [
-      "Wigan, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "general-practice",
-    "descriptionHtml": "<p>St Helens North PCN is seeking a motivated and enthusiastic GP to join our Primary Care Network under the Additional Roles\r\nReimbursement Scheme (ARRS), in line with the NHS Directed Enhanced Service\r\n(DES). This is an excellent opportunity for a GP to gain valuable experience working within an innovative, supportive, and\r\nmultidisciplinary PCN environment working across the 6 practices in St Helens PCN North.</p><p>The successful applicant must be eligible for the role as per guidelines as set out in the DES.</p><p>This role is fixed term till 31st March 2028 and we would consider a less than full time application.</p><p>We are unable to accept applications from applicants who\r\nrequire Visa Sponsorship.</p><p>No recruitment agencies please.</p><p>The successful applicant will join our friendly Urgent Care\r\nHub team, working alongside one other GP and the Hub Manager. The purpose of\r\nthe Urgent Care Hub (UCH) is to support the increasing demand in general\r\npractice for same day / urgent care and provide patients with increased and\r\nimproved access to urgent care.</p><p>You will work in partnership with the six practices that\r\nmake up the PCN, as well as with other ARRS staff and partner organisations,\r\nsupporting the care of patients requiring urgent same-day appointments. You\r\nwill play a key role in helping to redesign and refine how we deliver care to\r\nthese patients, contributing to improved outcomes and service efficiency.</p><p>The Urgent Care Hub (UCH) which runs Monday to Friday, 10am\r\nto 6pm aims to help meet the growing demand for same-day and urgent care within\r\ngeneral practice, offering patients of the PCN enhanced and timely access to\r\nurgent medical services.</p><p>In addition to carrying out urgent hub appointments which have seasonal demand, there is an opportunity to develop or bring specific areas of expertise in / to this role. As a PCN we would have a preference for this to be supporting in ADHD service development, which is new to the PCN, or would consider alternative specialities such as cardiovascular disease, dermatology, etc.</p><p>Please refer to the job description and person specification\r\nattached for full details.</p><p>As part of the PCN, you will collaborate closely with a\r\ndiverse range of healthcare professionals, delivering high-quality,\r\npatient-centred care while developing your clinical skills and experience. The\r\npost holder will be an integral part of St Helens North Primary Care Network, a\r\ncollaborative team comprising six practices: Garswood Surgery, Windermere\r\nMedical Centre, Bethany Medical Centre, Kenneth MacRae Medical Centre, Rainford\r\nHealth Centre, and Billinge Medical Centre. Together, we serve a combined patient\r\npopulation of approximately 30,000.</p><p>Our PCN prides itself on being a friendly, close-knit team\r\ndriven by a strong work ethic focused on motivation, productivity, respect, and\r\ninnovation. This is a new and exciting opportunity to join an expanding and\r\ndiverse Primary Care Network, dedicated to improving patient care while\r\nsupporting your professional development and enhancing your clinical skills.</p><p>Our mission is to provide pro-active care to patients to\r\nimprove their health and wellbeing and to make a positive impact to their\r\nlives, with respect and compassion. Working in partnership with local people,\r\nhealth and social care, voluntary sectors, community groups and colleagues to\r\nbring communities together and helping to reduce health inequalities.</p>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0592-26-0005",
-    "postedAt": "2026-11-05T16:03:36.000Z",
-    "firstSeenAt": "2026-11-06T05:03:01.973Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
     "source": "nhs"
   },
   {
@@ -3060,6 +3023,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0232-26-0008",
     "postedAt": "2026-11-06T14:49:19.000Z",
     "firstSeenAt": "2026-11-07T05:03:05.315Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -3175,8 +3140,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/U0024-26-0109",
     "postedAt": "2026-11-06T16:53:11.000Z",
     "firstSeenAt": "2026-11-09T05:03:23.512Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -3374,8 +3337,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9419-26-0870",
     "postedAt": "2026-11-09T10:28:30.000Z",
     "firstSeenAt": "2026-11-09T11:42:23.458Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -3453,26 +3414,6 @@
     "source": "nhs"
   },
   {
-    "id": "nhs:5716232",
-    "slug": "primary-care-careers-gp-m0038-26-1070",
-    "company": "nhs",
-    "employer": "Primary Care Careers",
-    "title": "GP",
-    "locations": [
-      "Maldon, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "general-practice",
-    "descriptionHtml": "<p>Longfield Medical Centre is looking for an enthusiastic salaried GP to join our friendly, supportive and forward-thinking practice in the heart of the beautiful market town of Maldon, Essex. We are happy to consider a range of working patterns and welcome applications from GPs seeking full-time or part-time roles. Working days and sessions are negotiable, and we will endeavour to accommodate individual preferences wherever possible. However, the final working pattern will be agreed to ensure it meets both the needs of the successful candidate and the operational requirements of the practice. </p>  <p>You will provide high-quality, patient-centred care through a mixture of face-to-face, telephone and online consultations, working alongside our experienced multidisciplinary team. We are looking for someone who enjoys building long-term relationships with patients, values teamwork and wants to contribute to the continued success of a thriving practice. </p> We are a well-established semi-rural dispensing and GP training practice caring for approximately 16,500 patients. Our team is led by 7 experienced GP partners, with partners always on-site to provide clinical support and foster a collaborative working environment. We pride ourselves on being approachable, supportive and committed to delivering outstanding patient care. <p>Rated <em>Good </em>by the CQC and consistently achieving excellent QOF outcomes, we have a stable, experienced workforce and a strong multidisciplinary team, including advanced clinical practitioners, clinical pharmacists, paramedics, physician assistants, practice nurses, healthcare assistants, care coordinator, social prescriber, and an excellent administrative and reception team. This allows our GPs to focus on providing high-quality clinical care while working as part of a truly integrated team.</p> What We Offer: <ul> <li>Flexible number of sessions</li> <li>Supportive partnership with partners always available on-site</li> <li>Semi-rural dispensing practice with an interesting and varied patient population</li> <li>Accredited GP training practice with opportunities to teach and supervise, if desired</li> <li>Well-organised systems and experienced administrative support</li> <li>Regular clinical meetings and protected learning</li> <li>Opportunities to develop clinical interests</li> <li>Friendly, inclusive and collaborative team culture</li> <li>Competitive salary and NHS pension</li> </ul>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-1070",
-    "postedAt": "2026-11-11T17:15:54.000Z",
-    "firstSeenAt": "2026-11-12T05:03:02.950Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
-    "source": "nhs"
-  },
-  {
     "id": "nhs:5716254",
     "slug": "cygnet-health-care-bank-support-worker-e0233-26-2397",
     "company": "nhs",
@@ -3547,6 +3488,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9184-26-1629",
     "postedAt": "2026-11-09T15:14:06.000Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -3728,27 +3671,6 @@
     "source": "nhs"
   },
   {
-    "id": "nhs:5718375",
-    "slug": "forest-medical-salaried-gp-a3899-26-0003",
-    "company": "nhs",
-    "employer": "Forest Medical",
-    "title": "Salaried GP",
-    "locations": [
-      "Mansfield, United Kingdom",
-      "MANSFIELD, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "general-practice",
-    "descriptionHtml": "<p>Forest Medical is looking to welcome an enthusiastic, committed and patient-focused Salaried GP to join our friendly and supportive practice team in Mansfield.</p><p>The role will involve delivering high-quality general medical services, including face-to-face and telephone consultations, management of acute and long-term conditions, prescribing, reviewing results and correspondence, referrals and contributing to the effective management of our patient population.</p><p>We are keen to appoint a GP who enjoys working collaboratively and wants to become an integral part of the practice. We aim to provide a supportive working environment where doctors can develop professionally while maintaining a sustainable working pattern.</p><p>We are looking for a GP who is:</p><ul><li>Patient-focused and committed to providing high-quality general practice</li><li>A good communicator and team player</li><li>Comfortable managing the breadth of clinical presentations encountered in general practice</li><li>Committed to safe prescribing, clinical governance and continuous professional development</li><li>Willing to contribute to the wider clinical and operational work of the practice</li><li>Keen to develop positive long-term relationships with patients and colleagues</li></ul><p>We are a friendly, supportive and forward-thinking practice with an experienced multidisciplinary team. We value collaborative working and aim to provide high-quality, patient-centred care while maintaining a positive and supportive working environment for our staff.</p><p>We offer a structured induction for new GPs, ongoing professional development and support to help colleagues settle into the practice and develop within their role.</p><p>We are keen to welcome a GP who shares our commitment to excellent patient care, teamwork and the continued development of general practice.</p><p>For this vacancy, we offer a competitive salary of £12,000 to £13,000 (for educational supervisors) per session, depending on experience, together with an excellent annual leave entitlement of 10 weeks per year.</p>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3899-26-0003",
-    "postedAt": "2026-11-10T12:10:47.000Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
-    "source": "nhs"
-  },
-  {
     "id": "nhs:5718731",
     "slug": "bristol-nhs-foundation-trust-consultant-radiologist-interest-in-nuclear-medicine-c9387-26-2341",
     "company": "nhs",
@@ -3798,8 +3720,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9229-26-0997",
     "postedAt": "2026-11-10T13:52:09.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -3891,8 +3811,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9262-26-1766",
     "postedAt": "2026-11-10T15:18:10.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -4217,8 +4135,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-1029",
     "postedAt": "2026-11-11T16:56:00.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -4367,7 +4283,7 @@
     "postedAt": "2026-11-12T10:32:34.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -4464,7 +4380,7 @@
     "postedAt": "2026-11-12T13:54:37.000Z",
     "firstSeenAt": "2026-11-13T10:42:31.851Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -4649,6 +4565,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0838-26-0012888888",
     "postedAt": "2026-11-16T11:56:09.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -4725,6 +4643,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5560-26-0001",
     "postedAt": "2026-11-13T11:08:23.000Z",
     "firstSeenAt": "2026-11-13T15:50:24.900Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -4773,6 +4693,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0233-26-2465",
     "postedAt": "2026-11-13T11:40:03.000Z",
     "firstSeenAt": "2026-11-13T15:50:24.900Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -4871,8 +4793,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/Q0004-43311",
     "postedAt": "2026-11-13T14:54:59.000Z",
     "firstSeenAt": "2026-11-13T15:50:24.900Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -4916,6 +4836,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5635-26-0009",
     "postedAt": "2026-11-13T15:23:39.000Z",
     "firstSeenAt": "2026-11-13T15:50:24.900Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -4961,8 +4883,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3603-26-0007",
     "postedAt": "2026-11-13T15:51:30.000Z",
     "firstSeenAt": "2026-11-14T05:02:39.889Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -5087,8 +5007,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-1059",
     "postedAt": "2026-12-01T14:32:10.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -5261,33 +5179,6 @@
     "source": "nhs"
   },
   {
-    "id": "nhs:5730306",
-    "slug": "liverpool-university-hospitals-nhs-foundation-trust-locum-consultant-ophthalmologist-post-specialising-in-oculoplastics-c9287-26-1970",
-    "company": "nhs",
-    "employer": "Liverpool University Hospitals NHS Foundation Trust",
-    "title": "Locum Consultant Ophthalmologist Post Specialising in Oculoplastics",
-    "locations": [
-      "Liverpool, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "ophthalmology",
-    "level": "senior",
-    "salary": {
-      "currency": "GBP",
-      "min": 113565,
-      "max": 150569,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>Applications are invited for a full time, 12 month fixed term, consultant ophthalmologist post specialising in oculoplastics.</p> <p>The successful candidate will join an established prestigious tertiary service and will also provide general and emergency ophthalmic services.</p> <p>We are looking for an enthusiastic individual with appropriate training and qualifications. This is a 10.0 PA (8.0 PA of direct clinical care and 2.0 PA of supporting professional activities) appointment, though individuals meeting the person specification criteria who wish to work less than full time are welcome and encouraged to apply. The post is based at the Aintree Universiy Hospital site of St. Paul's Eye Unit, which is part of the Liverpool University Hospitals NHS Foundation Trust (LUHFT).</p> <p>St. Paul's Eye Unit is a vibrant and innovative department. The successful applicant will join a group of almost thirty substantive consultants including five clinical academics at consultant level.</p> <p>The proposed start date for this appointment is January 2027.</p><p><strong>St. Paul's Eye Unit </strong></p> <p>St. Paul's Eye Unit is a part of the Liverpool University Hospitals NHS Foundation Trust, a merger between the Royal Liverpool and Broadgreen Trust and the Aintree Trust. St. Paul's is located on three sites: Aintree University Hospital, Royal Liverpool University Hospital and South Liverpool Treatment Centre, Garston. Senior medical staff currently comprises almost thirty substantive consultants including five clinical academics at consultant level, locum consultants, two associate specialists and six specialty doctors. Doctors in training comprise two clinical lecturers, specialist trainees and sub-specialty fellows.</p><p>Liverpool University Hospitals NHS Foundation Trust comprises Aintree University Hospital, Broadgreen Hospital &amp; Royal Liverpool University Hospital.</p> <p>We are part of NHS University Hospitals of Liverpool Group, formed on 1 Nov 2024 from the coming together of LUHFT and Liverpool Women's NHS Foundation Trust. The Group was born from a shared aim to improve the care we provide our patients.</p> <p>UHLG is one of the largest employers in the region, with over 16,800 colleagues dedicated to caring for our communities - from birth and beyond.</p> <p>For the 630,000 people across Merseyside, we are their local NHS. We provide general and emergency hospital care, alongside highly specialised regional services for more than two million people in the North West.</p> <p>Aintree University Hospitalis the single receiving site for adult major trauma patients in Cheshire and Merseyside and hosts a number of regional services including an award-winning stroke facility.Broadgreen Hospitalis home to elective surgical, diagnostic and treatment services, together with specialist patient rehabilitation.Liverpool Women's Hospitalspecialises in the health of women and babies, delivering over 7,200 babies in the UK's largest single site maternity hospital each year. TheRoyal Liverpool University Hospitalis the largest hospital in the country to provide inpatients with 100% single bedrooms and focuses on complex planned care and specialist services.</p> <p>For roles at Liverpool Women's, visit theircareers page.</p>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-1970",
-    "postedAt": "2026-11-16T13:47:28.000Z",
-    "firstSeenAt": "2026-11-21T05:03:24.558Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
-    "source": "nhs"
-  },
-  {
     "id": "nhs:5730382",
     "slug": "oxford-university-hospitals-nhs-foundation-trust-locum-medical-oncology-consultant-sarcoma-and-urology-c9321-26-2178",
     "company": "nhs",
@@ -5361,6 +5252,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0505-26-1116",
     "postedAt": "2026-11-16T15:00:24.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -5428,8 +5321,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9395-26-0684",
     "postedAt": "2026-11-16T16:52:59.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -5519,8 +5410,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5883-26-0026",
     "postedAt": "2026-11-16T17:39:53.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -5592,8 +5481,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9351-26-1316",
     "postedAt": "2026-11-17T10:14:35.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -5684,8 +5571,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5057-26-0014",
     "postedAt": "2026-11-17T11:16:46.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -5996,6 +5881,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9470-26-0658",
     "postedAt": "2026-11-17T15:48:04.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -6047,6 +5934,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9100-26-00000",
     "postedAt": "2026-11-18T09:01:10.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -6072,6 +5961,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9153-26-00001",
     "postedAt": "2026-11-18T10:17:47.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -6143,6 +6034,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9425-26-00000",
     "postedAt": "2026-11-18T11:55:43.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -6440,6 +6333,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9423-26-00003",
     "postedAt": "2026-11-19T13:48:18.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -6670,6 +6565,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9236-26-00009",
     "postedAt": "2026-11-18T15:51:48.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -7136,6 +7033,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/U0051-26-00002",
     "postedAt": "2026-11-19T13:29:25.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -7213,8 +7112,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9193-26-00011",
     "postedAt": "2026-11-19T13:46:07.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -7240,6 +7137,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9153-26-00006",
     "postedAt": "2026-11-19T13:32:52.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -7384,7 +7283,7 @@
     "postedAt": "2026-11-20T08:04:16.000Z",
     "firstSeenAt": "2026-11-22T05:03:35.399Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -7569,7 +7468,7 @@
     "postedAt": "2026-11-20T10:52:27.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -7867,8 +7766,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0038-26-00001-EMB",
     "postedAt": "2026-11-23T11:37:19.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -7894,6 +7791,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9391-26-00024",
     "postedAt": "2026-11-20T15:33:20.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -8176,7 +8075,7 @@
     "postedAt": "2026-11-20T17:51:55.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -8195,8 +8094,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1116-26-00000",
     "postedAt": "2026-11-26T15:50:32.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -8346,8 +8243,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-00027",
     "postedAt": "2026-11-20T16:48:06.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -8374,7 +8269,7 @@
     "postedAt": "2026-12-02T14:53:58.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -8555,8 +8450,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-00004",
     "postedAt": "2026-11-23T12:38:04.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -8652,8 +8545,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-00008",
     "postedAt": "2026-11-23T12:39:18.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -8677,8 +8568,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-00014",
     "postedAt": "2026-11-23T12:40:38.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -8697,7 +8586,7 @@
     "postedAt": "2026-11-23T14:31:09.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -8722,8 +8611,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-00017",
     "postedAt": "2026-11-23T12:42:22.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -8767,8 +8654,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5214-26-00000",
     "postedAt": "2026-11-25T12:46:30.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -8806,32 +8691,6 @@
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
     "lastSeenAt": "2026-12-03T05:02:37.869Z",
     "closedAt": "2026-12-05T05:03:28.934Z",
-    "source": "nhs"
-  },
-  {
-    "id": "nhs:5746040",
-    "slug": "sheffield-teaching-hospitals-nhs-foundation-trust-specialty-doctor-in-ent-with-interest-in-neurotology-c9190-26-00030",
-    "company": "nhs",
-    "employer": "Sheffield Teaching Hospitals NHS Foundation Trust",
-    "title": "Specialty Doctor in ENT with interest in Neurotology",
-    "locations": [
-      "Sheffield, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "level": "specialist",
-    "salary": {
-      "currency": "GBP",
-      "min": 63696,
-      "max": 102689,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>We are looking to appoint a part time 8 PAs Specialty Doctor in ENT with a special interest in Neurotology, Sheffield Teaching Hospitals NHS Foundation Trust.</p>\n<p>Any candidate who is unable for personal reasons to work full-time will be eligible to be considered for the post; if such a person is appointed, modification of the job content will be discussed on a personal basis with the Trust in consultation with consultant colleagues.</p>\n<p>Should any further vacancies arise shortlisted applicants will be considered.</p>The appointee will be responsible in their duties to the ENT Consultants in providing a comprehensive, effective and modern service.  There is no on-call component to this post. However, the post holder may be asked if they would take on ad hoc additional duties to help the Directorate in the event of any rota gaps if additional duty payments are approved by the Clinical Lead and Operations Director at the time. There are no regular theatre sessions included within the initial job plan for this post. However, subject to service requirements, availability of theatre capacity and the postholder's skills and experience, there may be opportunities to undertake ad hoc operating sessions. Where appropriate, regular theatre activity may also be considered for inclusion in subsequent job plans through the annual job planning process. Office accommodation, PC access and a secretarial service are all available for this post.<p>Please refer to the supporting job description and person specification which will outline the duties of the role including an indicative job plan.</p><p>Sheffield Teaching Hospitals NHS Foundation Trust is one of the UK's busiest and most successful NHS foundation trusts. We provide a full range of local hospital and community services for people in Sheffield, as well as specialist care for patients from further afield, including cancer, spinal cord injuries, renal and cardiothoracic services. In addition to community health services, the Trust comprises five of Yorkshire's best known teaching hospitals.</p>\n<p>The Royal Hallamshire Hospital</p>\n<p>The Northern General Hospital</p>\n<p>Charles Clifford Dental Hospital</p>\n<p>Weston Park Cancer Hospital</p>\n<p>Jessop Wing Maternity Hospital</p>\n<p>The Trust has a history of high quality care, clinical excellence and innovation in medical research. We strive to promote a culture of continuous quality improvement and encourage our staff to innovate and adopt 'best practice' in order to deliver the highest standard of care to our patients.</p>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00030",
-    "postedAt": "2026-11-23T14:39:06.000Z",
-    "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
     "source": "nhs"
   },
   {
@@ -8942,8 +8801,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2122-26-00000",
     "postedAt": "2026-11-23T16:16:23.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -9008,33 +8865,6 @@
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
     "lastSeenAt": "2026-12-07T05:03:37.194Z",
     "closedAt": "2026-12-09T05:03:27.941Z",
-    "source": "nhs"
-  },
-  {
-    "id": "nhs:5746808",
-    "slug": "king-s-college-hospital-nhs-foundation-trust-senior-clinical-fellow-emergency-medicine-c9213-26-00019",
-    "company": "nhs",
-    "employer": "King's College Hospital NHS Foundation Trust",
-    "title": "Senior Clinical Fellow - Emergency Medicine",
-    "locations": [
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "emergency-medicine",
-    "level": "resident",
-    "salary": {
-      "currency": "GBP",
-      "min": 67325,
-      "max": 76582,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>Interested in living and working in London?</p><p>Want to work in the exciting field of Emergency Medicine?</p><p>We are looking for doctors with at least 4 years NHS postgraduate experience to work at Registrar level in Emergency Medicine.</p><p>The posts are for 12-months duration, full time, commencing from December 2026 onwards. The post is at Denmark Hill ED which is a designated Major Trauma Centre (SE5 9RS)</p><p>Successful candidates will join a dynamic emergency workforce treating a wide spectrum of emergency medicine presentations. This is a great opportunity to broaden your experience while working in a friendly and supportive environment.</p><p>There is a strong training culture incorporating lecture-room teaching and clinical supervision, opportunities to attend relevant clinics and courses, and full immersion simulation sessions. There may be opportunities for flexible working, provided all shifts are covered.</p><p>The post holders will work up to 48 hours per week (including night shifts and weekend duties).</p><p>The rota is self-rostered.</p><p>Successful candidates will join a dynamic emergency workforce treating a wide spectrum of adult and paediatric emergency medicine presentations.This is a great opportunity to broaden your experience while working in a friendly and supportive environment.</p><p>There is a strong training culture incorporating lecture-room teaching and clinical supervision, opportunities to attend relevant clinics and courses, and full immersion simulation sessions.There are also opportunities for flexible working.</p><p>The post holders will work up to 48 hours per week (including night shifts and weekend duties).</p><p>Salary is based on the Specialty Registrar payscale - MT04 and above.</p><p>Interview dates can be flexible. In addition, whilst face to face interviews are ideal, alternative methods are also acceptable (e.g. TEAMS, Zoom, etc.).</p><p>The Trust provides a full range of local and specialist services across its five sites. In June 2026, we launched our new strategy for 2026-31. Our vision is to transform healthcare, and we have agreed six strategic ambitions to help us improve care for patients, and the working lives of our staff.</p><p>Our six strategic ambitions are delivering<strong>high-quality patient care</strong>; creating <strong>a great place to work;</strong> leading <strong>pioneering research, innovation and education;</strong> building <strong>strong and successful partnerships</strong>; providing <strong>timely and efficient care</strong>; and ensuring long-term <strong>financial sustainability</strong>.</p><p>We have also agreed four new organisational values - <strong>Caring, Collaborative, Inclusive, Innovative</strong> - and these underpin everything we do, and how our teams interact with the patients under our care.</p><p>We are at a pivotal point in our history and we require individuals who are ready to join a highly professional team and make a real, lasting difference to our patients and our people.</p><p><em>King's is committed to delivering Sustainable Healthcare for All via our Green Plan. In line with national Greener NHS ambitions, we have set net zero carbon targets of 2040 for our NHS Carbon Footprint and 2045 for our NHS Carbon Footprint Plus. Everyone's contribution is required in order to meet the goals set out in our Green Plan and we encourage all staff to work responsibly, minimising their contributions to the Trust's carbon emissions, waste and pollution wherever possible.</em></p>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9213-26-00019",
-    "postedAt": "2026-11-23T18:11:37.000Z",
-    "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
     "source": "nhs"
   },
   {
@@ -9422,7 +9252,7 @@
     "postedAt": "2026-11-24T14:18:25.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -9497,6 +9327,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9318-26-00028",
     "postedAt": "2026-11-24T13:11:44.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -9844,8 +9676,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00029",
     "postedAt": "2026-11-25T09:52:34.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -9892,7 +9722,7 @@
     "postedAt": "2026-11-25T12:19:52.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -9911,8 +9741,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0341-26-00006",
     "postedAt": "2026-11-25T09:44:49.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10206,6 +10034,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00012",
     "postedAt": "2026-11-25T15:12:58.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10281,33 +10111,6 @@
     "source": "nhs"
   },
   {
-    "id": "nhs:5751930",
-    "slug": "bristol-nhs-foundation-trust-clinical-fellow-trauma-and-orthopaedics-c9387-26-00105",
-    "company": "nhs",
-    "employer": "Bristol NHS Foundation Trust",
-    "title": "Clinical Fellow Trauma and Orthopaedics",
-    "locations": [
-      "Weston-super-Mare, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "orthopaedics",
-    "level": "resident",
-    "salary": {
-      "currency": "GBP",
-      "min": 55355,
-      "max": 55355,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p><strong>We are looking for enthusiastic doctors to join our Trauma and Orthopaedic (T&amp;O) department. </strong></p>\n<p>The department offers a full range of adult trauma and orthopaedic services within North Somerset. We are a very friendly department comprising of 2 F1 doctors, 8 F2/ST1 equivalents, 8 Registrars and 9 Consultants. Junior doctors are well supported, and this post has received very good feedback in GMC surveys</p><p>The post will be based at Weston General Hospital, part of the UHBW Trust. The postholder will work at F2/ST1 equivalent level and duties include managing trauma and elective orthopaedic inpatients, assessing and reviewing emergency trauma admissions and attending theatre sessions and clinics.</p>\n<p>The post-holder will participate in full shift rota shift pattern covering only trauma and orthopaedics, alongside 7 other resident doctors. There are lots of opportunities to get involved in audit and quality improvement projects and participation in monthly governance meetings is encouraged. The Clinical Fellow will be encouraged to attend departmental weekly teaching, undertake Continued Professional Development (CPD) activities and will be supported in taking study leave for professional development. An educational supervisor will be allocated to help support and mentor the post-holder both clinically and with career development.</p><p>University Hospitals Bristol and Weston NHS Foundation Trust (UHBW) is one of the largest acute Trusts in the country, bringing together a combined workforce of over 13,000 staff and over 100 different clinical services across 10 different sites, serving a core population of more than 500,000 people across South West England. UHBW has been rated by the CQC as 'Good' overall and our staff are proud to deliver excellent care to the people of Bristol, Weston and beyond. As a forward- thinking multi-award winning Trust and a digital exemplar committed to improving patient care, our world-leading research and innovations are having a positive local and global impact. Our hospitals are spread across Bristol and Weston, join us and you can enjoy the very best of both worlds; city living within a stone's throw of the countryside or beside the seaside, both with easy access to all that the South West has to offer. UHBW is committed to safeguarding and promoting the welfare of children, young people and vulnerable adults. As an equal opportunities employer actively working towards a diverse workforce we aim to recruit and retain a workforce which represents the rich diversity of the local population at all levels and are committed to designing our services around the needs of individual patients and those around them. Anonymous information will be used from your application in order to ensure we're meeting our pledge.</p>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9387-26-00105",
-    "postedAt": "2026-11-25T15:04:43.000Z",
-    "firstSeenAt": "2026-11-26T05:03:42.870Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
-    "source": "nhs"
-  },
-  {
     "id": "nhs:5752153",
     "slug": "greater-manchester-mental-health-nhs-foundation-trust-consultant-psychiatrist-old-age-psychiatry-south-manchester-c9437-26-00030",
     "company": "nhs",
@@ -10355,6 +10158,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9262-26-00056",
     "postedAt": "2026-11-25T15:48:08.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10415,6 +10220,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9384-26-00028",
     "postedAt": "2026-11-25T16:35:53.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10441,33 +10248,6 @@
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
     "lastSeenAt": "2026-12-02T05:04:20.449Z",
     "closedAt": "2026-12-04T05:03:29.064Z",
-    "source": "nhs"
-  },
-  {
-    "id": "nhs:5752786",
-    "slug": "surrey-and-sussex-healthcare-nhs-trust-junior-clinical-fellow-in-trauma-and-orthopaedics-st1-2-level-c9326-26-00026",
-    "company": "nhs",
-    "employer": "Surrey and Sussex Healthcare NHS Trust",
-    "title": "Junior Clinical Fellow in Trauma & Orthopaedics (ST1/2 level)",
-    "locations": [
-      "Redhill, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "orthopaedics",
-    "level": "resident",
-    "salary": {
-      "currency": "GBP",
-      "min": 41750,
-      "max": 67325,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<strong>Trust Doctor in Trauma &amp; Orthopaedics (ST1/2 level)</strong><p>Applications are invited for a Trust Doctor (ST1/2 Level) post in the department of Trauma &amp; Orthopaedics at Surrey and Sussex Healthcare NHS Trust.</p><p>The post holders will join an extensive team of Consultant, speciality and Trust doctors in the Orthopaedic department. The work will involve working with the consultants and speciality doctors in a variety of sub-specialities on a rotational basis managing the inpatient and emergency trauma workload. Contribution to the on-call rota week days and weekends.</p><p>The department offers plenty of scope for teaching, research, and audit, as per the applicant's interests and needs. There will be adequate support towards furthering educational and career needs of the successful candidate. The department has supported several doctors through their successful career advancement and there is scope of internal development and progression.</p><p>Predominantly based at East Surrey Hospital, the successful candidate may be required to work across all hospital sites, which include services at Crawley and Horsham.</p><p>This is an accommodating, helpful and progressive Orthopaedic department which is a part of a successful and progressive Trust.</p><p>Surrey &amp; Sussex Healthcare NHS Trust reserves the right to close this advert once a suitable number of appropriate candidates have been received. Interviews will then be arranged accordingly.</p><p>For further information, please see the attached trust job description and person specification for a full list of duties and responsibilities.</p><p><strong>Surrey &amp; Sussex Healthcare NHS Trust reserves the right to close this advert once a suitable number of appropriate candidates have been received. Interviews will then be arranged accordingly.</strong></p><p>We provide emergency and non-emergency services to the residents of East Surrey, North-East West Sussex, and South Croydon, including the major towns of Crawley, Horsham, Reigate and Redhill; a community of over 535,000 people. We provide acute and complex services and a range of outpatient, diagnostic services whilst Crawley Hospital and Horsham in West Sussex and Caterham Dene Hospital and Oxted Health Centre in Surrey provide less complex planned services. In 2019 the Care Quality Commission (CQC) rated our services as 'Outstanding' and we are one of the best performing Trusts in England:</p>\n<ul>\n<li>Winners of Health Service Journal Acute Trust of the year award 2021</li>\n<li>National Patient Safety Awards winner and strive to be a beacon for safety in all that we do.</li>\n<li>We are rated the sixth highest trust in the South East and in the top 25% nationally for staff recommending the Trust as a place to work or receive treatment.</li>\n</ul>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9326-26-00026",
-    "postedAt": "2026-11-26T09:27:06.000Z",
-    "firstSeenAt": "2026-11-27T05:03:25.571Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
     "source": "nhs"
   },
   {
@@ -10519,6 +10299,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00108",
     "postedAt": "2026-11-26T11:40:14.000Z",
     "firstSeenAt": "2026-11-29T05:03:29.282Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10544,6 +10326,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9376-26-00016",
     "postedAt": "2026-11-26T11:10:48.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10597,32 +10381,6 @@
     "source": "nhs"
   },
   {
-    "id": "nhs:5753293",
-    "slug": "milton-keynes-university-hospital-nhs-foundation-trust-junior-clincial-fellow-in-anaesthetics-c9430-26-00010",
-    "company": "nhs",
-    "employer": "Milton Keynes University Hospital NHS Foundation Trust",
-    "title": "Junior clincial fellow in Anaesthetics",
-    "locations": [
-      "Milton Keynes, United Kingdom"
-    ],
-    "remote": false,
-    "category": "medicine",
-    "specialty": "anaesthesiology",
-    "salary": {
-      "currency": "GBP",
-      "min": 55355,
-      "max": 55355,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>Applicants are invited to apply for Junior Clinical Fellow in Anaesthetics at Milton Keynes University Hospital NHS Foundation Trust for fixed term from 3rd February 2027 until 3rd August 2027</p><p>The anaesthetics department is seeking enthusiastic, highly motivated and dedicated people with the ability to work with the general surgery team to provide a comprehensive service across the department.</p><p>All Medical staff employed by the Trust are expected to comply with hospital health and safety policies, clinical governance and other risk management policies.</p><p>Provisional Interview date: 16th Dec 2026</p><p><strong>Job Profile</strong></p><p>The post holder will be contracted to provide an anaesthetic service to Milton Keynes University Hospital. Candidates must hold full registration with the General Medical Council and should have at least 2 years postgraduate experience with 1 year in anaesthetics.</p><p><strong>Job Outline</strong></p><p><strong>Duties and responsibilities</strong></p><p>To work as part of a multi-disciplinary team to provide evidence-based care for all in patients. To liaise effectively and in a timely manner with surgical, medical, and nursing colleagues and all other health care agencies when appropriate</p><p>To assist in the provision and development of a safe and effective Service and support the Trust in its aim to provide the best possible care to patients.</p><p>Out- of-hours on-call responsibilities, including participation in the on-call rota. On-call frequency will be 1 in 8 weekdays and 1 in 3 weekends. Commitments include cover for ICU, Theatres and Obstetrics depending on experience.</p><p>Milton Keynes University Hospital, in proud partnership with the University of Buckingham, is a University Teaching Hospital committed to advancing patient care through cutting-edge research and education. With a \"Good\" rating from the CQC and significant investment underway, this is an exciting time to join our team and grow your career.</p><p>As a medium sized general hospital, we provide a full range of general medical and surgical services, including a busy Emergency Department, Maternity, and Paediatrics. As the population of our city and surrounding areas continues to grow rapidly, we are expanding and enhancing our facilities to meet rising demand and improve access to care for all our communities.</p><p>We are also proud to offer a growing portfolio of specialist services. In January 2025 we opened our state-of-the-art Radiotherapy Centre, bringing advanced cancer treatment closer to home. Our services also include neonatology, specialist surgical care, and a wide range of diagnostics, supported by the new Community Diagnostic Centre at Whitehouse Health Centre. We have just opened the Oak Wards - a new ward block featuring two 24-bed wards.</p><p>Further investment is underway, including the recently approved Women and Children's Centre, set to open by 2030.</p><p>Visit our website to explore the latest news and opportunities at MKUH - News - Milton Keynes University Hospital -</p><p>For further information about Milton Keynes please visit - Visit Milton Keynes</p>",
-    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9430-26-00010",
-    "postedAt": "2026-11-26T10:55:43.000Z",
-    "firstSeenAt": "2026-11-28T05:03:12.153Z",
-    "lastSeenAt": "2026-11-28T05:03:12.153Z",
-    "closedAt": "2026-11-30T05:03:38.998Z",
-    "source": "nhs"
-  },
-  {
     "id": "nhs:5753464",
     "slug": "south-west-london-and-st-georges-mental-health-nhs-trust-consultant-psychiatrist-kingston-hospital-c9294-26-00019",
     "company": "nhs",
@@ -10645,8 +10403,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9294-26-00019",
     "postedAt": "2026-12-02T14:52:42.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10700,7 +10456,7 @@
     "postedAt": "2026-11-26T11:55:36.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -10751,6 +10507,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9262-26-00062",
     "postedAt": "2026-11-26T12:15:29.000Z",
     "firstSeenAt": "2026-11-29T05:03:29.282Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10796,7 +10554,7 @@
     "postedAt": "2026-11-26T13:57:21.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -10871,6 +10629,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9153-26-00036",
     "postedAt": "2026-11-26T14:07:42.000Z",
     "firstSeenAt": "2026-11-28T05:03:12.153Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10923,8 +10683,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00076",
     "postedAt": "2026-11-26T14:58:47.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -10991,7 +10749,7 @@
     "postedAt": "2026-12-02T16:19:02.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -11209,8 +10967,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9371-D716D",
     "postedAt": "2026-11-27T10:59:35.000Z",
     "firstSeenAt": "2026-11-28T05:03:12.153Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -11446,8 +11202,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9234-26-00021",
     "postedAt": "2026-11-27T14:27:45.000Z",
     "firstSeenAt": "2026-11-30T05:03:38.998Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -11527,7 +11281,7 @@
     "postedAt": "2026-11-27T15:33:07.000Z",
     "firstSeenAt": "2026-11-29T05:03:29.282Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -11553,8 +11307,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-00069",
     "postedAt": "2026-11-27T16:01:20.000Z",
     "firstSeenAt": "2026-11-28T05:03:12.153Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -11574,6 +11326,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-289-EI-220",
     "postedAt": "2026-11-27T16:45:06.000Z",
     "firstSeenAt": "2026-11-28T05:03:12.153Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -11741,8 +11495,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9369-26-00048",
     "postedAt": "2026-11-30T11:55:38.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -11817,6 +11569,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/U0055-26-00014",
     "postedAt": "2026-11-30T09:32:44.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -11859,6 +11613,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0314-26-00036",
     "postedAt": "2026-11-30T10:20:47.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12082,6 +11838,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0233-26-00069",
     "postedAt": "2026-11-30T11:45:15.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12107,6 +11865,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00047",
     "postedAt": "2026-11-30T12:11:09.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12157,8 +11917,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0038-26-00001-EMR",
     "postedAt": "2026-11-30T12:51:43.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -12177,8 +11935,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M9990-26-00056",
     "postedAt": "2026-11-30T16:49:35.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12263,8 +12019,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2794-26-00000",
     "postedAt": "2026-11-30T13:38:34.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12316,7 +12070,7 @@
     "postedAt": "2026-11-30T13:47:39.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -12460,8 +12214,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5919-26-00000",
     "postedAt": "2026-11-30T16:06:14.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -12603,6 +12355,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0236-26-00022",
     "postedAt": "2026-12-01T09:02:00.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12654,6 +12408,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00028",
     "postedAt": "2026-11-30T21:25:48.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12679,6 +12435,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00029",
     "postedAt": "2026-11-30T21:26:30.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12729,6 +12487,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00031",
     "postedAt": "2026-12-01T15:34:25.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12754,6 +12514,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9331-26-00042",
     "postedAt": "2026-12-01T09:13:02.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12821,8 +12583,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4370-26-00000",
     "postedAt": "2026-12-01T11:48:22.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12882,8 +12642,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0341-26-00017",
     "postedAt": "2026-12-01T10:03:55.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12908,8 +12666,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9262-26-00081",
     "postedAt": "2026-12-01T12:51:14.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -12935,8 +12691,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-00037",
     "postedAt": "2026-12-01T13:31:36.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13049,8 +12803,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0341-26-00027",
     "postedAt": "2026-12-01T11:53:54.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13095,8 +12847,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5186-26-00001",
     "postedAt": "2026-12-01T12:08:01.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13166,8 +12916,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-AMH-310M9",
     "postedAt": "2026-12-01T12:22:39.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13220,6 +12968,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-00063",
     "postedAt": "2026-12-01T12:30:13.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13238,6 +12988,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3378-26-00000",
     "postedAt": "2026-12-01T13:27:13.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13383,6 +13135,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00034",
     "postedAt": "2026-12-01T14:41:30.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13408,8 +13162,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9216-26-00049",
     "postedAt": "2026-12-01T14:13:39.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13531,8 +13283,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9269-26-00012",
     "postedAt": "2026-12-01T15:31:34.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13581,8 +13331,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5105-26-00001",
     "postedAt": "2026-12-01T15:37:04.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13649,6 +13397,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9164-26-00034",
     "postedAt": "2026-12-01T17:17:50.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13666,6 +13416,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9164-26-00035",
     "postedAt": "2026-12-01T17:19:05.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13708,8 +13460,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00039",
     "postedAt": "2026-12-02T07:53:28.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13727,8 +13477,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1776-26-00000",
     "postedAt": "2026-12-09T14:14:28.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13746,6 +13494,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0582-26-00002",
     "postedAt": "2026-12-02T09:31:44.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13783,8 +13533,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5287-26-00001",
     "postedAt": "2026-12-02T10:33:06.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -13809,8 +13557,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9391-26-00133",
     "postedAt": "2026-12-02T16:23:56.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -13862,7 +13608,7 @@
     "postedAt": "2026-12-02T10:35:42.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -14038,6 +13784,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9214-26-00039",
     "postedAt": "2026-12-10T09:19:27.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14064,7 +13812,7 @@
     "postedAt": "2026-12-02T14:44:16.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -14112,6 +13860,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/Q0004-43433",
     "postedAt": "2026-12-02T14:01:32.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14163,6 +13913,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9438-26-00043",
     "postedAt": "2026-12-02T15:05:27.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14239,6 +13991,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00040",
     "postedAt": "2026-12-02T15:25:34.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14290,7 +14044,7 @@
     "postedAt": "2026-12-02T15:36:45.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -14334,6 +14088,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3467-26-00000",
     "postedAt": "2026-12-02T16:09:44.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14593,8 +14349,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9432-26-00050",
     "postedAt": "2026-12-03T10:02:04.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14620,6 +14374,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9234-26-00037",
     "postedAt": "2026-12-03T10:13:37.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14644,8 +14400,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9427-26-00020",
     "postedAt": "2026-12-09T09:13:30.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14670,8 +14424,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00138",
     "postedAt": "2026-12-03T10:53:50.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14690,6 +14442,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0397-26-00001",
     "postedAt": "2026-12-03T10:54:46.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14716,6 +14470,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9155-MDMD-1226-09",
     "postedAt": "2026-12-03T11:40:04.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14759,8 +14515,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9318-26-00071",
     "postedAt": "2026-12-03T12:14:35.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14785,6 +14539,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/N0067-26-00000",
     "postedAt": "2026-12-03T13:31:03.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14809,6 +14565,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9162-26-00016",
     "postedAt": "2026-12-07T10:09:23.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14909,8 +14667,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9342-26-00058",
     "postedAt": "2026-12-04T17:45:01.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14936,6 +14692,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9382-26-00069",
     "postedAt": "2026-12-04T13:51:59.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14961,8 +14719,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9382-26-00070",
     "postedAt": "2026-12-04T13:52:13.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -14988,6 +14744,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9374-26-00019",
     "postedAt": "2026-12-03T14:35:15.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15013,6 +14771,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9309-26-00057",
     "postedAt": "2026-12-03T14:41:52.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15146,6 +14906,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5262-26-00000",
     "postedAt": "2026-12-03T16:25:10.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15164,6 +14926,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1374-26-00000",
     "postedAt": "2026-12-03T17:12:32.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15188,8 +14952,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0093-26-00005",
     "postedAt": "2026-12-03T17:05:34.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15265,6 +15027,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9100-26-00037",
     "postedAt": "2026-12-04T09:05:20.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15310,6 +15074,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9184-26-00086",
     "postedAt": "2026-12-04T10:15:39.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15335,8 +15101,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9223-26-00041",
     "postedAt": "2026-12-04T09:50:16.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -15433,8 +15197,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9419-26-00046",
     "postedAt": "2026-12-04T14:24:49.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -15508,6 +15270,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9218-26-00076",
     "postedAt": "2026-12-04T12:15:36.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15582,6 +15346,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9394-26-00041",
     "postedAt": "2026-12-04T12:37:15.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15600,8 +15366,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M9990-26-00091",
     "postedAt": "2026-12-04T12:49:50.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15619,6 +15383,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0035-26-00041",
     "postedAt": "2026-12-04T12:57:30.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15671,7 +15437,7 @@
     "postedAt": "2026-12-04T13:11:19.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -15742,6 +15508,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9430-26-00027",
     "postedAt": "2026-12-04T14:03:44.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15867,6 +15635,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9426-26-00027",
     "postedAt": "2026-12-04T16:08:52.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -15935,8 +15705,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0035-26-00047",
     "postedAt": "2026-12-04T16:10:40.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -15956,8 +15724,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3059-26-00000",
     "postedAt": "2026-12-04T17:29:15.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16001,6 +15767,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00065",
     "postedAt": "2026-12-05T05:55:39.000Z",
     "firstSeenAt": "2026-12-06T05:03:12.650Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16073,6 +15841,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-00110",
     "postedAt": "2026-12-05T23:33:11.000Z",
     "firstSeenAt": "2026-12-06T05:03:12.650Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16188,6 +15958,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4819-26-00000",
     "postedAt": "2026-12-07T10:54:50.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16359,6 +16131,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9298-26-00100",
     "postedAt": "2026-12-07T10:51:48.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16383,8 +16157,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0358-26-00043",
     "postedAt": "2026-12-07T10:55:29.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16451,8 +16223,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9200-26-00077",
     "postedAt": "2026-12-07T13:23:56.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16477,6 +16247,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9163-0116-12-26",
     "postedAt": "2026-12-07T17:00:55.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16528,8 +16300,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9216-26-00062",
     "postedAt": "2026-12-07T13:48:27.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16548,8 +16318,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0601-26-00001",
     "postedAt": "2026-12-07T14:20:37.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16643,8 +16411,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3013-26-00002",
     "postedAt": "2026-12-07T15:08:20.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "nhs"
   },
   {
@@ -16669,8 +16435,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9246-26-00062",
     "postedAt": "2026-12-07T14:46:56.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16738,8 +16502,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2875-26-00001",
     "postedAt": "2026-12-08T09:24:30.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16814,8 +16576,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00067",
     "postedAt": "2026-12-08T17:38:33.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16841,6 +16601,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9263-26-00075",
     "postedAt": "2026-12-07T16:18:20.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -16866,7 +16628,7 @@
     "postedAt": "2026-12-07T17:07:05.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -16910,8 +16672,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00040",
     "postedAt": "2026-12-08T11:43:32.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17098,6 +16858,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5412-26-00000",
     "postedAt": "2026-12-10T17:53:41.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17146,6 +16908,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0233-26-00128",
     "postedAt": "2026-12-08T12:03:43.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17171,7 +16935,7 @@
     "postedAt": "2026-12-08T12:11:28.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -17190,6 +16954,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M9990-26-00101",
     "postedAt": "2026-12-08T12:03:45.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17214,6 +16980,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00250",
     "postedAt": "2026-12-08T13:35:26.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17239,6 +17007,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00252",
     "postedAt": "2026-12-08T13:36:32.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17263,8 +17033,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00256",
     "postedAt": "2026-12-08T13:37:28.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17289,6 +17057,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00258",
     "postedAt": "2026-12-08T13:37:52.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17337,8 +17107,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9162-26-00025",
     "postedAt": "2026-12-08T13:58:21.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17364,8 +17132,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9251-26-00032",
     "postedAt": "2026-12-08T14:31:13.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17391,8 +17157,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9392-26-00018",
     "postedAt": "2026-12-09T12:52:46.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17442,6 +17206,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C8192-26-00004",
     "postedAt": "2026-12-08T14:52:40.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17467,8 +17233,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9343-26-00052",
     "postedAt": "2026-12-08T14:46:45.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17517,8 +17281,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0165-26-00008",
     "postedAt": "2026-12-08T15:47:45.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
-    "lastSeenAt": "2026-12-10T05:04:00.093Z",
-    "closedAt": "2026-12-12T05:04:03.352Z",
     "source": "nhs"
   },
   {
@@ -17568,6 +17330,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9321-26-00157",
     "postedAt": "2026-12-08T15:26:49.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17592,8 +17356,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0368-26-00019",
     "postedAt": "2026-12-08T16:02:58.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17619,6 +17381,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9409-26-00090",
     "postedAt": "2026-12-09T13:19:48.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17753,8 +17517,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0773-27-01",
     "postedAt": "2026-12-09T08:04:08.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17852,6 +17614,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0038-26-00002-EMR",
     "postedAt": "2026-12-09T12:12:35.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17875,8 +17639,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0038-26-00003-EMR",
     "postedAt": "2026-12-09T10:40:01.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -17902,8 +17664,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9331-26-00062",
     "postedAt": "2026-12-09T09:21:58.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17929,6 +17689,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0233-26-00145",
     "postedAt": "2026-12-09T09:37:38.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -17954,7 +17716,7 @@
     "postedAt": "2026-12-10T11:07:41.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -18005,8 +17767,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9130-26-00055",
     "postedAt": "2026-12-09T09:42:16.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18079,6 +17839,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-00063",
     "postedAt": "2026-12-09T10:22:40.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18103,8 +17865,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9814-26-229",
     "postedAt": "2026-12-09T10:14:06.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -18239,6 +17999,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-AMH-312M9",
     "postedAt": "2026-12-09T12:52:10.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18264,8 +18026,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-AMH-345M4",
     "postedAt": "2026-12-09T12:59:01.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18315,8 +18075,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9387-26-00266",
     "postedAt": "2026-12-09T14:15:15.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18356,7 +18114,7 @@
     "postedAt": "2026-12-09T14:17:52.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -18380,8 +18138,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9262-26-00121",
     "postedAt": "2026-12-09T16:54:00.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18431,8 +18187,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9432-26-00068",
     "postedAt": "2026-12-09T15:12:36.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18458,6 +18212,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9262-26-00125",
     "postedAt": "2026-12-09T16:53:24.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18484,7 +18240,7 @@
     "postedAt": "2026-12-10T08:38:41.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -18510,6 +18266,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9164-26-00080",
     "postedAt": "2026-12-10T10:55:17.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18528,8 +18286,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0356-26-00000",
     "postedAt": "2026-12-09T17:11:11.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18555,7 +18311,7 @@
     "postedAt": "2026-12-09T16:12:33.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -18621,7 +18377,7 @@
     "postedAt": "2026-12-09T16:47:26.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -18671,8 +18427,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9387-26-00267",
     "postedAt": "2026-12-09T18:06:29.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18697,7 +18451,7 @@
     "postedAt": "2026-12-09T19:58:17.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -18723,7 +18477,7 @@
     "postedAt": "2026-12-09T23:52:30.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -18777,7 +18531,7 @@
     "postedAt": "2026-12-10T08:51:07.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -18851,6 +18605,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9410-26-00016",
     "postedAt": "2026-12-10T09:33:49.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18869,8 +18625,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0044-26-00023",
     "postedAt": "2026-12-10T09:55:25.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -18895,6 +18649,30 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9164-26-00085",
     "postedAt": "2026-12-10T10:00:37.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "nhs"
+  },
+  {
+    "id": "nhs:5781966",
+    "slug": "honeybeerecruitment-com-ltd-trading-as-military-medical-personnel-mmp-general-practitioner-q0004-43513",
+    "company": "nhs",
+    "employer": "Honeybeerecruitment.com Ltd. trading as Military Medical Personnel (MMP)",
+    "title": "General Practitioner",
+    "locations": [
+      "Bedfordshire, United Kingdom"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "general-practice",
+    "salary": {
+      "currency": "GBP",
+      "min": 69.12,
+      "max": 69.12,
+      "unit": "HOUR"
+    },
+    "descriptionHtml": "<p>We are looking\r\nfor a Locum Doctor (General Practitioner) to cover an assignment with the\r\nMinistry of Defence (MoD), at Chicksands Medical Centre, in Shefford, Bedfordshire.</p><p>This is a\r\nlocum role (20 hours per week) and the successful candidate will deliver an\r\nexceptional standard of care to the MoD service personnel.</p><p><strong>Hourly Rate</strong> - £69.12 per hour</p><p><strong>Job Description: </strong></p><ul><li>\r\nUndertake Primary Healthcare (PHC) clinics for Military and\r\nentitled personnel. </li><li>\r\nExaminations and Occupational Health (OH) fitness for work\r\nassessments within the locum doctors scope of experience and qualification. </li><li>\r\nTo inform the local medical authority of any case that may affect\r\na servicepersons ability to undertake their duties. </li><li>\r\nTo complete reports and documentation in accordance with MOD\r\npolicy or the requirements of any other government department. </li><li>\r\nTo attend individual management reviews or case conferences with\r\nPrimary Healthcare (PHC) and/or line management as required.</li></ul><p><strong>Essential requirements/\r\nQualifications/ Experience: </strong></p><ul><li>\r\nRegistration with the General Medical Council both on the main\r\nregister and on the General Medical Council (GMC) GP Register without\r\nRestrictions. </li><li>\r\nMust have a current, satisfactory in date annual appraisal in line\r\nwith the requirements of the General Medical Councils (GMCs) Good Medical\r\nPractice (GMP). </li><li>\r\nMust be in date and able to provide certification for Safeguarding\r\nChildren and Young People and Safeguarding Adults up to and including Level 3\r\ntraining. </li><li>\r\nMust be on the UK NHS Performers List and provide an NHS Performer\r\nnumber.</li></ul><p><strong>About Military Medical Personnel and Our\r\nBenefits:</strong></p><p>Military Medical Personnel (MMP) is a\r\nspecialist recruitment consultancy dedicated exclusively to providing locum\r\ncivilian medical, dental and healthcare professionals to the Ministry of\r\nDefence. We are a contracted supplier to the MOD and have locum vacancies on\r\nmilitary bases throughout the UK and occasionally overseas locations.</p><p>Military Medical Personnel offer an attractive\r\npackage for candidates which may include the following:</p><ul><li>\r\nAttractive rates\r\nof pay with weekly payments and choice of payment model</li><li>\r\nA generous Refer\r\na Friend bonus scheme</li><li>\r\nFlexibility of\r\nlong- and short-term assignments to suit your availability</li><li>\r\nFree uniforms\r\nprovided (if required)</li><li>\r\nA PVG membership\r\n(Disclosure Scotland) or an Access Northern Ireland certificate is required for\r\nthis role.</li><li>\r\nFree mandatory\r\ntraining</li><li>\r\nWeekly payments</li><li>\r\nAssigned an\r\nexperienced consultant who will support you throughout your application and\r\nwill continue to look after you during your assignment</li></ul><p>All job\r\nplacements are subject to the receipt of satisfactory compliance requirements.</p><p><strong>Please note that MMP is unable to sponsor work\r\nvisas. Applicants must already have the right to work in the UK, such as a\r\nvalid visa with no restrictions on hours</strong></p>",
+    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/Q0004-43513",
+    "postedAt": "2026-12-10T10:09:24.000Z",
+    "firstSeenAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -19048,8 +18826,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9328-26-00105",
     "postedAt": "2026-12-11T12:17:43.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -19176,8 +18952,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9110-26-00080",
     "postedAt": "2026-12-10T12:33:41.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
-    "lastSeenAt": "2026-12-11T05:03:56.977Z",
-    "closedAt": "2026-12-13T05:03:48.795Z",
     "source": "nhs"
   },
   {
@@ -19246,6 +19020,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9153-26-00073",
     "postedAt": "2026-12-10T13:17:58.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -19545,7 +19321,7 @@
     "postedAt": "2026-12-10T16:50:41.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -19588,8 +19364,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9438-26-00088",
     "postedAt": "2026-12-10T15:26:17.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -19734,7 +19508,7 @@
     "postedAt": "2026-12-11T08:46:59.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -19761,6 +19535,31 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9348-26-00200",
     "postedAt": "2026-12-11T09:03:45.000Z",
     "firstSeenAt": "2026-12-13T05:03:48.795Z",
+    "source": "nhs"
+  },
+  {
+    "id": "nhs:5784536",
+    "slug": "hampshire-and-isle-of-wight-healthcare-nhs-foundation-trust-consultant-in-paediatric-neurodisability-or-community-child-health-c9348-26-00201",
+    "company": "nhs",
+    "employer": "Hampshire and Isle of Wight Healthcare NHS Foundation Trust",
+    "title": "Consultant in Paediatric Neurodisability or Community Child Health",
+    "locations": [
+      "Southampton, United Kingdom"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "paediatrics",
+    "level": "senior",
+    "salary": {
+      "currency": "GBP",
+      "min": 113565,
+      "max": 150569,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "The appointee will be responsible for providing neurodevelopmental clinics in Portsmouth City including special schools, health assessments for children Looked After or with a plan for adoption, and a lead role in undergraduate medical education for Portsmouth Medical School students. The post also involves the supervision of trainees and specialty doctors and a contribution to the acute child protection rota for physical and sexual abuse. Other duties may be negotiable depending on the skills and special interests of the successful applicant.<p>Coordinate the departmental provision for paediatric neurodevelopmental outpatient clinics in Portsmouth City, including the clinical supervision of trainees, specialty doctors and nurses providing these clinics.</p><p>Lead the teaching of undergraduate medical students from the University of Portsmouth Medical School.</p><p>Provide educational supervision to core and grid paediatric trainees, Foundation doctors and GPVTS trainees as required subject to training by Wessex Deanery and recognition by the GMC.</p><p>Contribute to the child protection medical service for the assessment and management of children in whom abuse or neglect are suspected. This includes on-duty cover for acute assessment of both physical and sexual abuse on weekdays approximately 36 days per year, and a contribution to the weekend and bank holiday rota for assessment of alleged sexual abuse in prepubertal children approximately 1 in 10 weekends.</p><p>Looked after Children's clinics in Portsmouth City, which could also include adoption work for Portsmouth and Hampshire children including IHAs, ADM summaries and attending adoption panels.</p><p>Depending on previous experience and special interests, there may be opportunities to deliver other clinical duties by mutual negotiation.</p><p>Hampshire and Isle of Wight Healthcare NHS Foundation Trust is a newly established organisation, bringing together expertise from across mental health, learning disabilities, community, and physical health services. We are dedicated to delivering compassionate, high-quality, and accessible care to the diverse communities of Hampshire and the Isle of Wight.</p><p>With over 13,000 dedicated staff working across more than 300 sites, we place patients and staff at the centre of everything we do. Our goal is to create an integrated healthcare system that improves accessibility and ensures more consistent care for patients. By working together, we aim to improve patient outcomes, drive innovation, and meet the unique needs of the populations we serve.</p><p>Our Trust unites services from Southern Health, Solent NHS Trust, Isle of Wight NHS Trusts community and mental health teams, as well as Hampshire CAMHS, originally part of Sussex Partnership NHS Foundation Trust. This transformation enables us to deliver more seamless care across the region, ensuring that patients receive the right support, in the right place, at the right time.</p><p>Join us as we embark on this exciting journey to shape the future of healthcare across Hampshire and the Isle of Wight. We are deeply committed to our CARE values of compassion, accountability, respect, and excellence, and offer outstanding opportunities for career development, training, and collaborative working.</p>",
+    "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9348-26-00201",
+    "postedAt": "2026-12-11T09:12:03.000Z",
+    "firstSeenAt": "2026-12-14T05:03:52.262Z",
     "source": "nhs"
   },
   {
@@ -19803,8 +19602,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3242-26-00000",
     "postedAt": "2026-12-11T10:26:26.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -19830,8 +19627,6 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9360-26-00045",
     "postedAt": "2026-12-11T10:22:05.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -19900,6 +19695,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2422-26-00003",
     "postedAt": "2026-12-11T11:07:59.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -20069,6 +19866,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00064",
     "postedAt": "2026-12-11T12:33:38.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -20166,6 +19965,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9200-26-00092",
     "postedAt": "2026-12-11T14:40:56.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
@@ -20215,6 +20016,8 @@
     "applyUrl": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9394-26-00048",
     "postedAt": "2026-12-11T14:57:39.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-13T05:03:48.795Z",
+    "missedRuns": 1,
     "source": "nhs"
   },
   {
