@@ -4,12 +4,13 @@ import { en, type Messages } from "./messages/en.ts";
 import { uk } from "./messages/uk.ts";
 import { es } from "./messages/es.ts";
 import { de } from "./messages/de.ts";
+import { fr } from "./messages/fr.ts";
 
 export { defaultLang, locales, type Lang };
 
-export const languageNames: Record<Lang, string> = { en: "English", uk: "Українська", es: "Español", de: "Deutsch" };
+export const languageNames: Record<Lang, string> = { en: "English", uk: "Українська", es: "Español", de: "Deutsch", fr: "Français" };
 
-const messages: Record<Lang, Messages> = { en, uk, es, de };
+const messages: Record<Lang, Messages> = { en, uk, es, de, fr };
 export const t = (lang: Lang) => messages[lang];
 
 /** The page's language, from the `[...lang]` route param; English has no prefix */
@@ -23,8 +24,8 @@ export function withLangs<P extends { params: Record<string, string | undefined>
   );
 }
 
-// Job pages are English-only: their content comes from the career sites, and four copies would
-// quadruple the build size
+// Job pages are English-only: their content comes from the career sites, and a copy per language would
+// multiply the build size
 const untranslated = /^\/jobs\//;
 
 export function localizePath(path: string, lang: Lang): string {

@@ -21,7 +21,7 @@ const lang = Astro.props.lang ?? getLang(Astro.params.lang);
 const m = t(lang);
 const a = m.cvshaAd;
 // cvsha's own locales: English at the root, Ukrainian under /ua; Spanish has no page there yet
-const cvshaPath: Record<Lang, string> = { en: "/", de: "/de", uk: "/ua", es: "/" };
+const cvshaPath: Record<Lang, string> = { en: "/", de: "/de", uk: "/ua", es: "/", fr: "/fr" };
 const href = new URL(cvshaPath[lang], "https://cvsha.com");
 href.searchParams.set("utm_source", "workog");
 href.searchParams.set("utm_medium", "banner");

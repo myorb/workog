@@ -5,7 +5,7 @@
 - **Tech jobs** from tech companies' own careers sites and from tech job boards. Browse them by company, technology, country, city or remote.
 - **Jobs for doctors** across Europe, from public job services and hospital groups. Browse them by specialty, career level (Assistenzarzt to Chefarzt), country, German state or hospital, under [/medicine](https://workog.com/medicine).
 
-Every job links straight to the employer's own posting to apply. A job that closes is marked closed and stays readable for 14 days. [/analytics](https://workog.com/analytics) and the monthly reports show who is hiring more or less. The site is in English, Ukrainian, Spanish and German.
+Every job links straight to the employer's own posting to apply. A job that closes is marked closed and stays readable for 14 days. [/analytics](https://workog.com/analytics) and the monthly reports show who is hiring more or less. The site is in English, Ukrainian, Spanish, German and French.
 
 ## Search Workog from your AI assistant
 

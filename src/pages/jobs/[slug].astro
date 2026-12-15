@@ -29,7 +29,7 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { job } = Astro.props;
-// The page speaks the posting's language when the site has it (German and Spanish postings), English otherwise;
+// The page speaks the posting's language when the site has it (German, Spanish and French postings), English otherwise;
 // the URL stays the same, since each job has one page
 const postingLang = jobLanguage(job);
 const lang: Lang = postingLang && (locales as readonly string[]).includes(postingLang) ? (postingLang as Lang) : "en";

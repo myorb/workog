@@ -41,7 +41,7 @@ export const GET: APIRoute = async ({ site }) => {
 
 > Workog is a free job site with two sections: ${plural(jobs.length, "open job")} at ${plural(companies.length, "tech company")}, fetched daily from each company's official careers site, and ${plural(medicalJobs.length, "open job")} for doctors at ${plural(employers, "hospital or practice employer")} across Europe, from public job services (Bundesagentur für Arbeit in Germany, NHS Jobs in the UK, Arbetsförmedlingen in Sweden, job-room.ch in Switzerland, EURES for the rest of the EU and EEA) and hospital groups' own careers sites.${run ? ` Last updated ${run.finishedAt}.` : ""}
 
-Each job page (\`/jobs/<slug>\`) has the title, employer, locations, posted date and full description, and links to the original posting to apply. A closed job's page stays online for 14 days, marked as closed. Browse pages list up to 50 of the newest jobs. Browse pages also exist in German (\`/de\`), Spanish (\`/es\`) and Ukrainian (\`/uk\`); job descriptions keep the original posting's language.
+Each job page (\`/jobs/<slug>\`) has the title, employer, locations, posted date and full description, and links to the original posting to apply. A closed job's page stays online for 14 days, marked as closed. Browse pages list up to 50 of the newest jobs. Browse pages also exist in German (\`/de\`), Spanish (\`/es\`), French (\`/fr\`) and Ukrainian (\`/uk\`); job descriptions keep the original posting's language.
 
 ## Main pages
 

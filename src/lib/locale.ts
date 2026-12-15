@@ -1,8 +1,8 @@
-export const locales = ["en", "uk", "es", "de"] as const;
+export const locales = ["en", "uk", "es", "de", "fr"] as const;
 export type Lang = (typeof locales)[number];
 export const defaultLang: Lang = "en";
 
-const intlLocales: Record<Lang, string> = { en: "en-US", uk: "uk-UA", es: "es-ES", de: "de-DE" };
+const intlLocales: Record<Lang, string> = { en: "en-US", uk: "uk-UA", es: "es-ES", de: "de-DE", fr: "fr-FR" };
 export const intlLocale = (lang: Lang) => intlLocales[lang];
 
 export const formatNumber = (n: number, lang: Lang = defaultLang) => n.toLocaleString(intlLocale(lang));
