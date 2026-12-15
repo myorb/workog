@@ -1,0 +1,198 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import { getCompanies, getLatestRun, getOpenJobs, getOpenMedicineJobs } from "../../../lib/jobs.ts";
+import { formatDate, formatDateTime } from "../../../lib/format.ts";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { articleFor, infoUrl } from "../../../lib/articles.ts";
+import { escapeHtml } from "../../../lib/html.ts";
+import { getLang, t, withLangs } from "../../../lib/i18n.ts";
+import { formatNumber } from "../../../lib/locale.ts";
+import { tInfo } from "../../../lib/messages/info/index.ts";
+
+export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
+
+const lang = getLang(Astro.params.lang);
+const m = t(lang);
+const info = tInfo(lang);
+const i = info.ai;
+const c = info.common;
+
+const mcpUrl = new URL("/mcp", Astro.site).href;
+const marketplace = new URL("/claude/marketplace.json", Astro.site).href;
+const techJobs = (await getOpenJobs()).length;
+const medicalJobs = (await getOpenMedicineJobs()).length;
+const companies = (await getCompanies()).length;
+const run = await getLatestRun();
+const n = (k: number) => formatNumber(k, lang);
+
+const article = articleFor("/info/ai")!;
+const title = i.title;
+const description = i.description(n(techJobs), n(medicalJobs));
+
+const json = (o: unknown) => JSON.stringify(o, null, 2);
+const setups: { id: string; name: string; steps: string[]; code: string; alt?: { label: string; code: string } }[] = [
+  { id: "claude", ...i.connect.claude, code: mcpUrl },
+  {
+    id: "claude-code",
+    name: i.connect.claudeCode.name,
+    steps: i.connect.claudeCode.steps,
+    code: `claude plugin marketplace add ${marketplace}\nclaude plugin install workog@workog`,
+    alt: { label: i.connect.claudeCode.alt, code: `claude mcp add --transport http workog ${mcpUrl}` },
+  },
+  { id: "chatgpt", ...i.connect.chatgpt, code: mcpUrl },
+  {
+    id: "cursor",
+    name: i.connect.cursor.name,
+    steps: i.connect.cursor.steps,
+    code: json({ mcpServers: { workog: { url: mcpUrl } } }),
+    alt: {
+      label: i.connect.cursor.alt,
+      code: json({ mcpServers: { workog: { command: "node", args: ["/path/to/workog/plugins/workog/server/dist/workog-mcp.mjs"] } } }),
+    },
+  },
+];
+
+const tools = (["search_jobs", "get_job", "count_jobs", "market_summary"] as const).map((name) => ({ name, does: i.tools[name] }));
+
+const prompts = [
+  ...i.ask.tech.map((text) => ({ section: m.start.tech, text })),
+  ...i.ask.medicine.map((text) => ({ section: m.start.medicine, text })),
+];
+
+const lede = i.lede({
+  techJobs: n(techJobs),
+  companies: n(companies),
+  medicalJobs: n(medicalJobs),
+  asOf: run ? escapeHtml(formatDateTime(run.finishedAt, lang)) : undefined,
+  mcpDocs: "https://modelcontextprotocol.io",
+});
+const copyLabels = { "data-copied": c.copied, "data-select": c.selectAndCopy };
+---
+
+<Base title={title} description={description} section="start">
+  <div class="wrap page">
+  <Breadcrumbs trail={[{ name: m.sections.info, href: infoUrl }]} current={title} />
+  <h1>{title}</h1>
+  <p class="muted byline"><time datetime={article.date}>{formatDate(article.date, lang)}</time> · {info.articles.ai.tag}</p>
+  <p class="lede" set:html={lede} />
+
+  <div class="url-box">
+    <span class="muted">{i.serverUrl}</span>
+    <code id="mcp-url">{mcpUrl}</code>
+    <button type="button" class="copy" data-copy={mcpUrl} {...copyLabels}>{c.copy}</button>
+  </div>
+
+  <nav class="jump" aria-label={c.onThisPage}>
+    <a href="#connect">{i.jump.connect}</a>
+    <a href="#ask">{i.jump.ask}</a>
+    <a href="#tools">{i.jump.tools}</a>
+    <a href="#how">{i.jump.how}</a>
+    <a href="#no-mcp">{i.jump.noMcp}</a>
+  </nav>
+
+  <section id="connect">
+    <h2>{i.connect.heading}</h2>
+    <div class="setups">
+      {setups.map((s) => (
+        <article id={s.id} class="setup">
+          <h3>{s.name}</h3>
+          <ol>{s.steps.map((step) => <li>{step}</li>)}</ol>
+          <div class="code"><pre><code>{s.code}</code></pre><button type="button" class="copy" data-copy={s.code} {...copyLabels}>{c.copy}</button></div>
+          {s.alt && (
+            <>
+              <p class="muted alt">{s.alt.label}</p>
+              <div class="code"><pre><code>{s.alt.code}</code></pre><button type="button" class="copy" data-copy={s.alt.code} {...copyLabels}>{c.copy}</button></div>
+            </>
+          )}
+        </article>
+      ))}
+    </div>
+    <p class="muted">{i.connect.note}</p>
+  </section>
+
+  <section id="ask">
+    <h2>{i.ask.heading}</h2>
+    <p>{i.ask.text}</p>
+    <ul class="prompts">
+      {prompts.map((p) => (
+        <li><span class="tag">{p.section}</span> <q>{p.text}</q></li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="tools">
+    <h2>{i.tools.heading}</h2>
+    <table>
+      <thead><tr><th scope="col">{i.tools.tool}</th><th scope="col">{i.tools.does}</th></tr></thead>
+      <tbody>
+        {tools.map((tool) => (
+          <tr><td><code>{tool.name}</code></td><td>{tool.does}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="muted">{i.tools.note}</p>
+  </section>
+
+  <section id="how">
+    <h2>{i.how.heading}</h2>
+    <ul>{i.how.items({ repo: "https://github.com/myorb/workog/tree/main/plugins/workog" }).map((item) => <li set:html={item} />)}</ul>
+  </section>
+
+  <section id="no-mcp">
+    <h2>{i.noMcp.heading}</h2>
+    <p>{i.noMcp.text}</p>
+    <ul>
+      <li><a href="/llms.txt">llms.txt</a>: {i.noMcp.llms}</li>
+      <li><a href="/llms-full.txt">llms-full.txt</a>: {i.noMcp.llmsFull}</li>
+      <li><a href="/api/v1/index.json">/api/v1/index.json</a>: {i.noMcp.api}</li>
+    </ul>
+  </section>
+  </div>
+</Base>
+
+<script>
+  for (const b of document.querySelectorAll<HTMLButtonElement>("button.copy")) {
+    const label = b.textContent;
+    b.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(b.dataset.copy ?? "");
+        b.textContent = b.dataset.copied ?? "";
+      } catch {
+        b.textContent = b.dataset.select ?? "";
+      }
+      setTimeout(() => (b.textContent = label), 1600);
+    });
+  }
+</script>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; max-width: 70ch; }
+  .url-box { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 20px 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+  .url-box code { font-size: 1.05rem; font-weight: 600; overflow-wrap: anywhere; flex: 1 1 auto; }
+  .jump { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 8px; }
+  section { margin-top: 40px; scroll-margin-top: 16px; }
+  .setups { display: grid; align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+  .setup { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; min-width: 0; scroll-margin-top: 16px; }
+  .setup h3 { margin: 0 0 8px; font-size: 1.1rem; }
+  .setup ol { padding-left: 20px; margin: 0 0 12px; }
+  .alt { margin: 12px 0 6px; font-size: 14px; }
+  .code { position: relative; }
+  pre { margin: 0; padding: 12px 72px 12px 12px; background: var(--tag); border-radius: 6px; overflow-x: auto; font-size: 13px; line-height: 1.5; }
+  .code .copy { position: absolute; top: 6px; right: 6px; }
+  button.copy { font: inherit; font-size: 13px; padding: 4px 10px; min-height: 32px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
+  button.copy:hover { border-color: var(--accent); }
+  .prompts { list-style: none; padding: 0; display: grid; gap: 10px; }
+  .prompts li { padding: 10px 14px; border-left: 3px solid var(--border); }
+  .prompts q { quotes: "“" "”"; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); }
+  td:first-child { white-space: nowrap; }
+  #how li { margin-bottom: 8px; max-width: 80ch; }
+  @media (max-width: 600px) {
+    td:first-child { white-space: normal; }
+    th, td { padding-right: 8px; }
+  }
+</style>

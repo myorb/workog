@@ -1,0 +1,168 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { getCompanies, getOpenJobs, getOpenMedicineJobs } from "../../../lib/jobs.ts";
+import { articleFor, infoUrl } from "../../../lib/articles.ts";
+import { formatDate } from "../../../lib/format.ts";
+import { getLang, localizePath, t, withLangs } from "../../../lib/i18n.ts";
+import { formatNumber } from "../../../lib/locale.ts";
+import { tInfo } from "../../../lib/messages/info/index.ts";
+
+export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
+
+const lang = getLang(Astro.params.lang);
+const m = t(lang);
+const info = tInfo(lang);
+const i = info.openSource;
+const c = info.common;
+
+const article = articleFor("/info/open-source")!;
+const repo = "https://github.com/myorb/workog";
+const file = (path: string) => `${repo}/blob/main/${path}`;
+const tree = (path: string) => `${repo}/tree/main/${path}`;
+const n = (k: number) => formatNumber(k, lang);
+const companies = (await getCompanies()).length;
+const jobs = (await getOpenJobs()).length + (await getOpenMedicineJobs()).length;
+
+const title = info.articles.openSource.title;
+const description = info.articles.openSource.summary;
+
+const parts = [
+  { path: "scripts/fetchers/", href: tree("scripts/fetchers"), what: i.parts.fetchers },
+  { path: "scripts/fetch.ts", href: file("scripts/fetch.ts"), what: i.parts.fetch },
+  { path: "data/", href: tree("data"), what: i.parts.data },
+  { path: "src/", href: tree("src"), what: i.parts.src },
+  { path: "src/lib/job-index.ts", href: file("src/lib/job-index.ts"), what: i.parts.jobIndex },
+  { path: "plugins/workog/", href: tree("plugins/workog"), what: i.parts.plugin },
+];
+
+// the comments line up after the longest command
+const commandLines: [string, string?][] = [
+  [`git clone ${repo}.git`],
+  ["cd workog"],
+  ["bun install"],
+  ["bun run fetch stripe figma", i.run.comments.fetch],
+  ["bun run build", i.run.comments.build],
+  ["bun run preview", i.run.comments.preview],
+  ["bun test", i.run.comments.test],
+];
+const commands = commandLines.map(([cmd, note]) => (note ? `${cmd.padEnd(29)}# ${note}` : cmd)).join("\n");
+
+const newCompany = `{ "key": "acme", "name": "Acme", "website": "https://acme.com",
+  "source": "greenhouse", "boardToken": "acme" }`;
+---
+
+<Base title={title} description={description} section="start">
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: m.sections.info, href: infoUrl }]} current={title} />
+    <h1>{title}</h1>
+    <p class="muted byline"><time datetime={article.date}>{formatDate(article.date, lang)}</time> · {info.articles.openSource.tag}</p>
+
+    <p class="lede" set:html={i.lede({ jobs: n(jobs), repo, license: file("LICENSE") })} />
+
+    <div class="repo">
+      <code>{repo}</code>
+      <a class="btn" href={repo}>{i.openOnGithub}</a>
+    </div>
+
+    <section>
+      <h2>{i.why.heading}</h2>
+      {i.why.text.map((text) => <p>{text}</p>)}
+    </section>
+
+    <section>
+      <h2>{i.parts.heading}</h2>
+      <table class="parts">
+        <thead><tr><th scope="col">{i.parts.path}</th><th scope="col">{i.parts.what}</th></tr></thead>
+        <tbody>
+          {parts.map((p) => (
+            <tr><td><a href={p.href}><code>{p.path}</code></a></td><td>{p.what}</td></tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="muted" set:html={i.parts.note({ companies: n(companies), file: file("data/companies.json") })} />
+    </section>
+
+    <section>
+      <h2>{i.day.heading}</h2>
+      <ol class="timeline">
+        {i.day.steps.map((d) => (
+          <li><span class="when">{d.time}</span><span>{d.text}</span></li>
+        ))}
+      </ol>
+      <p>{i.day.after}</p>
+    </section>
+
+    <section>
+      <h2>{i.run.heading}</h2>
+      <p set:html={i.run.text({ bun: "https://bun.sh" })} />
+      <div class="code"><pre><code>{commands}</code></pre><button type="button" class="copy" data-copy={commands} data-copied={c.copied} data-select={c.selectAndCopy}>{c.copy}</button></div>
+      <p class="muted" set:html={i.run.readme({ readme: file("README.md") })} />
+    </section>
+
+    <section>
+      <h2>{i.contribute.heading}</h2>
+      <ul class="ways">
+        <li>
+          <Fragment set:html={i.contribute.company} />
+          <div class="code"><pre><code>{newCompany}</code></pre></div>
+        </li>
+        <li set:html={i.contribute.source} />
+        <li set:html={i.contribute.language({ messages: tree("src/lib/messages") })} />
+        <li set:html={i.contribute.problem({ issues: `${repo}/issues` })} />
+      </ul>
+    </section>
+
+    <p class="next" set:html={i.next({ ai: localizePath("/info/ai", lang) })} />
+  </div>
+</Base>
+
+<script>
+  for (const b of document.querySelectorAll<HTMLButtonElement>("button.copy")) {
+    const label = b.textContent;
+    b.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(b.dataset.copy ?? "");
+        b.textContent = b.dataset.copied ?? "";
+      } catch {
+        b.textContent = b.dataset.select ?? "";
+      }
+      setTimeout(() => (b.textContent = label), 1600);
+    });
+  }
+</script>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 880px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 40px; }
+  .repo { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 20px 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+  .repo code { flex: 1 1 auto; font-size: 1.02rem; font-weight: 600; overflow-wrap: anywhere; }
+  .btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 6px; background: var(--accent); color: var(--accent-text); font-weight: 600; text-decoration: none; }
+  .btn:hover { filter: brightness(1.08); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); }
+  td:first-child { white-space: nowrap; }
+  .timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--border); }
+  .timeline li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 12px; padding: 8px 0 8px 16px; position: relative; }
+  .timeline li::before { content: ""; position: absolute; left: -6px; top: 16px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  .when { font-weight: 600; white-space: nowrap; }
+  .code { position: relative; margin: 8px 0; }
+  pre { margin: 0; padding: 12px 72px 12px 12px; background: var(--tag); border-radius: 6px; overflow-x: auto; font-size: 13px; line-height: 1.5; }
+  .code .copy { position: absolute; top: 6px; right: 6px; }
+  button.copy { font: inherit; font-size: 13px; padding: 4px 10px; min-height: 32px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
+  button.copy:hover { border-color: var(--accent); }
+  .ways li { margin-bottom: 12px; }
+  .next { margin-top: 40px; padding: 14px 16px; border-left: 3px solid var(--accent); background: var(--surface); }
+  @media (max-width: 600px) {
+    .parts thead { display: none; }
+    .parts tr, .parts td { display: block; }
+    .parts td { padding: 0; border: 0; }
+    .parts tr { padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .parts td:first-child { margin-bottom: 2px; }
+    .timeline li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  }
+</style>

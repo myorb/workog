@@ -14,7 +14,7 @@ import TagLinks from "../../../../../components/TagLinks.astro";
 import { countMedicine, getMedicineCounts, getMedicineJobsWhere } from "../../../../../lib/jobs.ts";
 import { areaFilter, areaName, GERMANY, getArea, levelUrl, medicineLocationUrl, specialtyUrl, states } from "../../../../../lib/medicine.ts";
 import { getMedicineComboKeys, levelLinks, medicineCountryLinks, comboCityLinks, specialtyLinks, stateLinks } from "../../../../../lib/links.ts";
-import { getLang, localizePath, t, withLangs } from "../../../../../lib/i18n.ts";
+import { getLang, localizePath, t, englishOnly } from "../../../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT, isThin } from "../../../../../lib/constants.ts";
 
 export const getStaticPaths = (async () => {
@@ -28,7 +28,7 @@ export const getStaticPaths = (async () => {
       props: { specialty, area, city, cityName: city ? med.cities.get(`${area}/${city}`)!.name : undefined },
     });
   }
-  return withLangs(paths);
+  return englishOnly(paths);
 }) satisfies GetStaticPaths;
 
 const { level } = Astro.params as { level: string };

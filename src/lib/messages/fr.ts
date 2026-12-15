@@ -205,10 +205,10 @@ export const fr = {
       heading: "Demandez à votre IA de trouver l’emploi",
       text: "Collez ce prompt dans Claude, ChatGPT, Cursor ou une autre application d’IA. Elle se connecte à Workog et cherche pour vous parmi toutes les offres ouvertes. Gratuit, sans compte.",
       prompt: (mcp: string, setup: string) =>
-        `Utilise le serveur MCP de Workog (${mcp}) pour m’aider à trouver un emploi.\n\nS’il n’est pas encore connecté, connecte-le d’abord. C’est gratuit et sans inscription. Étapes de configuration pour chaque outil d’IA (en anglais) : ${setup}\n\nDemande-moi ensuite le poste, le niveau et le lieu que je recherche, cherche parmi les offres ouvertes et montre-moi les meilleures avec les liens pour postuler.`,
+        `Utilise le serveur MCP de Workog (${mcp}) pour m’aider à trouver un emploi.\n\nS’il n’est pas encore connecté, connecte-le d’abord. C’est gratuit et sans inscription. Étapes de configuration pour chaque outil d’IA : ${setup}\n\nDemande-moi ensuite le poste, le niveau et le lieu que je recherche, cherche parmi les offres ouvertes et montre-moi les meilleures avec les liens pour postuler.`,
       copy: "Copier le prompt",
       copied: "Copié",
-      setup: "Configuration pour chaque application (en anglais) →",
+      setup: "Configuration pour chaque application →",
     },
   },
   medicine: {

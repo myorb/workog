@@ -1,0 +1,256 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { getAllCompanies, getMedicineSnapshots, getSnapshots } from "../../../lib/jobs.ts";
+import { snapshotLabels } from "../../../lib/links.ts";
+import { getMedicineCountry, medicineLocationUrl, specialtyUrl } from "../../../lib/medicine.ts";
+import { comparable, daysBetween, roundPct } from "../../../lib/trend.ts";
+import { reportUrl } from "../../../lib/reports.ts";
+import { articleFor, infoUrl } from "../../../lib/articles.ts";
+import { formatDate } from "../../../lib/format.ts";
+import { escapeHtml, linkHtml } from "../../../lib/html.ts";
+import { countryName, getLang, localizePath, t, withLangs } from "../../../lib/i18n.ts";
+import { formatNumber, intlLocale } from "../../../lib/locale.ts";
+import { tInfo } from "../../../lib/messages/info/index.ts";
+
+export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
+
+const lang = getLang(Astro.params.lang);
+const m = t(lang);
+const info = tInfo(lang);
+const i = info.market;
+const u = (path: string) => localizePath(path, lang);
+
+// Every number comes from the daily snapshots in data/history as of the
+// article's date, which are never rewritten, so the article reads the same on every build.
+const article = articleFor("/info/job-market-by-country")!;
+const AS_OF = article.date;
+const WINDOW = 30;
+
+/** the snapshot on AS_OF and the comparable one about WINDOW days before it */
+function pair<S extends { date: string; open: number }>(all: S[]) {
+  const upTo = all.filter((s) => s.date <= AS_OF);
+  const end = upTo.at(-1)!;
+  const usable = comparable(upTo);
+  const cutoff = new Date(Date.parse(end.date) - WINDOW * 86_400_000).toISOString().slice(0, 10);
+  const base = usable.findLast((s) => s.date <= cutoff) ?? usable[0]!;
+  return { end, base, days: daysBetween(base.date, end.date) };
+}
+
+const tech = pair(await getSnapshots());
+const med = pair(await getMedicineSnapshots());
+const all = await getAllCompanies();
+const names = new Map(all.map((c) => [c.key, c.name]));
+const boards = new Set(all.filter((c) => c.board && !c.sector).map((c) => c.key));
+const labels = snapshotLabels(lang, names);
+const md = m.medicine;
+
+const n = (k: number) => formatNumber(k, lang);
+const pct = (from: number, to: number) => roundPct(((to - from) / from) * 100);
+const signed = (p: number) => (p > 0 ? `+${n(p)}%` : p < 0 ? `−${n(-p)}%` : "±0%");
+const share = (part: number, whole: number) => Math.round((part / whole) * 100);
+const date = (iso: string) => formatDate(iso, lang);
+const listFormat = new Intl.ListFormat(intlLocale(lang), { type: "conjunction" });
+/** "<a>Rust</a> (+12%), <a>Go</a> (+9%) and <a>Kotlin</a> (+7%)", as markup */
+const linkedList = (list: Row[], item: (r: Row, link: string) => string, label = (r: Row) => r.label) =>
+  listFormat.format(list.map((r) => item(r, r.href ? linkHtml(u(r.href), label(r)) : label(r))));
+// German writes its nouns with a capital anywhere in a sentence, and an abbreviation keeps its capitals
+const inSentence = (label: string) => (lang === "de" || label === label.toUpperCase() ? label : label.toLowerCase());
+
+interface Row { key: string; label: string; href?: string; to: number; from?: number }
+const rows = (end: Record<string, number>, base: Record<string, number>, label: (k: string) => { label: string; href?: string }) =>
+  Object.entries(end)
+    .sort(([, a], [, b]) => b - a)
+    .map(([key, to]) => ({ key, to, from: base[key], ...label(key) }) as Row);
+const change = (r: Row) => (r.from ? pct(r.from, r.to) : undefined);
+/** the biggest movers in percent among rows that had at least `min` jobs at the start */
+const movers = (list: Row[], min: number, dir: 1 | -1, k = 4) =>
+  list.filter((r) => (r.from ?? 0) >= min).sort((a, b) => dir * (change(b)! - change(a)!)).slice(0, k);
+
+// tech
+const countries = rows(tech.end.countries, tech.base.countries, labels.countries);
+const techs = rows(tech.end.technologies, tech.base.technologies, labels.technologies);
+const companies = rows(tech.end.companies, tech.base.companies, labels.companies);
+const EUROPE = new Set("germany united-kingdom france ireland netherlands switzerland spain poland italy sweden luxembourg austria belgium portugal denmark norway finland czechia romania greece hungary estonia lithuania latvia bulgaria croatia serbia ukraine slovakia slovenia cyprus iceland".split(" "));
+const region = (s: Record<string, number>, test: (k: string) => boolean) => Object.entries(s).filter(([k]) => test(k)).reduce((sum, [, v]) => sum + v, 0);
+const us = { from: tech.base.countries["united-states"] ?? 0, to: tech.end.countries["united-states"] ?? 0 };
+const europe = { from: region(tech.base.countries, (k) => EUROPE.has(k)), to: region(tech.end.countries, (k) => EUROPE.has(k)) };
+const boardSum = (s: Record<string, number>) => region(s, (k) => boards.has(k));
+const direct = { from: tech.base.open - boardSum(tech.base.companies), to: tech.end.open - boardSum(tech.end.companies) };
+const boardGrowth = boardSum(tech.end.companies) - boardSum(tech.base.companies);
+const growth = tech.end.open - tech.base.open;
+const boardRows = companies.filter((c) => boards.has(c.key) && c.from);
+const directCompanies = companies.filter((c) => !boards.has(c.key));
+const remote = { from: tech.base.remote, to: tech.end.remote };
+
+// doctors
+const medCountries = rows(med.end.countries, med.base.countries, (k) => {
+  const c = getMedicineCountry(k);
+  return c ? { label: countryName(c, lang), href: medicineLocationUrl(k) } : { label: k };
+});
+const specialties = rows(med.end.specialties, med.base.specialties, (k) => ({ label: md.specialties[k] ?? k, href: specialtyUrl(k) }));
+
+const top = countries.slice(0, 12);
+const max = Math.max(...top.map((r) => r.to));
+const medTop = medCountries.slice(0, 10);
+const medMax = Math.max(...medTop.map((r) => r.to));
+const techMonth = reportUrl("tech", AS_OF.slice(0, 7));
+const medMonth = reportUrl("medicine", AS_OF.slice(0, 7));
+
+const title = info.articles.market.title;
+const description = info.articles.market.summary;
+---
+
+<Base title={title} description={description} section="start">
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: m.sections.info, href: infoUrl }]} current={title} />
+    <h1>{title}</h1>
+    <p class="muted byline"><time datetime={article.date}>{date(article.date)}</time> · {info.articles.market.tag} · {i.figures(date(tech.base.date), date(tech.end.date))}</p>
+
+    <p class="lede">
+      {i.lede({ end: date(tech.end.date), base: date(tech.base.date), techChange: signed(pct(tech.base.open, tech.end.open)), techOpen: n(tech.end.open), medChange: signed(pct(med.base.open, med.end.open)), medOpen: n(med.end.open) })}
+    </p>
+
+    <div class="kpis">
+      <div><span class="k">{n(tech.end.open)}</span><span class="l">{i.kpis.techJobs}</span><span class="d">{i.kpis.inDays(signed(pct(tech.base.open, tech.end.open)), tech.days)}</span></div>
+      <div><span class="k">{share(us.to, tech.end.open)}%</span><span class="l">{i.kpis.inUs}</span><span class="d">{i.kpis.usJobs(signed(pct(us.from, us.to)))}</span></div>
+      <div><span class="k">{n(europe.to)}</span><span class="l">{i.kpis.europe}</span><span class="d">{i.kpis.inDays(signed(pct(europe.from, europe.to)), tech.days)}</span></div>
+      <div><span class="k">{n(med.end.open)}</span><span class="l">{i.kpis.doctors}</span><span class="d">{i.kpis.inDays(signed(pct(med.base.open, med.end.open)), med.days)}</span></div>
+    </div>
+
+    <section>
+      <h2>{i.countries.heading}</h2>
+      <p>{i.countries.text({ usShare: share(us.to, tech.end.open), europeFrom: share(europe.from, tech.base.open), europeTo: share(europe.to, tech.end.open) })}</p>
+      <ol class="bars">
+        {top.map((r) => (
+          <li>
+            <span class="name">{r.href ? <a href={u(r.href)}>{r.label}</a> : r.label}</span>
+            <span class="track"><span class="bar" style={`width:${(r.to / max) * 100}%`} /></span>
+            <span class="num">{n(r.to)}</span>
+            <span class:list={["chg", { up: (change(r) ?? 0) > 0, down: (change(r) ?? 0) < 0 }]}>{change(r) !== undefined ? signed(change(r)!) : i.countries.new}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="muted note">{i.countries.note(date(tech.end.date), date(tech.base.date))}</p>
+      <div class="two">
+        <div>
+          <h3>{i.countries.grew}</h3>
+          <p class="muted small">{i.countries.grewNote}</p>
+          <ul class="mov">{movers(countries, 200, 1).map((r) => <li><a href={u(r.href!)}>{r.label}</a> <span class="up">{signed(change(r)!)}</span> <span class="muted">{n(r.from!)} → {n(r.to)}</span></li>)}</ul>
+        </div>
+        <div>
+          <h3>{i.countries.shrank}</h3>
+          <p class="muted small">{i.countries.shrankNote}</p>
+          <ul class="mov">{movers(countries, 200, -1).map((r) => <li><a href={u(r.href!)}>{r.label}</a> <span class:list={{ down: change(r)! < 0 }}>{signed(change(r)!)}</span> <span class="muted">{n(r.from!)} → {n(r.to)}</span></li>)}</ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>{i.boards.heading}</h2>
+      <p set:html={i.boards.text({
+        growth: n(growth),
+        boardGrowth: n(boardGrowth),
+        boardShare: share(boardGrowth, growth),
+        boards: linkedList(boardRows.filter((b) => b.to !== b.from), (b, link) => `${link} ${signed(change(b)!)}`),
+        directChange: signed(pct(direct.from, direct.to)),
+        directFrom: n(direct.from),
+        directTo: n(direct.to),
+      })} />
+      <p>{i.boards.remote({ from: n(remote.from), to: n(remote.to), change: signed(pct(remote.from, remote.to)), share: share(remote.to, tech.end.open) })}</p>
+      <div class="two">
+        <div>
+          <h3>{i.boards.adding}</h3>
+          <ul class="mov">{directCompanies.filter((r) => r.from).sort((a, b) => (b.to - b.from!) - (a.to - a.from!)).slice(0, 5).map((r) => <li><a href={u(r.href!)}>{r.label}</a> <span class="up">+{n(r.to - r.from!)}</span> <span class="muted">{signed(change(r)!)}</span></li>)}</ul>
+        </div>
+        <div>
+          <h3>{i.boards.cutting}</h3>
+          <ul class="mov">{directCompanies.filter((r) => r.from).sort((a, b) => (a.to - a.from!) - (b.to - b.from!)).slice(0, 5).map((r) => <li><a href={u(r.href!)}>{r.label}</a> <span class="down">−{n(r.from! - r.to)}</span> <span class="muted">{signed(change(r)!)}</span></li>)}</ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>{i.technologies.heading}</h2>
+      <p set:html={i.technologies.text({
+        first: escapeHtml(techs[0]!.label),
+        firstCount: n(techs[0]!.to),
+        second: escapeHtml(techs[1]!.label),
+        third: escapeHtml(techs[2]!.label),
+        fastest: linkedList(movers(techs, 500, 1, 3), (r, link) => `${link} (${signed(change(r)!)})`),
+      })} />
+    </section>
+
+    <section>
+      <h2>{i.doctors.heading}</h2>
+      <p>{i.doctors.text({ first: medTop[0]!.label, firstCount: n(medTop[0]!.to), second: medTop[1]!.label, secondCount: n(medTop[1]!.to) })}</p>
+      <ol class="bars med">
+        {medTop.map((r) => (
+          <li>
+            <span class="name">{r.href ? <a href={u(r.href)}>{r.label}</a> : r.label}</span>
+            <span class="track"><span class="bar" style={`width:${(r.to / medMax) * 100}%`} /></span>
+            <span class="num">{n(r.to)}</span>
+            <span class:list={["chg", { up: (change(r) ?? 0) > 0, down: (change(r) ?? 0) < 0 }]}>{change(r) !== undefined ? signed(change(r)!) : i.countries.new}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="muted note">{i.doctors.note(date(med.end.date), date(med.base.date))}</p>
+      <p set:html={i.doctors.specialties({
+        top: escapeHtml(inSentence(specialties[0]!.label)),
+        topCount: n(specialties[0]!.to),
+        fastest: linkedList(movers(specialties, 300, 1, 2), (r, link) => `${link} (${signed(change(r)!)})`, (r) => inSentence(r.label)),
+      })} />
+    </section>
+
+    <section>
+      <h2>{i.how.heading}</h2>
+      <ul class="how">
+        {i.how.items({ sources: n(all.filter((c) => !c.sector).length), boards: boards.size, start: date(tech.base.date), openSource: u("/info/open-source") }).map((item) => <li set:html={item} />)}
+      </ul>
+    </section>
+
+    <section class="more">
+      <h2>{i.more.heading}</h2>
+      <ul>
+        {i.more.items({ analytics: u("/analytics"), techReport: u(techMonth), medReport: u(medMonth), locations: u("/locations"), medLocations: u("/medicine/locations"), ai: u("/info/ai") }).map((item) => <li set:html={item} />)}
+      </ul>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 900px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 40px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 4px; }
+  .small { font-size: 13px; margin: 0 0 6px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px; margin: 24px 0; }
+  .kpis div { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; }
+  .k { font-size: clamp(1.5rem, 5vw, 1.9rem); font-weight: 700; line-height: 1.1; }
+  .l { color: var(--muted); font-size: 14px; }
+  .d { font-size: 14px; font-weight: 600; margin-top: 4px; }
+  .bars { list-style: none; padding: 0; margin: 16px 0 4px; display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr) auto 4.2em; gap: 7px 10px; align-items: center; font-size: 14px; }
+  .bars li { display: contents; }
+  .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .track { height: 12px; }
+  .bar { display: block; height: 100%; min-width: 2px; border-radius: 3px; background: var(--accent); }
+  .med .bar { background: #0d9488; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .chg { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .up { color: #15803d; }
+  .down { color: #b91c1c; }
+  @media (prefers-color-scheme: dark) { .up { color: #4ade80; } .down { color: #f87171; } }
+  .chg.up, .chg.down { font-weight: 600; }
+  .note { font-size: 13px; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 8px 32px; }
+  .mov { list-style: none; padding: 0; margin: 0; line-height: 1.9; }
+  .mov .up, .mov .down { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .how li, .more li { margin-bottom: 8px; }
+  @media (max-width: 520px) {
+    .bars { grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr) auto; }
+    .bars .chg { grid-column: 3; margin-top: -6px; font-size: 12px; }
+  }
+</style>

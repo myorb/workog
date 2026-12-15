@@ -7,13 +7,13 @@ import TagLinks from "../../../../../components/TagLinks.astro";
 import { countMedicine, getMedicineCounts, getMedicineJobsWhere } from "../../../../../lib/jobs.ts";
 import { areaFilter, areaName, getArea, levelUrl, specialtyUrl } from "../../../../../lib/medicine.ts";
 import { levelLinks, medicineCityLinks, specialtyLinks } from "../../../../../lib/links.ts";
-import { getLang, t, withLangs } from "../../../../../lib/i18n.ts";
+import { getLang, t, englishOnly } from "../../../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT, isThin } from "../../../../../lib/constants.ts";
 
 // Only cities big enough for a page of their own; the rest are browsed by state or country
 export const getStaticPaths = (async () => {
   const cities = medicineCityLinks((await getMedicineCounts()).cities);
-  return withLangs(cities.map((c) => ({ params: { area: c.area, city: c.slug }, props: { name: c.label } })));
+  return englishOnly(cities.map((c) => ({ params: { area: c.area, city: c.slug }, props: { name: c.label } })));
 }) satisfies GetStaticPaths;
 
 const { area: areaSlug, city } = Astro.params as { area: string; city: string };

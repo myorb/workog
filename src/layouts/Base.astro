@@ -2,12 +2,13 @@
 import { getLatestRun, getMedicineSnapshots } from "../lib/jobs.ts";
 import { reportsUrl, reportUrl } from "../lib/reports.ts";
 import { formatDateTime } from "../lib/format.ts";
-import { getLang, languageNames, localizePath, locales, stripLang, t, type Lang } from "../lib/i18n.ts";
+import { getLang, isTranslated, languageNames, localizePath, locales, stripLang, t, type Lang } from "../lib/i18n.ts";
 import { intlLocale } from "../lib/locale.ts";
 import Logo from "../components/Logo.astro";
 import { faviconPaths } from "../lib/logo.ts";
 import { ldJson } from "../lib/structured-data.ts";
 import { articles, infoUrl } from "../lib/articles.ts";
+import { tInfo } from "../lib/messages/info/index.ts";
 
 interface Props {
   title: string;
@@ -25,14 +26,17 @@ interface Props {
   image?: { path: string; alt: string };
 }
 
-const { title, description, noindex = false, translated = true, jsonLd = [], section = "tech", image } = Astro.props;
+const { title, description, noindex = false, jsonLd = [], section = "tech", image } = Astro.props;
+// build.format "file" renders pathnames as "/index.html" or "/uk.html"; links use the extensionless URL
+const pathname = Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "") || "/";
+const basePath = stripLang(pathname);
+// deep browse pages exist in English only, like the pages that say so themselves
+const translated = (Astro.props.translated ?? true) && isTranslated(basePath);
 const lang = translated ? getLang(Astro.params.lang) : (Astro.props.lang ?? "en");
 const m = t(lang);
 const u = (path: string) => localizePath(path, lang);
-// build.format "file" renders pathnames as "/index.html" or "/uk.html"; links use the extensionless URL
-const pathname = Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "") || "/";
+const footer = tInfo(lang).common.footer;
 const canonical = new URL(pathname, Astro.site);
-const basePath = stripLang(pathname);
 const alternates = translated ? locales.map((l) => ({ lang: l, href: new URL(localizePath(basePath, l), Astro.site) })) : [];
 const run = await getLatestRun();
 // what the latest check actually did, shown in the footer
@@ -125,7 +129,7 @@ const ogImage = new URL(shareImage.path, Astro.site);
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
             <span class="long">{m.sections.medicine}</span><span class="short">{m.sections.medicineShort}</span>
           </a>
-          <a class="tab info" href={infoUrl} aria-label={m.sections.info} aria-current={[infoUrl, ...articles.map((a) => a.href)].includes(pathname.replace(/(.)\/$/, "$1")) ? "page" : undefined}>
+          <a class="tab info" href={u(infoUrl)} aria-label={m.sections.info} aria-current={[infoUrl, ...articles.map((a) => a.href)].includes(basePath.replace(/(.)\/$/, "$1")) ? "page" : undefined}>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7.5v.01" /></svg>
             <span class="long">{m.sections.info}</span><span class="short">{m.sections.infoShort}</span>
           </a>
@@ -206,10 +210,10 @@ const ogImage = new URL(shareImage.path, Astro.site);
     <footer class="wrap site-footer">
       {lastCheck && <p>{lastCheck}</p>}
       <p>{m.footerNote}</p>
-      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={infoUrl}>Info</a> · <a href="/info/ai">Use with AI</a> · <a href="/llms.txt">llms.txt</a> · <a href="/info/privacy">Privacy</a> · <a href="/info/terms">Terms</a> · <a href="/info/cookies">Cookies</a> · <a href="mailto:support@workog.com">support@workog.com</a> · <button type="button" class="cookie-settings">{m.cookieSettings}</button></p>
+      <p><a href={u(reportsUrl)}>{m.reports.title}</a> · <a href={u(infoUrl)}>{m.sections.info}</a> · <a href={u("/info/ai")}>{footer.ai}</a> · <a href="/llms.txt">llms.txt</a> · <a href={u("/info/privacy")}>{footer.privacy}</a> · <a href={u("/info/terms")}>{footer.terms}</a> · <a href={u("/info/cookies")}>{footer.cookies}</a> · <a href="mailto:support@workog.com">support@workog.com</a> · <button type="button" class="cookie-settings">{m.cookieSettings}</button></p>
     </footer>
     <div class="cookie-notice" role="region" aria-label="Cookies" hidden>
-      <span>{m.cookieNotice} – <a href="/info/cookies">{m.cookieLink}</a></span>
+      <span>{m.cookieNotice} – <a href={u("/info/cookies")}>{m.cookieLink}</a></span>
       <span class="cookie-actions">
         <button type="button" data-consent="denied">{m.cookieNo}</button>
         <button type="button" data-consent="granted">{m.cookieOk}</button>

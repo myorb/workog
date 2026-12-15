@@ -8,12 +8,12 @@ import { countTags, getCompanies, getJobsWhere, getTagCounts } from "../../../..
 import { getRolePageCounts } from "../../../../lib/role-pages.ts";
 import { cities, getCountry } from "../../../../lib/places.ts";
 import { cityLinks, cityUrl, companyCityUrl, companyCounts, companyLinks, countryUrl, roleUrl, technologyLinks, technologyUrl } from "../../../../lib/links.ts";
-import { countryName, getLang, t, withLangs } from "../../../../lib/i18n.ts";
+import { countryName, getLang, t, englishOnly } from "../../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT, isThin } from "../../../../lib/constants.ts";
 
 export const getStaticPaths = (async () => {
   const counts = await countTags();
-  return withLangs(
+  return englishOnly(
     cities
       .filter((c) => counts.cities.has(c.slug))
       .map((city) => ({ params: { country: city.country, city: city.slug }, props: { city, country: getCountry(city.country)! } })),

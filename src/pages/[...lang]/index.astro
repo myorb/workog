@@ -81,8 +81,8 @@ const sections = [
 ];
 const [techSec, medSec] = sections;
 
-// the prompt a reader pastes into their AI app; the setup page is English only
-const aiSetup = "/info/ai";
+// the prompt a reader pastes into their AI app, and the setup page in the reader's language
+const aiSetup = localizePath("/info/ai", lang);
 const aiPrompt = s.ai.prompt(new URL("/mcp", Astro.site).href, new URL(aiSetup, Astro.site).href);
 ---
 

@@ -17,7 +17,7 @@ import { cities, countries } from "../lib/places.ts";
 import { technologies } from "../lib/technologies.ts";
 import { employmentTypes } from "../lib/employment.ts";
 import { RADII } from "../lib/geo.ts";
-import { countryName, getLang, localizePath, t } from "../lib/i18n.ts";
+import { countryName, getLang, localizePath, t, untranslatedPatterns } from "../lib/i18n.ts";
 
 interface Props {
   kind?: "tech" | "medicine";
@@ -80,6 +80,7 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
     id="job-filters"
     data-kind={kind}
     data-base={base}
+    data-untranslated={JSON.stringify(untranslatedPatterns)}
     data-remote-countries={remoteCountries.join(" ")}
     data-role-pages={rolePages.join(" ")}
     data-executive-remote={f.executiveRemote}
@@ -352,7 +353,9 @@ const levelOptions = levels.filter((slug) => med.levels.has(slug));
       e.preventDefault();
       if (medicine && !route().near) await loadCombos();
       const { path } = route();
-      if (path) location.href = d.base + path;
+      // deep pages exist in English only
+      const english = JSON.parse(d.untranslated).some((re) => new RegExp(re).test(path));
+      if (path) location.href = (english ? "" : d.base) + path;
     });
     // the browser may restore earlier choices on back navigation
     addEventListener("pageshow", () => {

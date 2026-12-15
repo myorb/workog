@@ -7,13 +7,13 @@ import { countTags, getJobsWhere, matches } from "../../../../../lib/jobs.ts";
 import { cities, getCountry } from "../../../../../lib/places.ts";
 import { technologies } from "../../../../../lib/technologies.ts";
 import { cityUrl, technologyUrl } from "../../../../../lib/links.ts";
-import { countryName, getLang, localizePath, t, withLangs } from "../../../../../lib/i18n.ts";
+import { countryName, getLang, localizePath, t, englishOnly } from "../../../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT, isThin } from "../../../../../lib/constants.ts";
 
 // Every technology for every city with jobs, so each combination has a stable URL even on days it is empty
 export const getStaticPaths = (async () => {
   const counts = await countTags();
-  return withLangs(
+  return englishOnly(
     technologies.flatMap((tech) =>
       cities
         .filter((c) => counts.cities.has(c.slug))

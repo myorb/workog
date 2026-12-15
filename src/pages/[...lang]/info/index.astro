@@ -1,22 +1,27 @@
 ---
-import Base from "../../layouts/Base.astro";
-import { articles } from "../../lib/articles.ts";
-import { formatDate } from "../../lib/format.ts";
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import { articles } from "../../../lib/articles.ts";
+import { formatDate } from "../../../lib/format.ts";
+import { getLang, localizePath, withLangs } from "../../../lib/i18n.ts";
+import { tInfo } from "../../../lib/messages/info/index.ts";
 
-// English only, like the articles it lists
-const title = "Info";
-const description = "Guides and news from Workog: how to search jobs with your AI assistant, where the data comes from, and what's new.";
+export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
+
+const lang = getLang(Astro.params.lang);
+const info = tInfo(lang);
+const i = info.index;
 ---
 
-<Base title={title} description={description} section="start" translated={false}>
+<Base title={i.title} description={i.description} section="start">
   <div class="wrap page">
-  <h1>{title}</h1>
-  <p class="muted lede">Guides and news from Workog.</p>
+  <h1>{i.title}</h1>
+  <p class="muted lede">{i.lede}</p>
 
   <ul class="cards">
     {articles.map((a) => (
       <li class="card">
-        <a href={a.href}>
+        <a href={localizePath(a.href, lang)}>
           <div class="pic" aria-hidden="true">
             {a.picture === "ai" && (
               <svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
@@ -80,10 +85,10 @@ const description = "Guides and news from Workog: how to search jobs with your A
             )}
           </div>
           <div class="body">
-            <p class="meta"><span class="tag">{a.tag}</span> <time datetime={a.date}>{formatDate(a.date, "en")}</time></p>
-            <h2>{a.title}</h2>
-            <p class="muted">{a.summary}</p>
-            <span class="more">Read more →</span>
+            <p class="meta"><span class="tag">{info.articles[a.key].tag}</span> <time datetime={a.date}>{formatDate(a.date, lang)}</time></p>
+            <h2>{info.articles[a.key].title}</h2>
+            <p class="muted">{info.articles[a.key].summary}</p>
+            <span class="more">{i.readMore}</span>
           </div>
         </a>
       </li>

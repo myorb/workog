@@ -8,12 +8,12 @@ import TagLinks from "../../../../components/TagLinks.astro";
 import { countMedicine, getHospitalIndex, getHospitalJobs } from "../../../../lib/jobs.ts";
 import { hospitalsUrl, hospitalUrl } from "../../../../lib/hospitals.ts";
 import { levelLinks, specialtyLinks, medicineCountryLinks, stateLinks } from "../../../../lib/links.ts";
-import { getLang, localizePath, t, withLangs } from "../../../../lib/i18n.ts";
+import { getLang, localizePath, t, englishOnly } from "../../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT } from "../../../../lib/constants.ts";
 
 export const getStaticPaths = (async () => {
   const { groups, hospitals } = await getHospitalIndex();
-  return withLangs([...groups, ...hospitals].map((h) => ({ params: { hospital: h.slug } })));
+  return englishOnly([...groups, ...hospitals].map((h) => ({ params: { hospital: h.slug } })));
 }) satisfies GetStaticPaths;
 
 const { hospital } = Astro.params;

@@ -24,12 +24,42 @@ export function withLangs<P extends { params: Record<string, string | undefined>
   );
 }
 
-// Job pages are English-only: their content comes from the career sites, and a copy per language would
-// multiply the build size
-const untranslated = /^\/jobs\//;
+/** Same params as `withLangs`, for the pages that exist in English only (see `untranslated`) */
+export function englishOnly<P extends { params: Record<string, string | undefined> }>(paths: P[]) {
+  return paths.map((path) => ({ ...path, params: { ...path.params, lang: undefined } }));
+}
+
+// Only hub pages are translated: the home and section pages, the top-level lists, and pages down to
+// country or German-state level. Everything deeper exists in English only, because a copy per language
+// of every page (about 16,000 each) outgrew what the static host can build and serve.
+// A page listed here must build its paths with `englishOnly`, not `withLangs`.
+const untranslated = [
+  // job pages: their content comes from the career sites
+  /^\/jobs\//,
+  // "page 2" and later of any list
+  /\/page\/\d+$/,
+  // one page per past day
+  /^\/analytics\/history\/.+/,
+  // a company's jobs narrowed by technology or city
+  /^\/companies\/[^/]+\/.+/,
+  // city pages
+  /^\/locations\/[^/]+\/.+/,
+  /^\/(management|marketing)\/(?!c-level\/|remote\/)[^/]+\/.+/,
+  /^\/technologies\/[^/]+\/[^/]+\/.+/,
+  /^\/medicine\/locations\/[^/]+\/.+/,
+  /^\/medicine\/specialties\/[^/]+\/[^/]+\/.+/,
+  // single hospitals, and career levels narrowed by specialty or place
+  /^\/medicine\/hospitals\/.+/,
+  /^\/medicine\/levels\/[^/]+\/.+/,
+];
+/** The patterns' sources, for scripts that build links in the browser */
+export const untranslatedPatterns = untranslated.map((re) => re.source);
+
+/** Whether the English path also exists under each language's prefix */
+export const isTranslated = (path: string) => !untranslated.some((re) => re.test(path));
 
 export function localizePath(path: string, lang: Lang): string {
-  if (lang === defaultLang || untranslated.test(path)) return path;
+  if (lang === defaultLang || !isTranslated(path)) return path;
   return path === "/" ? `/${lang}` : `/${lang}${path}`;
 }
 

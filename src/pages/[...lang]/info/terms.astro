@@ -1,0 +1,69 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { infoUrl } from "../../../lib/articles.ts";
+import { formatDate } from "../../../lib/format.ts";
+import { getLang, localizePath, t, withLangs } from "../../../lib/i18n.ts";
+import { tInfo } from "../../../lib/messages/info/index.ts";
+
+export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
+
+const lang = getLang(Astro.params.lang);
+const m = t(lang);
+const u = (path: string) => localizePath(path, lang);
+const i = tInfo(lang).terms;
+// Given to app directories (ChatGPT) as the terms of service URL, in English.
+const updated = "2026-12-08";
+const repo = "https://github.com/myorb/workog";
+const contact = { email: "support@workog.com", issues: `${repo}/issues` };
+---
+
+<Base title={i.title} description={i.description} section="start">
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: m.sections.info, href: infoUrl }]} current={i.title} />
+    <h1>{i.title}</h1>
+    <p class="muted byline">{m.lastUpdated} <time datetime={updated}>{formatDate(updated, lang)}</time></p>
+
+    <p class="lede" set:html={i.lede} />
+
+    <section>
+      <h2>{i.what.heading}</h2>
+      <p>{i.what.text}</p>
+    </section>
+
+    <section>
+      <h2>{i.information.heading}</h2>
+      <ul>{i.information.items.map((item) => <li>{item}</li>)}</ul>
+    </section>
+
+    <section>
+      <h2>{i.api.heading}</h2>
+      <ul>{i.api.items({ license: `${repo}/blob/main/LICENSE` }).map((item) => <li set:html={item} />)}</ul>
+    </section>
+
+    <section>
+      <h2>{i.warranty.heading}</h2>
+      <p>{i.warranty.text}</p>
+    </section>
+
+    <section>
+      <h2>{i.privacy.heading}</h2>
+      <p set:html={i.privacy.text({ privacy: u("/info/privacy") })} />
+    </section>
+
+    <section>
+      <h2>{i.changes.heading}</h2>
+      <p set:html={i.changes.text(contact)} />
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 760px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 36px; }
+  li { margin-bottom: 8px; }
+</style>

@@ -8,7 +8,7 @@ import Pager from "../../../../../../components/Pager.astro";
 import { getMedicineJobsWhere } from "../../../../../../lib/jobs.ts";
 import { type Area, areaFilter, areaName, GERMANY, getArea, medicineCountries, medicineLocationUrl, states } from "../../../../../../lib/medicine.ts";
 import { extraPages, pageCount, pageSlice } from "../../../../../../lib/pagination.ts";
-import { getLang, t, withLangs } from "../../../../../../lib/i18n.ts";
+import { getLang, t, englishOnly } from "../../../../../../lib/i18n.ts";
 
 export const getStaticPaths = (async () => {
   const paths = [];
@@ -17,7 +17,7 @@ export const getStaticPaths = (async () => {
     const jobs = await getMedicineJobsWhere(areaFilter(area));
     for (const page of extraPages(jobs.length)) paths.push({ params: { area: slug, page: String(page) }, props: { area, page } });
   }
-  return withLangs(paths);
+  return englishOnly(paths);
 }) satisfies GetStaticPaths;
 
 const { area, page } = Astro.props as { area: Area; page: number };

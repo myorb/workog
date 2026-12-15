@@ -1,0 +1,94 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { infoUrl } from "../../../lib/articles.ts";
+import { formatDate } from "../../../lib/format.ts";
+import { getLang, localizePath, t, withLangs } from "../../../lib/i18n.ts";
+import { tInfo } from "../../../lib/messages/info/index.ts";
+
+export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
+
+const lang = getLang(Astro.params.lang);
+const m = t(lang);
+const u = (path: string) => localizePath(path, lang);
+const i = tInfo(lang).cookies;
+// Linked from the cookie notice and the footer. Keep the table in step with what the site stores:
+// the consent script in src/layouts/Base.astro and src/scripts/sort-lists.ts.
+const updated = "2026-12-09";
+const repo = "https://github.com/myorb/workog";
+const title = m.cookieLink;
+const history = `${repo}/commits/main/src/pages/%5B...lang%5D/info/cookies.astro`;
+const open = `<button type="button" class="cookie-settings inline">${i.choice.openSettings}</button>`;
+---
+
+<Base title={title} description={i.description} section="start">
+  <div class="wrap page">
+    <Breadcrumbs trail={[{ name: m.sections.info, href: infoUrl }]} current={title} />
+    <h1>{title}</h1>
+    <p class="muted byline">{m.lastUpdated} <time datetime={updated}>{formatDate(updated, lang)}</time></p>
+
+    <p class="lede">{i.lede}</p>
+
+    <section>
+      <h2>{i.choice.heading}</h2>
+      <ul>
+        <li set:html={i.choice.accept} />
+        <li set:html={i.choice.decline} />
+        <li set:html={i.choice.change({ open })} />
+      </ul>
+    </section>
+
+    <section>
+      <h2>{i.necessary.heading}</h2>
+      <p>{i.necessary.text}</p>
+      <table>
+        <thead><tr><th scope="col">{i.table.name}</th><th scope="col">{i.table.type}</th><th scope="col">{i.table.whatFor}</th><th scope="col">{i.table.lasts}</th></tr></thead>
+        <tbody>
+          <tr><td><code>analytics-consent</code></td><td>{i.necessary.localStorage}</td><td>{i.necessary.consent}</td><td>{i.necessary.consentLasts}</td></tr>
+          <tr><td><code>list-sort</code></td><td>{i.necessary.cookie}</td><td>{i.necessary.sort}</td><td>{i.necessary.sortLasts}</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>{i.analytics.heading}</h2>
+      <p set:html={i.analytics.text({ privacy: "https://policies.google.com/privacy", cookies: "https://policies.google.com/technologies/cookies" })} />
+      <table>
+        <thead><tr><th scope="col">{i.table.name}</th><th scope="col">{i.table.setBy}</th><th scope="col">{i.table.whatFor}</th><th scope="col">{i.table.lasts}</th></tr></thead>
+        <tbody>
+          <tr><td><code>_ga</code></td><td>Google</td><td>{i.analytics.ga}</td><td>{i.analytics.lasts}</td></tr>
+          <tr><td><code>_ga_&lt;id&gt;</code></td><td>Google</td><td>{i.analytics.gaId}</td><td>{i.analytics.lasts}</td></tr>
+        </tbody>
+      </table>
+      <p>{i.analytics.after}</p>
+    </section>
+
+    <section>
+      <h2>{i.ads.heading}</h2>
+      <p>{i.ads.text}</p>
+    </section>
+
+    <section>
+      <h2>{i.changes.heading}</h2>
+      <p set:html={i.changes.text({ history, email: "support@workog.com", issues: `${repo}/issues` })} />
+    </section>
+
+    <p class="next" set:html={i.next({ privacy: u("/info/privacy"), terms: u("/info/terms") })} />
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: 8px; padding-bottom: 32px; }
+  .page > * { max-width: 760px; }
+  .byline { margin-top: -8px; font-size: 14px; }
+  .lede { font-size: 1.1rem; }
+  section { margin-top: 36px; }
+  li { margin-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); }
+  td:first-child { white-space: nowrap; }
+  .next { margin-top: 40px; padding: 14px 16px; border-left: 3px solid var(--accent); background: var(--surface); }
+  /* the button comes from the catalog text, so the scoped class does not reach it */
+  .page :global(.inline) { font: inherit; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; cursor: pointer; }
+</style>

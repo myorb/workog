@@ -7,13 +7,13 @@ import TagLinks from "../../../../../../components/TagLinks.astro";
 import { countMedicine, getMedicineCounts, getMedicineJobsWhere } from "../../../../../../lib/jobs.ts";
 import { areaFilter, areaName, getArea, levelUrl, medicineLocationUrl, specialtyUrl } from "../../../../../../lib/medicine.ts";
 import { levelLinks, specialtyCityKeys } from "../../../../../../lib/links.ts";
-import { getLang, localizePath, t, withLangs } from "../../../../../../lib/i18n.ts";
+import { getLang, localizePath, t, englishOnly } from "../../../../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT, isThin } from "../../../../../../lib/constants.ts";
 
 // A specialty in a city with a page of its own, only where it has jobs
 export const getStaticPaths = (async () => {
   const med = await getMedicineCounts();
-  return withLangs(
+  return englishOnly(
     specialtyCityKeys(med).map((key) => {
       const [specialty, area, city] = key.split("/") as [string, string, string];
       return { params: { specialty, area, city }, props: { name: med.cities.get(`${area}/${city}`)!.name } };

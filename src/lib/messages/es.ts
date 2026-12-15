@@ -182,10 +182,10 @@ export const es = {
       heading: "Pide a tu IA que encuentre el empleo",
       text: "Pega este prompt en Claude, ChatGPT, Cursor u otra app de IA. Se conecta a Workog y busca por ti entre todos los empleos abiertos. Gratis y sin cuenta.",
       prompt: (mcp: string, setup: string) =>
-        `Usa el servidor MCP de Workog (${mcp}) para ayudarme a encontrar empleo.\n\nSi aún no está conectado, conéctalo primero. Es gratis y no requiere iniciar sesión. Pasos de configuración para cada herramienta de IA (en inglés): ${setup}\n\nDespués pregúntame qué puesto, nivel y ubicación busco, busca entre los empleos abiertos y muéstrame las mejores opciones con enlaces para postularme.`,
+        `Usa el servidor MCP de Workog (${mcp}) para ayudarme a encontrar empleo.\n\nSi aún no está conectado, conéctalo primero. Es gratis y no requiere iniciar sesión. Pasos de configuración para cada herramienta de IA: ${setup}\n\nDespués pregúntame qué puesto, nivel y ubicación busco, busca entre los empleos abiertos y muéstrame las mejores opciones con enlaces para postularme.`,
       copy: "Copiar prompt",
       copied: "Copiado",
-      setup: "Configuración para cada app (en inglés) →",
+      setup: "Configuración para cada app →",
     },
   },
   medicine: {

@@ -7,7 +7,7 @@ import { getCompanies, getHistory, getSnapshots } from "../../../../lib/jobs.ts"
 import { snapshotLabels } from "../../../../lib/links.ts";
 import { addDays, dailyTotals, movers, type SnapshotDimension, snapshotOn } from "../../../../lib/analytics.ts";
 import { formatDate } from "../../../../lib/format.ts";
-import { getLang, localizePath, t, withLangs } from "../../../../lib/i18n.ts";
+import { getLang, localizePath, t, englishOnly } from "../../../../lib/i18n.ts";
 import { formatNumber } from "../../../../lib/locale.ts";
 
 const TOP = 10;
@@ -15,7 +15,7 @@ const MOVERS = 5;
 
 export const getStaticPaths = (async () => {
   const snapshots = await getSnapshots();
-  return withLangs(
+  return englishOnly(
     snapshots.map((snapshot, i) => ({
       params: { date: snapshot.date },
       props: {

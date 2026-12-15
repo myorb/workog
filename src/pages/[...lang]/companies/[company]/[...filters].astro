@@ -3,9 +3,9 @@
 import type { GetStaticPaths } from "astro";
 import RoleHub from "../../../../components/RoleHub.astro";
 import { companyPage, companyPagePaths } from "../../../../lib/company-pages.ts";
-import { getLang, withLangs } from "../../../../lib/i18n.ts";
+import { getLang, englishOnly } from "../../../../lib/i18n.ts";
 
-export const getStaticPaths = (async () => withLangs(await companyPagePaths())) satisfies GetStaticPaths;
+export const getStaticPaths = (async () => englishOnly(await companyPagePaths())) satisfies GetStaticPaths;
 
 const props = await companyPage(Astro.props, getLang(Astro.params.lang));
 ---

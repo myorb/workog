@@ -1,8 +1,18 @@
 ---
 import Base from "../layouts/Base.astro";
+import { defaultLang, locales } from "../lib/i18n.ts";
+
+const prefixes = locales.filter((l) => l !== defaultLang);
 ---
 
 <Base title="Page not found" description="This page does not exist." noindex translated={false}>
   <h1>Page not found</h1>
   <p>The job may have been removed. <a href="/">See the latest jobs</a> or <a href="/companies">browse by company</a>.</p>
 </Base>
+
+<!-- Deep pages exist in English only. A link to one under a language prefix, from before that
+     change or from a search engine, lands here and goes on to the English page. -->
+<script is:inline define:vars={{ prefixes }}>
+  const [, first, ...rest] = location.pathname.split("/");
+  if (prefixes.includes(first) && rest.join("")) location.replace("/" + rest.join("/") + location.search + location.hash);
+</script>

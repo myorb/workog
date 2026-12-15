@@ -4,10 +4,10 @@ import type { GetStaticPaths } from "astro";
 import NewJobs from "../../../../../components/NewJobs.astro";
 import { getNewMedicineJobs } from "../../../../../lib/jobs.ts";
 import { extraPages } from "../../../../../lib/pagination.ts";
-import { withLangs } from "../../../../../lib/i18n.ts";
+import { englishOnly } from "../../../../../lib/i18n.ts";
 
 export const getStaticPaths = (async () =>
-  withLangs(extraPages((await getNewMedicineJobs()).length).map((page) => ({ params: { page: String(page) }, props: { page } })))) satisfies GetStaticPaths;
+  englishOnly(extraPages((await getNewMedicineJobs()).length).map((page) => ({ params: { page: String(page) }, props: { page } })))) satisfies GetStaticPaths;
 
 const { page } = Astro.props;
 ---

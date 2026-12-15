@@ -8,7 +8,8 @@ import { extraPages, pageUrl } from "./pagination.ts";
 import { getMedicineComboCounts, medicineCityLinks, specialtyCityKeys } from "./links.ts";
 import { cityUrl, countryUrl, employmentUrl, remoteTechnologyUrl, remoteUrl, technologyUrl } from "./links.ts";
 import { getCity } from "./places.ts";
-import { locales, localizePath } from "./i18n.ts";
+import { articles, infoUrl } from "./articles.ts";
+import { isTranslated, locales, localizePath } from "./i18n.ts";
 import { isThin } from "./constants.ts";
 
 export interface SitemapEntry {
@@ -34,6 +35,7 @@ const URLS_PER_SITEMAP = 10_000;
 export async function getSitemapEntries(): Promise<SitemapEntry[]> {
   const jobs = await getOpenJobs();
   const paths = new Set(["/", "/tech", "/companies", "/locations", "/technologies", "/employment", "/analytics"]);
+  for (const path of [infoUrl, ...articles.map((a) => a.href), "/info/privacy", "/info/terms", "/info/cookies"]) paths.add(path);
 
   for (const company of await getCompanies()) {
     const base = `/companies/${company.key}`;
@@ -116,14 +118,15 @@ export async function getSitemapEntries(): Promise<SitemapEntry[]> {
 }
 
 /**
- * The sitemap files behind /sitemap.xml: browse pages in every language, each
- * listing its translations as hreflang alternates, then the English-only job pages.
+ * The sitemap files behind /sitemap.xml: translated browse pages in every language,
+ * each listing its translations as hreflang alternates, then the English-only browse and job pages.
  */
 export async function getSitemaps(): Promise<Sitemap[]> {
   const entries = await getSitemapEntries();
   const pages = entries
     .filter((e) => !e.path.startsWith("/jobs/"))
     .flatMap((e) => {
+      if (!isTranslated(e.path)) return [e];
       const alternates = locales.map((lang) => ({ lang, path: localizePath(e.path, lang) }));
       return alternates.map(({ path }) => ({ ...e, path, alternates }));
     });
