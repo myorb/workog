@@ -929,7 +929,7 @@
     "postedAt": "2026-12-09T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-13T05:03:48.795Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-15T05:04:05.133Z",
     "source": "workday"
   },
   {
@@ -1830,6 +1830,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Systems-Engineer--L3-and-L4---Autonomous-Driving_JR2013922",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -2117,7 +2119,7 @@
     "postedAt": "2026-11-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-13T05:03:48.795Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-15T05:04:05.133Z",
     "source": "workday"
   },
   {
@@ -2268,6 +2270,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Board-Design-Engineer--NVLINK_JR2015270",
     "postedAt": "2026-10-08T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -3049,7 +3053,7 @@
     "postedAt": "2026-12-12T00:00:00.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "lastSeenAt": "2026-12-13T05:03:48.795Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-15T05:04:05.133Z",
     "source": "workday"
   },
   {
@@ -3536,6 +3540,23 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2018707",
+    "slug": "nvidia-ai-workload-and-networking-research-architect-jr2018707",
+    "company": "nvidia",
+    "title": "AI Workload and Networking Research Architect",
+    "locations": [
+      "Israel, Yokneam",
+      "Israel, Tel Aviv"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>NVIDIA is building the world’s most advanced AI computing platforms, powering breakthroughs in generative AI, large language models, and scientific discovery. Our accelerated computing technologies enable researchers, engineers, and enterprises to push the boundaries of what is possible with artificial intelligence.</p><p>We are seeking an AI Workload &amp; Networking Architect to join the Networking Research Group and help bridge the gap between cutting-edge AI workloads and the data center infrastructure that powers them. In this role, you will work at the intersection of AI applications, distributed systems, networking hardware, and software architecture. You will join a focused team of multidisciplinary engineers driving AI workload optimization through deep application understanding, network analysis, and end-to-end systems thinking. Your insights will directly shape NVIDIA products across the full stack - from applications and software libraries to hardware architecture and physical design.</p><p><b>What You’ll Be Doing:</b></p><ul><li><p>Model the performance of complex AI workloads to identify bottlenecks and recommend system-level optimizations.</p></li><li><p>Analyze state-of-the-art AI models, distributed training techniques, and inference workloads to understand their infrastructure requirements.</p></li><li><p>Translate research insights and workload behavior into actionable software, hardware, and networking architecture requirements.</p></li><li><p>Partner with architecture, software, and product teams to influence future NVIDIA networking and AI infrastructure roadmaps.</p></li><li><p>Rapidly learn new AI domains, including LLMs, generative models, multimodal systems, and emerging AI workloads, and distill key findings for technical teams.</p></li><li><p>Drive architectural innovation by applying deep workload analysis to real-world deep learning systems.</p></li><li><p>Build models, simulations, and analytical tools to evaluate trade-offs across compute, memory, storage, and network behavior.</p></li></ul><p><b>What we need to see:</b></p><ul><li><p>M.Sc. or Ph.D. in Computer Science, Computer Engineering, Electrical Engineering, or equivalent experience.</p></li><li><p>3+ years of relevant industry or research experience.</p></li><li><p>Strong machine learning or data science background, with hands-on experience in LLMs, generative AI, or deep learning systems.</p></li><li><p>Strong systems-level thinking, with the ability to estimate end-to-end requirements across the AI stack.</p></li><li><p>Proven ability to translate research findings and product requirements into clear software and hardware specifications.</p></li><li><p>Excellent research skills, including the ability to digest academic papers, self-learn new domains, and independently test hypotheses.</p></li><li><p>Advanced Python programming skills for performance modeling, data analysis, and prototyping.</p></li><li><p>Excellent communication skills, with the ability to present complex technical findings clearly and confidently.</p></li><li><p>Pragmatic and impact-driven approach: detail-oriented, but able to prioritize the most critical issues.</p></li></ul><p><b>Ways to Stand Out from the crowd:</b></p><ul><li><p>Deep understanding of data center infrastructure, network topologies, and communication protocols.</p></li><li><p>Experience with distributed training, distributed inference, or large-scale AI serving systems.</p></li><li><p>Knowledge of AI performance metrics and the impact of different deployment strategies.</p></li><li><p>Experience extrapolating academic research into tangible software, hardware, or architecture requirements.</p></li><li><p>Familiarity with GPU clusters, collective communication, storage systems, or AI networking bottlenecks. Track record of leading complex, multidisciplinary research projects with measurable production impact.</p></li></ul><p>NVIDIA has some of the most forward-thinking and talented people in the world working with us. If you are an autonomous researcher passionate about connecting AI applications with the infrastructure that powers them, we would like to hear from you.</p><p>NVIDIA is committed to fostering a diverse work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/AI-Workload-and-Networking-Research-Architect_JR2018707",
+    "postedAt": "2026-12-14T00:00:00.000Z",
+    "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2018839",
     "slug": "nvidia-principal-system-software-engineer-av-platform-jr2018839",
     "company": "nvidia",
@@ -3601,7 +3622,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-13T05:03:48.795Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-15T05:04:05.133Z",
     "source": "workday"
   },
   {
@@ -4154,6 +4175,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--World-Model-Systems-Engineering---Autonomous-Vehicles_JR2020021",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -4385,6 +4408,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer--Accelerated-Kubernetes-Performance-and-Scale---DGX-Cloud_JR2020524-1",
     "postedAt": "2026-12-09T00:00:00.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -5117,7 +5142,7 @@
     "postedAt": "2026-08-09T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-13T05:03:48.795Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-15T05:04:05.133Z",
     "source": "workday"
   },
   {
@@ -5557,6 +5582,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Deep-Learning-Sofware-Infrastructure-Engineer_JR2022034",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -6114,6 +6141,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-PCB-Layout-Engineer_JR2022809",
     "postedAt": "2026-08-11T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -6735,6 +6764,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Engineering---Autonomous-Vehicles_JR2023529",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7116,6 +7147,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/System-Level-Product-Engineer--RDSS-Intern-_JR2024119",
     "postedAt": "2026-10-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7746,6 +7779,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Software-Engineering-Manager--Agentic-Transformation-for-Graphics-Systems_JR2024865",
     "postedAt": "2026-12-03T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -10177,6 +10212,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Hardware-Validation-Engineer_JR2027271",
     "postedAt": "2026-12-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-09T05:03:23.512Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -10948,6 +10985,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Perception-Software-Engineer_JR2027873",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -11460,6 +11499,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Engineer---AI-Solutions_JR2028393-1",
     "postedAt": "2026-10-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -11545,6 +11586,22 @@
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-04T05:03:29.064Z",
     "closedAt": "2026-12-06T05:03:12.650Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2028465",
+    "slug": "nvidia-senior-software-test-development-engineer-jr2028465",
+    "company": "nvidia",
+    "title": "Senior Software Test Development Engineer",
+    "locations": [
+      "India, Pune"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>Do you enjoy working with 'Autonomous Systems of Automated Driving'? If so, we are looking for hardworking engineer passionate about Automotive Software quality to join the Automotive QA group. This position will be part of a dynamic crew that test and maintains the quality of complex heterogeneous computing systems that power state of the art automotive products used in self-driving cars. As a Senior Test Development Engineer, you will develop and execute exploratory and automated tests to ensure self-driving car SW/HW stack meet high standards of quality. As a member of this core team, you will be working with highly competitive and motivated engineers. This role will also require to frequently get along with module leads &amp; release managers. Join us at forefront of this ground-breaking autonomous vehicle revolution. You can read more about it here :<a href=\"https://www.nvidia.com/en-au/self-driving-cars/\"> <u>https://www.nvidia.com/en-au/self-driving-cars/</u></a><br /></p><p><b>What you'll be doing:</b></p><ul><li>Lead requirements elicitation and develop test strategies, specifications, and plans for vehicle-level requirements following STLC.</li><li>Execute daily ADAS validation on simulation platforms, covering nominal, safety, fault-injection, and performance scenarios.</li><li>Own failure triage and prioritization, issue tracking, stakeholder communication, and closure of critical issues.</li><li>Lead regression bisection using source history, failure patterns, signals, and code analysis to identify culprit CLs, including multi-change regressions.</li><li>Present top-bug analysis to cross-functional teams and publish statistical quality reports.</li><li>Apply agentic AI workflows for evidence correlation, pattern detection, failure summaries, and investigation guidance to improve triage efficiency and triage automation. </li></ul><p><b>What we need to see:</b></p><ul><li>B.Tech. or equivalent in a relevant engineering field, with 5–8 years of automotive software testing and validation experience in ADAS.</li><li>Proficiency in Linux and/or QNX, HIL/SIL, simulation-based testing, and root-cause analysis using signals, logs, traces, and metrics.</li><li>Advanced Python skills for analysis, visualization, debugging, validation automation, failure classification, and reporting.</li><li>Understanding of L2++/L3/L4 driving features and autonomous driving modules, including perception, fusion, localization, planning, and HD maps.</li><li>Demonstrated use of agentic AI tools, such as Cursor, Codex, and Claude,</li><li>Strong analytical and teamwork skills.<br /></li></ul><p><b>Ways to stand out from the crowd:</b></p><ul><li>Experience applying AI agents or LLM-based workflows to log analysis, evidence correlation, failure classification, automated bisection, or root-cause investigation.</li><li>Familiarity with GitLab CI, Jenkins, Linux, Docker, Kubernetes, cloud platforms, and large-scale simulation infrastructure.</li><li>Working knowledge of Automotive SPICE (ASPICE) processes and Functional Safety (ISO 26262) requirements, with their application in ADAS software verification and validation. </li><li>Good understanding of ADAS regulatory standards and consumer safety assessment protocols, including Euro NCAP, UNECE DCAS, GSR, and applicable UNECE homologation regulations. </li><li>Any certification course on Machine learning / Self-driving car.<br /></li></ul><p>We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, sex, gender, gender expression, sexual orientation, age, marital status, veteran status, or disability status. We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment.</p><br /><p>With competitive salaries and a generous benefits package, we are widely considered to be one of the world’s most desirable technology employers. We have some of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our best-in-class engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you.</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Software-Test-Development-Engineer_JR2028465",
+    "postedAt": "2026-12-14T00:00:00.000Z",
+    "firstSeenAt": "2026-12-15T05:04:05.133Z",
     "source": "workday"
   },
   {
@@ -11846,7 +11903,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-13T05:03:48.795Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-15T05:04:05.133Z",
     "source": "workday"
   },
   {
@@ -14203,6 +14260,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Technical-Support-Engineer---Slurm_JR2030323",
     "postedAt": "2026-11-20T00:00:00.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
+    "lastSeenAt": "2026-12-14T05:03:52.262Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -15089,6 +15148,23 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Design-Engineer--LDE---New-College-Grad-2027_JR2031034",
     "postedAt": "2026-12-11T00:00:00.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2031041",
+    "slug": "nvidia-software-engineer-doca-services-performance-jr2031041",
+    "company": "nvidia",
+    "title": "Software Engineer, DOCA Services Performance",
+    "locations": [
+      "Palestine, Rawabi",
+      "Palestine, Nablus"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p>NVIDIA has transformed computer graphics, PC gaming, and accelerated computing for over 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU and DPU act as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an employee, you will be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Join the team and see how you can make a lasting impact on the world.</p><br /><p>The NVIDIA DOCA™ SDK enables developers to rapidly build applications and services on top of NVIDIA® BlueField® data processing units (DPUs), using industry-standard APIs. With DOCA, developers can deliver breakthrough networking, security, and storage performance by harnessing the power of NVIDIA's DPUs.</p><br /><p><b>What you’ll be doing:</b></p><ul><li>Develop and maintain test automation frameworks and scripts using Python to ensure the reliability, functionality, and quality of the DOCA™ SDK.</li><li>Design, implement, and maintain CI/CD pipelines and automated test workflows to integrate verification into the development lifecycle.</li><li>Build and manage test environments and infrastructure (labs, containers, VMs, configuration) to support large‑scale, automated performance and regression testing.</li><li>Perform functional, integration, system, and regression testing of software applications and networking protocols, including performance and scalability verification.</li><li>Identify, analyze, and report software defects, inconsistencies, and other quality issues, and drive them to resolution with development teams.</li><li>Monitor and troubleshoot build, test, and deployment issues across automation and lab systems, working closely with developers and DevOps/SRE teams.</li><li>Participate in code reviews and test plan reviews, suggesting ideas to improve the quality, maintainability, and observability of both product and test code.</li><li>Continuously supervise and evaluate the efficiency of test and delivery processes and methodologies, recommending and implementing improvements and further automation where necessary.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>Bachelor’s or Master’s degree or equivalent experience in Computer Science, Software Engineering, or a related field.</li><li>2+ years of experience as a software engineer or software verification engineer, with a focus on building sophisticated software systems and test automation.</li><li>Strong experience with Linux environments, including scripting and basic system and networking troubleshooting.</li><li>Knowledge and practical experience in software design and architecture principles, with an emphasis on testability and automation.</li><li>Proficiency in programming languages such as Python, C++ or similar.</li><li>Excellent understanding of data structures and OOP.</li><li>Familiarity with CI/CD and DevOps concepts (source control, code review, build systems, automated testing, deployments).</li><li>Excellent problem‑solving skills and the ability to take on complex technical challenges end‑to‑end (from test design through automation and environment).</li><li>Effective communication skills, creative, motivated, and driven worker.</li><li>Basic knowledge of networking.</li></ul><br /><p><b>Ways to stand out from the crowd</b>:</p><ul><li>Knowledge in one or more of the following networking areas: Ethernet, VLANs, TCP/UDP/IP, QoS, L2–L3 protocols.</li><li>Background with networking applications and protocols, especially in high‑performance or low‑latency environments.</li><li>Hands‑on experience with CI methodology and tools (e.g., Git, Gerrit, Jenkins, GitLab CI, or similar) and integrating automated tests into pipelines.</li><li>Experience with DevOps tooling and practices, such as containerization (Docker, Kubernetes), infrastructure‑as‑code (e.g., Ansible, Terraform), and monitoring/logging of test or lab systems.</li><li>Experience designing and executing large‑scale performance, scalability, or reliability test suites with knowledge of design patterns.</li></ul><br /><p>We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, perform essential job functions, and receive other benefits and privileges of employment. Please contact us to request an accommodation.</p><br /><p>NVIDIA is committed to fostering a diverse work environment and is proud to be an equal-opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Palestine-Rawabi/Software-Engineer--DOCA-Services-Performance_JR2031041",
+    "postedAt": "2026-12-14T00:00:00.000Z",
+    "firstSeenAt": "2026-12-15T05:04:05.133Z",
     "source": "workday"
   },
   {
