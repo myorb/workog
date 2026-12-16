@@ -96,6 +96,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/3169564/regional-environmental-engineer-dcc-communities",
     "postedAt": "2026-01-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -239,6 +241,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/3185063/sr-payroll-analyst",
     "postedAt": "2026-02-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -402,7 +406,7 @@
     "postedAt": "2026-03-12T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -1264,25 +1268,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10436819",
-    "slug": "amazon-area-manager-grocery-fulfillment-center-10436819",
-    "company": "amazon",
-    "title": "Area Manager, Grocery Fulfillment Center",
-    "locations": [
-      "Indianapolis, IN, United States"
-    ],
-    "remote": false,
-    "department": "Fulfillment & Operations Management",
-    "category": "operations",
-    "descriptionHtml": "<p>We are looking for motivated, customer-focused individuals who want to join our team as an Area Manager. In this role, you will lead a team of hourly employees and will be responsible for engaging your team during their shifts to maintain the highest levels of safety, quality, attendance, and performance. You will also play a key part in maintaining our customer expectations to ensure customer orders are delivered at the right time, to the right location.<br /><br />Key job responsibilities<br />-<br />Support, mentor, and motivate your team<br />-<br />Manage safety, quality, productivity, and customer delivery promises<br />-<br /> Collaborate with all support teams including Safety, Ops Integration, Loss Prevention and Human Resources to develop plans to meet business objectives<br />-<br />Lift up to 49 pounds, stand and walk during shifts lasting up to 12 hours, and frequently push, pull, squat, bend, and reach, as well as continuously climb and descend stairs<br />-<br />Work in an environment where the noise level varies and is subject to variable temperatures and weather (delivery stations include outside loading departments, and grocery locations include refrigerated environments)<br />-<br />Work a flexible schedule (weekends and/or overnight shifts)<br /> <br />         <br /><br />About the team<br />Grocery Fulfillment Centers are facilities that house Amazon's selection of fresh food and other specialty products. These multi-temperature facilities support our same-day delivery service. At our fulfilment centers, you'll focus on safety in all stocking and sorting tasks, while helping to develop best practices. Your contributions will enhance your sites operations and could potentially improve processes across our entire network. Join us and help shape the future of grocery!</p><h3>Basic qualifications</h3><p>- 1+ years of employee and performance management experience<br />- Bachelor's degree or equivalent, or 2+ years of Amazon (blue badge/FTE) experience</p><h3>Preferred qualifications</h3><p>- Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays<br />- Can push and pull wheeled dollies loaded with products up to 100 pounds during shifts<br />- 1+ years of performance metrics, process improvement or lean techniques experience<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, IN, Indianapolis - 65,200.00 - 75,000.00 USD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10436819/area-manager-grocery-fulfillment-center",
-    "postedAt": "2026-06-02T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "closedAt": "2026-12-01T05:04:14.045Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10436914",
     "slug": "amazon-senior-applied-scientist-amazon-robotics-vulcan-10436914",
     "company": "amazon",
@@ -1675,6 +1660,30 @@
     "source": "amazon"
   },
   {
+    "id": "amazon:10455496",
+    "slug": "amazon-principal-modem-systems-architect-10455496",
+    "company": "amazon",
+    "title": "Principal Modem Systems Architect",
+    "locations": [
+      "Redmond, WA, United States",
+      "San Diego, CA, United States"
+    ],
+    "remote": false,
+    "department": "Hardware Development",
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 220000,
+      "max": 290700,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Amazon Leo is an initiative to launch a constellation of Low Earth Orbit satellites that will provide low-latency, high-speed broadband connectivity to unserved and underserved communities around the world.<br /><br />Come work at Amazon!<br /><br />The Role: <br /><br />Technical lead of the team defining the wireless modem of Project Kuiper’s broadband wireless system from customer end points to terrestrial gateways via Low Earth Orbit satellites. This is a unique opportunity to define a wireless solution with few legacy constraints. The team works with customer requirements and wireless implementation teams to define a modem solution that optimizes spectrum efficiency, ability to support diverse set of customer link requirements / environments, minimizes BER / packet retries, and support for flexible MAC architecture.<br /><br />In this role you will: <br /> - Work within a team and take responsibility for high bandwidth wireless system architecture <br /> - Create documentation defining modem block’s function, interfaces, and implementation requirements  <br /> - Drive trade-off analyst / simulation to benefit customer experience and optimization of resources (costs, power, spectrum)<br /> - Work closely with implementation teams to verify the design, evaluate expected system level performance and provide quick feedback on potential improvements<br /><br /> <br />  <br /><br />Key job responsibilities<br />Export Control Requirement:<br />Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum. </p><h3>Basic qualifications</h3><p> - Bachelor's degree in Electrical Engineering, related discipline, or equivalent experience <br /> - Experience in wireless system design and architecture, system integration, RF system analysis <br /> - Experience with current and upcoming RF standards in cellular (4G/5G), WiMAX, 802.11ad, microwave backhaul, DVB-S2 / DVB-C, OR similar broadband wireless standards <br />  </p><h3>Preferred qualifications</h3><p> - Master’s / PhD degree in Electrical Engineering or Communications Systems <br /> - Good analytical, problem solving and communication skills <br /> - Experience with development of a new wireless communications system<br /> - Experience with design and implementation of APSK or OFDM based modems<br /> - Experience with communication theory, OFDM, MIMO, Digital/Wireless Communication Systems and RF engineering <br /><br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, CA, San Diego - 220,000.00 - 290,700.00 USD annually<br />USA, WA, Redmond - 220,000.00 - 290,700.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10455496/principal-modem-systems-architect",
+    "postedAt": "2026-06-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
     "id": "amazon:10457227",
     "slug": "amazon-sr-optical-network-engineer-inter-satellite-link-avionics-10457227",
     "company": "amazon",
@@ -2016,6 +2025,7 @@
     "company": "amazon",
     "title": "Principal Product Manager - Technical, Alexa Connections",
     "locations": [
+      "BELLEVUE, WA, United States",
       "Sunnyvale, CA, United States",
       "Seattle, WA, United States",
       "Irvine, CA, United States"
@@ -3111,6 +3121,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10497999/communications-principal-policy-communications-and-external-affairs",
     "postedAt": "2026-08-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -3256,7 +3268,8 @@
     "company": "amazon",
     "title": "Operations Manager, AMXL JP",
     "locations": [
-      "Nagoya, 23, Japan"
+      "Nagoya, 23, Japan",
+      "Tokyo, 13, Japan"
     ],
     "remote": false,
     "department": "Project/Program/Product Management--Non-Tech",
@@ -3421,6 +3434,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10503777/senior-software-development-engineer-building-connectivity-service-automation",
     "postedAt": "2026-08-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -3915,7 +3930,7 @@
     "postedAt": "2026-08-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -4185,6 +4200,7 @@
     "company": "amazon",
     "title": "Sr. Worldwide Specialist - AI Inference, Data & AI GTM, Data & AI GTM",
     "locations": [
+      "Jersey City, NJ, United States",
       "Austin, TX, United States",
       "Bellevue, WA, United States",
       "Santa Clara, CA, United States",
@@ -4560,25 +4576,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10529728/inv-expert-osint-socmint-wwoi",
     "postedAt": "2026-09-04T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10529926",
-    "slug": "amazon-sr-technical-account-manager-enterprise-support-menat-10529926",
-    "company": "amazon",
-    "title": "Sr. Technical Account Manager, Enterprise Support - MENAT",
-    "locations": [
-      "Dubai, United Arab Emirates"
-    ],
-    "remote": false,
-    "department": "Operations, IT, & Support Engineering",
-    "category": "sales",
-    "descriptionHtml": "<p>AWS Applied AI Solutions (AAIS) is building toward a future where every business innovates with Amazon AI teammates. To get there, we build AI solutions that improve human capabilities and transform entire business functions. We create end-to-end products that surprise and delight out-of-the-box, making complex things easy and hard things possible, with no cloud experience required. We start with customers who embrace the future and build bridges to meet the rest where they are. We pursue ambitious opportunities with conviction, and we are looking for builders who share that mindset.\r<br />\r<br />Would you like to join one of the fastest-growing organizations within Amazon Web Services (AWS)? At AWS Enterprise Support we're looking for a Sr. Technical Account Manager (TAM) to influence the largest enterprises in the world to gain the best value and service from AWS. In the role you will support our customers' creative and transformative spirit of innovation across technology areas such as Compute, Storage, Database, Big Data, AI/ML, Networking, Serverless, and more. You will have the opportunity to be the technical leader to large enterprises while being their advocate and 'voice of the customer' to AWS product teams.\r<br />\r<br />As a Senior TAM you will craft and execute technical cloud strategies to drive customers adoption and use of AWS services. Your technical acumen and customer-facing skills will enable you to effectively represent AWS at our customer, and drive discussions with senior leadership regarding operational excellence cloud maturity support and risk management.\r<br />\r<br />You will provide advocacy and strategic technical guidance to plan and build solutions using best practices and proactively keep the customers AWS environments operationally healthy. The close relationships developed with your customers will allow you to understand their business/operational needs and technical challenges and help them achieve the greatest value from AWS.\r<br />\r<br />The TAM is the centerpiece of value to our Enterprise Support customers. If you wish to be at the forefront of innovation come join us!<br /><br />Key job responsibilities<br />• You'll build solutions provide technical guidance and advocate for the customer * Ensure AWS environments remain operationally healthy whilst reducing cost and complexity * Develop trusting relationships with customers understanding their business needs and technical challenges * Using your technical acumen and customer obsession you'll drive technical discussions regarding incidents trade-offs and risk management * Consult with a range of partners from developers through to C-suite executives * Collaborate with AWS Solutions Architects Business Developers Professional Services Consultants and Sales Account Managers * With a bias for action you'll proactively find opportunities for customers to gain additional value from AWS * Provide detailed reviews of service disruptions monthly and quarterly metrics detailed pre-launch planning * Solve a variety of problems across different customers as they migrate their workloads to the cloud<br /><br />About the team<br />Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn't followed a traditional path, or includes alternative experiences, don't let it stop you from applying.\r<br />\r<br />Amazon Web Services (AWS) is the world's most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that's why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.\r<br />\r<br />We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why flexible work hours and arrangements are part of our culture. When we feel supported in the workplace and at home, there's nothing we can't achieve in the cloud.\r<br />\r<br />Here at AWS, it's in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity and AmazeCon conferences, inspire us to never stop embracing our uniqueness.\r<br />\r<br />We're continuously raising our performance bar as we strive to become Earth's Best Employer. That's why you'll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.</p><h3>Basic qualifications</h3><p>- 10+ years of experience in technical roles involving distributed systems, cloud architecture, software development, infrastructure/platform engineering, Data &amp; Analytics, or AI / ML.<br />- Experience in a customer-facing technical role such as technical account manager, solutions architect, consultant, or support engineer<br />- Experience with operational parameters and troubleshooting for a combination of the following: compute, storage, networking, databases, AI/ML, containers, DevOps, big data and analytics, security<br />- Demonstrated ability to drive technical discussions and communicate effectively with both engineering teams and executive stakeholders</p><h3>Preferred qualifications</h3><p>- Knowledge of distributed systems design and implementation or equivalent<br />- Knowledge of large scale automation and workflow management or equivalent Professional experience with AWS services or equivalent cloud platforms (Azure, GCP)<br />- Experience with AI/ML workloads including foundation models, inference infrastructure, agentic systems, accelerated compute (GPU, custom silicon), or MLOps<br />- Experience with container orchestration (EKS, ECS, Kubernetes), serverless architectures, and infrastructure as code (Terraform, CloudFormation, CDK)<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10529926/sr-technical-account-manager-enterprise-support-menat",
-    "postedAt": "2026-09-04T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "closedAt": "2026-12-01T05:04:14.045Z",
     "source": "amazon"
   },
   {
@@ -5981,7 +5978,7 @@
     "postedAt": "2026-09-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -6990,6 +6987,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10571615/learning-business-partner-fulfillment-center-l-d",
     "postedAt": "2026-10-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -7261,25 +7260,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10576074",
-    "slug": "amazon-analytics-manager-amazon-news-10576074",
-    "company": "amazon",
-    "title": "Analytics Manager, Amazon News",
-    "locations": [
-      "New York, NY, United States"
-    ],
-    "remote": false,
-    "department": "Project/Program/Product Management--Non-Tech",
-    "category": "data",
-    "descriptionHtml": "<p>Amazon is hiring an experienced Analytics Manager for the Amazon News website (AboutAmazon.com) and email newsletter program. As an Analytics Manager you will be responsible for analyzing content and channel performance to unlock insights that drive strategic business decisions. <br /><br />You will analyze performance and identify key metrics, support content creation, and make data-driven recommendations that help shape our editorial strategy. This role requires deep analytics knowledge, critical thinking and problem solving skills, understanding of website and email content strategies, and the ability to work cross-functionally with editorial, communications, and technical teams across a global organization. This person must also be able to partner with business leaders and be able to develop tactics to drive business goals, engagement, and reach. The ideal candidate is analytical, curious about AI, an effective storyteller, and thinks about content first — diving into data to identify content opportunities and translating insights into actionable editorial guidance.<br /><br />This role is part of the Amazon News team, which sits within Amazon’s Communications &amp; Corporate Responsibility org. Amazon News serves as the first and most trusted source of news and information about Amazon for external audiences. We help customers understand what Amazon is doing globally — from fostering a great workplace and driving innovation to supporting small business and sustainability. We tell the larger story of who Amazon is through compelling content on AboutAmazon.com and our off-platform distribution channels such as our email newsletter.<br /><br />This is an individual contributor role based in New York, NY.<br /><br />Key job responsibilities<br />•\tOwn the reporting for the global Amazon News website and Amazon News email newsletter program. <br />•\tDevelop weekly, monthly, and ad-hoc reports for Amazon News, including key performance metrics and insights tailored for leadership, peer teams, and communications partners.<br />•\tDevelop quarterly deep-dive reports for vertical specific content.<br />•\tTranslate key business questions related to audience, content, or channel into research and analysis, defining the sets of data required for each project. <br />•\tCounsel editorial team on how to tell a story with data and which metrics to prioritize.<br />•\tWork closely with editorial teams to develop and implement initiatives that maximize organic engagement for both new and evergreen stories.<br />•\tUse AI tools to accelerate and scale analytics work, such as building and automating dashboards, reporting, and other data workflows.<br />•\tPartner with technical leads to develop data products, improve reporting infrastructure, and implement analytics fixes to make data self-serve and scalable. <br />•\tSupport team’s goal setting and tracking program by tracking team progress towards goals and advising on KPIs that will most effectively and accurately measure the impact of content and channels.<br />•\tWork cross-functionally with other analytics, reporting, and research teams to develop and share best practices and learnings, define and refine benchmarks, and develop best-in-class insights.  <br />•\tPartner with cross-functional stakeholders to implement scalable solutions, including data pipelines and data lake integrations, based on data insights from multiple sources and across multiple channels.  <br />•\tBe resourceful and creative to overcome obstacles and turn challenges into opportunities.<br />•\tStay current on industry trends, competitor techniques, AI developments, and best practices across data analytics.<br /><br /><br />About the team<br />Our team is focused on building products that make a meaningful difference for customers at Amazon scale. We operate in a collaborative, fast-paced environment where every team member has a voice in shaping what we build next. We believe great products come from staying close to customers, asking hard questions, and iterating quickly. As we look ahead, we are investing in new capabilities and experiences that will define how customers engage with Amazon, and we are looking for a product manager who is ready to help lead that charge.</p><h3>Basic qualifications</h3><p>- 4+ years of data analysis experience<br />- 4+ years of Excel (including VBA, pivot tables, array functions, power pivots, etc.) and data visualization tools such as Tableau experience<br />- Experience working cross-functionally with tech and non-tech teams<br />- Experience building, executing and scaling cross-functional programs or marketing campaigns from concept to completion<br />- Bachelor’s degree in Statistics, Computer Science, Communications or Marketing, or equivalent years of experience.<br />- 4+ years of experience in marketing, journalism, or related fields.<br />- 4+ years of experience with analytics tools, such as Adobe Analytics or Google Analytics.<br />- 4+ years of experience of building data reports and communicating results to stakeholders.<br />- 2+ years of experience with SEO tools, such as Google Search Console and SEMRush.</p><h3>Preferred qualifications</h3><p>- Experience working within a global company, with multi-country responsibilities<br />- Experience working in data within a journalism or media organization, with a strong track record of using analytics insights to shape and optimize editorial content.<br />- Demonstrated fluency with AI tools to accelerate analysis, reporting, and day-to-day work — with sound judgment about where AI adds value and where it does not.<br />- Experience with Generative Engine Optimization (GEO) tools (e.g. Profound, ScrunchAI, Writesonic) — including tracking and optimizing content visibility in AI-powered tools and LLMs.<br />- Proven track record assuming ownership, moving quickly to implement ideas, and delivering results and in a fast-paced online environment.<br />- Excellent verbal and written communication skills.<br />- Excellent story judgment and interest in storytelling.<br />- Innate curiosity and ability to take ownership of projects and work independently.<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, NY, New York - 127,900.00 - 179,600.00 USD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10576074/analytics-manager-amazon-news",
-    "postedAt": "2026-10-12T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "closedAt": "2026-12-01T05:04:14.045Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10576250",
     "slug": "amazon-area-manager-ii-10576250",
     "company": "amazon",
@@ -7421,25 +7401,6 @@
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
     "closedAt": "2026-12-13T05:03:48.795Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10578043",
-    "slug": "amazon-mechatronics-and-robotics-tech-10578043",
-    "company": "amazon",
-    "title": "Mechatronics & Robotics Tech",
-    "locations": [
-      "Tallahassee, FL, United States"
-    ],
-    "remote": false,
-    "department": "Facilities, Maintenance, & Real Estate",
-    "category": "operations",
-    "descriptionHtml": "<p>About Maintenance at Amazon<br /><br />Operations is at the heart of Amazon’s business. We are known for our speed, accuracy, and exceptional service. Our buildings deliver tens of thousands of products to hundreds of countries worldwide, every day. Reliability Maintenance &amp; Engineering (RME) are the business partners that work tirelessly behind the scenes to make it all happen. We drive continuous improvement and maintain all of the Robotics and Material Handling Equipment (MHE) to ensure our customers are met with the Amazon smile. Come join us on our journey!<br /><br />About the Role<br /><br />As a Mechatronics &amp; Robotics Technician, you will use your skills to support the Operations Maintenance team in repairing and maintaining material handling equipment and pneumatic systems throughout the building. You will have the opportunity to install, maintain, and repair automated packaging and distribution equipment. In addition to developing your skills, you will mentor junior technicians to grow in their roles.<br /><br />What Do We Offer?<br /><br />Amazon offers competitive compensation packages including comprehensive healthcare benefits starting on Day 1, matching 401(k) program, and up to 20 weeks of paid parental leave. But wait, there is more: We provide lightweight fire-resistant daily wear and composite toe safety shoes for your safety!<br /><br />Here is what you can expect with the Reliability &amp; Maintenance Engineering (RME) selection process for Mechatronics &amp; Robotics Technicians: (Timeframe: Approximately 30-days)<br /><br />Step 1: Congratulations! You successfully submitted your application! <br /><br />Step 2: Amazon Recruiting will review your application and invite the most qualified candidate to complete a pre-employment assessment. <br /><br />Step 3: If you meet the role qualifications, you will receive an invitation from Amazon Recruiting (do-not-reply@criteriacorp.com) to begin your Criteria assessment. You have 5 days to complete. <br /><br />Step 4: Once you successfully meet the pre-employment assessment requirements, you will be invited to complete a video interview. Your video interview invitation will be from HireVue (interviews@hirevue.com) and you will have 7 days to record your interview.<br /><br />Step 5: Your video interview will be reviewed by the Amazon Hiring Team and you will be notified of next steps via email within 5 business days. <br /><br /><br />Key job responsibilities<br />Key job responsibilities include, but are not limited to: <br />- You will promote a safe working environment by following all safety procedures <br />- You will complete preventative maintenance routines with proper documentation <br />- You will troubleshoot electrical and mechanical problems related to all Material Handling Equipment (MHE) which includes belts, motors, photo-eyes, relays, and more <br />- You will maintain a positive working relationship across all of the Amazon Operations facility <br />- You must be able to move up to 49lbs, stand and walk during shifts lasting up to 12 hours, climb ladders and gangways safely, and without limitation, as well as perform regular bending, lifting, stretching, and reaching both below the waist and above the head<br /><br />Please note that while we strive to accommodate employees' preferences for shift assignments, due to operational requirements and scheduling constraints, we cannot guarantee a specific shift assignment.<br /></p><h3>Basic qualifications</h3><p>- High school or equivalent diploma<br />- 1+ years of Microsoft Office products and applications experience<br />- Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays<br />- 2+ years of automated conveyor systems and controls experience, or certification from Amazon's Mechatronics and Robotics Apprenticeship Program<br />- 2+ years of conducting predictive and preventative maintenance procedures experience<br />- 2+ years of reading blueprints and electrical schematics experience<br />- 2+ years of demonstrating safety standards experience<br />- 2+ years of troubleshooting and diagnostics of material handling equipment (MHE) experience</p><h3>Preferred qualifications</h3><p>- Experience with robotic operation and maintenance<br />- 2+ years of electrical and electronic principles experience<br />- Associate's degree in Mechnical or Electrical<br />- 2+ years of Mechanical or Electrical apprenticeship experience<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The starting pay for this position is listed below, including the base pay rate plus the highest available shift differential which applies depending on the shift you select. As a total compensation company, additional earnings may include shift differentials and overtime pay. Final pay will be based on factors including shift selection and location. Starting Day 1 of employment, Amazon offers EAP, Mental Health Support, Medical Advice Line, 401(k) matching. Learn more about our benefits at  <a href=\"https://hiring.amazon.com/why-amazon/benefits\">https://hiring.amazon.com/why-amazon/benefits</a>.</p><br /><br />USA, FL, Tallahassee - 29.50 - 31.15 USD hourly",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10578043/mechatronics-robotics-tech",
-    "postedAt": "2026-10-13T00:00:00.000Z",
-    "firstSeenAt": "2026-11-06T05:03:01.973Z",
-    "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "closedAt": "2026-12-01T05:04:14.045Z",
     "source": "amazon"
   },
   {
@@ -7704,7 +7665,7 @@
     "postedAt": "2026-10-15T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -8086,6 +8047,7 @@
     "title": "Sr. Customer Success Specialist, Applied AI, AWS WWSO CDS",
     "locations": [
       "Seattle, WA, United States",
+      "Atlanta, GA, United States",
       "Irvine, CA, United States",
       "East Palo Alto, CA, United States",
       "San Francisco, CA, United States"
@@ -8692,7 +8654,7 @@
     "postedAt": "2026-10-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -8757,7 +8719,7 @@
     "postedAt": "2026-10-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -8781,6 +8743,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10587441/systems-development-engineer-analytics-adc",
     "postedAt": "2026-10-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -9457,6 +9421,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10593097/principal-accounting-manager-amazon-stores",
     "postedAt": "2026-10-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -10218,6 +10184,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -10300,7 +10268,7 @@
       "max": 194400,
       "unit": "YEAR"
     },
-    "descriptionHtml": "<p>Application deadline: Dec 15, 2026<br /><br />This position requires that the candidate selected be a US Citizen and currently possess and maintain an active Top Secret security clearance with SCI eligibility or higher.<br /><br />A Forward Deployed Engineer II (FDE II) embeds directly inside a strategic enterprise customer to independently design, build, deploy, and run AI-powered production systems alongside the customer's engineering team. FDE IIs write production-grade software and own delivery of complete AI workstreams end-to-end — from requirements gathering through production deployment — combining the technical rigor of an AWS SDE with the urgency and ownership required to deliver measurable customer business outcomes.<br /><br />FDE IIs are autonomous contributors. They deliver working features spanning the full software lifecycle. They design cohesive implementations for ambiguous problems, making design trade-offs with appropriate guidance. They take on projects where the business problem is understood but implementations are not fully fleshed out, balancing constraints and limiting short-term workarounds. They coach others on producing high-quality code and train new team members.<br /><br /><br />Key job responsibilities<br />•\tEmbed within customer engineering teams. Work with customers, stakeholders, and peers to understand the business and customer value of the systems you build. Understand the customer's business processes, technical architecture, and operational constraints. Translate customer requirements into technical designs for AI-enabled production systems within your workstream. Requires 30 – 50% travel.<br />•\tBuild production AI applications. Design and develop production-grade software powering AI and agentic workflows — retrieval pipelines, workflow automation, API orchestration layers, data integration. Solve difficult problems with visible risks or roadblocks, bringing clarity and identifying simple designs for solutions. Integrate foundation models, customer data sources, and existing applications into cohesive AI experiences. Optimize for latency, reliability, and cost.<br />•\tOwn production for your workstream. Be a significant contributor to the full software development lifecycle including scoping, design, code, testing, deployment, operations, and maintenance. Troubleshoot production incidents across AI models, distributed systems, and application services. Ensure root causes of operational issues are identified and resolved. Implement monitoring, evaluations, guardrails, and CI/CD that keep AI systems healthy. Don't settle for the status quo — routinely identify and execute on opportunities to improve operations.<br />•\tMentor and uplift. Actively mentors and trains new team members on how systems are constructed, operated, and fit into the bigger picture. Coach others on producing high-quality code through mechanisms such as code review. Be active in the code review process, providing meaningful feedback to others.<br />•\tAccelerate customer adoption. Identify opportunities to expand AI adoption within your customer engagement. Codify reusable patterns and accelerators that benefit future customer deployments and feed back into AWS services. Make enhancements that improve your team's software and processes.<br /><br /><br />A day in the life<br />An FDE II spends the day building inside the customer's environment: pairing with their engineers on production AI features, translating requirements into designs for their workstream, troubleshooting production issues, and reviewing code. They work autonomously on scoped problems, bringing clarity to ambiguous implementations with appropriate guidance from senior FDEs.<br /><br />About the team<br />Diverse Experiences <br />Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. <br /> <br />Why AWS <br />Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.<br /><br />Work/Life Balance <br />We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud. <br /><br />Inclusive Team Culture <br />AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do.<br /><br />Mentorship and Career Growth<br />We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.<br /><br />10047</p><h3>Basic qualifications</h3><p>- Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field<br />- Current, active TS/SCI US Government Security Clearance<br />- 3+ years of non-internship professional software development experience<br />- 2+ years of experience working in an Agile, startup, or rapidly scaling environment<br />- Experience communicating technical concepts to both technical and non-technical audiences<br />- Experience with agentic and spec-driven development (developing AI agents a plus)<br />- Experience with AI tools: eval frameworks, agent tooling, RAG pipelines, and prompt engineering</p><h3>Preferred qualifications</h3><p>- Experience working with AWS Services<br />- Experience working in a customer-facing environment<br />- Experience building or deploying AI/ML applications in production environments<br />- Background as a founder, engineering lead, or startup builder with high ownership and urgency<br />- Prior experience with React, TypeScript, Python, and/or Go<br />- Experience interfacing with customers or leading technical projects with external stakeholders<br />- Experience working with teams that build and scale end-to-end production systems<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, CO, Denver - 143,700.00 - 194,400.00 USD annually<br />USA, MD, Jessup - 143,700.00 - 194,400.00 USD annually<br />USA, NY, New York - 158,100.00 - 213,800.00 USD annually<br />USA, VA, Arlington - 143,700.00 - 194,400.00 USD annually<br />USA, VA, Herndon - 143,700.00 - 194,400.00 USD annually<br />USA, WA, Seattle - 143,700.00 - 194,400.00 USD annually",
+    "descriptionHtml": "<p>Application deadline: Dec 20, 2026<br /><br />This position requires that the candidate selected be a US Citizen and currently possess and maintain an active Top Secret security clearance with SCI eligibility or higher.<br /><br />A Forward Deployed Engineer II (FDE II) embeds directly inside a strategic enterprise customer to independently design, build, deploy, and run AI-powered production systems alongside the customer's engineering team. FDE IIs write production-grade software and own delivery of complete AI workstreams end-to-end — from requirements gathering through production deployment — combining the technical rigor of an AWS SDE with the urgency and ownership required to deliver measurable customer business outcomes.<br /><br />FDE IIs are autonomous contributors. They deliver working features spanning the full software lifecycle. They design cohesive implementations for ambiguous problems, making design trade-offs with appropriate guidance. They take on projects where the business problem is understood but implementations are not fully fleshed out, balancing constraints and limiting short-term workarounds. They coach others on producing high-quality code and train new team members.<br /><br /><br />Key job responsibilities<br />•\tEmbed within customer engineering teams. Work with customers, stakeholders, and peers to understand the business and customer value of the systems you build. Understand the customer's business processes, technical architecture, and operational constraints. Translate customer requirements into technical designs for AI-enabled production systems within your workstream. Requires 30 – 50% travel.<br />•\tBuild production AI applications. Design and develop production-grade software powering AI and agentic workflows — retrieval pipelines, workflow automation, API orchestration layers, data integration. Solve difficult problems with visible risks or roadblocks, bringing clarity and identifying simple designs for solutions. Integrate foundation models, customer data sources, and existing applications into cohesive AI experiences. Optimize for latency, reliability, and cost.<br />•\tOwn production for your workstream. Be a significant contributor to the full software development lifecycle including scoping, design, code, testing, deployment, operations, and maintenance. Troubleshoot production incidents across AI models, distributed systems, and application services. Ensure root causes of operational issues are identified and resolved. Implement monitoring, evaluations, guardrails, and CI/CD that keep AI systems healthy. Don't settle for the status quo — routinely identify and execute on opportunities to improve operations.<br />•\tMentor and uplift. Actively mentors and trains new team members on how systems are constructed, operated, and fit into the bigger picture. Coach others on producing high-quality code through mechanisms such as code review. Be active in the code review process, providing meaningful feedback to others.<br />•\tAccelerate customer adoption. Identify opportunities to expand AI adoption within your customer engagement. Codify reusable patterns and accelerators that benefit future customer deployments and feed back into AWS services. Make enhancements that improve your team's software and processes.<br /><br /><br />A day in the life<br />An FDE II spends the day building inside the customer's environment: pairing with their engineers on production AI features, translating requirements into designs for their workstream, troubleshooting production issues, and reviewing code. They work autonomously on scoped problems, bringing clarity to ambiguous implementations with appropriate guidance from senior FDEs.<br /><br />About the team<br />Diverse Experiences <br />Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. <br /> <br />Why AWS <br />Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.<br /><br />Work/Life Balance <br />We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud. <br /><br />Inclusive Team Culture <br />AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do.<br /><br />Mentorship and Career Growth<br />We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.<br /><br />10047</p><h3>Basic qualifications</h3><p>- Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field<br />- Current, active TS/SCI US Government Security Clearance<br />- 3+ years of non-internship professional software development experience<br />- 2+ years of experience working in an Agile, startup, or rapidly scaling environment<br />- Experience communicating technical concepts to both technical and non-technical audiences<br />- Experience with agentic and spec-driven development (developing AI agents a plus)<br />- Experience with AI tools: eval frameworks, agent tooling, RAG pipelines, and prompt engineering</p><h3>Preferred qualifications</h3><p>- Experience working with AWS Services<br />- Experience working in a customer-facing environment<br />- Experience building or deploying AI/ML applications in production environments<br />- Background as a founder, engineering lead, or startup builder with high ownership and urgency<br />- Prior experience with React, TypeScript, Python, and/or Go<br />- Experience interfacing with customers or leading technical projects with external stakeholders<br />- Experience working with teams that build and scale end-to-end production systems<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, CO, Denver - 143,700.00 - 194,400.00 USD annually<br />USA, MD, Jessup - 143,700.00 - 194,400.00 USD annually<br />USA, NY, New York - 158,100.00 - 213,800.00 USD annually<br />USA, VA, Arlington - 143,700.00 - 194,400.00 USD annually<br />USA, VA, Herndon - 143,700.00 - 194,400.00 USD annually<br />USA, WA, Seattle - 143,700.00 - 194,400.00 USD annually",
     "applyUrl": "https://www.amazon.jobs/en/jobs/10597417/forward-deployed-engineer-fde-aws-forward-deployed-engineering-us-government",
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
@@ -10429,6 +10397,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10597794/system-development-engineer-ii-adc-identity-west",
     "postedAt": "2026-11-06T00:00:00.000Z",
     "firstSeenAt": "2026-11-07T05:03:05.315Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -11070,25 +11040,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10602120",
-    "slug": "amazon-process-specialist-operations-as-a-service-oaas-north-america-supply-chain-nasc-10602120",
-    "company": "amazon",
-    "title": "Process Specialist, Operations as a Service (OaaS, North America Supply Chain (NASC)",
-    "locations": [
-      "Bengaluru, KA, India"
-    ],
-    "remote": false,
-    "department": "Corporate Operations",
-    "category": "operations",
-    "descriptionHtml": "<p>Amazon is a global technology and operations company serving customers across multiple businesses and geographies. Our teams build and operate scalable solutions across a wide range of functions, with a focus on customer experience, operational excellence, innovation, and continuous improvement. Employees work in a fast-paced environment, partnering across teams and geographies to solve complex business problems and deliver results at scale.<br />Operations as a Service (OaaS) enables the business to deliver products and services to customers across the globe. Our teams manage complex, high-volume processes and continuously improve how work is executed through standardization, technology, data, and automation. The role offers an opportunity to work across teams and geographies, solve operational challenges, and drive improvements at scale<br /><br /><br />Key job responsibilities<br />•\tProcess Ownership &amp; Execution: Independently learn and execute new processes across test and production environments, meeting defined SLA, productivity, quality, and other business metrics.<br />•\tOperational Ownership: Own day-to-day queue and workflow management, ensuring timely resolution, effective prioritization, and consistent delivery against business goals. Manage volume fluctuations and changing priorities without impacting performance.<br />•\tStakeholder Management: Serve as a point of contact for assigned processes; partner with business and operations stakeholders to understand requirements, provide updates, resolve issues, and deliver agreed outcomes.<br />•\tData &amp; Business Reviews: Track and analyze process metrics, identify trends and gaps, and contribute to WBRs, MBRs, QBRs, and other business reviews with relevant insights and actions.<br />•\tProblem Solving: Investigate defects and process gaps, perform root-cause analysis, and implement corrective actions. Make sound decisions in ambiguous situations using available data and business context.<br />•\tProcess Improvement &amp; Automation: Identify process inefficiencies, standardize workflows, and drive best-practice adoption. Identify opportunities to eliminate manual effort through automation and partner with Tech and other teams to implement scalable solutions.<br />•\tDocumentation &amp; Knowledge Management: Develop and maintain SOPs, process documentation, and workflow mechanisms to support consistent execution and effective knowledge transfer.<br />•\tFlexibility to work in 24x7 shift and rotational weekly off<br /></p><h3>Basic qualifications</h3><p>- Bachelor's degree in any field of study<br />- 3+ years of experience in operations, program management, or a related field.<br />- Experience managing stakeholders and communicating with business and operations partners.<br />- Strong analytical and problem-solving skills with the ability to operate in ambiguous environments.<br />- Experience with process documentation, workflow design, and process improvement.</p><h3>Preferred qualifications</h3><p>- Experience in operations transitions, shared services, or centralized operations models.<br />- Proficiency in Excel, VBA, SQL, dashboards, or workflow tools.<br />- Experience in supply chain, procurement, compliance, or related operational workflows.<br />- Experience driving automation, process simplification, or continuous improvement initiatives.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10602120/process-specialist-operations-as-a-service-oaas-north-america-supply-chain-nasc",
-    "postedAt": "2026-11-11T00:00:00.000Z",
-    "firstSeenAt": "2026-11-12T05:03:02.950Z",
-    "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "closedAt": "2026-12-01T05:04:14.045Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10602216",
     "slug": "amazon-environmental-program-manager-aws-environmental-team-10602216",
     "company": "amazon",
@@ -11251,7 +11202,7 @@
     "postedAt": "2026-11-12T00:00:00.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -11295,7 +11246,7 @@
     "postedAt": "2026-11-12T00:00:00.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -11419,6 +11370,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10604193/solutions-architect-brazil-solutions-architecture",
     "postedAt": "2026-11-13T00:00:00.000Z",
     "firstSeenAt": "2026-11-13T15:50:24.900Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -12039,6 +11992,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10607923/responsable-des-operations-controle-d-inventaire-et-audit-h-f-icqa",
     "postedAt": "2026-11-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -12116,7 +12071,7 @@
     "postedAt": "2026-11-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -13641,8 +13596,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10615146/sr-associate-jp-1-year-contractor-global-solutions-and-risk-compliance-gsrc",
     "postedAt": "2026-11-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
-    "lastSeenAt": "2026-12-12T05:04:03.352Z",
-    "closedAt": "2026-12-14T05:03:52.262Z",
     "source": "amazon"
   },
   {
@@ -13752,6 +13705,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10615818/data-center-category-manager-data-center-sourcing-procurement",
     "postedAt": "2026-11-30T00:00:00.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -14043,6 +13998,30 @@
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
     "lastSeenAt": "2026-12-12T05:04:03.352Z",
     "closedAt": "2026-12-14T05:03:52.262Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10617368",
+    "slug": "amazon-mechatronics-and-robotics-technician-10617368",
+    "company": "amazon",
+    "title": "Mechatronics & Robotics Technician",
+    "locations": [
+      "Dupont, WA, United States",
+      "DuPont, WA, United States"
+    ],
+    "remote": false,
+    "department": "Facilities, Maintenance, & Real Estate",
+    "category": "operations",
+    "salary": {
+      "currency": "USD",
+      "min": 36.9,
+      "max": 38.9,
+      "unit": "HOUR"
+    },
+    "descriptionHtml": "<p>Join our Reliability &amp; Maintenance Engineering team and help keep Amazon's operations running smoothly across hundreds of countries. You'll work on maintaining and improving the robotics and material handling equipment that enables us to deliver tens of thousands of products daily, directly impacting the experience of millions of customers worldwide.<br /><br />About the Role:<br /><br />As a Mechatronics &amp; Robotics Technician, you will use your skills to support the Operations Maintenance team in repairing and maintaining material handling equipment and pneumatic systems throughout the building. You will have the opportunity to install, maintain, and repair automated packaging and distribution equipment. In addition to developing your skills, you will mentor junior technicians to grow in their roles.<br /><br />What Do We Offer?<br /><br />Amazon offers competitive compensation packages including comprehensive healthcare benefits starting on Day 1, matching 401(k) program, and up to 20 weeks of paid parental leave. But wait, there is more: We provide lightweight fire-resistant daily wear and composite toe safety shoes for your safety!<br /><br />Here is what you can expect with the Reliability &amp; Maintenance Engineering (RME) selection process for Mechatronics &amp; Robotics Technicians: (Timeframe: Approximately 30-days)<br /><br />Step 1: Congratulations! You successfully submitted your application!<br /><br />Step 2: Amazon Recruiting will review your application and invite the most qualified candidate to complete a pre-employment assessment.<br /><br />Step 3: If you meet the role qualifications, you will receive an invitation from Amazon Recruiting (do-not-reply@criteriacorp.com) to begin your Criteria assessment. You have 5 days to complete.<br /><br />Step 4: Once you successfully meet the pre-employment assessment requirements, you will be invited to complete a video interview. Your video interview invitation will be from HireVue (interviews@hirevue.com) and you will have 7 days to record your interview.<br /><br />Step 5: Your video interview will be reviewed by the Amazon Hiring Team and you will be notified of next steps via email within 5 business days.<br /><br />Key job responsibilities<br />- You will promote and maintain a safe working environment by strictly adhering to all safety procedures and regulatory requirements.<br />- You will execute preventative maintenance routines on schedule, completing all required documentation accurately and in a timely manner.<br />- You will troubleshoot, diagnose, and repair electrical and mechanical problems across all Material Handling Equipment (MHE), including belts, motors, photo-eyes, relays, conveyors, and other automated or electromechanical systems.<br />- You will oversee facility equipment, support vendor coordination, and perform any other tasks as assigned.<br />- You will foster and maintain a positive, collaborative working relationship across all levels of the Amazon Operations facility.<br /><br />Physical requirements: You must be able to move up to 49lbs, stand and walk during shifts lasting up to 12 hours, climb ladders and gangways safely, and without limitation, as well as perform regular bending, lifting, stretching, and reaching both below the waist and above the head.<br /><br />Please note that while we strive to accommodate employees' preferences for shift assignments, due to operational requirements and scheduling constraints, we cannot guarantee a specific shift assignment.</p><h3>Basic qualifications</h3><p>- High school diploma or equivalent<br />- 1+ years of Microsoft Office products and applications experience<br />- 2+ years of experience with automated systems or mechanical/electrical equipment in an industrial or manufacturing environment, or certification from Amazon's Mechatronics and Robotics Apprenticeship Program, or 4+ years of maintenance-related military service (E-3+) experience<br />- 2+ years of troubleshooting and diagnostics of material handling or production equipment experience<br />- 2+ years of conducting predictive and preventative maintenance procedures experience<br />- 2+ years of reading blueprints and electrical schematics experience<br />- 2+ years of demonstrating safety standards experience</p><h3>Preferred qualifications</h3><p>- Experience working with AI-enabled diagnostic tools, predictive maintenance systems, or smart sensors in an industrial environment<br />- 2+ years of electrical and electronic principles experience<br />- Experience with robotic operation and maintenance<br />- Associate's degree in Mechnical or Electrical<br />- 2+ years of Mechanical or Electrical apprenticeship experience<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The starting pay for this position is listed below, including the base pay rate plus the highest available shift differential which applies depending on the shift you select. As a total compensation company, additional earnings may include shift differentials and overtime pay. Final pay will be based on factors including shift selection and location. Starting Day 1 of employment, Amazon offers EAP, Mental Health Support, Medical Advice Line, 401(k) matching. Learn more about our benefits at  <a href=\"https://hiring.amazon.com/why-amazon/benefits\">https://hiring.amazon.com/why-amazon/benefits</a>.</p><br /><br />USA, WA, Dupont - 36.90 - 38.90 USD hourly",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10617368/mechatronics-robotics-technician",
+    "postedAt": "2026-12-01T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -14391,7 +14370,7 @@
     "postedAt": "2026-12-03T00:00:00.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -14554,6 +14533,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10619384/data-center-logistics-specialist-dcc-communities",
     "postedAt": "2026-12-02T00:00:00.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -14880,7 +14861,7 @@
     "postedAt": "2026-12-04T00:00:00.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -15546,6 +15527,29 @@
     "source": "amazon"
   },
   {
+    "id": "amazon:10623671",
+    "slug": "amazon-area-manager-ii-10623671",
+    "company": "amazon",
+    "title": "Area Manager II",
+    "locations": [
+      "Pooler, GA, United States"
+    ],
+    "remote": false,
+    "department": "Fulfillment & Operations Management",
+    "category": "operations",
+    "salary": {
+      "currency": "USD",
+      "min": 70000,
+      "max": 90900,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Our WW Operations network delivers millions of packages and smiles to Amazon customers every day. We are looking for motivated, customer-focused individuals who want to join our team as an Area Manager. In this role, you will lead a team of hourly workforce and will be responsible for engaging your team during their shifts to maintain the highest levels of safety, quality, attendance, and performance. You will also play a key role in maintaining our customer expectations to ensure customer orders are delivered at the right time, to the right location.<br /><br />Our Operation’s workflow has three major components: First mile - where the product is housed and ready for order; Middle mile - where the order is hauled to your area; and Last mile - when the product is delivered to the customer’s door. Please note that all workflows have slight building variations, but one thing is constant: our vision and dedication to the customer. <br /><br />Key job responsibilities<br />* Support, mentor, and motivate your hourly workforce<br />* Manage safety, quality, productivity, and customer delivery promises<br />* Collaborate with all support teams including Safety, Engineering, Loss Prevention, Quality Assurance, Human Resources to develop plans to meet business objectives<br />* Lift up to 49 pounds and frequently push, pull, squat, bend, and reach<br />* Stand/walk for up to 12 hours during shifts<br />* Work in an environment where the noise level varies and can be loud<br />* Work in an environment that is subject to variable temperatures and weather (delivery stations include outside loading departments)<br />* Continuously climb and descend stairs (applies to sites with stairs)<br /><br />Our fulfillment network launches new Operations sites every year, providing various opportunities for your professional growth. We hire Area Managers based on location preference and the business’ current openings.</p><h3>Basic qualifications</h3><p>- 2+ years of employee and performance management experience<br />- Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays<br />- A Bachelor's degree or International Equivalent, OR 2+ years of Amazon (blue badge/FTE) experience, OR 6+ years of Military Experience</p><h3>Preferred qualifications</h3><p>- 1+ years of performance metrics, process improvement or lean techniques experience<br />- Experience managing a team of 20+ employees<br />- Experience with process improvements (Lean process, Kaizen, and/or Six Sigma)<br />- Excellent customer service, communication, and interpersonal skills<br />- A Bachelor’s or Master’s degree in Engineering, Operations, Supply Chain/Logistics, or a related field.<br />- Industry experience in: retail, F&amp;B, military, manufacturing, automotive, biotech, electronics, energy, instrumentation, machinery, defense/aerospace, medical, cosmetics, production or distribution environments.<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, GA, Pooler - 70,000.00 - 90,900.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10623671/area-manager-ii",
+    "postedAt": "2026-12-08T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
     "id": "amazon:10623734",
     "slug": "amazon-onsite-medical-representative-10623734",
     "company": "amazon",
@@ -15743,6 +15747,32 @@
     "source": "amazon"
   },
   {
+    "id": "amazon:10624300",
+    "slug": "amazon-manager-investigations-vrmo-kyc-svr-10624300",
+    "company": "amazon",
+    "title": "Manager, Investigations, VRMO KYC / SVR",
+    "locations": [
+      "Hyderabad - Virtual, TS, India",
+      "Uttar Pradesh - Virtual, UP, India",
+      "Bangalore - Virtual, KA, India",
+      "Chennai - Virtual, TN, India",
+      "NA - Virtual, AP, India",
+      "Kolkata - Virtual, WB, India",
+      "Mumbai - Virtual, MH, India",
+      "Gurgaon - Virtual, HR, India",
+      "Jaipur - Virtual, RJ, India",
+      "Chandigarh - Virtual, PB, India"
+    ],
+    "remote": true,
+    "department": "Administrative Support",
+    "category": "support",
+    "descriptionHtml": "<p>Join one of the most important teams at Amazon and make a difference. The VRMO KYC / SVR Investigations team is charged with safeguarding all Amazon marketplaces to ensure long-term buyer satisfaction with their experiences. We achieve this through a combination of automated and manual investigations of the buyers and sellers on our marketplace.<br /><br /><br />Key job responsibilities<br />• Supervise, coordinate, and direct the activities of VRMO KYC/SVR staff. <br />• Management and motivational ability - In charge of managing a team and taking appropriate actions based on processes, tools and high-judgement decisions to preserve the buyer and seller experience <br />• Provide leadership support to their team and manage them to achieve and constantly improve service levels based on forecast and capacity, by meeting / achieving targets, deliver process improvement, ensure road mapped project execution (and identify new ones), and focus on the people development of their team <br />• Recommending and implementing changes to process and work methods. Innovating and designing new or improved processes to support the business needs <br />• Create and monitor reports and metrics for tracking purposes for on-going monitoring as well as new products. Identifies trends in team performance and recommends/ implements change to constantly raise the Performance levels in the team <br />• Implement best-in-class processes and practices for maintaining and exceeding productivity, quality and service level agreements <br />• Provide focused feedback loops for managers based on crisp performance and quality data. Reward good performers and performance manage low performers. <br />• Analyze the key levers of the business to identify trends and proactively act to improve quality and efficiency. Recruit top-quality investigators <br />• People Development: by developing the career and skills of their Managers and Investigator teams through continuous closure of performance feedback loops. Is expected to setup governance mechanisms on people processes. The manager would be responsible for engaging people, identifying training needs within their teams and accordingly up-skill. Responsible for creation of a roadmap based on improvement areas and career aspirations and track adherence. Should work towards creating a succession plan within their team.</p><h3>Basic qualifications</h3><p>- 3+ years of team management experience<br />- 8+ years of operational and/or retail management experience<br />- Experience using data to influence business decisions<br />- Experience across the domain of risk management &amp; compliance operations</p><h3>Preferred qualifications</h3><p>- Knowledge of Microsoft Office products and applications (esp. MS Excel, Word) at an advanced level<br />- Experience in operational excellence using six sigma methodologies<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br />null</p>",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10624300/manager-investigations-vrmo-kyc-svr",
+    "postedAt": "2026-12-09T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
     "id": "amazon:10624560",
     "slug": "amazon-system-development-engineer-ii-plm-10624560",
     "company": "amazon",
@@ -15857,6 +15887,30 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10624898/sr-program-manager-perishable-distribution-strategy-worldwide-grocery-stores-wwgs-logistics",
     "postedAt": "2026-12-09T00:00:00.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10624920",
+    "slug": "amazon-sr-tech-business-developer-amazon-leo-internal-business-customers-10624920",
+    "company": "amazon",
+    "title": "Sr. Tech Business Developer, Amazon Leo Internal Business Customers",
+    "locations": [
+      "BELLEVUE, WA, United States",
+      "Bellevue, WA, United States"
+    ],
+    "remote": false,
+    "department": "Sales, Advertising, & Account Management",
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 147900,
+      "max": 200100,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Amazon Leo is building a low Earth orbit satellite network to deliver fast, reliable broadband to customers and communities around the world. Amazon businesses are already asking for Leo service, across live sports production, data center construction and operations, security operations, fulfillment, last mile delivery, crisis management and autonomous vehicles. Those requests span fixed, portable, mobile, primary and backup connectivity, and demand will grow quickly as we move toward general availability.<br /><br />We are looking for a Senior Technical Business Developer to own Amazon Leo's internal Amazon business channel end to end. You will turn a set of one-off requests into a repeatable program: you will own every internal opportunity from first conversation to signed agreement, and you will stay accountable for the customer relationship and financial results after launch. You will apply the same pricing, contracting and implementation prioritization frameworks we use for external enterprise customers, so internal customers get a clear, consistent path to service and Leo protects its margin and capacity.<br /><br />This role sits on the Amazon Leo Enterprise Business Development team. You will work daily with Solutions Architects, the direct implementation team, Pricing, Finance, Deal Desk, Legal, Tax, Capacity Planning and Sales Operations, and with senior leaders across Amazon businesses.<br /><br />Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum. <br /><br />Key job responsibilities<br />- Own the end-to-end lifecycle for internal Amazon business customers: opportunity scoping, technical evaluation, capacity planning, contracting, onboarding handoff, retention and financial stewardship, including P&amp;L ownership for the internal channel.<br />- Run intake for new internal opportunities. Qualify each request against business and technical requirements, size the opportunity and prioritize it using the same criteria applied to external customers.<br />- Partner with Solutions Architects to assess technical fit, coverage and capacity by region and planning cell, and set realistic service availability dates with internal stakeholders.<br />- Lead commercial structuring with Pricing, Finance and Deal Desk. Apply the global B2B rate card, and bring forward any discount request with a data-backed case and the required approvals.<br />- Work with Legal and Tax to stand up and run the intercompany agreement process, including guidance on deviations from standard terms and fallbacks.<br />- Hand signed customers to the direct implementation team through its standard intake process, and stay accountable for adoption, retention and expansion after launch.<br />- Manage internal customers in Enterprise Preview. Use their feedback to validate use cases in retail, entertainment and autonomous vehicles, and turn the results into case studies and reference stories for the external sales motion.<br />- Drive how Amazon Leo learns from internal use cases and scales those learnings into the field and industries. Capture what works in each internal deployment and turn it into solution patterns and go-to-market assets that industry teams and field sellers use with external customers.<br />- Build the mechanisms that let the channel scale: Salesforce intake and reporting, self-service discovery tools, service plan guidance, and a capacity decision framework shared with Capacity Planning and Finance.<br />- Write clear narratives and business reviews for senior leadership that report pipeline, deployments, revenue, margin and capacity trade-offs.<br /><br />A day in the life<br />You might start the morning scoping a portable connectivity request with a live sports production team, then join a Solutions Architect to test whether a data center construction site falls inside a capacity-constrained planning cell. In the afternoon you could work through intercompany terms with Legal and Tax, review a pricing proposal with Deal Desk, and finish by updating the internal channel pipeline and writing up the trade-offs for a leadership review.<br /><br />About the team<br />The Amazon Leo Enterprise Business Development team builds and grows Leo's direct business customer base across industries. We are a small, senior team that operates like a startup inside Amazon: we define new business models, write the mechanisms that make them repeatable and own the results.</p><h3>Basic qualifications</h3><p>- 5+ years of developing, negotiating and executing business agreements experience<br />- 5+ years of Go-To-Market, Business Development, Sales, or Consulting experience<br />- Bachelor's degree<br />- Experience explaining complex technical concepts to various business and technical audiences<br />- Experience leading complex, multi-year initiatives that may be cross-functional and/or span business and technology</p><h3>Preferred qualifications</h3><p>- Experience interpreting data and making business recommendations<br />- Experience solving problems with technology in the Telecommunications industry<br />- Experience developing, leading, negotiating and executing corporate and/or business transactions<br />- Experience influencing internal and external stakeholders<br />- Experience developing strategies that influence leadership decisions at the organizational level<br />- Experience managing programs across cross functional teams, building processes and coordinating release schedules<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, WA, BELLEVUE - 147,900.00 - 200,100.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10624920/sr-tech-business-developer-amazon-leo-internal-business-customers",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -16254,6 +16308,29 @@
     "source": "amazon"
   },
   {
+    "id": "amazon:10626360",
+    "slug": "amazon-software-dev-engineer-ii-amz27369-1-10626360",
+    "company": "amazon",
+    "title": "Software Dev Engineer II - AMZ27369.1",
+    "locations": [
+      "Westboro, MA, United States"
+    ],
+    "remote": false,
+    "department": "Corporate Operations",
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 143700,
+      "max": 194400,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Employer: Amazon.com Services LLC<br />Position: Software Dev Engineer II - AMZ27369.1<br />Location: Westborough, MA<br /><br />Multiple Positions Available:<br /><br />Design, develop, implement, test, and document embedded or distributed software applications, tools, systems and services. Translate functional requirements into robust, efficient, supportable solutions that work well within the overall system architecture. Participate in the full development cycle, end-to-end, from design, implementation, and testing to documentation, delivery and maintenance. Produce comprehensive, usable software documentation. Evaluate and make decisions around the use of new or existing software products and tools. Mentor junior development engineers.<br /><br />(40 hours / week, 8:00am-5:00pm, Salary Range $143700 - $194400)<br /><br />Amazon.com is an Equal Opportunity – Affirmative Action Employer – Minority / Female / Disability / Veteran / Gender Identity / Sexual Orientation<br /><br />#0000<br /><br /></p><h3>Basic qualifications</h3><p>Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field and one year of experience in the job offered or a related occupation. Must have<br />one year of experience in the following skill(s): designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and<br />services using: C#, C++, Java, or Perl; and Object Oriented Design.<br /><br />The pay range for this position in Westborough, MA is $143700 - $194400 (yr); however, base pay offered may vary depending on job-related knowledge, skills, and experience.  A sign-on bonus and restricted stock units may be provided as part of the compensation package, in addition to a full range of medical, financial, and/or other benefits, dependent on the position offered. This information is provided by Massachusetts Equal Pay Act. Base pay information is based on market location. Applicants should apply via Amazon's internal or external careers site.<br /><br />#0000<br /><br /></p><h3>Preferred qualifications</h3><p>All applicants must meet all the above listed requirements. #0000<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10626360/software-dev-engineer-ii-amz27369-1",
+    "postedAt": "2026-12-10T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
     "id": "amazon:10626452",
     "slug": "amazon-ib-process-assistant-ib-process-assistant-10626452",
     "company": "amazon",
@@ -16331,6 +16408,29 @@
     "source": "amazon"
   },
   {
+    "id": "amazon:10626997",
+    "slug": "amazon-operations-manager-10626997",
+    "company": "amazon",
+    "title": "Operations Manager",
+    "locations": [
+      "Charlotte, NC, United States"
+    ],
+    "remote": false,
+    "department": "Fulfillment & Operations Management",
+    "category": "operations",
+    "salary": {
+      "currency": "USD",
+      "min": 91000,
+      "max": 136500,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Job summary<br />Our WW Operations network delivers millions of packages and smiles to Amazon customers every day. We are looking for motivated, customer-focused individuals who want to join our team as an Operations Manager. In this role, you will lead and develop a team of salaried and hourly talent. You will be responsible for engaging your team during their shifts to maintain the highest levels of safety, quality, attendance, and performance. To achieve this, managers are expected to provide their team with the tools needed for success while driving improvements in productivity and efficiency through data-driven decisions and analytical problem-solving. You will also play a key role in maintaining our customer expectations to ensure customer orders are delivered at the right time, to the right location.<br />   <br />  Our Operation’s workflow has three major components:  First mile - where the product is housed and ready for order; Middle mile - where the order is hauled to your area; and Last mile - when the product is delivered to the customer’s door. Please note that all workflows have slight building variations, but one thing is constant: our vision and dedication to the customer.<br /> <br /> Key Responsibilities and Job Elements:<br /> - Support, mentor, and motivate your salaried and hourly workforce<br /> - Lead large-scope projects with site and regional impact<br /> - Build and execute productivity plans through forecast reviews, determining productivity requirements, and partnering with other Leaders to load balance <br /> - Manage safety, quality, productivity, and customer delivery promises <br /> - Collaborate with all support teams including Safety, Engineering, Loss Prevention, Quality Assurance, Human Resources to develop plans to meet business objectives<br /> - Lift up to 49 pounds and frequently push, pull, squat, bend, and reach<br /> - Stand/walk for up to 12 hours during shifts <br /> - Work in an environment where the noise level varies and can be loud<br /> - Work in an environment that is subject to variable temperatures and weather (delivery stations include outside loading departments)<br /> - Continuously climb and descend stairs (applies to sites with stairs)<br />   Our fulfillment network launches new Operations sites every year, providing various opportunities for your professional growth. We hire Operations Managers based on location preference and the business’ current openings.  </p><h3>Basic qualifications</h3><p>- 3+ years of employee and performance management experience<br />- Bachelor's degree or equivalent, or 2+ years of Amazon (blue badge/FTE) experience<br />- Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays</p><h3>Preferred qualifications</h3><p>- 1+ years of performance metrics, process improvement or lean techniques experience<br />- Experience managing a team of 2+ salaried employees and 70+ indirect employees<br />- Experience scoping, leading, and implementing process improvements through: Lean process, Kaizen, and/or Six Sigma.<br />- Demonstrated problem solving skills and analytical skills<br />- Excellent customer service skills, communication skills and interpersonal skills<br />- Track record of meeting or exceeding department performance goals<br />- A Bachelor’s or Master’s degree in Engineering, Operations, Supply Chain/Logistics, or a related field.<br />- Experience in: military, manufacturing, automotive, biotech, electronics, energy, instrumentation, machinery, defense/aerospace, medical, cosmetics, production, or distribution environments.<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, NC, Charlotte - 91,000.00 - 136,500.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10626997/operations-manager",
+    "postedAt": "2026-12-11T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
     "id": "amazon:10627222",
     "slug": "amazon-case-manager-with-german-and-english-12-month-fixed-term-contract-disability-and-10627222",
     "company": "amazon",
@@ -16347,7 +16447,7 @@
     "postedAt": "2026-12-11T00:00:00.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -16538,6 +16638,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10628173/transportation-specialist-eu-fleet",
     "postedAt": "2026-12-14T00:00:00.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -16578,6 +16680,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10628348/tecnico-a-de-mantenimiento-industrial",
     "postedAt": "2026-12-14T00:00:00.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -16607,6 +16711,29 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10628418/solutions-architect-strategic-accounts",
     "postedAt": "2026-12-14T00:00:00.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10628447",
+    "slug": "amazon-reduced-time-staffing-admin-workforce-staffing-10628447",
+    "company": "amazon",
+    "title": "Reduced Time Staffing Admin, Workforce Staffing",
+    "locations": [
+      "Deerfield, FL, United States"
+    ],
+    "remote": false,
+    "department": "Human Resources",
+    "category": "people",
+    "salary": {
+      "currency": "USD",
+      "min": 16.11,
+      "max": 28.22,
+      "unit": "HOUR"
+    },
+    "descriptionHtml": "<p>At Amazon, we are working to be the most customer-centric company on earth. To get there, we need exceptionally talented, bright, and driven leaders. If you would like to help us build the place to find and buy anything online, this is your chance to make history. The Workforce Staffing (WFS) team is looking for a non-exempt, Reduced Time (RT) Staffing Administrator. Staffing Administrators will help coordinate and execute activities to support the High-Volume Hiring (HVH) and staffing efforts for the WFS team for a defined geography (node). These efforts include but are not limited to processing candidates virtually and in person in New Hire Events (NHE). RT Staffing Administrators will help develop and coordinate activities to support staffing efforts and provide support to the WFS organization to ensure successful completion of all administrative activities in the staffing process. This role is essential to creating a positive candidate and employee experience. RT Staffing Administrators will play an integral role in support of the Node’s staffing efforts, will thrive on pulling many pieces together to form a complete picture, and would enjoy working in a team environment with a focus on individual contribution. You will work with a team of Staffing Coordinators and Managers who thrive in an innovative and fast-paced environment. Our WFS node teams work flexible schedules, shifts, and areas to include evenings and weekends. We roll up our sleeves, work hard, have fun and make history!<br /><br />Key job responsibilities<br /> Sets up, executes, and breaks down New Hiring Events (NHE) based on labor projections to meet the labor order demands and fill on-time<br />• Support candidate activity to ensure all electronic paperwork is completed on time<br />• Providing follow-up correspondence to candidates on recruiting status via phone and email<br />• Tracking recruiting activities and reporting candidate status<br />• Attend events such as community fairs, hiring events and job fairs<br />• Address basic questions regarding recruiting process Identifying opportunities for improving candidate experience and scheduling efficiency<br />• Assist in the coordination of other recruiting activities as needed<br />• Assist in on boarding of new hires and departures of employees<br />• Administrative tasks as needed<br />• Effectively executes NHE activities including Host, Candidate Care Specialist, Candidate Processing, Badge Photo, and/or Drug Test Administrator<br />• RT Staffing Administrators are required to work a flexible schedule, this means varying shifts to include evenings and weekends in multiple sites.<br />• Overtime may also be required to support the needs of the business<br />• Must be organized with attention to detail, ability to prioritize and work in an environment with competing demands<br />• Must be able to travel as needed to conduct events in locations within your designated Node or geographical area.</p><h3>Basic qualifications</h3><p>- High school or equivalent diploma</p><h3>Preferred qualifications</h3><p>- Experience working with Windows, Word, Excel, MyTime (Kronos) and PowerPoint<br />- Experience in administrative tasks such as data entry, managing data driven report processes or processes<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The starting pay for this position is listed below. Final starting pay will be based on factors including experience, qualifications, and location. Starting Day 1 of employment, Amazon offers EAP, Mental Health Support, Medical Advice Line, 401(k) matching. Learn more about our benefits at <a href=\"https://hiring.amazon.com/why-amazon/benefits\">https://hiring.amazon.com/why-amazon/benefits</a>.</p><br /><br />USA, FL, Deerfield - 16.11 - 28.22 USD hourly",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10628447/reduced-time-staffing-admin-workforce-staffing",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   },
   {
@@ -16711,6 +16838,250 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10629062/datacenter-network-cable-install-technician-infrastructure-delivery",
     "postedAt": "2026-12-15T00:00:00.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10629211",
+    "slug": "amazon-software-development-engineer-2027-10629211",
+    "company": "amazon",
+    "title": "Software Development Engineer - 2027",
+    "locations": [
+      "Gdansk, Poland"
+    ],
+    "remote": false,
+    "department": "Software Development",
+    "category": "engineering",
+    "descriptionHtml": "<p>Do you want to solve real customer problems through innovative technology? Do you enjoy working on scalable services in a collaborative team environment? Do you want to see your code directly impact millions of customers worldwide? <br /><br />At Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. Customer obsession is part of our company DNA, which has made us one of the world's most beloved brands. <br /><br />Our Software Development Engineers (SDEs) use modern technology to solve complex problems while seeing their work's impact first-hand. The challenges SDEs solve at Amazon are meaningful and influence millions of customers, sellers, and products globally. We seek individuals passionate about creating new products, features, and services while managing ambiguity in an environment where development cycles are measured in weeks, not years. <br /><br />At Amazon, we believe in ownership at every level. As an SDE-I, you'll own the entire lifecycle of your code - from design through deployment and ongoing operations. This ownership mindset, combined with our commitment to operational excellence, ensures we deliver the highest quality solutions for our customers. <br /><br />We're looking for curious minds who think big and want to define tomorrow's technology. At Amazon, you'll grow into the high-impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth. <br /><br />The base pay for this position is PLN 15,000 monthly. Base salary is one part of the total compensation package, which also includes a sign-on bonus and equity.<br /><br />Key job responsibilities<br />- Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services that delight our customers, while participating in technical discussions to drive solutions forward. <br /><br />- Break down complex, ambiguous problems into well-defined, solvable components before implementation. <br /><br />- Contribute to the design and development of scalable, reliable services, with distributed-systems scope varying by team.  <br /><br />- Conduct code reviews as a core engineering practice, providing constructive feedback and validating correctness. <br /><br />- Contribute to clear and accurate technical documentation. <br /><br />- Use GenAI and AI-powered tools to enhance development productivity, and critically validate, verify, and integrate AI-generated code, exercising sound judgement about when to trust AI output.  <br /><br />- Write clean, maintainable code following best practices and design patterns.  <br /><br />- Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties. <br /><br />- Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues. </p><h3>Basic qualifications</h3><p>- Currently has, or is in the process of obtaining, a Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields<br />- Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript<br />- Experience with data structure implementation, basic algorithm development, and/or object-oriented design principles<br />- Experience using AI-assisted development tools in academic or professional settings</p><h3>Preferred qualifications</h3><p>- Experience from previous technical internship(s) or demonstrated project experience<br />- Experience with one or more of the following: Cloud platforms (preferably AWS), Database systems (SQL and NoSQL), Contributing to open-source projects, Version control systems, Debugging and troubleshooting complex systems<br />- Demonstrated ability to learn and adapt to new technologies quickly<br />- Demonstrated ownership and initiative in seeing work through from design to operation<br />- Basic understanding of software development lifecycle (SDLC)<br />- Strong problem decomposition, problem-solving, and analytical skills<br />- Excellent written and verbal communication skills<br /><br />Amazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (<a href=\"https://www.amazon.jobs/en/privacy_page\">https://www.amazon.jobs/en/privacy_page</a>) to know more about how we collect, use and transfer the personal data of our candidates.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The minimum gross base pay salary for this position is listed below. The base salary listed corresponds to working on a full-time basis. For part-time hours, the salary will be pro-rated.</p><p>Company supplementary benefits apply subject to further terms, including pension plans, health insurance, life and disability insurance, business travel insurance, MultiSport card, employee discount code and program (EDC/Extras), and the Employee Assistance Program (private and confidential counselling and referral service to support health and well-being).</p><p>See below the minimum gross base salary for this position:</p><br /><br />Gdansk, POL - 15,500.00 PLN Monthly",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10629211/software-development-engineer-2027",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10629336",
+    "slug": "amazon-cloud-support-engineer-storage-and-contents-delivery-support-engineering-10629336",
+    "company": "amazon",
+    "title": "Cloud Support Engineer - Storage and Contents Delivery, Support Engineering",
+    "locations": [
+      "Seoul, South Korea"
+    ],
+    "remote": false,
+    "department": "Operations, IT, & Support Engineering",
+    "category": "engineering",
+    "descriptionHtml": "<p>ABOUT US<br /><br />Amazon Web Services is the market leader and technology forerunner in the Cloud business. As a member of the AWS Support team you will be at the forefront of this transformational technology, assisting a global list of companies and developers that are taking advantage of a growing set of services and features to run their mission-critical applications. As a Cloud Support Engineer, you will act as the ‘Cloud Ambassador’ across all the cloud products, arming our customers with required tools &amp; tactics to get the most out of their Product and Support investment.<br /><br />Would you like to use the latest cloud computing technologies? Do you have an interest in helping customers understand application architectures and integration approaches? Are you familiar with best practices for applications, servers and networks? Do you want to be part of a customer facing technology team helping to ensure the success of Amazon Web Services (AWS) as a leading technology organization?<br /><br />If you fit the description, you might be the person we are looking for! We are a group of smart people, passionate about cloud computing, and believe that world class support is critical to customer success<br /><br />Key job responsibilities<br />• First and foremost this is a customer support role – in The Cloud.<br />•On a typical day, a Support Engineer will be primarily responsible for solving customer’s cases through a variety of customer contact channels which include telephone, email, and web/live chat. You will apply advanced troubleshooting techniques to provide tailored solutions for our customers and drive customer interactions by thoughtfully working with customers to dive deep into the root cause of an issue.<br /> •Apart from working on a broad spectrum of technical issues, an AWS Support Engineer may also coach/mentor new hires, develop &amp; present training, partner with development teams on complex issues or contact deflection initiatives, participate in new hiring, write tools/script to help the team, or work with leadership on process improvement and strategic initiatives.<br /> •Career development: We promote advancement opportunities across the organization to help you meet your career goals.<br /> •Training: We have training programs to help you develop the skills required to be successful in your role. We hire people who are keen to build a career with AWS, so we are more interested in the areas that you do know instead of those you haven’t been exposed to yet.<br /> •This role operates on a rotating schedule that may include weekends and holidays.<br /><br /><br />Want to know what’s it like to be a Support Engineer at AWS? Take a look https://www.youtube.com/watch?v=GC3bWcFFZTo<br /><br />A day in the life<br />Every day will bring new and exciting challenges on the job while you:<br />• Learn and use groundbreaking technologies<br />• Apply advanced troubleshooting techniques to provide unique solutions to our customers' individual needs<br />• Interact with leading technologists around the world<br />• Work directly with Amazon Web Services teams to help reproduce and resolve customer issues<br />• Leverage your extensive customer support experience to provide feedback to internal AWS teams on how to improve our services<br />• Drive customer communication during critical events<br />• Drive projects that improve support-related processes and our customers’ technical support experience<br />• Write tutorials, how-to videos, and other technical articles for the customer community<br />• Work on critical, highly complex customer problems that may span multiple AWS services<br /><br /><br />About the team<br />About AWS:<br />Diverse Experiences: AWS values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job below, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying.<br />Why AWS? Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.<br />Inclusive Team Culture - Here at AWS, it’s in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon (gender diversity) conferences, inspire us to never stop embracing our uniqueness.<br />Mentorship &amp; Career Growth - We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.<br />Work/Life Balance - We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud.</p><h3>Basic qualifications</h3><p>- 1+ years of software development, or 1+ years of technical support experience<br />- Experience troubleshooting and debugging technical systems<br />- Native-level proficiency in Korean (written and verbal communication is required)<br />- Business-level proficiency in English (written and verbal communication)</p><h3>Preferred qualifications</h3><p>- Bachelor's degree in computer science or equivalent<br />- Understanding of Contents Delivery Networks<br />- Experience with scripting (i.e. bash, Python, PowerShell etc.)<br />- Strong Unix/Linux or Windows system Administration skills<br />- Knowledge of client/server and distributed systems architectures.<br />- Knowledge of Storage of networking protocols: DNS, HTTP, SSL, SFTP, TCP and UDP<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10629336/cloud-support-engineer-storage-and-contents-delivery-support-engineering",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10629534",
+    "slug": "amazon-senior-maintenance-manager-real-estate-and-facilities-sbn1-rme-10629534",
+    "company": "amazon",
+    "title": "Senior Maintenance Manager, Real Estate and Facilities, SBN1 RME",
+    "locations": [
+      "Bristol, IN, United States"
+    ],
+    "remote": false,
+    "department": "Facilities, Maintenance, & Real Estate",
+    "category": "operations",
+    "salary": {
+      "currency": "USD",
+      "min": 145500,
+      "max": 196800,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Are you ready to lead at scale and shape the future of how Amazon operates its physical spaces? We are looking for a Senior Manager, Real Estate and Facilities to drive strategy, operational excellence, and team development across our facilities portfolio. In this role, you will define and execute long-term plans that keep our buildings, equipment, and infrastructure running at peak performance while identifying opportunities to improve efficiency and reduce costs. You will lead a team of managers, influence cross-functional partners, and make decisions that directly impact the experience of thousands of associates and customers. If you are a collaborative, resourceful leader who thrives in complex environments and enjoys building scalable solutions, we want to hear from you.<br /><br />Key job responsibilities<br />- Define and execute the strategic vision for facilities management across your portfolio, including maintenance programs, capital planning, and infrastructure improvements that align with organizational goals.<br />- Lead, coach, and develop a team of managers and their reports by setting clear expectations, providing actionable feedback, and creating opportunities for career growth and skill development.<br />- Establish and refine scalable mechanisms for monitoring facility and equipment performance, driving preventive and corrective maintenance programs that maximize uptime and operational reliability.<br />- Partner with cross-functional stakeholders — including operations, finance, and supply chain teams — to align facilities strategy with broader business objectives, negotiate vendor contracts, and manage budgets effectively.<br />- Leverage data analytics and generative AI tools where appropriate to identify trends, inform decision-making, and communicate facility performance metrics and strategic recommendations through clear written narratives to senior leadership.<br /><br />A day in the life<br />You start your morning reviewing facility performance dashboards and connecting with your managers across multiple sites to discuss priorities and emerging issues. Mid-morning, you join a cross-functional planning session to align on an upcoming capital project, then shift to reviewing a narrative your team has prepared for a quarterly business review. In the afternoon, you coach one of your direct reports on a vendor negotiation strategy before wrapping up with a site walkthrough to observe maintenance operations firsthand and gather input from frontline technicians.<br /><br />About the team<br />Our team is responsible for ensuring Amazon's facilities operate safely, efficiently, and reliably to support business growth. We focus on building scalable maintenance and infrastructure programs that serve our internal customers and enable them to deliver for external customers every day. We value collaboration, creative problem-solving, and a commitment to continuous improvement. As we look ahead, we are investing in new technologies and processes to raise the bar on facility performance, and this role will be central to shaping that future.</p><h3>Basic qualifications</h3><p>- 10+ years of managing large complex facilities organizations experience<br />- 7+ years of senior management and leadership responsibilities experience<br />- Bachelor's degree<br />- Bachelor's degree in engineering, technology, business, leadership, or 2+ years of Amazon RME (BB/3P) Exempt experience, or 14+ years of maintenance-related military service (E-7, E-8, E-9, O-4/W-4+) experience</p><h3>Preferred qualifications</h3><p>- Master's degree<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, IN, Bristol - 145,500.00 - 196,800.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10629534/senior-maintenance-manager-real-estate-and-facilities-sbn1-rme",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10629677",
+    "slug": "amazon-software-development-engineer-aws-fintech-aws-fintech-10629677",
+    "company": "amazon",
+    "title": "Software Development Engineer, AWS Fintech, AWS Fintech",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "remote": false,
+    "department": "Software Development",
+    "category": "engineering",
+    "salary": {
+      "currency": "CAD",
+      "min": 114800,
+      "max": 191800,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Are you interested in building high-performance, globally scalable AWS Financial systems that drive Amazon's current and future growth? Are you seeking an environment where you can drive innovation leveraging the scalability and innovation with Amazon's AWS cloud services? Do you have a passion for ensuring a positive customer experience? This is the job for you.<br /><br />AWS Financial Technology Team is looking for a results-oriented, innovative software development engineer, who can help us create the next generation of distributed, scalable financial systems. Our ideal candidate thrives in a fast-paced environment, relishes working with big data, and enjoys problem solving within highly complex business contexts that are typically being defined in real-time. We need someone to design and develop services that facilitate global financial transactions worth billions (USD) annually.<br /><br />Key job responsibilities<br />- Responsible for technical design and delivery of software components.<br />- Works closely with our customers and stakeholders to understand their requirements, analyzes various technical options and proposes solutions with proof of concept.<br />- Translates the proposals into technical design, coordinates development effort with other SDEs, tests and delivers features in production.<br />- Performs code reviewers for peer engineers and provides constructive feedback.<br />- Ensures that the solutions proposed are logical, testable, maintainable, and efficient.<br />- Drives engineering best practices for continuous process improvements in all phases of the software development lifecycle.<br /><br />A day in the life<br />A Software Development Engineer (SDE) at Amazon works on real world problems on a global scale, owns their systems end to end and influences the direction of our technology that impacts hundreds of millions of customers around the world. You can expect to design flexible scalable, and complex solutions in large-scale computing by utilizing your skills in data structures, algorithms, and object oriented programming. Coming to Amazon gives you the opportunity to work on a small development team in one of our many rapidly growing organizations.<br /><br />You will learn all about how to design, implement and test highly scalable solutions using the AWS cloud platform and its many products, working with best in class professionals. <br /><br />About the team<br />At AWS Fintech we automate the transformation of financial data into information and information into insights that AWS Finance teams can use to drive action. The automation we provide allows AWS Finance to scale through technology rather than people. For example, when you ask questions, such as how AWS decides pricing for AWS services, how does AWS knows it’s revenue, or how does AWS Services know, if they are profitable, It’s all through applications that our team creates. We do full stack applications to capture data, integrating with multiple financial systems, and data warehouses and using machine learning to get insights from the data.</p><h3>Basic qualifications</h3><p>- 3+ years of non-internship professional software development experience<br />- 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience<br />- Experience programming with at least one software programming language</p><h3>Preferred qualifications</h3><p>- 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience<br />- Bachelor's degree in computer science or equivalent<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. As a total compensation company, Amazon's package may include other elements such as sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon offers comprehensive benefits including health insurance (medical, dental, vision, prescription, basic life &amp; AD&amp;D insurance), Registered Retirement Savings Plan (RRSP), Deferred Profit Sharing Plan (DPSP), paid time off, and other resources to improve health and well-being. We thank all applicants for their interest, however only those interviewed will be advised as to hiring status.</p><br /><br />CAN, BC, Vancouver - 114,800.00 - 191,800.00 CAD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10629677/software-development-engineer-aws-fintech-aws-fintech",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10630073",
+    "slug": "amazon-regional-manager-operations-engineering-amzl-start-up-execution-10630073",
+    "company": "amazon",
+    "title": "Regional Manager, Operations Engineering, AMZL Start-Up Execution",
+    "locations": [
+      "Dallas, TX, United States"
+    ],
+    "remote": false,
+    "department": "Operations, IT, & Support Engineering",
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 142800,
+      "max": 193200,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Amazon Logistics (AMZL) Field Engineering modernizes legacy delivery stations with automation, new equipment and process improvements that make the stations safer, more productive and better places to work for associates and delivery service partners. The Start-Up Execution (SUEX) team leads the on-site execution of those projects: we plan the work with operations, manage the vendors and integrators who install the equipment, commission and burn in the systems, and hand over a station that runs on day one.<br /><br />We are hiring a Regional Manager, Operations Engineering to lead a team of field operations engineers responsible for station launches and retrofits across a multi-state region. This is a people-manager role: you hire, develop and performance-manage the engineers on your team, and you own the regional project portfolio end to end: scope, schedule, budget, vendor performance, installation quality and safety. You set the engineering standard for how equipment is installed, commissioned and handed over, and you step in personally when a launch is at risk. You work daily with station operations leaders, Reliability Maintenance Engineering (RME), design engineering, program managers, safety, and equipment vendors. The role requires regular regional travel, including occasional nights and weekends during launches.<br /><br />Key job responsibilities<br />- Lead, hire, develop and performance manage a team of regular and contingent field operations engineers spread across several states; set clear expectations, coach engineers through launches, and build the team's technical bench.<br />- Own regional delivery of station launches and retrofits (automated sortation, conveyance, carts, staging and stow equipment) from design review and readiness through installation, commissioning, burn-in and handover; drive first-pass yield and defect-free installations.<br />- Manage vendors and integrators on site: schedule, quality, change orders, punch lists, and acceptance testing; hold them to Amazon safety and installation standards.<br />- Own safety on every project: contractor safety, lockout/tagout, change management inside a live operation, and escalation of hazards.<br />- Run the regional project review: track milestones, risks, spend against capital budget, and report status to leadership weekly; escalate early with options.<br />- Lead incident response for high-impact equipment events at recently launched sites, drive root cause and corrective action, and feed lessons back into standard work.<br />- Partner with design engineering, program management, RME and operations to improve designs, equipment standards and launch playbooks; measure results and scale what works across the network.<br /><br />A day in the life<br />A typical week mixes station time and planning time. You might start the week on site for a go-live, walking the install with the vendor and the RME team and running the acceptance checklist; spend the middle of the week in project reviews, approving a change order, unblocking a permit or delivery, and coaching an engineer through a difficult punch list; and finish by reporting portfolio status, risks and next week's launches to leadership. When a launched site has a high-impact equipment event, you lead the response and the follow-through.<br /><br />About the team<br />AMZL Field Engineering is the field arm of NA Last Mile Engineering. Our mission is to execute impactful projects that modernize legacy delivery stations with a focus on safety, quality and efficiency: integrate new technology, ensure defect-free installations, and continuously improve sites for associates, delivery service partners and stakeholders across the network. We run lean, scale up during peak project load, measure the effect of every initiative on cost, time and quality, and share lessons learned across regions.</p><h3>Basic qualifications</h3><p>- Bachelor's degree<br />- 7+ years of manufacturing or manufacturing engineering experience<br />- Knowledge of Microsoft Office products and applications at an advanced level<br />- 3+ years of managing technical teams with significant personnel management experience and examples of developing engineers and building successful teams experience</p><h3>Preferred qualifications</h3><p>- Knowledge of Lean Manufacturing &amp; Continuous Improvement principles &amp; techniques<br />- Experience in complex work environments, including (but not limited to robotics, automation, diagnostic and test equipment)<br />- Experience of subcontractor management<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, TX, Dallas - 142,800.00 - 193,200.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10630073/regional-manager-operations-engineering-amzl-start-up-execution",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10630099",
+    "slug": "amazon-cmms-engineer-10630099",
+    "company": "amazon",
+    "title": "CMMS Engineer",
+    "locations": [
+      "Wharton, TX, United States"
+    ],
+    "remote": false,
+    "department": "Operations, IT, & Support Engineering",
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 96000,
+      "max": 166300,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.<br /><br />We are currently seeking a CMMS Engineer to serve as a system mater expert within Amazon data center region. Ideal candidates will posses the ability to design, develop and deploy innovative solutions to address operational challenges. This role requires both effective contributions as well as the ability to work within multi-disciplinary teams. The scope of this role will include but not limited to owning the process from start to finish with deploying the EAM platform in your data center region. Working to support local data center teams with asset collection; maintenance schedules, reporting, and training. As part of the global EAM team, you will help drive global processes and document development. This role acts as the gatekeeper for mission critical data in EAM, responsible for the accuracy and reports produced in EAM. You will be required on a frequent basis to help develop systems enhancement modules of core and advanced modules to meet Regional or Global business requirements. There will be 30% travel when launching new locations.<br /><br />You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.<br /><br /><br />Key job responsibilities<br />The CMMS Engineer will be responsible for setup and maintaining site asset data through Hexagon EAM. The engineer will work within the data centers to ensure that asset details are captured to match the digital record. They will work with corresponding teams to align and schedule maintenance within the CMMS application. The engineer will proactively perform routine data scrubs, identify and correct any anomalies, while continuously looking for ways to automate and enhance processes. They will also plan and conduct training and workshop sessions for large audiences within the organization.<br /><br />A day in the life<br />CMMS Engineers connect AWS data center operations teams with the systems that track physical equipment. They tag and catalog new equipment as sites grow, support staff through Slack and training, schedule preventive maintenance, and keep asset records accurate. They also handle administrative work and contribute to projects that improve the tools the team relies on. It's a hands-on role blending fieldwork, customer support, and system upkeep - ensuring every piece of data center equipment is properly tracked, maintained, and ready to support reliable operations.<br /><br />About the team<br />The CMMS team is part of AWS Data Center Central Operations, responsible for the Enterprise Asset Management (EAM) systems that keep our physical infrastructure organized, maintained, and audit-ready across data center sites. We work closely with multiple Data Center Operations, Field Engineering, and Infrastructure Reliability teams to make sure every asset is accurately tracked and properly scheduled for maintenance. Our team combines on-site fieldwork with system administration, and we're continually looking for ways to automate manual processes and improve the tools our stakeholders depend on daily.</p><h3>Basic qualifications</h3><p>- 5+ years of Microsoft Office including Outlook, Word, and Excel experience<br />- Experience in a data center or other critical environment<br />- 3+ years of Computerized Maintenance Management System (CMMS) experience<br />- 2+ years of data center or mission critical facilities (example: hospital, military facility, public safety facility, etc.) experience</p><h3>Preferred qualifications</h3><p>- Experience in construction or project management<br />- 5+ years of Computerized Maintenance Management System (CMMS) experience<br />- 2+ years of facilities management experience<br />- 2+ years SQL Server database query and reporting experience using ETL, data warehouse, and SSAS/SSRS tools.<br />- Working knowledge in EAM equipment hierarchy, object coding and naming convention.<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, TX, Wharton - 96,000.00 - 166,300.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10630099/cmms-engineer",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10630248",
+    "slug": "amazon-site-ehs-manager-ii-10630248",
+    "company": "amazon",
+    "title": "Site EHS Manager II",
+    "locations": [
+      "Carlisle, PA, United States"
+    ],
+    "remote": false,
+    "department": "Medical, Health, & Safety",
+    "salary": {
+      "currency": "USD",
+      "min": 70100,
+      "max": 105200,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Join Amazon’s mission to become Earth’s safest place to work! At Amazon, we’ve set the ambitious goal to become the benchmark of safety excellence across all industries in which we operate. We're seeking a dedicated Workplace Health &amp; Safety (WHS) Manager to join our mission of creating the world's safest work environment. This role offers an exciting opportunity to directly impact associate well being while driving operational excellence.<br /><br />As a WHS Manager, you'll be the site's safety champion, leading our Global WHS Program implementation. You'll combine hands-on safety management with strategic thinking to protect our most valuable asset – our people. Your role bridges the gap between safety requirements and operational success, requiring both technical expertise and strong interpersonal skills. Working closely with Operations leadership, you'll drive safety initiatives that make a real difference. You'll conduct comprehensive risk assessments, analyze safety data, and implement practical solutions that protect associates while supporting productivity. Your ability to build relationships and influence positive change will be essential as you help shape our safety culture. You'll lead safety compliance efforts, conduct thorough site audits, and analyze incident trends to target improvements where they matter most. Managing our first aid program and emergency response capabilities, you'll ensure immediate care is always available. Your analytical skills will transform safety data into actionable insights, while your leadership abilities will help engage associates in our safety mission.<br /><br />Core Impact Areas:<br />Safety Leadership &amp; Innovation - Transform safety culture through leadership and innovative solutions. Drive continuous improvement initiatives that set new benchmarks in workplace safety. Leverage technology and data analytics to drive preventive safety measures that protect our associates while enhancing operational excellence. Develop leadership plans, communicate expectations, and drive initiatives to create a safe work environment. Measure performance against WHS policies, analyze metrics, and conduct site audits to address non-compliance issues. <br /><br />Strategic Partnership &amp; Influence - Build partnerships with Operations leadership to integrate safety into every aspect of our business. Use compelling data analysis and risk insights to influence positive change and drive strategic decision-making. Establish yourself as a trusted advisor who balances safety excellence with operational demands. Oversee recordkeeping, workplace organization, and WHS training programs. <br /><br />Additional Job Elements include: <br />- Lift up to 49 pounds and frequently push, pull, squat, bend, and reach<br />- Stand/walk for up to 12 hours during shifts<br />- Work in an environment where the noise level varies <br />- Work in an environment that is subject to variable temperatures and weather (delivery stations include outside loading departments)<br />- Continuously climb and descend stairs (applies to sites with stairs)<br />- Maintain effective care delivery in emergencies and assist emergency response at the site<br /><br />For those that do not have an adult First Aid, CPR, AED certification from the American Heart Association or American Red Cross, must obtain within 3 weeks of start date.</p><h3>Basic qualifications</h3><p>- Bachelor's degree, or 2+ years of Amazon (blue badge/FTE) experience<br />- 3+ years of increasing responsibilities in WHS and/or environmental programs in manufacturing, production, or service operations<br />- 3+ years of increasing responsibilities in people and performance management, or 2+ years of Amazon Safety (blue badge/FTE) experience</p><h3>Preferred qualifications</h3><p>- Distribution Center or Manufacturing EHS experience with mix of exempt and non-exempt employees at a site of at least 250 people<br />- Master’s degree<br />- Experience implementing lean principles and process improvement in an operational environment.<br />- Experience in a fast paced, dynamic organization.<br />- Certified Safety Professional<br />- Excellent written and verbal communication skills, including comfort interfacing with site leader<br />- Ability to develop and implement department goals and strategies.<br />- Strong analytical skills with demonstrated problem solving ability.<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, PA, Carlisle - 70,100.00 - 105,200.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10630248/site-ehs-manager-ii",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10630312",
+    "slug": "amazon-onsite-medical-representative-10630312",
+    "company": "amazon",
+    "title": "Onsite Medical Representative",
+    "locations": [
+      "Eastvale, CA, United States"
+    ],
+    "remote": false,
+    "department": "Medical, Health, & Safety",
+    "salary": {
+      "currency": "USD",
+      "min": 27.01,
+      "max": 31.05,
+      "unit": "HOUR"
+    },
+    "descriptionHtml": "<p>Join Amazon’s mission to become Earth’s safest place to work! At Amazon, we’ve set the ambitious goal to become the benchmark of safety excellence across all industries in which we operate. The Amazon Workplace Health &amp; Safety (WHS) team sets the strategic direction to provide resources, best practices, and safe environments to proactively manage the health and wellbeing of our workforce. To support these goals, Amazon is seeking an experienced and dynamic Onsite Medical Representative (OMR) to join our team. In this position, you will work closely with the WHS Site Manager, WHS Specialist, and occasionally the Injury Prevention Specialist (IPS). This includes attending weekly associate safety committee meetings, greeting all new hires for the site or through daily one-on-one interaction. Additionally, the OMR will participate in weekly case management review meetings as necessary. <br /><br />As an OMR, you will independently assess and administer first aid as well as offer guidance to Amazon Associates (AAs) on both occupational and non-occupational injuries or illnesses. You should be passionate about learning and advocating health and wellness principles to consistently support AAs on a daily basis. You will refer care to outside medical providers as needed, and learn about OSHA regulations, risk, and analysis. <br /><br />The OMR will function as a part of the larger team onsite, assisting with all first aid needs and support safety operations as needed.<br /><br />Responsibilities include but are not limited to:<br />- Provide first aid support and make referrals to outside medical providers as necessary.<br />- Minimize the AA risk of injury through awareness, education, and proactive engagement.<br />- Maintain all records of care provided to AAs.<br />- Coordinate and maintain the workers’ compensation and return to work programs for AAs with work-related injuries.<br />- Provide daily activity logs and end of shift reports.<br />- Engage with AAs and leadership on operations floor to provide coaching regarding observed at-risk work habits.<br />- Maintain a clean working environment and ensure appropriate medical supply inventory is maintained.<br />- Participate in training and certification to facilitate first aid, CPR and AED certifications classes. <br />- Maintain all first aid, CPR, AED credentials.<br />- Work flexible shifts which could include days, nights, holidays, and/or weekends.<br />- Assist with random saliva drug testing protocols.<br />- Maintain effective care delivery in emergencies and assist emergency response at the site.<br /><br />Additional Job Elements include: <br /> - Lift up to 49 pounds and frequently push, pull, squat, bend, and reach<br /> - Stand/walk for up to 12 hours during shifts<br /> - Work in an environment where the noise level varies <br /> - Work in an environment that is subject to variable temperatures and weather (delivery stations include outside loading departments)<br /> - Continuously climb and descend stairs (applies to sites with stairs)<br /><br />For those that do not have an adult First Aid, CPR, AED certification from the American Heart Association or American Red Cross, must obtain within 3 weeks of start date.</p><h3>Basic qualifications</h3><p>- High school or equivalent diploma<br />- Current valid Basic Life Support (BLS) certification by an approved emergency cardiac care (ECC) provider; AND must have one of the following:<br />- Current valid Emergency Medical Technician (EMT) OR Paramedic Certification from the Department of Health OR the National Registry of Emergency Medical Technicians (NREMT); OR<br />- Current active Athletic Trainer Certification, by either the Board of Certification (BOC) or equivalent State Certification.</p><h3>Preferred qualifications</h3><p>- Certified to teach first aid, CPR, and AED training from American Heart Association or American Red Cross<br />- Proficient in Microsoft Office<br />- Experience with an industrial wellness program<br />- Experience managing musculoskeletal disorders, ergonomics, and coaching on body mechanics<br />- Demonstrated work experience with OSHA regulations and Workers Compensation<br />- Proficient in digital recordkeeping<br />- In the last year, six months job experience in the Military as a Combat Medic (U.S. Army), Field Medic (U.S. Army), Healthcare Specialist (U.S. Army), Hospital Corpsman (U.S. Navy), or Aerospace Medical Service Technician (U.S. Air Force)<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, CA, Eastvale - 27.01 - 31.05 USD hourly",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10630312/onsite-medical-representative",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10630402",
+    "slug": "amazon-software-development-engineer-ii-aws-invoicing-10630402",
+    "company": "amazon",
+    "title": "Software Development Engineer II, AWS Invoicing",
+    "locations": [
+      "Seattle, WA, United States"
+    ],
+    "remote": false,
+    "department": "Software Development",
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 143700,
+      "max": 194400,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>AWS is launching into more markets than ever, and the constraint isn't customer demand. It's launch speed. Join us in building the automation platforms, spanning intelligent launch readiness, cloud-native service orchestration, and continuous validation, that compress a historically multi-month launch process into weeks, against a growing backlog of market launches and a committed pipeline ahead.<br /><br />Key job responsibilities<br /><br />Design and build agentic AI systems that analyze, generate, and validate launch information across countries, cutting a review cycle that used to take weeks down to hours for domain experts<br /><br />Build agentic architectures that dynamically compose specialized agents, so iteration happens through expert feedback rather than code deployments<br /><br />Partner with engineers across service teams to make integration points configurable and testable by design. Each new market launch becomes a config change instead of a development cycle, a one-time investment that pays off on every launch after it<br /><br />Build AI-driven continuous validation frameworks that autonomously manage planning, execution, and failure diagnosis across the full validation lifecycle<br /><br />Collaborate with cross-functional stakeholders to close the feedback loop between AI-generated output and domain expertise<br /><br />Contribute to design and architectural decisions for the launch readiness, orchestration, and validation layers, and participate in code and design reviews with the team<br /><br />You're a good fit if you:<br /><br />Have built or contributed to AI/ML systems in production, such as agentic workflows, LLM pipelines, knowledge graphs, or retrieval-augmented generation, and know the difference between a demo and a system experts trust<br />Think in systems: how configuration propagates across services, how validation maps to launch readiness, and how failures surface to the right team<br />Are comfortable with ambiguity, making component-level decisions with incomplete information and iterating based on real results<br />Write clean, testable code and care about operational excellence on systems that sit on the critical path of AWS's global expansion<br />Prefer partnering with another team to solve a problem at the source over building a workaround on your side<br />Want measurable impact: we track launch velocity, automation coverage, accuracy, and defect reduction<br /><br />What makes this team different:<br /><br />Every launch you accelerate opens a new market for AWS<br />You'll work across a platform that spans launch readiness, service orchestration, and continuous validation end to end, not just one slice of the problem<br />We build AI systems that experts use daily and measure success by whether they trust the output enough to stop doing it manually<br />You'll spend real time understanding adjacent systems and codebases, not just calling their APIs<br /><br />Inclusive Team Culture<br /><br />Here at AWS, we embrace our differences. We are committed to furthering our culture of inclusion. We have ten employee-led affinity groups, reaching 40,000 employees in over 190 chapters globally. We have innovative benefit offerings, and host annual and ongoing learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon (diversity) conferences. Amazon's culture of inclusion is reinforced within our 14 Leadership Principles, which remind team members to seek diverse perspectives, learn and be curious, and earn trust.<br /><br />Work/Life Balance<br /><br />Our team puts a high value on work-life balance. It isn't about how many hours you spend at home or at work; it's about the flow you establish that brings energy to both parts of your life. We believe striking the right balance between your personal and professional life is critical to life-long happiness and fulfillment. We offer flexibility in working hours and encourage you to find your own balance between your work and personal lives. This position involves on-call responsibilities, typically for one week every two months. We don't like getting paged in the middle of the night or on the weekend, so we work to ensure that our systems are fault tolerant. When we do get paged, we work together to resolve the root cause so that we don't get paged for the same issue twice.<br /><br />Mentorship &amp; Career Growth<br /><br />Our team is dedicated to supporting new members. We have a broad mix of experience levels and tenures, and we're building an environment that celebrates knowledge sharing and mentorship. Our senior members enjoy one-on-one mentoring and thorough, but kind, code reviews. We care about your career growth and strive to assign projects based on what will help each team member develop into a better-rounded engineer and enable them to take on more complex tasks in the future.<br />We own the mission-critical data aggregation layer powering AWS Billing Console.<br />We work on impactful projects that have org-level visibility.<br />We solve challenging scaling and performance problems.<br />We use cutting-edge AWS technologies and implement all best practices.<br />Excellent work-life balance and sustainable operational load.<br /></p><h3>Basic qualifications</h3><p>- 3+ years of non-internship professional software development experience<br />- 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience<br />- Experience programming with at least one software programming language</p><h3>Preferred qualifications</h3><p>- 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience<br />- Bachelor's degree in computer science or equivalent<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, WA, Seattle - 143,700.00 - 194,400.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10630402/software-development-engineer-ii-aws-invoicing",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10630464",
+    "slug": "amazon-applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries-10630464",
+    "company": "amazon",
+    "title": "Applied Scientist, Amazon Cryptographic Libraries, Amazon Cryptographic Libraries",
+    "locations": [
+      "Boston, MA, United States",
+      "Seattle, WA, United States",
+      "New York, NY, United States",
+      "Portland, OR, United States",
+      "East Palo Alto, CA, United States",
+      "San Francisco, CA, United States"
+    ],
+    "remote": false,
+    "department": "Applied Science",
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 171600,
+      "max": 222200,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Nearly every AWS service, and a growing list of open-source projects, run on AWS-LC, Amazon's open-source, FIPS-validated cryptography library. We build it, and we want it to be both fast and provably correct. In this role you'll write machine-checked proofs that our implementations of algorithms like ML-KEM and ML-DSA do exactly what their standards say, all the way down to hand-tuned assembly, and you'll help us use AI to write those proofs faster. You'll also help build and speed up those implementations, including the new post-quantum standards. You'll work side by side with senior scientists who do this every day, and your proofs and code will ship to production, not just into papers. If you're early in your career and want rigorous mentorship plus real-world impact from the start, we'd love to talk.<br /><br />Key job responsibilities<br />- Write machine-checked proofs that AWS-LC's cryptographic code does exactly what its specification says. This is the heart of the role.<br />- Specify the behavior of C and hand-tuned assembly formally, then prove it in interactive theorem provers like HOL Light, using AI to speed up proof writing.<br />- Help implement and optimize cryptographic algorithms down to the assembly level, including new post-quantum standards (ML-KEM, ML-DSA, SLH-DSA).<br />- Use formal methods, program analysis, and testing to find and prevent bugs in security-critical code across AWS.<br />- Work with software and security engineers and partner teams to ship verified code as production, FIPS-validated software.<br />- Publish papers, contribute to open source, and build your reputation in the formal-methods and cryptography research communities.<br /><br />A day in the life<br />You pick up a piece of cryptographic code that must be provably correct, say the assembly behind a post-quantum key exchange. With a senior scientist or one of Amazon's automated reasoning experts, you write down exactly what it must do, build the proof in HOL Light with AI drafting some of the steps, and iterate until the machine checks it end to end. Some days you're chasing a proof step that won't close. Other days you're pairing with an engineer to make an implementation both fast and provable, or reading a paper on a new technique. Your work lands in a library that AWS services and open-source projects use to protect their customers' data, so you're working at an assurance bar most scientists never see this early in their careers.<br /><br />About the team<br />We build AWS-LC, Amazon's open-source, FIPS-validated cryptography library, plus the Amazon Corretto Crypto Provider for Java and the other crypto libraries AWS depends on. Together they sit under nearly every AWS service and a growing list of open-source projects. Our mission is cryptography that is correct, fast, and easy to use safely. Our tenets put correctness, constant-time code, and memory safety first, and we back them with machine-checked proofs, so verification is part of how we build. Much of our work happens in the open on GitHub, and teammates help shape new standards. Scientists here own algorithm and performance work end to end and partner closely with Amazon's automated reasoning experts. Senior scientists mentor actively, so you'll grow research depth and production reach from your first day.</p><h3>Basic qualifications</h3><p>- PhD or equivalent research experience<br />- Experience programming in Rust, Java, C, C++, Python or related language<br />- Experience in any of the following areas: formal verification, interactive theorem proving, deductive verification, cryptography or mathematical logic</p><h3>Preferred qualifications</h3><p>- Experience specifying or verifying low-level software (machine code or assembly<br />- Hands-on experience with automatic or interactive program verification tools, such as HOL Light, CBMC, Verus, or Lean.<br />- Familiarity with cryptographic primitives and their implementation<br />- Low-level or systems programming experience in Rust, C or assembly<br />- Familiarity with post-quantum cryptography (lattice-based, code-based, or hash-based schemes<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.<br /><br />Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, CA, East Palo Alto - 171,600.00 - 222,200.00 USD annually<br />USA, CA, San Francisco - 171,600.00 - 222,200.00 USD annually<br />USA, MA, Boston - 142,800.00 - 193,200.00 USD annually<br />USA, NY, New York - 172,400.00 - 223,400.00 USD annually<br />USA, OR, Portland - 142,800.00 - 193,200.00 USD annually<br />USA, WA, Seattle - 142,800.00 - 193,200.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+    "postedAt": "2026-12-16T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10630569",
+    "slug": "amazon-senior-software-development-engineer-amazon-manufacturing-services-ams-10630569",
+    "company": "amazon",
+    "title": "Senior Software Development Engineer, Amazon Manufacturing Services (AMS)",
+    "locations": [
+      "Bellevue, WA, United States"
+    ],
+    "remote": false,
+    "department": "Software Development",
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 168100,
+      "max": 227400,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>How fast can an Amazon team get from a CAD file to a machined part in hand? Amazon Manufacturing Services (AMS) runs a Rapid Prototyping business that builds hardware prototypes for over 100 internal Amazon organizations, and every design iteration those teams run waits on us.<br /><br />COIN, our customer web portal, is the front door for those customers. In 2027 we are rebuilding it so a customer submits a part and receives a feasibility check, design for manufacturability guidance, a quote, and a lead time estimate without waiting on design engineers, application engineers, cost engineers, or planners.<br /><br />As the senior engineer and technical lead for this work, you will own the system end to end: the React front end; the event-sourced AWS microservices that manage order, part, and assessment data; the geometry analysis engine that processes customer CAD files; and the AI infrastructure behind an intake agent that answers customers and knows when to hand off to a person.<br /><br />Key job responsibilities<br />* Lead the technical direction of COIN and the AMS order platform: set the architecture, sequence the work, and own delivery of the 2027 rebuild with product and engineering partners<br /><br />* Build and own full-stack features across a React and TypeScript front end, serverless TypeScript services on AWS, and infrastructure as code in AWS CDK; you are accountable for the COIN customer experience and share front-end delivery with a front-end engineer on the team<br /><br />* Design and operate geometry analysis and design-for-manufacturability (DFM) services that read customer CAD files (STL, STEP), extract part data, and flag manufacturing risks before a quote is issued<br /><br />* Build the AI infrastructure behind customer intake: agent and MCP tool services on AWS (such as Amazon Bedrock), evaluation and observability for AI features, guardrails, escalation to a human, and cost controls<br /><br />* Write and review design documents, lead architecture reviews, and make the build-versus-buy and service-boundary calls that keep the platform simple to operate<br /><br />* Raise the engineering bar through code review, design review, and mentoring of junior engineers<br /><br />* Own operational excellence for your services: metrics, alarms, on-call, correction-of-error reviews, and fixes that remove the root cause<br /><br />* Partner with product management, the Customer Success team, and Data Scientists, who own model training and science, to turn customer pain into measured outcomes<br /><br />About the team<br />The AMS Tech Team builds and operates the software, data, and infrastructure behind Amazon Manufacturing Services. Our mission is to make every part AMS produces traceable, schedulable, and on time by connecting customers and the shop floor to the systems that plan and run the work. That work spans the full path: customer order intake through COIN, part and order services, the manufacturing ERP and other third-party systems, a data lake that powers reporting, and the scheduling services that decide what runs on which machine next.<br /><br />We are a small team of software, data, and systems engineers, and we sit next to our customers. The Customer Success team, planners, and manufacturing engineers who use our systems work in the same building, and the Amazon teams who order prototypes are a message away, so feedback arrives directly, not through a ticket three hops away. Each engineer owns their systems end to end, from design through operation, including on-call. We write things down: design docs settle decisions, and reviews hold them to a high bar. We use AI tools across the development lifecycle where they save real time, and every change that ships is one the engineer can explain and defend in review. We are frugal with infrastructure and with our own time, and we would rather automate a task once than do it by hand every week.</p><h3>Basic qualifications</h3><p>- 5+ years of non-internship professional software development experience<br />- 5+ years of programming with at least one software programming language experience<br />- 5+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience<br />- Experience as a mentor, tech lead or leading an engineering team</p><h3>Preferred qualifications</h3><p>- 5+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience<br />- 5+ years of full stack development experience<br />- Bachelor's degree in computer science or equivalent<br />- Experience using one or more of the following CAD technologies: AutoCAD, Rhino, Revit, SolidWorks, CREO, BIM360, SketchUp or KeyShot<br />- Experience building LLM applications or agent infrastructure in production, such as Amazon Bedrock or similar, MCP or tool calling, retrieval, evaluation, guardrails, and cost management<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, WA, Bellevue - 168,100.00 - 227,400.00 USD annually",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10630569/senior-software-development-engineer-amazon-manufacturing-services-ams",
+    "postedAt": "2026-12-16T00:00:00.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
     "source": "amazon"
   }
 ]

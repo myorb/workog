@@ -37,6 +37,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/4983725008?gh_jid=4983725008",
     "postedAt": "2025-11-24T20:41:05.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -217,7 +219,7 @@
     "postedAt": "2026-09-15T01:12:35.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -288,6 +290,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/5183293008?gh_jid=5183293008",
     "postedAt": "2026-11-17T17:59:17.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -706,6 +710,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/5239046008?gh_jid=5239046008",
     "postedAt": "2026-06-02T16:06:35.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -723,6 +729,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/5239048008?gh_jid=5239048008",
     "postedAt": "2026-07-28T19:28:32.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1087,7 +1095,7 @@
       "max": 257600,
       "unit": "YEAR"
     },
-    "descriptionHtml": "<p>Block is one company built from many blocks, all united by the same purpose of economic empowerment. The blocks that form our foundational teams — People, Finance, Counsel, Hardware, Information Security, Platform Infrastructure Engineering, and more — provide support and guidance at the corporate level. They work across business groups and around the globe, spanning time zones and disciplines to develop inclusive People policies, forecast finances, give legal counsel, safeguard systems, nurture new initiatives, and more. Every challenge creates possibilities, and we need different perspectives to see them all. Bring yours to Block.</p>\n<h3><strong>The Role</strong></h3>\n<p>You’ll own the enterprise talent tools that power recruiting at Block and support build versus buy decisions. You’ll configure applicant tracking system (ATS) and talent tooling implementations, adapt recruiting workflows, and build/maintain the integrations that connect Block’s ATS and other talent tools to our broader People systems.</p>\n<p>This is a hands-on individual contributor role. You’ll set the technical direction for Block’s recruiting systems, lead implementations across teams, and stay close to the work: building and testing in a Greenhouse sandbox, reviewing integration designs, and troubleshooting production issues. You’ll partner with Talent Acquisition, People Technology, Security, and Engineering to decide what to build, buy, or configure and set standards for how those systems connect and handle candidate data.</p>\n<p><strong>You Will</strong></p>\n<p><strong>Platform Architecture &amp; Implementation </strong></p>\n<ul>\n<li>Lead ATS implementations and major platform changes from requirements and technical design through configuration, data migration, testing, launch, and post-launch support.</li>\n<li>Own the technical roadmap for recruiting systems. Evaluate vendors and recommend when to configure an existing platform, connect a new tool, or build something in-house.</li>\n</ul>\n<p><strong>System Configuration and Administration</strong></p>\n<ul>\n<li>Translate recruiting needs into workflows, approval rules, data fields, permissions, and reporting. Develop and validate changes in a sandbox before rolling them out.</li>\n<li>Define which changes Recruiting Operations can make independently and document how to make them safely.</li>\n</ul>\n<p><strong>Engineering and Integrations </strong></p>\n<ul>\n<li>Build and maintain integrations using the Greenhouse Harvest API. Manage credentials and permissions, configure webhook subscriptions, and build services that process recruiting events reliably.</li>\n<li>Configure and maintain Model Context Protocol (MCP) integrations that give approved tools access to recruiting data and workflows. Manage authentication and permissions, test changes, and troubleshoot integration issues.</li>\n</ul>\n<p><strong>Platform Operations &amp; Governance</strong></p>\n<ul>\n<li>Monitor integration health, resolve production issues, and improve how the team detects problems and recovers from them.</li>\n<li>Partner with Security and Privacy to protect candidate data and keep access controls, system documentation, and operating procedures current.</li>\n</ul>\n<p><strong>You Have</strong></p>\n<ul>\n<li>5+ years of related experience with a Bachelor's degree; or 3 years and a Master's degree; or a PhD without experience; or equivalent work experience.</li>\n<li><strong>Led at least one enterprise ATS implementation end to end.</strong> You personally owned delivery from requirements and design through configuration, migration, testing, go-live, and stabilization.</li>\n<li>\n<strong>Hands on experience</strong> building or integrating MCP’s\n</li>\n<li><strong>Developed and tested in a Greenhouse sandbox.</strong> You’ve used it to build and validate integrations or workflow changes before deploying them to production.</li>\n<li><strong>Built and operated Greenhouse integrations using the Harvest API and webhooks.</strong> You’ve configured API credentials and permissions, set up webhook subscriptions, and troubleshot data or event delivery issues.</li>\n<li><strong>Configured and maintained MCP integrations.</strong> You’ve set up authentication and permissions, tested configurations, and resolved issues beyond using an MCP-connected tool.</li>\n<li><strong>Led cross-functional technical decisions for enterprise systems.</strong> You can explain tradeoffs to technical and nontechnical partners, align teams on a path forward, and carry the work through rollout and ongoing support.</li>\n</ul>\n<p><strong>Nice To Have</strong> </p>\n<ul>\n<li>Hands-on development and testing in an <strong>ATS sandbox</strong> (Greenhouse, Ashby, or similar).</li>\n<li>Experience integrating recruiting platforms with tools such as Gem, Workday, or a data warehouse.</li>\n</ul>\n<p>We’re working to build a more inclusive economy where our customers have equal access to opportunity, and we strive to live by these same values in building our workplace. Block is an equal opportunity employer evaluating all employees and job applicants without regard to identity or any legally protected class. We will consider qualified applicants with arrest or conviction records for employment in accordance with state and local laws and “fair chance” ordinances.<br /><br />We believe in being fair, and are committed to an inclusive interview experience, including providing reasonable accommodations to disabled applicants throughout the recruitment process. We encourage applicants to share any needed accommodations with their recruiter, who will treat these requests as confidentially as possible. <strong>Want to learn more about what we’re doing to build a workplace that is fair and square? Check out our</strong> <a href=\"https://block.xyz/news/inclusion\">I+D page</a>.</p>\n<p>While there is no specific deadline to apply for this role, U.S. roles are typically open for an average of 55 days before being filled by a successful candidate. Please refer to the date listed at the top of this job page for when this role was first posted.</p>\n<p>Block takes a market-based approach to pay, and pay may vary depending on your location. U.S. locations are categorized into one of four zones based on a cost of labor index for that geographic area. The successful candidate’s starting pay will be determined based on job-related skills, experience, qualifications, work location, and market conditions. These ranges may be modified in the future.</p>\n<p>To find a location’s zone designation, please refer to this <a href=\"https://block.xyz/documents/salaryzones.pdf\">resource</a>. If a location of interest is not listed, please speak with a recruiter for additional information. </p>\nZone A:$171,800—$257,600 USDZone B: $159,400—$239,000 USDZone C:$153,900—$230,900 USDZone D:$145,400—$218,000 USD<p><strong>Application Guidelines</strong></p>\n<p>Candidates may submit up to 9 active applications within a 60-day period. Reapplications to the same role are accepted 90 days after a previous application has been reviewed.</p>\n<p><strong>Use of AI in Our Hiring Process</strong></p>\n<p>We may use automated AI tools to evaluate job applications for efficiency and consistency. These tools comply with local regulations, including bias audits, and we handle all personal data in accordance with state and local privacy laws. </p>\n<p>Contact us <a href=\"https://privacy.block.xyz/privacyportal/form\">here</a> with hiring practice or data usage questions.</p>\n<p><em>Every benefit we offer is designed with one goal: empowering you to do the best work of your career while building the life you want. Remote work, medical insurance, flexible time off, retirement savings plans, and modern family planning are just some of our offering. </em><em><a href=\"https://block.xyz/employee-benefits\">Check out our other benefits at Block.</a></em></p>\n<p><em>Block, Inc. (NYSE: XYZ) builds technology to increase access to the global economy. Each of our brands unlocks different aspects of the economy for more people. <strong>Square</strong> makes commerce and financial services accessible to sellers. <strong>Cash App</strong> is the easy way to spend, send, and store money. <strong>Afterpay</strong> is transforming the way customers manage their spending over time. <strong>TIDAL</strong> is a music platform that empowers artists to thrive as entrepreneurs. <strong>Bitkey</strong> is a simple self-custody wallet built for bitcoin. <strong>Proto</strong> is a suite of bitcoin mining products and services. Together, we’re helping build a financial system that is open to everyone.</em></p>\n<p><a href=\"https://block.xyz/en/legal/applicant-privacy-notice\">Privacy Policy</a></p>",
+    "descriptionHtml": "<p>Block is one company built from many blocks, all united by the same purpose of economic empowerment. The blocks that form our foundational teams — People, Finance, Counsel, Hardware, Information Security, Platform Infrastructure Engineering, and more — provide support and guidance at the corporate level. They work across business groups and around the globe, spanning time zones and disciplines to develop inclusive People policies, forecast finances, give legal counsel, safeguard systems, nurture new initiatives, and more. Every challenge creates possibilities, and we need different perspectives to see them all. Bring yours to Block.</p>\n<h3><strong>The Role</strong></h3>\n<p>You’ll own the enterprise talent tools that power recruiting at Block and support build versus buy decisions. You’ll configure applicant tracking system (ATS) and talent tooling implementations, adapt recruiting workflows, and build/maintain the integrations that connect Block’s ATS and other talent tools to our broader People systems.</p>\n<p>This is a hands-on individual contributor role. You’ll set the technical direction for Block’s recruiting systems, lead implementations across teams, and stay close to the work: building and testing in a Greenhouse sandbox, reviewing integration designs, and troubleshooting production issues. You’ll partner with Talent Acquisition, People Technology, Security, and Engineering to decide what to build, buy, or configure and set standards for how those systems connect and handle candidate data.</p>\n<p><strong>You Will</strong></p>\n<p><strong>Platform Architecture &amp; Implementation </strong></p>\n<ul>\n<li>Lead ATS implementations and major platform changes from requirements and technical design through configuration, data migration, testing, launch, and post-launch support.</li>\n<li>Own the technical roadmap for recruiting systems. Evaluate vendors and recommend when to configure an existing platform, connect a new tool, or build something in-house.</li>\n</ul>\n<p><strong>System Configuration and Administration</strong></p>\n<ul>\n<li>Translate recruiting needs into workflows, approval rules, data fields, permissions, and reporting. Develop and validate changes in a sandbox before rolling them out.</li>\n<li>Define which changes Recruiting Operations can make independently and document how to make them safely.</li>\n</ul>\n<p><strong>Engineering and Integrations </strong></p>\n<ul>\n<li>Build and maintain integrations using the Greenhouse Harvest API. Manage credentials and permissions, configure webhook subscriptions, and build services that process recruiting events reliably.</li>\n<li>Configure and maintain Model Context Protocol (MCP) integrations that give approved tools access to recruiting data and workflows. Manage authentication and permissions, test changes, and troubleshoot integration issues.</li>\n</ul>\n<p><strong>Platform Operations &amp; Governance</strong></p>\n<ul>\n<li>Monitor integration health, resolve production issues, and improve how the team detects problems and recovers from them.</li>\n<li>Partner with Security and Privacy to protect candidate data and keep access controls, system documentation, and operating procedures current.</li>\n</ul>\n<p><strong>You Have</strong></p>\n<ul>\n<li>5+ years of related experience with a Bachelor's degree; or 3 years and a Master's degree; or a PhD without experience; or equivalent work experience.</li>\n<li><strong>Led at least one enterprise ATS implementation end to end.</strong> You personally owned delivery from requirements and design through configuration, migration, testing, go-live, and stabilization.</li>\n<li><strong>Hands on experience</strong> building or integrating MCP’s</li>\n<li><strong>Developed and tested in a Greenhouse sandbox.</strong> You’ve used it to build and validate integrations or workflow changes before deploying them to production.</li>\n<li><strong>Built and operated Greenhouse integrations using the Harvest API and webhooks.</strong> You’ve configured API credentials and permissions, set up webhook subscriptions, and troubleshot data or event delivery issues.</li>\n<li><strong>Configured and maintained MCP integrations.</strong> You’ve set up authentication and permissions, tested configurations, and resolved issues beyond using an MCP-connected tool.</li>\n<li><strong>Led cross-functional technical decisions for enterprise systems.</strong> You can explain tradeoffs to technical and nontechnical partners, align teams on a path forward, and carry the work through rollout and ongoing support.</li>\n</ul>\n<p><strong>Nice To Have</strong> </p>\n<ul>\n<li>Hands-on development and testing in an <strong>ATS sandbox</strong> (Greenhouse, Ashby, or similar).</li>\n<li>Experience integrating recruiting platforms with tools such as Gem, Workday, or a data warehouse.</li>\n</ul>\n<p>We’re working to build a more inclusive economy where our customers have equal access to opportunity, and we strive to live by these same values in building our workplace. Block is an equal opportunity employer evaluating all employees and job applicants without regard to identity or any legally protected class. We will consider qualified applicants with arrest or conviction records for employment in accordance with state and local laws and “fair chance” ordinances.<br /><br />We believe in being fair, and are committed to an inclusive interview experience, including providing reasonable accommodations to disabled applicants throughout the recruitment process. We encourage applicants to share any needed accommodations with their recruiter, who will treat these requests as confidentially as possible. <strong>Want to learn more about what we’re doing to build a workplace that is fair and square? Check out our</strong> <a href=\"https://block.xyz/news/inclusion\">I+D page</a>.</p>\n<p>While there is no specific deadline to apply for this role, U.S. roles are typically open for an average of 55 days before being filled by a successful candidate. Please refer to the date listed at the top of this job page for when this role was first posted.</p>\n<p>Block takes a market-based approach to pay, and pay may vary depending on your location. U.S. locations are categorized into one of four zones based on a cost of labor index for that geographic area. The successful candidate’s starting pay will be determined based on job-related skills, experience, qualifications, work location, and market conditions. These ranges may be modified in the future.</p>\n<p>To find a location’s zone designation, please refer to this <a href=\"https://block.xyz/documents/salaryzones.pdf\">resource</a>. If a location of interest is not listed, please speak with a recruiter for additional information. </p>\nZone A:$171,800—$257,600 USDZone B: $159,400—$239,000 USDZone C:$153,900—$230,900 USDZone D:$145,400—$218,000 USD<p><strong>Application Guidelines</strong></p>\n<p>Candidates may submit up to 9 active applications within a 60-day period. Reapplications to the same role are accepted 90 days after a previous application has been reviewed.</p>\n<p><strong>Use of AI in Our Hiring Process</strong></p>\n<p>We may use automated AI tools to evaluate job applications for efficiency and consistency. These tools comply with local regulations, including bias audits, and we handle all personal data in accordance with state and local privacy laws. </p>\n<p>Contact us <a href=\"https://privacy.block.xyz/privacyportal/form\">here</a> with hiring practice or data usage questions.</p>\n<p><em>Every benefit we offer is designed with one goal: empowering you to do the best work of your career while building the life you want. Remote work, medical insurance, flexible time off, retirement savings plans, and modern family planning are just some of our offering. </em><em><a href=\"https://block.xyz/employee-benefits\">Check out our other benefits at Block.</a></em></p>\n<p><em>Block, Inc. (NYSE: XYZ) builds technology to increase access to the global economy. Each of our brands unlocks different aspects of the economy for more people. <strong>Square</strong> makes commerce and financial services accessible to sellers. <strong>Cash App</strong> is the easy way to spend, send, and store money. <strong>Afterpay</strong> is transforming the way customers manage their spending over time. <strong>TIDAL</strong> is a music platform that empowers artists to thrive as entrepreneurs. <strong>Bitkey</strong> is a simple self-custody wallet built for bitcoin. <strong>Proto</strong> is a suite of bitcoin mining products and services. Together, we’re helping build a financial system that is open to everyone.</em></p>\n<p><a href=\"https://block.xyz/en/legal/applicant-privacy-notice\">Privacy Policy</a></p>",
     "applyUrl": "http://block.xyz/careers/jobs/5381210008?gh_jid=5381210008",
     "postedAt": "2026-08-05T19:40:06.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
@@ -1275,7 +1283,7 @@
     "id": "greenhouse:5405190008",
     "slug": "block-territory-account-executive-stamford-5405190008",
     "company": "block",
-    "title": "Territory Account Executive, Stamford",
+    "title": "Territory Account Executive, Stamford, CT",
     "locations": [
       "Stamford, CT, United States of America"
     ],
@@ -1292,8 +1300,6 @@
     "applyUrl": "http://block.xyz/careers/jobs/5405190008?gh_jid=5405190008",
     "postedAt": "2026-11-06T19:38:44.000Z",
     "firstSeenAt": "2026-11-07T05:03:05.315Z",
-    "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1738,7 +1744,7 @@
     "postedAt": "2026-09-15T01:12:37.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -1763,7 +1769,7 @@
     "postedAt": "2026-09-15T01:12:40.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -1811,7 +1817,7 @@
     "postedAt": "2026-09-15T01:12:42.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -1898,6 +1904,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/5427653008?gh_jid=5427653008",
     "postedAt": "2026-11-17T14:54:20.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2084,7 +2092,7 @@
     "postedAt": "2026-12-11T17:50:46.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -2109,7 +2117,7 @@
     "postedAt": "2026-10-01T20:06:52.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -2134,7 +2142,7 @@
     "postedAt": "2026-09-30T17:16:10.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -2417,25 +2425,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:5434267008",
-    "slug": "block-staff-product-manager-post-checkout-experience-5434267008",
-    "company": "block",
-    "title": "Staff Product Manager, Post-Checkout Experience",
-    "locations": [
-      "Bay Area, CA, United States of America"
-    ],
-    "remote": false,
-    "department": "10528 Business - Product - Square",
-    "category": "product",
-    "descriptionHtml": "<p>Since we opened our doors in 2009, the world of commerce has evolved immensely, and so has Square. After enabling anyone to take payments and never miss a sale, we saw sellers stymied by disparate, outmoded products and tools that wouldn’t work together.<br /><br />So we expanded into software and started building integrated, omnichannel solutions – to help sellers sell online, manage inventory, offer buy now, pay later functionality, book appointments, engage loyal buyers, and hire and pay staff. Across it all, we’ve embedded financial services tools at the point of sale, so merchants can access a business loan and manage their cash flow in one place. Afterpay furthers our goal to provide omnichannel tools that unlock meaningful value and growth, enabling sellers to capture the next generation shopper, increase order sizes, and compete at a larger scale.<br /><br />Today, we are a partner to sellers of all sizes – large, enterprise-scale businesses with complex operations, sellers just starting, as well as merchants who began selling with Square and have grown larger over time. As our sellers grow, so do our solutions. There is a massive opportunity in front of us. We’re building a significant, meaningful, and lasting business, and we are helping sellers worldwide do the same.</p>\n<h2><strong>The Role</strong></h2>\n<p>Ordering directly from a restaurant or retail shop should be intuitive and feel dependable. Customers should know where their order is, hear about and easily follow updates, and get help quickly when something goes wrong.</p>\n<p>We’re hiring a Product Manager to own that experience at Square, across food ordering and retail ecommerce. You’ll build customer experiences and seller tools for pickup, delivery, and shipping, helping businesses earn trust and bring customers back.</p>\n<p>The problems are concrete: How do you follow an order’s progress? What should happen when a delivery runs late or an item goes missing? How do you make a refund clear, or give a seller an easy way to make things right? You’ll own the experience from the moment an order is placed through its arrival and any help needed afterward.</p>\n<p>We’re looking for someone with a strong product sense who notices where people get confused, knows when to simplify, and cares about the details that build confidence. You’ll spend time with customers and sellers, work closely with design and engineering, and turn those insights into products that customers trust and repeatedly come back to for their next purchase.</p>\n<h2><strong>You Will</strong></h2>\n<ul>\n<li><strong>Own the strategy and priorities</strong>. Set the direction for Square’s post-checkout customer experience across food ordering and retail. Use customer needs and business goals to decide which problems matter most, where to invest, and what can wait.</li>\n<li><strong>Bring the work together</strong>. At Block, engineers and people across teams also lead individual product improvements. You will connect those efforts across Square and external partners, spot gaps, resolve competing priorities, and make sure the pieces form a clear, consistent customer experience as more people prototype and ship.</li>\n<li><strong>Design and define user experiences</strong>. Work closely with design and engineering to shape key customer journeys, from tracking an order to getting help when something goes wrong. Bring personal taste and attention to detail to the flows, interactions, and communications that build trust.</li>\n<li><strong>Help the team scale through automation</strong>. Use AI and other tools to connect and automate repeatable work across customer research, analysis, prototyping, product development, and launch. Build reusable workflows, share what works, and give teams the context and tools to make good decisions independently.</li>\n<li><strong>Set the quality bar and guide important decisions</strong>. Define what good looks like and evaluate product ideas and AI-generated work against real customer scenarios. Test assumptions, give specific feedback, and keep refining until the experience is useful, clear, and dependable. Decide where AI and automation improve the experience and where human judgment matters.</li>\n<li><strong>Prototype and ship improvements yourself</strong>. Use AI tools to turn ideas into working prototypes, test them with customers, and learn quickly. Use GitHub and other developer tools to contribute changes through pull requests and work with engineers to ship improvements to production.</li>\n<li><strong>Own the outcomes</strong>. Follow work through launch and use customer feedback and data to guide improvements. Measure whether customers feel informed, get problems resolved quickly, and choose to order again, using signals like order-status inquiries, resolution time, satisfaction, and repeat purchases.</li>\n</ul>\n<h2><strong>You Have</strong></h2>\n<ul>\n<li><strong>6+ years of product management experience.</strong></li>\n<li><strong>Consumer product judgment.</strong> You’ve shipped customer-facing products at scale that make complicated things feel simple. You can explain your decisions and what you learned from customer behavior.</li>\n<li><strong>Hands-on building with AI.</strong> You use AI to build working prototypes, automate recurring work, and test ideas. You can use GitHub and other tools to make a change and submit a PR. You can show what you’ve built and what you learned.</li>\n<li><strong>Taste and craft.</strong> You work closely with design and bring personal taste and a high bar for quality. You recognize generic or weak output, give specific feedback, and iterate until the experience feels thoughtful and useful.</li>\n<li><strong>Strategy and prioritization.</strong> You’ve set product direction and turned it into clear priorities. You make thoughtful tradeoffs and can explain what deserves investment and what can wait.</li>\n<li><strong>Customer research and analytical judgment.</strong> You use customer conversations, research, and behavioral data to guide decisions. You’re comfortable moving forward when the problem is ambiguous or the data is incomplete.</li>\n<li><strong>Leadership across teams.</strong> You bring people together around a clear direction, resolve disagreements, and get work shipped. You give others the context to make good decisions and keep moving.</li>\n<li><strong>Relevant experience.</strong> Experience with consumer products, ecommerce, marketplaces, or customer support is a plus, but not required. You’re curious about how businesses operate and what makes customers trust them.</li>\n</ul>\n<p>We’re working to build a more inclusive economy where our customers have equal access to opportunity, and we strive to live by these same values in building our workplace. Block is an equal opportunity employer evaluating all employees and job applicants without regard to identity or any legally protected class. We will consider qualified applicants with arrest or conviction records for employment in accordance with state and local laws and “fair chance” ordinances.<br /><br />We believe in being fair, and are committed to an inclusive interview experience, including providing reasonable accommodations to disabled applicants throughout the recruitment process. We encourage applicants to share any needed accommodations with their recruiter, who will treat these requests as confidentially as possible. <strong>Want to learn more about what we’re doing to build a workplace that is fair and square? Check out our</strong> <a href=\"https://block.xyz/news/inclusion\">I+D page</a>.</p>\n<p>While there is no specific deadline to apply for this role, U.S. roles are typically open for an average of 55 days before being filled by a successful candidate. Please refer to the date listed at the top of this job page for when this role was first posted.</p>\n<p>Block takes a market-based approach to pay, and pay may vary depending on your location. U.S. locations are categorized into one of four zones based on a cost of labor index for that geographic area. The successful candidate’s starting pay will be determined based on job-related skills, experience, qualifications, work location, and market conditions. These ranges may be modified in the future.</p>\n<p>To find a location’s zone designation, please refer to this <a href=\"https://block.xyz/documents/salaryzones.pdf\">resource</a>. If a location of interest is not listed, please speak with a recruiter for additional information. </p>\nZone A:$198,000—$297,000 USDZone B: $188,100—$282,100 USDZone C:$178,200—$267,400 USDZone D:$168,300—$252,500 USD<p><strong>Application Guidelines</strong></p>\n<p>Candidates may submit up to 9 active applications within a 60-day period. Reapplications to the same role are accepted 90 days after a previous application has been reviewed.</p>\n<p><strong>Use of AI in Our Hiring Process</strong></p>\n<p>We may use automated AI tools to evaluate job applications for efficiency and consistency. These tools comply with local regulations, including bias audits, and we handle all personal data in accordance with state and local privacy laws. </p>\n<p>Contact us <a href=\"https://privacy.block.xyz/privacyportal/form\">here</a> with hiring practice or data usage questions.</p>\n<p><em>Every benefit we offer is designed with one goal: empowering you to do the best work of your career while building the life you want. Remote work, medical insurance, flexible time off, retirement savings plans, and modern family planning are just some of our offering. </em><em><a href=\"https://block.xyz/employee-benefits\">Check out our other benefits at Block.</a></em></p>\n<p><em>Block, Inc. (NYSE: XYZ) builds technology to increase access to the global economy. Each of our brands unlocks different aspects of the economy for more people. <strong>Square</strong> makes commerce and financial services accessible to sellers. <strong>Cash App</strong> is the easy way to spend, send, and store money. <strong>Afterpay</strong> is transforming the way customers manage their spending over time. <strong>TIDAL</strong> is a music platform that empowers artists to thrive as entrepreneurs. <strong>Bitkey</strong> is a simple self-custody wallet built for bitcoin. <strong>Proto</strong> is a suite of bitcoin mining products and services. Together, we’re helping build a financial system that is open to everyone.</em></p>\n<p><a href=\"https://block.xyz/en/legal/applicant-privacy-notice\">Privacy Policy</a></p>",
-    "applyUrl": "http://block.xyz/careers/jobs/5434267008?gh_jid=5434267008",
-    "postedAt": "2026-10-06T18:30:28.000Z",
-    "firstSeenAt": "2026-11-03T14:59:32.992Z",
-    "lastSeenAt": "2026-11-29T05:03:29.282Z",
-    "closedAt": "2026-12-01T05:04:14.045Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:5434305008",
     "slug": "block-strategic-pricing-and-monetization-lead-5434305008",
     "company": "block",
@@ -2521,6 +2510,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/5438245008?gh_jid=5438245008",
     "postedAt": "2026-10-06T04:07:48.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2656,7 +2647,7 @@
     "postedAt": "2026-10-14T13:57:01.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -2959,6 +2950,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/5456569008?gh_jid=5456569008",
     "postedAt": "2026-10-20T17:47:32.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3347,7 +3340,7 @@
     "postedAt": "2026-11-04T16:51:46.000Z",
     "firstSeenAt": "2026-11-04T17:14:19.908Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -3759,7 +3752,7 @@
     "postedAt": "2026-11-18T01:26:28.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   },
   {
@@ -3823,6 +3816,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/5485447008?gh_jid=5485447008",
     "postedAt": "2026-11-17T18:00:07.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -4751,6 +4746,8 @@
     "applyUrl": "http://block.xyz/careers/jobs/5510317008?gh_jid=5510317008",
     "postedAt": "2026-12-14T22:42:15.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "lastSeenAt": "2026-12-15T05:04:05.133Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -4797,6 +4794,23 @@
     "applyUrl": "http://block.xyz/careers/jobs/5510690008?gh_jid=5510690008",
     "postedAt": "2026-12-14T21:56:35.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:5511920008",
+    "slug": "block-retail-partner-manager-5511920008",
+    "company": "block",
+    "title": "Retail Partner Manager",
+    "locations": [
+      "Sydney, Australia"
+    ],
+    "remote": false,
+    "department": "20243 S&M - Marketing - Retail",
+    "category": "marketing",
+    "descriptionHtml": "<p>Since we opened our doors in 2009, the world of commerce has evolved immensely, and so has Square. After enabling anyone to take payments and never miss a sale, we saw sellers stymied by disparate, outmoded products and tools that wouldn’t work together.</p>\n<p>So we expanded into software and started building integrated, omnichannel solutions – to help sellers sell online, manage inventory, offer buy now, pay later functionality,  book appointments, engage loyal buyers, and hire and pay staff. Across it all, we’ve embedded financial services tools at the point of sale, so merchants can access a business loan and manage their cash flow in one place. Afterpay furthers our goal to provide omnichannel tools that unlock meaningful value and growth, enabling sellers to capture the next generation shopper, increase order sizes, and compete at a larger scale.</p>\n<p>Today, we are a partner to sellers of all sizes – large, enterprise-scale businesses with complex operations, sellers just starting, as well as merchants who began selling with Square and have grown larger over time. As our sellers grow, so do our solutions. There is a massive opportunity in front of us. We’re building a significant, meaningful, and lasting business, and we are helping sellers worldwide do the same.</p>\n<h4><strong>The Role</strong></h4>\n<p>As we introduce more products, we are looking for a strong Retail Partner Manager to drive awareness and acquisition of Square by way of our hardware through the Australia Retail Channel as part of Square’s broader GTM priorities. As a Retail Partner Manager, you’ll be responsible for meeting quarterly sales and revenue goals for Square Hardware products at AU retailers such as Officeworks, JB Hi-Fi, Costco, and Amazon. This is a seasoned partner manager role that requires strong strategic thinking and rigor, and cross-functional leadership. You will partner closely with Supply and Demand, Product Marketing, Growth Partnerships, and Finance teams to build long term strategies that optimize for long-term Retail partnerships and grow Square seller adoption in the channel.</p>\n<h4><strong>You Will</strong></h4>\n<ul>\n<li>Establish strategies and tactics for key retailers to maximize revenue from the Retail channel; and identify innovative opportunities to drive discovery for Square products.</li>\n<li>Manage relationships with existing retailers to maintain and grow Square’s retail footprint and partnership.</li>\n<li>Identify and pitch new retailers to offer Square products.</li>\n<li>Partner with cross functional teams across Supply/Demand, Finance, Product Marketing, Operations, on new product launches,weekly forecasting, and GTM readiness.</li>\n<li>Effectively manage retail marketing budget to ensure optimized investment with strong short and long-term ROI.</li>\n</ul>\n<h4><strong>You Have</strong></h4>\n<ul>\n<li>5+ years business-to-business sales, account management or retail marketing experience, preferably in the Consumer Electronics space, and deep experience at global retail partners like Officeworks, JB Hi-Fi, Amazon, or other large format retailers.</li>\n<li>An analytical, structured thought process with the ability to assess business opportunities and marketing campaign performance.</li>\n<li>Successfully launched products at new and existing retailers</li>\n<li>The ability to keep colleagues, team members, and other partners aligned.</li>\n<li>Ability to travel (estimated 20%).</li>\n<li>Experience operating autonomously while working with others.</li>\n</ul>\n<p>We’re working to build a more inclusive economy where our customers have equal access to opportunity, and we strive to live by these same values in building our workplace. Block is an equal opportunity employer evaluating all employees and job applicants without regard to identity or any legally protected class. We will consider qualified applicants with arrest or conviction records for employment in accordance with state and local laws and “fair chance” ordinances.<br /><br />We believe in being fair, and are committed to an inclusive interview experience, including providing reasonable accommodations to disabled applicants throughout the recruitment process. We encourage applicants to share any needed accommodations with their recruiter, who will treat these requests as confidentially as possible. <strong>Want to learn more about what we’re doing to build a workplace that is fair and square? Check out our</strong> <a href=\"https://block.xyz/news/inclusion\">I+D page</a>.</p>\n<p>While there is no specific deadline to apply for this role, U.S. roles are typically open for an average of 55 days before being filled by a successful candidate. Please refer to the date listed at the top of this job page for when this role was first posted.</p><p><strong>Application Guidelines</strong></p>\n<p>Candidates may submit up to 9 active applications within a 60-day period. Reapplications to the same role are accepted 90 days after a previous application has been reviewed.</p>\n<p><strong>Use of AI in Our Hiring Process</strong></p>\n<p>We may use automated AI tools to evaluate job applications for efficiency and consistency. These tools comply with local regulations, including bias audits, and we handle all personal data in accordance with state and local privacy laws. </p>\n<p>Contact us <a href=\"https://privacy.block.xyz/privacyportal/form\">here</a> with hiring practice or data usage questions.</p>\n<p><em>Every benefit we offer is designed with one goal: empowering you to do the best work of your career while building the life you want. Remote work, medical insurance, flexible time off, retirement savings plans, and modern family planning are just some of our offering. </em><em><a href=\"https://block.xyz/employee-benefits\">Check out our other benefits at Block.</a></em></p>\n<p><em>Block, Inc. (NYSE: XYZ) builds technology to increase access to the global economy. Each of our brands unlocks different aspects of the economy for more people. <strong>Square</strong> makes commerce and financial services accessible to sellers. <strong>Cash App</strong> is the easy way to spend, send, and store money. <strong>Afterpay</strong> is transforming the way customers manage their spending over time. <strong>TIDAL</strong> is a music platform that empowers artists to thrive as entrepreneurs. <strong>Bitkey</strong> is a simple self-custody wallet built for bitcoin. <strong>Proto</strong> is a suite of bitcoin mining products and services. Together, we’re helping build a financial system that is open to everyone.</em></p>\n<p><a href=\"https://block.xyz/en/legal/applicant-privacy-notice\">Privacy Policy</a></p>",
+    "applyUrl": "http://block.xyz/careers/jobs/5511920008?gh_jid=5511920008",
+    "postedAt": "2026-12-15T22:44:28.000Z",
+    "firstSeenAt": "2026-12-16T05:02:14.758Z",
     "source": "greenhouse"
   }
 ]
