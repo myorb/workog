@@ -8,7 +8,9 @@ import ShareButtons from "../../../components/ShareButtons.astro";
 import Pager from "../../../components/Pager.astro";
 import JobList from "../../../components/JobList.astro";
 import TagLinks from "../../../components/TagLinks.astro";
-import { countTags, getCompanies, getJobsByCompany } from "../../../lib/jobs.ts";
+import Faq from "../../../components/Faq.astro";
+import { companyFaq } from "../../../lib/faq.ts";
+import { countTags, getCompanies, getJobsByCompany, getLatestRun } from "../../../lib/jobs.ts";
 import { cityLinks, companyCityUrl, companyTechnologyUrl, technologyLinks } from "../../../lib/links.ts";
 import { categoryName, getLang, t, withLangs } from "../../../lib/i18n.ts";
 import { LIST_PAGE_LIMIT } from "../../../lib/constants.ts";
@@ -31,6 +33,8 @@ const techs = technologyLinks(counts.technologies, (tech) => companyTechnologyUr
 const series = { section: "tech", dim: "companies", key: company.key } as const;
 const insights = await hubInsights({ series, count: jobs.length, parts: new Map(cities.map((c) => [c.label, c.count])) });
 const image = pageImage(await companyShare(company.key));
+// a job board's jobs are other employers', which the questions would get wrong
+const faq = company.board ? [] : companyFaq(lang, { name: company.name, total: jobs.length, date: (await getLatestRun())?.finishedAt, cities, technologies: techs, remote: jobs.filter((j) => j.remote).length });
 const categories = [...new Set(jobs.map((j) => j.category).filter(Boolean))].sort().map((c) => categoryName(c, lang));
 ---
 
@@ -42,6 +46,7 @@ const categories = [...new Set(jobs.map((j) => j.category).filter(Boolean))].sor
   <ShareButtons title={m.company.title(company.name)} count={jobs.length} series={series} />
   {cities.length > 0 && <><h2>{m.place.cities}</h2><TagLinks links={cities} /></>}
   {techs.length > 0 && <><h2>{m.place.technologies}</h2><TagLinks links={techs} /></>}
+  <Faq items={faq} />
   {jobs.length > 0 && <h2>{m.latestJobs}</h2>}
   {jobs.length ? <JobList jobs={jobs.slice(0, LIST_PAGE_LIMIT)} showCompany={false} /> : <p>{m.company.none}</p>}
   <Pager base={`/companies/${company.key}`} page={1} jobCount={jobs.length} />

@@ -93,6 +93,10 @@ const medicineBrowse = [
 // the posting's own page on the job board, or the employer's when it came in through a partner
 const onBoard = job.applyUrl.includes("arbeitsagentur.de");
 const applyLabel = medicine ? (onBoard ? j.applyVia(companyName) : j.applyEmployer) : job.employer ? j.applyOnBoard(companyName) : j.applyOn(companyName);
+// Arbeitnow links to its own copy of the posting only, so a second button searches for the employer's own posting
+const employerSearch = !closed && job.source === "arbeitnow" && job.employer
+  ? `https://www.google.com/search?q=${encodeURIComponent([job.employer, job.locations[0], job.title].filter(Boolean).join(" "))}`
+  : undefined;
 
 // Crosslinks: neighbouring jobs, so every job is linked from other job pages, and the hubs this job belongs to
 const related = medicine ? { team: [] as Job[], place: [] as Job[] } : await relatedJobs(job);
@@ -205,7 +209,7 @@ const summary = closed
   </dl>
   )}
 
-  {!closed && <p><a class="apply" href={job.applyUrl} rel="nofollow noopener" target="_blank">{applyLabel} →<span class="sr-only"> {m.newTab}</span></a></p>}
+  {!closed && <p class="apply-row"><a class="apply" href={job.applyUrl} rel="nofollow noopener" target="_blank">{applyLabel} →<span class="sr-only"> {m.newTab}</span></a>{employerSearch && <a class="apply secondary" href={employerSearch} rel="nofollow noopener" target="_blank">{j.applyOn(job.employer!)} →<span class="sr-only"> {m.newTab}</span></a>}</p>}
   {!closed && <ShareButtons text={m.share.job(job.title, employer, job.locations[0] ?? "")} lang={lang} />}
   {!closed && <CvshaAd variant="job" lang={lang} context={medicine ? "medicine" : "tech"} />}
 
@@ -213,7 +217,7 @@ const summary = closed
 
   {job.descriptionHtml ? <article class="description" lang={contentLang} set:html={job.descriptionHtml} /> : <p class="muted">{j.noDescription}</p>}
 
-  {!closed && job.descriptionHtml && <p><a class="apply" href={job.applyUrl} rel="nofollow noopener" target="_blank">{applyLabel} →<span class="sr-only"> {m.newTab}</span></a></p>}
+  {!closed && job.descriptionHtml && <p class="apply-row"><a class="apply" href={job.applyUrl} rel="nofollow noopener" target="_blank">{applyLabel} →<span class="sr-only"> {m.newTab}</span></a>{employerSearch && <a class="apply secondary" href={employerSearch} rel="nofollow noopener" target="_blank">{j.applyOn(job.employer!)} →<span class="sr-only"> {m.newTab}</span></a>}</p>}
 
   {sameSpecialty.length > 0 && <section><h2>{j.moreSpecialty(specialtyName!)}</h2><JobList jobs={sameSpecialty} lang={lang} newSummary={false} /></section>}
   {sameState.length > 0 && <section><h2>{j.moreMedicalIn(areaLabel!)}</h2><JobList jobs={sameState} lang={lang} newSummary={false} /></section>}
@@ -244,6 +248,8 @@ const summary = closed
   .facts dt { color: var(--muted); }
   .facts dd { margin: 0; }
   .apply { display: inline-block; background: var(--accent); color: var(--accent-text); padding: 10px 18px; border-radius: 6px; font-weight: 600; text-decoration: none; }
+  .apply.secondary { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+  .apply-row { display: flex; flex-wrap: wrap; gap: 8px 12px; }
   .closed { background: var(--tag); border-left: 4px solid var(--muted); padding: 12px 16px; }
   .summary { max-width: 760px; margin: 24px 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
   .summary h2 { font-size: 1rem; margin: 0 0 4px; }
@@ -254,6 +260,7 @@ const summary = closed
     .facts { grid-template-columns: 1fr; gap: 0; }
     .facts dt { font-size: 13px; margin-top: 8px; }
     .apply { display: block; text-align: center; padding: 14px 18px; }
+    .apply-row { flex-direction: column; }
   }
   .description :global(table) { display: block; overflow-x: auto; }
 </style>

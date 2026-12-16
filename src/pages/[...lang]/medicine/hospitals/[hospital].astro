@@ -5,7 +5,9 @@ import Breadcrumbs from "../../../../components/Breadcrumbs.astro";
 import AsOf from "../../../../components/AsOf.astro";
 import JobList from "../../../../components/JobList.astro";
 import TagLinks from "../../../../components/TagLinks.astro";
-import { countMedicine, getHospitalIndex, getHospitalJobs } from "../../../../lib/jobs.ts";
+import Faq from "../../../../components/Faq.astro";
+import { hospitalFaq } from "../../../../lib/faq.ts";
+import { countMedicine, getHospitalIndex, getHospitalJobs, getLatestRun } from "../../../../lib/jobs.ts";
 import { hospitalsUrl, hospitalUrl } from "../../../../lib/hospitals.ts";
 import { levelLinks, specialtyLinks, medicineCountryLinks, stateLinks } from "../../../../lib/links.ts";
 import { getLang, localizePath, t, englishOnly } from "../../../../lib/i18n.ts";
@@ -33,6 +35,7 @@ const bySpecialty = specialtyLinks(counts.specialties, lang);
 const byCountry = medicineCountryLinks(counts.countries, lang);
 const byState = stateLinks(counts.states, lang);
 const byLevel = levelLinks(counts.levels, lang);
+const faq = hospitalFaq(lang, { name, total: jobs.length, date: (await getLatestRun())?.finishedAt, specialties: bySpecialty, levels: byLevel });
 ---
 
 <Base title={md.hospitalTitle(name)} description={md.hospitalDescription(jobs.length, name)} section="medicine" noindex={!jobs.length}>
@@ -45,6 +48,7 @@ const byLevel = levelLinks(counts.levels, lang);
   {byCountry.length > 1 && <><h2>{md.byCountry}</h2><TagLinks links={byCountry} /></>}
   {byState.length > 1 && <><h2>{md.byState}</h2><TagLinks links={byState} /></>}
   {byLevel.length > 1 && <><h2>{md.byLevel}</h2><TagLinks links={byLevel} /></>}
+  <Faq items={faq} />
   <h2>{m.latestJobs}</h2>
   {jobs.length ? <JobList jobs={jobs.slice(0, LIST_PAGE_LIMIT)} /> : <p>{md.none}</p>}
 </Base>

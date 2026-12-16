@@ -24,6 +24,9 @@ const insightPeers = {
   states: { one: "федеральної землі", few: "федеральних земель", many: "федеральних земель", other: "федеральної землі" },
 };
 
+/** How an FAQ answer starts: "Станом на 16 груд. 2026 р. на Workog", or "На Workog" without a date */
+const asOf = (date?: string) => (date ? `Станом на ${date} на Workog` : "На Workog");
+
 export const uk = {
   nav: { locations: "Локації", technologies: "Технології", companies: "Компанії", analytics: "Аналітика", remote: "Віддалено", management: "Менеджмент" },
   language: "Мова",
@@ -549,6 +552,64 @@ export const uk = {
     onX: "Поділитися в X",
     onFacebook: "Поділитися у Facebook",
     job: (title: string, employer: string, where: string) => `${title}, ${employer}${where ? `, ${where}` : ""}`,
+  },
+  // Questions and answers on hub pages, also sent as FAQPage markup (src/lib/faq.ts).
+  // Lists come ready-made: "Berlin (120)".
+  faq: {
+    heading: "Запитання та відповіді",
+    tech: {
+      count: {
+        q: (tech: string) => `Скільки зараз відкритих вакансій з ${tech}?`,
+        a: (k: number, tech: string, co: number, comp: number, date?: string) =>
+          `${asOf(date)} — ${p(k, openJobs)} з ${tech} (${p(co, countries)}, ${p(comp, companies)}). Список перевіряється щоранку.`,
+      },
+      companies: { q: (tech: string) => `Які компанії наймають фахівців з ${tech}?`, a: (tech: string, top: string[]) => `Компанії з найбільшою кількістю відкритих вакансій з ${tech}: ${list(top)}.` },
+      places: { q: (tech: string) => `Де найбільше вакансій з ${tech}?`, a: (tech: string, top: string[]) => `Місця з найбільшою кількістю відкритих вакансій з ${tech}: ${list(top)}.` },
+      remote: { q: (tech: string) => `Чи є віддалені вакансії з ${tech}?`, a: (k: number, total: number, tech: string) => `Так. Віддалена робота можлива: ${n(k)} із ${n(total)} відкритих вакансій з ${tech}.` },
+    },
+    company: {
+      count: {
+        q: (name: string) => `${name}: скільки зараз відкритих вакансій?`,
+        a: (k: number, name: string, date?: string) => `${asOf(date)} — ${p(k, openJobs)} (${name}). Список перевіряється щоранку.`,
+      },
+      places: { q: (name: string) => `${name}: у яких містах наймають?`, a: (name: string, top: string[]) => `${name}, міста з найбільшою кількістю відкритих вакансій: ${list(top)}.` },
+      technologies: { q: (name: string) => `${name}: які технології потрібні?`, a: (name: string, top: string[]) => `${name}, технології, які найчастіше згадуються у відкритих вакансіях: ${list(top)}.` },
+      remote: { q: (name: string) => `${name}: чи є віддалені вакансії?`, a: (k: number, total: number, name: string) => `Так. ${name}, віддалена робота можлива: ${n(k)} із ${n(total)} відкритих вакансій.` },
+      apply: {
+        q: (name: string) => `${name}: як відгукнутися на вакансію?`,
+        a: () => "Відкрийте вакансію на Workog і перейдіть за посиланням на оригінальне оголошення. Відгукуватися потрібно там; Workog не приймає відгуків.",
+      },
+    },
+    country: {
+      count: {
+        q: (place: string) => `${place}: скільки зараз відкритих ІТ-вакансій?`,
+        a: (k: number, place: string, date?: string) => `${asOf(date)} — ${p(k, techJobs)} (${place}). Список перевіряється щоранку.`,
+      },
+      cities: { q: (place: string) => `${place}: у яких містах найбільше ІТ-вакансій?`, a: (place: string, top: string[]) => `${place}, міста з найбільшою кількістю відкритих ІТ-вакансій: ${list(top)}.` },
+      companies: { q: (place: string) => `${place}: які компанії наймають?`, a: (place: string, top: string[]) => `${place}, компанії з найбільшою кількістю відкритих вакансій: ${list(top)}.` },
+      technologies: { q: (place: string) => `${place}: які технології найбільш затребувані?`, a: (place: string, top: string[]) => `${place}, технології, які найчастіше згадуються у відкритих вакансіях: ${list(top)}.` },
+      remote: { q: (place: string) => `${place}: чи є віддалені ІТ-вакансії?`, a: (k: number, total: number, place: string) => `Так. ${place}, віддалена робота можлива: ${n(k)} із ${n(total)} відкритих ІТ-вакансій.` },
+    },
+    specialty: {
+      count: {
+        q: (s: string) => `${s}: скільки відкритих вакансій для лікарів?`,
+        a: (k: number, s: string, date?: string) => `${asOf(date)} — ${p(k, openJobs)} для лікарів (${s}) у Німеччині та Європі. Список перевіряється щоранку.`,
+      },
+      places: { q: (s: string) => `${s}: де найбільше вакансій?`, a: (s: string, top: string[]) => `${s}, місця з найбільшою кількістю відкритих вакансій: ${list(top)}.` },
+      levels: { q: (s: string) => `${s}: лікарів якого рівня шукають?`, a: (s: string, top: string[]) => `${s}, відкриті вакансії за кар’єрним рівнем: ${list(top)}.` },
+    },
+    hospital: {
+      count: {
+        q: (h: string) => `${h}: скільки відкритих вакансій для лікарів?`,
+        a: (k: number, h: string, date?: string) => `${asOf(date)} — ${p(k, openJobs)} для лікарів (${h}). Список перевіряється щоранку.`,
+      },
+      specialties: { q: (h: string) => `${h}: лікарів яких спеціальностей шукають?`, a: (h: string, top: string[]) => `${h}, відкриті вакансії для лікарів за спеціальністю: ${list(top)}.` },
+      levels: { q: (h: string) => `${h}: лікарів якого рівня шукають?`, a: (h: string, top: string[]) => `${h}, відкриті вакансії для лікарів за кар’єрним рівнем: ${list(top)}.` },
+      apply: {
+        q: (h: string) => `${h}: як відгукнутися на вакансію?`,
+        a: () => "Відкрийте вакансію на Workog і перейдіть за посиланням на оригінальне оголошення. Відгукуватися потрібно там; Workog не приймає відгуків.",
+      },
+    },
   },
   insights: {
     heading: "Огляд ринку",

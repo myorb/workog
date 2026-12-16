@@ -7,7 +7,9 @@ import Insights from "../../../../../components/Insights.astro";
 import ShareButtons from "../../../../../components/ShareButtons.astro";
 import JobList from "../../../../../components/JobList.astro";
 import TagLinks from "../../../../../components/TagLinks.astro";
-import { countMedicine, getMedicineCounts, getMedicineJobsWhere } from "../../../../../lib/jobs.ts";
+import Faq from "../../../../../components/Faq.astro";
+import { specialtyFaq } from "../../../../../lib/faq.ts";
+import { countMedicine, getLatestRun, getMedicineCounts, getMedicineJobsWhere } from "../../../../../lib/jobs.ts";
 import { levelUrl, specialties, specialtyUrl } from "../../../../../lib/medicine.ts";
 import { levelLinks, medicineCountryLinks, specialtyCityLinks, stateLinks } from "../../../../../lib/links.ts";
 import { getLang, t, withLangs } from "../../../../../lib/i18n.ts";
@@ -31,6 +33,8 @@ const byLevel = levelLinks(counts.levels, lang, (l) => levelUrl(l, specialty));
 const series = { section: "medicine", dim: "specialties", key: specialty } as const;
 const insights = await hubInsights({ series, count: jobs.length, parts: new Map(byCountry.map((c) => [c.label, c.count])) });
 const image = pageImage(await specialtyShare(specialty));
+// countries when the jobs span several, else German states
+const faq = specialtyFaq(lang, { name, total: jobs.length, date: (await getLatestRun())?.finishedAt, places: byCountry.length > 1 ? byCountry : byState, levels: byLevel });
 ---
 
 <Base title={md.specialtyTitle(name)} description={md.specialtyDescription(jobs.length, name)} section="medicine" noindex={isThin(jobs.length)} image={image}>
@@ -43,6 +47,7 @@ const image = pageImage(await specialtyShare(specialty));
   {byState.length > 0 && <><h2>{md.byState}</h2><TagLinks links={byState} /></>}
   {cities.length > 0 && <><h2>{md.topCities}</h2><TagLinks links={cities} /></>}
   {byLevel.length > 0 && <><h2>{md.byLevel}</h2><TagLinks links={byLevel} /></>}
+  <Faq items={faq} />
   <h2>{m.latestJobs}</h2>
   {jobs.length ? <JobList jobs={jobs.slice(0, LIST_PAGE_LIMIT)} /> : <p>{md.none}</p>}
 </Base>

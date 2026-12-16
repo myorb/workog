@@ -1,0 +1,38 @@
+---
+/**
+ * A hub page's questions and answers (src/lib/faq.ts), each one a closed
+ * <details>, plus the same text as FAQPage markup. Renders nothing without items.
+ */
+import { getLang, t } from "../lib/i18n.ts";
+import type { FaqItem } from "../lib/faq.ts";
+import { faqPage, ldJson } from "../lib/structured-data.ts";
+
+interface Props {
+  items: FaqItem[];
+}
+
+const { items } = Astro.props;
+const m = t(getLang(Astro.params.lang));
+---
+
+{
+  items.length > 0 && (
+    <section class="faq">
+      <h2>{m.faq.heading}</h2>
+      {items.map((item) => (
+        <details>
+          <summary>{item.question}</summary>
+          <p>{item.answer}</p>
+        </details>
+      ))}
+      <script is:inline type="application/ld+json" set:html={ldJson(faqPage(items))} />
+    </section>
+  )
+}
+
+<style>
+  .faq details { border-bottom: 1px solid var(--border); }
+  .faq details:first-of-type { border-top: 1px solid var(--border); }
+  .faq summary { padding: 12px 0; font-weight: 600; cursor: pointer; }
+  .faq p { margin: 0 0 12px; max-width: 70ch; }
+</style>

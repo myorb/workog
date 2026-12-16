@@ -7,7 +7,9 @@ import Insights from "../../../../components/Insights.astro";
 import ShareButtons from "../../../../components/ShareButtons.astro";
 import JobList from "../../../../components/JobList.astro";
 import TagLinks from "../../../../components/TagLinks.astro";
-import { countTags, getCompanies, getJobsWhere } from "../../../../lib/jobs.ts";
+import Faq from "../../../../components/Faq.astro";
+import { countryFaq } from "../../../../lib/faq.ts";
+import { countTags, getCompanies, getJobsWhere, getLatestRun } from "../../../../lib/jobs.ts";
 import { getRolePageCounts } from "../../../../lib/role-pages.ts";
 import { countries } from "../../../../lib/places.ts";
 import { cityLinks, companyCounts, companyLinks, executiveUrl, roleRemoteUrl, roleUrl, technologyLinks, technologyUrl } from "../../../../lib/links.ts";
@@ -31,10 +33,14 @@ const jobs = await getJobsWhere({ country: country.slug });
 const counts = await countTags(jobs);
 const cities = cityLinks(counts.cities, undefined, country.slug);
 const techs = technologyLinks(counts.technologies, (t) => technologyUrl(t, country.slug));
-const companies = companyLinks(companyCounts(jobs), await getCompanies());
+const allCompanies = await getCompanies();
+const companies = companyLinks(companyCounts(jobs), allCompanies);
+// job boards list other employers' jobs, so the answers name employers only
+const employers = companyLinks(companyCounts(jobs), allCompanies.filter((c) => !c.board));
 const series = { section: "tech", dim: "countries", key: country.slug } as const;
 const insights = await hubInsights({ series, count: jobs.length, parts: new Map(cities.map((c) => [c.label, c.count])) });
 const image = pageImage(await countryShare(country));
+const faq = countryFaq(lang, { name, total: jobs.length, date: (await getLatestRun())?.finishedAt, cities, companies: employers, technologies: techs, remote: jobs.filter((j) => j.remote).length });
 // Role pages for this country, linked only once they're big enough to be indexed
 const rolePages = await getRolePageCounts();
 const roles = [
@@ -58,6 +64,7 @@ const roles = [
   {techs.length > 0 && <><h2>{m.place.technologies}</h2><TagLinks links={techs} /></>}
   {roles.length > 0 && <><h2>{m.place.roles}</h2><TagLinks links={roles} /></>}
   {companies.length > 0 && <><h2>{m.companiesHiring}</h2><TagLinks links={companies} /></>}
+  <Faq items={faq} />
   <h2>{m.latestJobs}</h2>
   <JobList jobs={jobs.slice(0, LIST_PAGE_LIMIT)} />
 </Base>

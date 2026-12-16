@@ -47,6 +47,9 @@ const inPlace = (place: string) =>
   placesEn.has(place) ? `en ${place}` : placesAu.has(place) ? `au ${place}` : placesAux.has(place) ? `aux ${place}` : `à ${place}`;
 const inEurope = "en Allemagne et ailleurs en Europe";
 
+/** "Au 16 déc. 2026, " before an FAQ answer; nothing without a date */
+const asOf = (date?: string) => (date ? `Au ${date}, ` : "");
+
 export const fr = {
   nav: { locations: "Lieux", technologies: "Technologies", companies: "Entreprises", analytics: "Statistiques", remote: "Télétravail", management: "Management" },
   language: "Langue",
@@ -577,6 +580,65 @@ export const fr = {
     onX: "Partager sur X",
     onFacebook: "Partager sur Facebook",
     job: (title: string, employer: string, where: string) => `${title} chez ${employer}${where ? `, ${where}` : ""}`,
+  },
+  // Questions and answers on hub pages, also sent as FAQPage markup (src/lib/faq.ts).
+  // Lists come ready-made: "Berlin (120)".
+  faq: {
+    heading: "Questions et réponses",
+    tech: {
+      count: {
+        q: (tech: string) => `Combien d’offres ${tech} sont ouvertes en ce moment ?`,
+        a: (k: number, tech: string, co: number, comp: number, date?: string) =>
+          `${asOf(date)}Workog recense ${p(k, techJobs(tech))} dans ${p(co, countries)}, chez ${p(comp, companies)}. La liste est vérifiée chaque matin.`,
+      },
+      companies: { q: (tech: string) => `Quelles entreprises recrutent sur ${tech} ?`, a: (tech: string, top: string[]) => `Entreprises qui ont le plus d’offres ${tech} ouvertes : ${list(top)}.` },
+      places: { q: (tech: string) => `Où se trouvent la plupart des offres ${tech} ?`, a: (tech: string, top: string[]) => `Lieux qui comptent le plus d’offres ${tech} ouvertes : ${list(top)}.` },
+      remote: { q: (tech: string) => `Y a-t-il des offres ${tech} en télétravail ?`, a: (k: number, total: number, tech: string) => `Oui. Le télétravail est possible pour ${n(k)} des ${n(total)} offres ${tech} ouvertes.` },
+    },
+    company: {
+      count: {
+        q: (name: string) => `Combien d’offres sont ouvertes chez ${name} ?`,
+        a: (k: number, name: string, date?: string) => `${asOf(date)}Workog recense ${p(k, openJobs)} chez ${name}. La liste est vérifiée chaque matin.`,
+      },
+      places: { q: (name: string) => `Où recrute ${name} ?`, a: (name: string, top: string[]) => `Villes qui comptent le plus d’offres ouvertes chez ${name} : ${list(top)}.` },
+      technologies: { q: (name: string) => `Quelles technologies sont demandées chez ${name} ?`, a: (name: string, top: string[]) => `Technologies les plus citées dans les offres ouvertes chez ${name} : ${list(top)}.` },
+      remote: { q: (name: string) => `Y a-t-il des offres en télétravail chez ${name} ?`, a: (k: number, total: number, name: string) => `Oui. Le télétravail est possible pour ${n(k)} des ${n(total)} offres ouvertes chez ${name}.` },
+      apply: {
+        q: (name: string) => `Comment postuler chez ${name} ?`,
+        a: () => "Ouvrez l’offre sur Workog et suivez le lien vers l’annonce d’origine. La candidature se fait là-bas ; Workog ne reçoit pas de candidatures.",
+      },
+    },
+    country: {
+      count: {
+        q: (place: string) => `Combien d’offres tech sont ouvertes ${inPlace(place)} ?`,
+        a: (k: number, place: string, date?: string) => `${asOf(date)}Workog recense ${p(k, openTechJobs)} ${inPlace(place)}. La liste est vérifiée chaque matin.`,
+      },
+      cities: { q: (place: string) => `Quelles villes comptent le plus d’offres tech ${inPlace(place)} ?`, a: (place: string, top: string[]) => `Villes qui comptent le plus d’offres tech ouvertes ${inPlace(place)} : ${list(top)}.` },
+      companies: { q: (place: string) => `Quelles entreprises recrutent ${inPlace(place)} ?`, a: (place: string, top: string[]) => `Entreprises qui ont le plus d’offres ouvertes ${inPlace(place)} : ${list(top)}.` },
+      technologies: { q: (place: string) => `Quelles technologies sont les plus demandées ${inPlace(place)} ?`, a: (place: string, top: string[]) => `Technologies les plus citées dans les offres ouvertes ${inPlace(place)} : ${list(top)}.` },
+      remote: { q: (place: string) => `Y a-t-il des offres tech en télétravail ${inPlace(place)} ?`, a: (k: number, total: number, place: string) => `Oui. Le télétravail est possible pour ${n(k)} des ${n(total)} offres tech ouvertes ${inPlace(place)}.` },
+    },
+    specialty: {
+      count: {
+        q: (s: string) => `Combien de postes en ${lower(s)} sont ouverts pour les médecins ?`,
+        a: (k: number, s: string, date?: string) =>
+          `${asOf(date)}Workog recense ${p(k, openPositions)} en ${lower(s)} pour médecins ${inEurope}. La liste est vérifiée chaque matin.`,
+      },
+      places: { q: (s: string) => `Où se trouvent la plupart des postes en ${lower(s)} ?`, a: (s: string, top: string[]) => `Lieux qui comptent le plus de postes ouverts en ${lower(s)} : ${list(top)}.` },
+      levels: { q: (s: string) => `Quels niveaux de carrière sont recherchés en ${lower(s)} ?`, a: (s: string, top: string[]) => `Postes ouverts en ${lower(s)} par niveau de carrière : ${list(top)}.` },
+    },
+    hospital: {
+      count: {
+        q: (h: string) => `Combien d’offres pour médecins sont ouvertes chez ${h} ?`,
+        a: (k: number, h: string, date?: string) => `${asOf(date)}Workog recense ${p(k, openJobs)} pour médecins chez ${h}. La liste est vérifiée chaque matin.`,
+      },
+      specialties: { q: (h: string) => `Dans quelles spécialités ${h} recrute ?`, a: (h: string, top: string[]) => `Offres ouvertes pour médecins chez ${h} par spécialité : ${list(top)}.` },
+      levels: { q: (h: string) => `Quels niveaux de carrière recherche ${h} ?`, a: (h: string, top: string[]) => `Offres ouvertes pour médecins chez ${h} par niveau de carrière : ${list(top)}.` },
+      apply: {
+        q: (h: string) => `Comment postuler chez ${h} ?`,
+        a: () => "Ouvrez l’offre sur Workog et suivez le lien vers l’annonce d’origine. La candidature se fait là-bas ; Workog ne reçoit pas de candidatures.",
+      },
+    },
   },
   insights: {
     heading: "Aperçu du marché",

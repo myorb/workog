@@ -24,6 +24,9 @@ const insightPeers = {
 };
 const techJobs = (tech: string) => ({ one: `empleo de ${tech} abierto`, other: `empleos de ${tech} abiertos` });
 
+/** "A fecha de 16 dic 2026, " before an FAQ answer; nothing without a date */
+const asOf = (date?: string) => (date ? `A fecha de ${date}, ` : "");
+
 export const es = {
   nav: { locations: "Ubicaciones", technologies: "Tecnologías", companies: "Empresas", analytics: "Analítica", remote: "Remoto", management: "Dirección" },
   language: "Idioma",
@@ -554,6 +557,65 @@ export const es = {
     onX: "Compartir en X",
     onFacebook: "Compartir en Facebook",
     job: (title: string, employer: string, where: string) => `${title} en ${employer}${where ? `, ${where}` : ""}`,
+  },
+  // Questions and answers on hub pages, also sent as FAQPage markup (src/lib/faq.ts).
+  // Lists come ready-made: "Berlin (120)".
+  faq: {
+    heading: "Preguntas y respuestas",
+    tech: {
+      count: {
+        q: (tech: string) => `¿Cuántos empleos de ${tech} hay abiertos ahora?`,
+        a: (k: number, tech: string, co: number, comp: number, date?: string) =>
+          `${asOf(date)}Workog recoge ${p(k, techJobs(tech))} en ${p(co, countries)} y ${p(comp, companies)}. La lista se revisa cada mañana.`,
+      },
+      companies: { q: (tech: string) => `¿Qué empresas contratan para ${tech}?`, a: (tech: string, top: string[]) => `Empresas con más empleos de ${tech} abiertos: ${list(top)}.` },
+      places: { q: (tech: string) => `¿Dónde hay más empleos de ${tech}?`, a: (tech: string, top: string[]) => `Lugares con más empleos de ${tech} abiertos: ${list(top)}.` },
+      remote: { q: (tech: string) => `¿Hay empleos remotos de ${tech}?`, a: (k: number, total: number, tech: string) => `Sí. El trabajo en remoto es posible en ${n(k)} de los ${n(total)} empleos de ${tech} abiertos.` },
+    },
+    company: {
+      count: {
+        q: (name: string) => `¿Cuántos empleos hay abiertos en ${name}?`,
+        a: (k: number, name: string, date?: string) => `${asOf(date)}Workog recoge ${p(k, openJobs)} en ${name}. La lista se revisa cada mañana.`,
+      },
+      places: { q: (name: string) => `¿Dónde contrata ${name}?`, a: (name: string, top: string[]) => `Ciudades con más empleos abiertos en ${name}: ${list(top)}.` },
+      technologies: { q: (name: string) => `¿Qué tecnologías pide ${name}?`, a: (name: string, top: string[]) => `Tecnologías más citadas en los empleos abiertos en ${name}: ${list(top)}.` },
+      remote: { q: (name: string) => `¿Hay empleos remotos en ${name}?`, a: (k: number, total: number, name: string) => `Sí. El trabajo en remoto es posible en ${n(k)} de los ${n(total)} empleos abiertos en ${name}.` },
+      apply: {
+        q: (name: string) => `¿Cómo solicito un empleo en ${name}?`,
+        a: () => "Abre el empleo en Workog y sigue el enlace a la oferta original. La solicitud se hace allí; Workog no recibe solicitudes.",
+      },
+    },
+    country: {
+      count: {
+        q: (place: string) => `¿Cuántos empleos tecnológicos hay abiertos en ${place}?`,
+        a: (k: number, place: string, date?: string) => `${asOf(date)}Workog recoge ${p(k, openTechJobs)} en ${place}. La lista se revisa cada mañana.`,
+      },
+      cities: { q: (place: string) => `¿Qué ciudades de ${place} tienen más empleos tecnológicos?`, a: (place: string, top: string[]) => `Ciudades con más empleos tecnológicos abiertos en ${place}: ${list(top)}.` },
+      companies: { q: (place: string) => `¿Qué empresas contratan en ${place}?`, a: (place: string, top: string[]) => `Empresas con más empleos abiertos en ${place}: ${list(top)}.` },
+      technologies: { q: (place: string) => `¿Qué tecnologías se piden más en ${place}?`, a: (place: string, top: string[]) => `Tecnologías más citadas en los empleos abiertos en ${place}: ${list(top)}.` },
+      remote: { q: (place: string) => `¿Hay empleos tecnológicos remotos en ${place}?`, a: (k: number, total: number, place: string) => `Sí. El trabajo en remoto es posible en ${n(k)} de los ${n(total)} empleos tecnológicos abiertos en ${place}.` },
+    },
+    specialty: {
+      count: {
+        q: (s: string) => `¿Cuántos empleos de ${s.toLowerCase()} hay abiertos para médicos?`,
+        a: (k: number, s: string, date?: string) =>
+          `${asOf(date)}Workog recoge ${p(k, openPositions)} de ${s.toLowerCase()} para médicos en Alemania y el resto de Europa. La lista se revisa cada mañana.`,
+      },
+      places: { q: (s: string) => `¿Dónde hay más empleos de ${s.toLowerCase()}?`, a: (s: string, top: string[]) => `Lugares con más puestos abiertos de ${s.toLowerCase()}: ${list(top)}.` },
+      levels: { q: (s: string) => `¿Qué niveles de carrera se buscan en ${s.toLowerCase()}?`, a: (s: string, top: string[]) => `Puestos abiertos de ${s.toLowerCase()} por nivel de carrera: ${list(top)}.` },
+    },
+    hospital: {
+      count: {
+        q: (h: string) => `¿Cuántos empleos para médicos hay abiertos en ${h}?`,
+        a: (k: number, h: string, date?: string) => `${asOf(date)}Workog recoge ${p(k, openJobs)} para médicos en ${h}. La lista se revisa cada mañana.`,
+      },
+      specialties: { q: (h: string) => `¿En qué especialidades contrata ${h}?`, a: (h: string, top: string[]) => `Empleos abiertos para médicos en ${h} por especialidad: ${list(top)}.` },
+      levels: { q: (h: string) => `¿Qué niveles de carrera busca ${h}?`, a: (h: string, top: string[]) => `Empleos abiertos para médicos en ${h} por nivel de carrera: ${list(top)}.` },
+      apply: {
+        q: (h: string) => `¿Cómo solicito un empleo en ${h}?`,
+        a: () => "Abre el empleo en Workog y sigue el enlace a la oferta original. La solicitud se hace allí; Workog no recibe solicitudes.",
+      },
+    },
   },
   insights: {
     heading: "Resumen del mercado",

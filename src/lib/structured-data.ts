@@ -30,6 +30,12 @@ export const breadcrumbs = (items: { name: string; url: URL }[]): Thing => ({
   itemListElement: items.map((item, i) => ({ "@type": "ListItem", position: i + 1, name: item.name, item: item.url.href })),
 });
 
+/** Questions a page answers in its visible text, as FAQPage markup */
+export const faqPage = (items: { question: string; answer: string }[]): Thing => ({
+  "@type": "FAQPage",
+  mainEntity: items.map((item) => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })),
+});
+
 /** Days a posting stays valid after the pipeline last saw it open */
 const VALID_DAYS = 30;
 
