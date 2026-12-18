@@ -144,7 +144,7 @@
     "postedAt": "2026-11-23T08:09:57.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -273,6 +273,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/73829704309580486-senior-product-manager-ads-safety",
     "postedAt": "2026-11-18T08:41:46.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -490,25 +492,6 @@
     "source": "google"
   },
   {
-    "id": "google:75050832499745478",
-    "slug": "google-senior-soc-dft-engineer-google-cloud-75050832499745478",
-    "company": "google",
-    "title": "Senior SOC DFT Engineer, Google Cloud",
-    "locations": [
-      "Tel Aviv, Israel",
-      "Haifa, Israel"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "Be part of a team that pushes boundaries, developing custom silicon solutions that power the future of Google's direct-to-consumer products. You'll contribute to the innovation behind products loved by millions worldwide. Your expertise will shape the next generation of hardware experiences, delivering unparalleled performance, efficiency, and integration.\n<p>In this role, you will play a crucial role in Design for Testing (DFT) Architecture and DFT design, and support devices of extreme complexity to production. You will be responsible for providing technical leadership in DFT, developing flows, automation, and methodology, planning DFT activities, tracking the DFT quality matrix throughout the project life-cycle, and providing sign-off DFT to tapeout.</p><p>The ML, Systems, &amp; Cloud AI (MSCA) organization at Google designs, implements, and manages the hardware, software, machine learning, and systems infrastructure for all Google services (Search, YouTube, etc.) and Google Cloud. Our end users are Googlers, Cloud customers and the billions of people who use Google services around the world. </p><p>We prioritize security, efficiency, and reliability across everything we do - from developing our latest TPUs to running a global network, while driving towards shaping the future of hyperscale computing. Our global impact spans software and hardware, including Google Cloud’s Vertex AI, the leading AI platform for bringing Gemini models to enterprise customers.</p><h3>Responsibilities</h3><ul>\n<li>Lead and execute activities in the design, implementation, and verification of DFT solutions for large-scale ASICs.</li>\n<li>Develop DFT strategy and architecture, including hierarchical DFT, Memory Built-In Self Test (MBIST), and Automatic Test Pattern Generation (ATPG).</li>\n<li>Work with other Engineering teams (e.g., Design, Verification, Physical Design) to ensure that DFT requirements are met and mutual dependencies are managed.</li>\n<li>Manage the DFT team's workload and deliverables, provide technical leadership and guidance to the team.</li>\n<li>Lead DFT execution of a silicon project (e.g., planning, execution, tracking, quality, and signoff).</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in Electrical Engineering, Computer Engineering, or a related field, or equivalent practical experience.</li>\n<li>8 years of experience in Automatic Test Pattern Generation (ATPG) methods.</li>\n<li>Experience with multiple projects in DFT design and verification, DFT specification, definition, architecture, and insertion.</li>\n<li>Experience with DFT techniques and tools, ASIC DFT synthesis, simulation, and verification flow.</li>\n<li>Experience in leading DFT activities throughout an ASIC development flow.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree in Electrical Engineering or a related field.</li>\n<li>Experience in JTAG and iJTAG protocols and architectures.</li>\n<li>Experience in post-silicon test or product engineering.</li>\n<li>Experience in SoC cycles, silicon bring-up, and silicon debug activities.</li>\n<li>Knowledge of fault modeling techniques.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/75050832499745478-senior-soc-dft-engineer-google-cloud",
-    "postedAt": "2026-09-08T14:09:12.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
-    "source": "google"
-  },
-  {
     "id": "google:75303820837429958",
     "slug": "google-hardware-software-co-design-engineer-inference-75303820837429958",
     "company": "google",
@@ -547,20 +530,23 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/75377129486721734-senior-software-engineer-xprof-soc-architect-performance",
     "postedAt": "2026-12-14T11:10:45.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
     "id": "google:76036444547621574",
     "slug": "google-regional-marketing-manager-consumer-apps-marketing-76036444547621574",
     "company": "google",
-    "title": "Regional Marketing Manager, Consumer Apps Marketing",
+    "title": "West Regional Marketing Manager, Consumer Apps Marketing",
     "locations": [
+      "Arizona, USA",
       "Colorado, USA",
-      "Illinois, USA",
-      "Nebraska, USA",
+      "Missouri, USA",
       "New Mexico, USA",
       "Nevada, USA",
-      "Ohio, USA",
+      "Oregon, USA",
+      "Utah, USA",
       "Wyoming, USA"
     ],
     "remote": false,
@@ -572,8 +558,8 @@
       "unit": "YEAR"
     },
     "descriptionHtml": "<p>As a Field Regional Marketing Manager, you will be a vital on-the-ground anchor connecting Google to local stakeholders and communities. Your primary mandate is to help local teams demonstrate Google’s commitment to their communities while maintaining marketing creative, assets, and channels.</p><p>Based directly in-region, your currency is your intimate knowledge of the communities, stakeholders, and how Google can best show up for both.</p><p>Know the user. Know the magic. Connect the two. At its core, marketing at Google starts with technology and ends with the user, bringing both together in unconventional ways. Our job is to demonstrate how Google's products solve the world's problems--from the everyday to the epic, from the mundane to the monumental. And we approach marketing in a way that only Google can--changing the game, redefining the medium, making the user the priority, and ultimately, letting the technology speak for itself.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $116000 - $166000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Provide marketing support for community-facing events, like town halls, educational open houses, and sustainability roundtables. Create and manage bespoke educational and community marketing programs where appropriate.<br /></li>\n<li>Manage end-to-end logistics for locally focused activities, including managing live event setups, ordering merchandise, and managing vendors when needed.</li>\n<li>Refine and deploy mobile demos and educational exhibits at state events to showcase Google’s technology and community contributions. Manage and maintain localized community websites, stories, and newsletters to keep residents updated on regional investments and hiring programs.</li>\n<li>Serve as the lead marketing presence across regional hubs, forging relationships with internal leaders and providing materials online, in person, and at events. Identify, negotiate, and execute community event sponsorships and events.</li>\n<li>Create state- and community-specific collateral that highlights Google’s approach and contribution in your priority region.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>4 years of experience in marketing working across one or more marketing fields (i.e., growth, product marketing, brand marketing, or social).</li>\n<li>Experience with marketing collateral, events, or digital assets.<br /></li>\n<li>Experience managing cross-functional or cross-team projects.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience utilizing AI productivity tools to solve complex, multi-layered problems and streamline business or development workflows.</li>\n<li>Experience deploying mobile demos, interactive tech exhibits, or educational programs at public events and entrepreneurial, with the ability to move rapidly from concept to on-the-ground execution with minimal daily guidance.</li>\n<li>Understanding of local stakeholders and regional nuances.</li>\n<li>Excellent localized storytelling ability, with experience maintaining regional-websites, drafting newsletters, or writing community-focused-collateral.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/76036444547621574-regional-marketing-manager-consumer-apps-marketing",
-    "postedAt": "2026-12-14T18:38:33.000Z",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/76036444547621574-west-regional-marketing-manager-consumer-apps-marketing",
+    "postedAt": "2026-12-17T14:07:33.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
     "source": "google"
   },
@@ -704,7 +690,7 @@
     "postedAt": "2026-11-20T15:08:06.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -968,6 +954,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/78021815728775878-logistics-operations-manager",
     "postedAt": "2026-12-07T20:37:56.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -1076,7 +1064,7 @@
     "postedAt": "2026-11-16T16:39:45.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -1156,6 +1144,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/78939112295277254-senior-serdes-characterization-engineer-platforms",
     "postedAt": "2026-12-02T11:08:15.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -1211,6 +1201,28 @@
     "source": "google"
   },
   {
+    "id": "google:79512357285307078",
+    "slug": "google-technical-program-manager-data-center-construction-projects-79512357285307078",
+    "company": "google",
+    "title": "Technical Program Manager, Data Center Construction/Projects",
+    "locations": [
+      "Paris, France"
+    ],
+    "remote": false,
+    "category": "data",
+    "salary": {
+      "currency": "EUR",
+      "min": 104000,
+      "max": 106000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>A problem isn’t truly solved until it’s solved for all. That’s why Googlers build products that help create opportunities for everyone, whether down the street or across the globe. As a Technical Program Manager at Google, you’ll use your technical expertise to lead complex, multi-disciplinary projects from start to finish. You’ll work with stakeholders to plan requirements, identify risks, manage project schedules, and communicate clearly with cross-functional partners across the company. You're equally comfortable explaining your team's analyses and recommendations to executives as you are discussing the technical tradeoffs in product development with engineers. </p>\n<p>The Data Center team designs and operates some of the most sophisticated electrical and HVAC systems in the world. We are an upbeat, creative, team-oriented group of engineers committed to building and operating powerful data centers.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />France: €104000 - €106000 (EUR) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Manage a large, site-wide data center construction and delivery organization, managing scopes related to construction projects or capital improvement projects.</li>\n<li>Be responsible for ensuring the development of detailed designs, managing construction (delivery, cost, quality and EHS), commissioning, close-out and hand-off to the operations team. Ensure all customer requirements are being met.</li>\n<li>Establish and maintain various delivery models and global relationships with multiple vendors.</li>\n<li>Create a growth plan and be involved in hiring/recruiting of talent in the areas of project management, field engineering, document control, technical writing, etc.</li>\n<li>Research and implement construction means and methods of data center equipment and facilities. Carry design concepts into mass production and integrate into facilities.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in a technical field, or equivalent practical experience. <br /></li>\n<li>5 years of experience in program management.<br /></li>\n<li>Experience in the construction field.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree in Electrical Engineering, Mechanical Engineering, Industrial Engineering, Construction Management or equivalent industry experience.</li>\n<li>5 years of experience in construction programs and project delivery of mission-critical facilities over the full project lifecycle.</li>\n<li>Experience with data center equipment/environments, including switchgear, generators, chillers, cooling towers, air handling units, controls, security monitoring systems, and fire safety systems.</li>\n<li>Experience with commercial negotiations, contractor procurement and mobilization into delivery.</li>\n<li>Experience managing vendor relationships, with an understanding of standard practices in the design and construction industry. </li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/79512357285307078-technical-program-manager-data-center-construction-projects",
+    "postedAt": "2026-12-17T11:36:11.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
+    "source": "google"
+  },
+  {
     "id": "google:79586313400918726",
     "slug": "google-staff-software-engineer-ai-ml-generative-ai-ads-safety-79586313400918726",
     "company": "google",
@@ -1230,6 +1242,28 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/79586313400918726-staff-software-engineer-ai-ml-generative-ai-ads-safety",
     "postedAt": "2026-11-11T13:38:29.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "source": "google"
+  },
+  {
+    "id": "google:79679826650112710",
+    "slug": "google-field-sales-representative-ca-state-government-google-public-sector-79679826650112710",
+    "company": "google",
+    "title": "Field Sales Representative, CA State Government, Google Public Sector",
+    "locations": [
+      "California, USA"
+    ],
+    "remote": false,
+    "category": "sales",
+    "salary": {
+      "currency": "USD",
+      "min": 97500,
+      "max": 141000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "As a Field Sales Representative (FSR) for Google Public Sector, you will serve as a partner to Public Sector accounts related to different public entities. You will manage account growth strategies, engaging customers with consultative value selling methodology. You will drive long-term business growth by gaining a deep understanding of our customers' critical tests and aligning them with Google Cloud's portfolio of solutions. You will lead the business process, from initiating customer conversations to orchestrating internal and external teams to deliver business commitments and increased consumption. You will advocate the innovative power of our products and solutions to make organizations more productive, collaborative, and mobile.<p><a href=\"https://about.google/intl/ALL_us/public-sector/#:~:text=We're%20committed%20to%20advancing,%2C%20research%2C%20and%20edtech%20companies.\">Google Public Sector</a> brings the magic of Google to the mission of government and education with solutions purpose-built for enterprises. We focus on helping United States public sector institutions accelerate their digital transformations, and we continue to make significant investments and grow our team to meet the complex needs of local, state and federal government and educational institutions.<br /></p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $97500 - $141000 (USD) + 150% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Define and execute territory and account strategies across California State Agencies.</li>\n<li>Establish trusted advisor relationships with cabinet-level leaders, Agency Chief Information Officers (CIOs), Chief Data Officers (CDOs), procurement officers, and operational program directors.</li>\n<li>Align Google Cloud capabilities (e.g., GenAI, Vertex AI, data platforms/BigQuery, infrastructure modernization, security) to California state agency priorities, public benefit delivery, and compliance frameworks.</li>\n<li>Discuss and manage the entire cycle, often presenting to C-level executives in public sector customers.</li>\n<li>Navigate California state procurement mechanisms, Master Service Agreements (MSAs), Software Licensing Program (SLP), Leveraged Procurement Agreements (LPAs), and RFP processes.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>7 years of experience with quota-carrying enterprise technology/cloud sales selling into State and Local Government (SLED), with experience with California State agencies.</li>\n<li>Experience managing the full sales cycle (e.g., pipeline management, forecasting, reporting) and managing commercial negotiations and agreements.</li>\n<li>Experience managing a portfolio based on business, annual contract value (ACV), and consumption/burndown metrics.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>5 years of experience building business partnerships with enterprise customers, selling infrastructure software, databases, or cloud solutions.</li>\n<li>Experience working with sales engineers and technical leads to define migration plans, and build business cases.</li>\n<li>Experience with consultative selling to the public sector, presenting proposals, and building multi-year account strategies.</li>\n<li>Experience leading consumption-oriented GTM motions—demonstrated ability to track post-sales consumption, manage pipeline from booking through deployment, and expand footprint based on production workload usage.</li>\n<li>Familiarity with AI/ML, data analytics, and modern cloud infrastructure address modern public sector challenges (e.g., fraud/waste detection, case management modernization, interoperability, constituent self-service).</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/79679826650112710-field-sales-representative-ca-state-government-google-public-sector",
+    "postedAt": "2026-12-17T08:09:31.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -1276,6 +1310,29 @@
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-15T05:04:05.133Z",
     "closedAt": "2026-12-17T05:02:24.007Z",
+    "source": "google"
+  },
+  {
+    "id": "google:79935463103570630",
+    "slug": "google-senior-ux-researcher-retail-ads-79935463103570630",
+    "company": "google",
+    "title": "Senior UX Researcher, Retail Ads",
+    "locations": [
+      "New York, NY, USA",
+      "Mountain View, CA, USA"
+    ],
+    "remote": false,
+    "category": "design",
+    "salary": {
+      "currency": "USD",
+      "min": 159000,
+      "max": 230000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>At Google, we \"Focus on the user and all else will follow.\" As a User Experience Researcher (UXR), you make this possible. You will join our multi-disciplinary UX team, collaborating with Engineering and Product Management, to gather insights and create industry-leading products. <br /><br />You’ll play a critical role in helping your team understand user needs and will drive impact at all stages of product development, ensuring products are useful, usable, and helpful. You will explore user behaviors and motivations by conducting primary research, including: field studies, interviews, diary studies, ethnography, surveys, usability testing, and logs analysis. You will also grow within a supportive UXR community offering mentorship, regular meetups, and exclusive internal tools.</p>\n<p>The Retail Ads team builds advertiser experiences in Google Ads and ad formats across Google Search, Discover, and Gmail that deliver useful, relevant information to support users' shopping journeys in a modern, visual, and delightful way. Working across end-to-end systems—from backend infrastructure to frontend rendering—we rely heavily on data and an analytical mindset to guide product and business decisions that impact billions of users worldwide every day.</p>\n<p>As a Staff UX Researcher, you will play a pivotal role in uncovering user insights and shaping the product development process. You will conduct qualitative research and partner with Quantitative UX Researchers to triangulate insights, explore shopping journeys, and evaluate ad product experiences. Collaborating closely with Product, Design, and Engineering partners, you will translate complex technical and business requirements into actionable strategies that bring intuitive, high-impact retail ad experiences to life.</p><p>Google Ads is at the forefront of AI innovation, applying cutting-edge machine learning and Generative AI models like Gemini to power a multi-billion dollar global business.</p><p>Our work directly impacts billions of users by protecting users from harm, improving ad quality, and optimizing campaigns for advertiser return-on-investment. We foster a culture of deep collaboration, partnering closely with teams like Google Research and DeepMind to solve complex challenges. Join us to work on state-of-the-art AI, take on problems at an unparalleled scale, and build the next generation of advertising technology.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $159000 - $230000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Plan and execute a research roadmap with cross-functional stakeholders to drive impact across all stages of product development in a dynamic environment.</li>\n<li>Lead comprehensive research studies utilizing methods such as interviews, diary studies, ethnography, surveys, and concept testing to uncover actionable user insights.</li>\n<li>Analyze qualitative and quantitative user behavior data, including logs and experiments, with Quantitative UX Researchers to inform product strategy.</li>\n<li>Integrate technical and business requirements into research plans that shape useful, usable, and engaging retail advertising experiences.<br /></li>\n<li>Advocate for user needs and research findings to cross-functional and leadership audiences through compelling written reports and presentations.\n</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>6 years of experience in an applied research setting (e.g., product or academic), or similar.</li>\n<li>Experience with research methods (e.g., usability, studies, contextual inquires, 1:1 interviews, unmoderated research studies).</li>\n<li>Experience designing and leading research programs, applying qualitative and quantitative research methods.</li>\n<li>Experience in UX Research in the enterprise product space.</li>\n<li>Experience with human subjects research or human factors research.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree or PhD in Human-Computer Interaction, Cognitive Science, Statistics, Psychology, Anthropology, or a related technical field.<br /></li>\n<li>3 years of experience leading and managing projects autonomously in a matrixed organization.</li>\n<li>Experience conducting UX research on products and partnering with executive leadership.<br /></li>\n<li>Experience leading and managing research projects autonomously in a large, matrixed organization.<br /></li>\n<li>Experience applying quantitative research methods (e.g., surveys, logs analysis, or experimentation) alongside qualitative insights.<br /></li>\n<li>Experience communicating user research findings to cross-functional partners to drive product impact.\n</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/79935463103570630-senior-ux-researcher-retail-ads",
+    "postedAt": "2026-12-17T09:29:00.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -1386,7 +1443,7 @@
     "postedAt": "2026-11-20T07:40:55.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -1504,6 +1561,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/81083566917591750-research-scientist-gemini-multilinguality-google-deepmind",
     "postedAt": "2026-11-10T21:09:23.000Z",
     "firstSeenAt": "2026-11-06T10:50:31.526Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -1669,7 +1728,7 @@
     "postedAt": "2026-11-16T13:40:36.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -1796,6 +1855,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/82771894939329222-senior-product-manager-watch-software",
     "postedAt": "2026-11-17T08:09:19.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -1949,6 +2010,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/84092356864680646-senior-software-engineer-ai-ml-ask-advisor",
     "postedAt": "2026-11-19T06:09:16.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -2296,7 +2359,7 @@
     "postedAt": "2026-11-18T06:37:42.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -2342,6 +2405,28 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/86879541531681478-group-product-manager-gemini-on-devices-gemini-app-deepmind",
     "postedAt": "2026-11-24T13:38:34.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
+    "source": "google"
+  },
+  {
+    "id": "google:87340399038735046",
+    "slug": "google-technical-program-manager-google-play-games-87340399038735046",
+    "company": "google",
+    "title": "Technical Program Manager, Google Play Games",
+    "locations": [
+      "Mountain View, CA, USA"
+    ],
+    "remote": false,
+    "category": "product",
+    "salary": {
+      "currency": "USD",
+      "min": 192000,
+      "max": 278000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Google's projects, like our users, span the globe and require managers to keep the big picture in focus while being able to dive into the unique engineering challenges we face daily. As a Technical Program Manager at Google, you lead complex, multi-disciplinary engineering projects using your engineering expertise. You plan requirements with internal customers and usher projects through the entire project lifecycle. This includes managing project schedules, identifying risks and clearly communicating them to project stakeholders. You're equally at home explaining your team's analyses and recommendations to executives as you are discussing the technical trade-offs in product development with engineers.<br /><br />Using your extensive technical and leadership expertise, you manage various Engineering-specific programs and teams.</p>\n<p>A Technical Program Manager player-coach (based in Mountain View) combining strategic execution with people management to drive consumer revenue growth for Google Play Games. You will directly lead ambiguous, high-impact business generation initiatives spanning personalized promotional offers, ML-driven merchandising, and store conversion optimization while coaching a team of TPMs in partnership with Product, Engineering, Business Generation, Data Science, Marketing, and UX leadership.</p><p>Google Play offers music, movies, books, apps and games for devices, powered by the cloud. It syncs across devices and on the web. As part of the Android and Mobile team, Googlers working on Google Play do everything from engineering our backend systems, to shaping product strategy, to forming great content partnerships. They make it possible for people to do things like buy an ebook or song on their Android phone, then have it instantly available on their laptop. The Google Play team enhances the Android ecosystem by giving developers and partners a premium store where they can reach millions of users.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $192000 - $278000 (USD) + 20% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Develop strategy, define and drive ambiguous programs and processes that address significant challenges, with outcomes measured by direct business impact.</li>\n<li>Drive the execution of Google Play's programs to ensure on-time and cost-effective delivery.</li>\n<li>Lead engagement with Engineering, Product, Business Generation, Data Science, and Marketing teams across global time zones to align multi-quarter roadmaps, negotiate scope, and resolve technical dependencies across shared commerce and store surfaces</li>\n<li>Own the Games revenue portfolio cadence and operational governance, partnering with functional leads to monitor top-line performance, diagnose revenue gaps early, and drive decisive corrective plans.</li>\n<li>Advocate practical AI tools and scalable processes to automate recurring workflows and reporting, reduce organizational complexity, and accelerate engineering velocity.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in a technical field, or equivalent practical experience.</li>\n<li>8 years of experience in program management.</li>\n<li>5 years of experience in leadership role with/without direct reports.</li>\n<li>Experience managing software engineering programs end-to-end.</li>\n<li>Experience leading projects through the full Software Development Life Cycle (SDLC), including design, development, testing, deployment, and maintenance.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>8 years of experience managing cross-functional/team projects.</li>\n<li>Experience in a technical leadership role, managing a team of engineers.</li>\n<li>Demonstrated experience applying AI tools and automation to establish scalable processes, enhance data-driven decision-making, and accelerate complex programs.</li>\n<li>Experience managing multiple projects of varying complexity or scope simultaneously in geographically varied areas.</li>\n<li>Experience collaborating across internal and external teams on initiatives to improve performance and quality.</li>\n<li>Drive program schedules, identify risks, manage dependencies, and communicate status to stakeholders at all levels, including executive leadership.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/87340399038735046-technical-program-manager-google-play-games",
+    "postedAt": "2026-12-17T05:05:59.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -2640,6 +2725,22 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/89513996087894726-associate-brand-deals-growth-strategy-3p-enablement-youtube",
     "postedAt": "2026-12-15T22:06:49.000Z",
     "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "source": "google"
+  },
+  {
+    "id": "google:89554196981785286",
+    "slug": "google-senior-data-scientist-product-applied-ai-and-developer-productivity-89554196981785286",
+    "company": "google",
+    "title": "Senior Data Scientist, Product, Applied AI and Developer Productivity",
+    "locations": [
+      "Singapore"
+    ],
+    "remote": false,
+    "category": "data",
+    "descriptionHtml": "<p>Help serve Google's worldwide user base of more than a billion people. Data Scientists provide quantitative support, market understanding and a strategic perspective to our partners throughout the organization. As a data-loving member of the team, you serve as an analytics expert for your partners, using numbers to help them make better decisions. You will weave stories with meaningful insight from data. You'll make critical recommendations for your fellow Googlers in Engineering and Product Management. You relish tallying up the numbers one minute and communicating your findings to a team leader the next.</p>\n<p>The Android Data Science team drives data science initiatives (metrics, experiments, in-depth analyses, and modeling) across the Android and Platforms and Devices (P&amp;D) organization. Our primary goal is to help teams make better product and engineering decisions using data.</p><p>Within Platforms and Devices Engineering Infrastructure and Operations (PDEIO), our Singapore-based Applied AI Engineering team improves the developer experience and productivity of Android and Chrome engineers. The team builds and operates autonomous AI agents that resolve engineering bottlenecks at scale, spanning both complex, multi-step system improvements and high-velocity automated diagnostic and remediation workflows.</p>\n<p>The Platforms and Devices team encompasses Google's various computing software platforms across environments (desktop, mobile, applications), as well as our first party devices and services that combine the best of Google AI, software, and hardware. Teams across this area research, design, and develop new technologies to make our user's interaction with computing faster and more seamless, building innovative experiences for our users around the world.<br /></p><h3>Responsibilities</h3><ul>\n<li>Define, validate, and track closed-loop success metrics and quality guardrails across complex multi-step and high-velocity autonomous AI agent workflows, including change acceptance and revert rates, review burden, post-merge regressions, engineering hours saved, and Continuous Integration (CI) compute savings.</li>\n<li>Design experimental, causal, and statistical analyses to measure improvements in test execution, test efficacy, flakiness, and system metrics (memory, power, latency, and stability), and evaluate lab-versus-field differences and multi-metric trade-offs.</li>\n<li>Build, test, and system telemetry with Partner Engineering teams to surface high-value bottlenecks, structure ambiguous problems into clear analytical questions, and guide portfolio prioritization.</li>\n<li>Partner with Singapore and global stakeholders, to guide agent pilots from proof-of-concept to broad rollout and communicate clear, evidence-based recommendations to senior leadership.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.</li>\n<li>8 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL) (or 5 years of work experience with a Master's degree).</li>\n<li>Experience with statistical data analysis, experimental design (e.g., A/B testing), and causal inference.</li>\n<li>Experience with statistical data analysis, data mining, and querying (e.g., SQL, Python, or R).</li>\n<li>Experience in a data science or analyst role solving business problems using statistical methods, predictive analytics, or Machine Learning.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.</li>\n<li>Experience evaluating machine learning models, generative artificial intelligence models, or autonomous AI agents in production.</li>\n<li>Experience scoping and driving cross-functional analytical initiatives end to end, building reusable frameworks, and influencing engineering and product roadmaps.</li>\n<li>Experience communicating technical findings and recommendations to senior leadership and both technical and non-technical audiences.</li>\n<li>Knowledge of software development practices, CI/CD and testing workflows, or operating system performance and health metrics.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/89554196981785286-senior-data-scientist-product-applied-ai-and-developer-productivity",
+    "postedAt": "2026-12-17T14:07:18.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -3170,42 +3271,6 @@
     "source": "google"
   },
   {
-    "id": "google:92054105245000390",
-    "slug": "google-group-product-manager-information-and-infrastructure-protection-92054105245000390",
-    "company": "google",
-    "title": "Group Product Manager, Information and Infrastructure Protection",
-    "locations": [
-      "Sydney NSW, Australia"
-    ],
-    "remote": false,
-    "category": "product",
-    "descriptionHtml": "<p>At Google, we put our users first. The world is always changing, so we need Product Managers who are continuously adapting and excited to work on products that affect millions of people every day. <br /><br />In this role, you will work cross-functionally to guide products from conception to launch by connecting the technical and business worlds. You can break down complex problems into steps that drive product development.<br /><br />One of the many reasons Google consistently brings innovative, world-changing products to market is because of the collaborative work we do in Product Management. Our team works closely with creative engineers, designers, marketers, etc. to help design and develop technologies that improve access to the world's information.  We're responsible for guiding products throughout the execution cycle, focusing specifically on analyzing, positioning, packaging, promoting, and tailoring our solutions to our users.<br /></p>\n<p>In this role, you will be responsible for the direction of our endpoint protection portfolio. You will manage a team of Product Managers (PMs) based in the Asia-Pacific (APAC) region, fostering a culture of technical excellence and user-centricity. You will also have Individual Contributor (IC) responsibilities in key areas. You will drive the global roadmap for endpoint security, bridging the gap between customer insights and engineering. You will develop customer insights and translate them into an actionable roadmap.</p><p>The Core team builds the technical foundation behind Google’s flagship products. We are owners and advocates for the underlying design elements, developer platforms, product components, and infrastructure at Google. These are the essential building blocks for excellent, safe, and coherent experiences for our users and drive the pace of innovation for every developer. We look across Google’s products to build central solutions, break down technical barriers and strengthen existing systems. As the Core team, we have a mandate and a unique opportunity to impact important technical decisions across the company.</p><h3>Responsibilities</h3><ul>\n<li>Own the multi-year product strategy for enabling Endpoint Security Risk reduction goals, identifying internal and external shifts and other considerations, and translating them into a concrete, actionable roadmap.</li>\n<li>Manage and coach a regional team of PMs, with responsibility including hiring, performance management, and career development, ensuring the team is motivated and aligned with Google’s security goals.</li>\n<li>Serve as the site lead for PMs in APAC region, ensuring the region has a voice in global product decisions and fostering collaboration across time zones.</li>\n<li>Drive the product lifecycle, from initial concept through to global launch and scaled adoption, partnering with Engineering, Technical Program Management (TPgM), and User Experience (UX) to deliver security services with minimal disruption to productivity.</li>\n<li>Own the end-to-end adoption lifecycle of security policies, translating technical mandates into clear, empathetic communications and low-friction user experiences.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>10 years of experience in product management or a related technical role.</li>\n<li> 5 years of experience developing or launching products or technologies within security, privacy, or a related area.</li>\n<li>5 years of experience in people management, with technical leadership.</li>\n<li>5 years of experience building and shipping technical products with Artificial Intelligence/Machine Learning (AI/ML).</li>\n<li>Experience in product management, including strategy development, product roadmapping, and stakeholder management.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree in a technology or a  business related field.</li>\n<li>7 years of experience working cross-functionally with engineering, UX/UI, business finance, and other stakeholders.</li>\n<li>5 years of experience in software development or engineering.</li>\n<li> Knowledge in security (especially endpoint security).</li>\n<li>Knowledge of, or continued interest in building accessibility best practices, and experience/curiosity for incorporating accessibility into product development methodologies.</li>\n<li>Ability to lead teams across multiple geographies and cultures, specifically bridging APAC regional needs with a US-based Headquarter.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/92054105245000390-group-product-manager-information-and-infrastructure-protection",
-    "postedAt": "2026-11-10T13:09:40.000Z",
-    "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
-    "source": "google"
-  },
-  {
-    "id": "google:92239892645323462",
-    "slug": "google-software-engineer-iii-fuchsia-subsystem-and-connectivity-92239892645323462",
-    "company": "google",
-    "title": "Software Engineer III, Fuchsia Subsystem and Connectivity",
-    "locations": [
-      "New Taipei, Banqiao District, New Taipei City, Taiwan"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p>Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.</p>\n<p>In this role, you will work at the boundary of low-level driver development and modern test automation. You will partner closely with platform driver engineers and system architects to establish automated CI/CQ test pipelines, author multi-device integration tests, and extend host-driven test frameworks such as Lacewing and Test Pilot using Python, Rust, and C++. Additionally, you will help pioneer AI-assisted testing and agentic triage workflows, transforming how test failures are diagnosed and how new driver test suites are generated across the organization.</p><p>Fuchsia is a modern, open source operating system that is simple, secure, updatable, and performant. It’s a general purpose OS, designed to power an ecosystem of hardware and software, and provides core operating system functions like system resource management, a driver framework, and software abstractions.</p><h3>Responsibilities</h3><ul>\n<li>Design, build, and maintain robust test automation pipelines and host-driven testing integrations using Python, Rust, and C++.</li>\n<li>Partner directly with Fuchsia platform driver engineers (WLAN, USB, Battery/Power) to define test strategies, author automated CI/CQ tests, and shift test validation earlier in the development lifecycle.</li>\n<li>Improve multi-device test execution, stabilize physical hardware testbeds in labs, and drive test flake rates asymptotically toward zero.</li>\n<li>Integrate and leverage AI-assisted test authoring, automated failure triaging, and agentic diagnostics workflows to accelerate release velocity.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in Electrical Engineering/Computer Science, a related technical field, or equivalent practical experience.</li>\n<li>2 years of experience in one or more general-purpose programming languages (e.g., Python/C++) .</li>\n<li>Experience with low-level OS internals, driver interfaces, or IPC mechanisms (such as FIDL/gRPC).</li>\n<li>Experience identifying performance bottlenecks with profiling tools.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree or PhD in Electrical Engineering/Computer Science or related technical field.</li>\n<li>Experience with host-driven test frameworks (e.g. Mobly).</li>\n<li>Experience with developer tooling, test triage automation, or AI/ML-assisted development workflows.</li>\n<li>Domain expertise in hardware communications/connectivity protocols (WLAN 802.11, Bluetooth, USB, Power/Battery management).</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/92239892645323462-software-engineer-iii-fuchsia-subsystem-and-connectivity",
-    "postedAt": "2026-11-16T09:37:11.000Z",
-    "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
-    "source": "google"
-  },
-  {
     "id": "google:92264119482098374",
     "slug": "google-silicon-validation-product-engineer-google-cloud-92264119482098374",
     "company": "google",
@@ -3314,6 +3379,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/92594107188159174-search-ads-360-specialist",
     "postedAt": "2026-11-17T13:09:34.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -3354,6 +3421,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/92758896493372102-data-center-engineer-electrical-engineering-lv-mv-d3s",
     "postedAt": "2026-11-20T07:08:22.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -3362,13 +3431,14 @@
     "company": "google",
     "title": "Staff Hardware Engineer, TPU/CPU, Interconnect and Packaging",
     "locations": [
-      "Taipei, Taiwan"
+      "Taipei, Taiwan",
+      "Zhubei, Zhubei City, Hsinchu County, Taiwan"
     ],
     "remote": false,
     "category": "engineering",
     "descriptionHtml": "Be part of a team that pushes boundaries, developing custom silicon solutions that power the future of Google's direct-to-consumer products. You'll contribute to the innovation behind products loved by millions worldwide. Your expertise will shape the next generation of hardware experiences, delivering unparalleled performance, efficiency, and integration.<p>The AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide. </p><p>We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.</p><h3>Responsibilities</h3><ul>\n<li>Drive physical layout, routing density, substrate build-up stackups, and micro-bump pinout allocation for advanced high-density packages.</li>\n<li>Own layout deliverables, mechanical and thermal sign-off criteria, and layout methodologies that act as a multiplier across the team.</li>\n<li>Execute trial layouts and silicon-to-package-to-board co-design studies to identify design bottlenecks, establish routing rules, and optimize routing yield.</li>\n<li>Manage physical PDK constraints for CoWoS, organic interposers, and advanced substrate technologies, collaborating directly with external semiconductor foundries and OSAT suppliers.</li>\n<li>Guide silicon architects, substrate layout contractors, and packaging manufacturing vendors to turn complex hardware requirements into manufacturable, high-yield solutions.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degreein Electrical Engineering, Mechanical Engineering, Materials Science, or a related technical field, or equivalent practical experience.</li>\n<li>10 years of experience in advanced package layout design (laminate or organic substrates, 2.5D/3D interposers, or heterogeneous packaging integration).</li>\n<li>Experience in executing layouts utilizing CoWoS-S/L, organic interposers, wafer-level packaging (WLP), or equivalent high-density OSAT packaging platforms.</li>\n<li>Experience using industry-standard Package or ECAD layout suites (e.g., Cadence APD+ or Allegro Package Designer, or similar layout packages).</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience conducting thermal and mechanical reliability assessments on complex package assemblies (e.g., handling warpage, underfill optimization, or substrate mechanical stress).</li>\n<li>Experience in defining tape-out requirements and package templates for high-speed high-power ASICs or high-bandwidth memory (HBM) systems.<br /></li>\n<li>Experience in driving alignments across physical layout, system-level design, validation, and manufacturing operations.</li>\n<li>Experience with high-speed transmission lines, cross-talk mitigation, PDN layout, and electromagnetic extraction parameters using Ansys HFSS or Sentinel, or similar simulation environments.</li>\n</ul>",
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/92770659335054022-staff-hardware-engineer-tpu-cpu-interconnect-and-packaging",
-    "postedAt": "2026-12-04T11:37:07.000Z",
+    "postedAt": "2026-12-17T14:07:30.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
     "source": "google"
   },
@@ -3691,6 +3761,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/94881366251840198-administrative-business-partner-cloud-support",
     "postedAt": "2026-11-17T07:07:30.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -3750,6 +3822,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/95257892076036806-data-center-site-technical-lead",
     "postedAt": "2026-12-02T15:36:49.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -3766,24 +3840,6 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/95274170002088646-staff-software-engineer-data-protection-understanding-ai-foundations",
     "postedAt": "2026-12-09T14:08:01.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
-    "source": "google"
-  },
-  {
-    "id": "google:95653551711101638",
-    "slug": "google-senior-software-engineer-cloud-and-third-party-platform-security-95653551711101638",
-    "company": "google",
-    "title": "Senior Software Engineer, Cloud and Third Party Platform Security",
-    "locations": [
-      "Singapore"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p>Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.<br /><br />With your technical expertise you will manage project priorities, deadlines, and deliverables. You will design, develop, test, deploy, maintain, and enhance software solutions.</p>\n<p>As a Senior Software Engineer for the Singapore Cloud and Third Party Security team, you will be a key technical driver for our growing software engineering team. You will leverage your software development expertise to own the design and delivery of scalable, high-quality systems and products that identify and remediate security risks across Alphabet's public cloud and third-party footprint. You will work with a high degree of autonomy, collaborate closely with cross-functional stakeholders, and mentor junior engineers to help build a strong engineering culture at our Singapore site.<br /></p><h3>Responsibilities</h3><ul>\n<li>Design, implement, and deploy critical software components and products autonomously to identify, measure, and remediate security gaps in Alphabet's public cloud and third-party vendor usage.<br /></li>\n<li>Own and drive engineering milestones for specific projects within the Cloud and Third Party Security domain, ensuring high code quality, scalability, and security.<br /></li>\n<li>Partner cross-functionally with Security Engineers, Technical Solutions Consultants, and partner teams to define requirements, design systems, and implement scalable security controls.<br /></li>\n<li>Mentor junior software engineers in the team, fostering a culture of technical excellence, high code quality, and continuous learning.<br /></li>\n<li>Identify technical debt and implement refactoring efforts to improve the overall maintainability, reliability, and complexity of engineering efforts within the team.<br /></li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.<br /></li>\n<li>5 years of experience with software development in one or more programming languages.</li>\n<li>3 years of experience building software for data privacy or security (e.g., identity and access management).<br /></li>\n<li>3 years of experience testing, maintaining, or launching software products.</li>\n<li>1 year of experience with software design and architecture.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree or PhD in Computer Science or a related technical field.</li>\n<li>Strong proficiency in Go or Python, with a proven track record of designing and evolving distributed systems that handle global-scale data with high availability and security.</li>\n<li>Track record of technical leadership, including mentoring junior engineers and driving technical alignment for small-to-medium sized projects.<br /></li>\n<li>Strong background in relevant security domains, particularly in cloud infrastructure and third party security controls.<br /></li>\n<li>Ability to navigate ambiguity and translate complex product/security requirements into robust technical designs.<br /></li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/95653551711101638-senior-software-engineer-cloud-and-third-party-platform-security",
-    "postedAt": "2026-06-05T11:44:24.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "google"
   },
   {
@@ -4104,6 +4160,28 @@
     "source": "google"
   },
   {
+    "id": "google:98209552515637958",
+    "slug": "google-senior-staff-product-design-engineer-platforms-98209552515637958",
+    "company": "google",
+    "title": "Senior Staff Product Design Engineer, Platforms",
+    "locations": [
+      "Sunnyvale, CA, USA"
+    ],
+    "remote": false,
+    "category": "design",
+    "salary": {
+      "currency": "USD",
+      "min": 236000,
+      "max": 329000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>As a Senior Staff Product Design Engineer on the Platforms Infrastructure Engineering (PIE) team, you will act as the technical leader driving the mechanical and systems architecture of Google's next-generation machine learning infrastructure and hyperscale data centers. Operating from 'chip to chiller,' you will own the holistic design and deployment methodology of complex IT equipment—optimizing for performance, thermal efficiency, density, and Total Cost of Ownership (TCO). You will guide projects seamlessly from early concept through final production and deployment, collaborating closely with cross-functional leaders and external partners to deliver the hardware that powers Google's global AI capabilities.</p><p>The AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide. </p><p>We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $236000 - $329000 (USD) + 25% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Act as a \"go-to\" technical leader with in-depth design and architectural knowledge of IT equipment and data centers culminating towards highly connected machine learning systems.</li>\n<li>Lead projects to resource and enable qualification of products from concept design to final production and deployment, collaborate with cross-functional leaders and external vendors/partners to maintain and improve design, development/qualification processes.</li>\n<li>Contribute to overall system architecture from “chip to chiller” to optimize TCO of overall IT infrastructure, develop holistic designs/architectures from package to data center level optimizing for cost and efficiency while innovating for performance, and effective density in deployment.</li>\n<li>Develop appropriate specifications and test procedures as necessary to ensure desired reliability and performance of electronic equipment, collaborate, supervise, mentor, and motivate internal and external teams, to design and develop excellent products.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in Mechanical Engineering, Product Design, a related field, or equivalent practical experience.<br /></li>\n<li>12 years of experience in electronics packaging/server systems/data center, or a related industry.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree in Mechanical Engineering, Product Design, or related field, or equivalent practical experience.<br /></li>\n<li>Experience with mechanical product design and documentation using 3D CAD tools.</li>\n<li>Experience in designing and analyzing with detailed tolerance analysis and tolerance loop methodologies.</li>\n<li>Experience in evaluating and designing infrastructure systems in the IT and data center spaces.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/98209552515637958-senior-staff-product-design-engineer-platforms",
+    "postedAt": "2026-12-17T14:07:16.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
+    "source": "google"
+  },
+  {
     "id": "google:98395609425158854",
     "slug": "google-product-strategy-and-go-to-market-lead-consumer-payments-98395609425158854",
     "company": "google",
@@ -4213,6 +4291,28 @@
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
     "closedAt": "2026-12-16T05:02:14.758Z",
+    "source": "google"
+  },
+  {
+    "id": "google:99361634543116998",
+    "slug": "google-software-engineering-manager-backend-platform-education-99361634543116998",
+    "company": "google",
+    "title": "Software Engineering Manager, Backend Platform, Education",
+    "locations": [
+      "New York, NY, USA"
+    ],
+    "remote": false,
+    "category": "management",
+    "salary": {
+      "currency": "USD",
+      "min": 207000,
+      "max": 300000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Like Google's own ambitions, the work of a Software Engineer goes beyond just Search. Software Engineering Managers have not only the technical expertise to take on and provide technical leadership to major projects, but also manage a team of Engineers. You not only optimize your own code but make sure Engineers are able to optimize theirs. As a Software Engineering Manager you manage your project goals, contribute to product strategy and help develop your team. Teams work all across the company, in areas such as information retrieval, artificial intelligence, natural language processing, distributed computing, large-scale system design, networking, security, data compression, user interface design; the list goes on and is growing every day. Operating with scale and speed, our exceptional software engineers are just getting started -- and as a manager, you guide the way.<br /><br />With technical and leadership expertise, you manage engineers across multiple teams and locations, a large product budget and oversee the deployment of large-scale projects across multiple sites internationally.</p>\n<p>Google plays an important role in education around the world – with hundreds of millions of students using Google Classroom, Google Workspace, Chromebooks, YouTube, and more. In addition to powering these core products, we’re experimenting with new tools to advance the boundaries of how education leaders understand and guide their schools, staff, and students.<br /><br />For more information, see the <a href=\"https://edu.google.com/\">Google for Education site</a>.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $207000 - $300000 (USD) + 20% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Manage, coach, and grow a team of backend software engineers across New York, Mexico City, and Cambridge, setting clear expectations, supporting career growth, and helping them achieve the team's goals.</li>\n<li>Direct long-term initiatives to modernize backend infrastructure, unify APIs, and accelerate secure software delivery.</li>\n<li>Co-own quarterly prioritization, planning, and staffing with the overall platform manager and technical leads (covering core services, external/AI APIs, and reliability) across one shared backlog.</li>\n<li>Raise operational health and AI-era engineering quality by pairing faster AI-assisted development workflows with stronger automated testing, rollout guardrails, rapid release readiness across our services, and sustainable oncall and incident response.</li>\n<li>Partner with Education product teams, privacy and data governance teams, product and program managers, and partner teams across Google (Workspace, Drive, Identity, Gemini) on cross-organization dependencies and service ownership.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.</li>\n<li>8 years of experience in software development.</li>\n<li>3 years of experience in a technical leadership role; overseeing projects.</li>\n<li>Experience managing people or teams.</li>\n<li>Experience designing, building, and operating large-scale distributed systems, with a focus on scalability, fault tolerance, and reliability.</li>\n<li>Experience developing and maintaining backend software systems.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience with modern AI-assisted development workflows and coaching teams on adopting AI tools without compromising reliability.</li>\n<li>Experience with distributed backend systems, microservices, APIs, or production infrastructure to evaluate trade-offs with executive technical leads.</li>\n<li>Experience managing software engineers across multiple seniority levels and locations, including performance reviews and team transitions.</li>\n<li>Experience balancing platform modernization against production health, oncall sustainability, and security or compliance deadlines.</li>\n<li>Experience partnering with product teams, program managers, and cross-functional partner teams.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/99361634543116998-software-engineering-manager-backend-platform-education",
+    "postedAt": "2026-12-17T08:09:28.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -4487,6 +4587,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/100996523508015814-ux-designer-youtube-creator-ads",
     "postedAt": "2026-11-19T13:39:33.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -4509,24 +4611,6 @@
     "source": "google"
   },
   {
-    "id": "google:101148238932779718",
-    "slug": "google-partner-lead-influencer-marketing-agencies-101148238932779718",
-    "company": "google",
-    "title": "Partner Lead, Influencer Marketing Agencies",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": false,
-    "category": "marketing",
-    "descriptionHtml": "<p>Businesses of all shapes and sizes rely on Google’s unparalleled advertising solutions to help them grow in today's dynamic marketing environment. You bring a passion for sales, knowledge of online media, and commitment to maximize customer success. You act like an owner, move with velocity through change, finding innovative and strategic ways to consistently deliver extraordinary and incremental outcomes for both Google and your customers. You build trusted relationships with customers, uncovering their business needs and translating them into powerful solutions to achieve their most ambitious goals. You achieve as a team with sellers, shape the future of advertising in the AI-era, and make a real impact on the millions of companies and billions of users that trust Google with their most important goals.</p>\n<p>As a Partner Lead for the Influencer Marketing Agencies (IMA) book of business, you will manage partnerships across both Global and US APCS (Large Customer Sales) markets. You will work closely with cross-functional teams in YouTube Business, Sales Specialist, and Creative organizations to provide specialized partner support and impactful sales and partner enablement. Your success is measured by the depth to which these partners consider YouTube, integrate Google's AI tools, increase their readiness to invest in creators, and lead to increased brand agreements plus creator asset media business to drive social share of wallet for the largest advertisers.</p><p>Google's Large Customer Sales (LCS) teams are strategic partners and industry thought leaders to the world's leading brands and agencies. We continuously challenge how customers think about their business and how Google can support growth. We focus on helping these players navigate profound industry shifts and drive outsized business performance by competitively selling Google's full suite of advertising solutions across Search, YouTube, Measurement, and more. As a member of our LCS team, you'll have the unique opportunity to sell at the forefront of technology, collaborating with executives, influencing market-shaping strategies, and delivering tangible results that significantly impact major global businesses and drive the growth of Google.</p><h3>Responsibilities</h3><ul>\n<li>Own global relationships and execute joint business plans (JBPs) and quarterly business reviews (QBRs) to track technical adoption and return on investment (ROI).<br /></li>\n<li>Act as the central alignment engine between Global Agency teams and regional/local execution teams to implement high-level plans.<br /></li>\n<li>Drive end-to-end strategies for partner onboarding, incentives, and certification programs to foster ecosystem growth.<br /></li>\n<li>Drive Google API adoption to eliminate workflow bottlenecks and synthesize partner feedback for the product roadmap.<br /></li>\n<li>Identify multi-market promoting opportunities and empower partners to pitch Google solutions via scaled training and co-marketing.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.<br /></li>\n<li>5 years of industry experience in advertising, consultative sales, or business development, or 3 years of experience with an advanced degree.<br /></li>\n<li>Experience working with advertisers, agencies, or clients.<br /></li>\n<li>Ability to travel for client meetings and training, as needed.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience navigating complex, matrixed organizations to resolve roadblocks and manage high-level partner escalations.<br /></li>\n<li>Deep understanding of the influencer marketing lifecycle and how \"creator tech\" intersects with enterprise advertising.<br /></li>\n<li>Ability to pivot from C-suite relationship management to technical troubleshooting with Product and Sales Engineering teams.<br /></li>\n<li>Comfortable discussing technical roadmaps, including API infrastructure, data handling, and AI-enabled SaaS models.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/101148238932779718-partner-lead-influencer-marketing-agencies",
-    "postedAt": "2026-11-16T20:09:34.000Z",
-    "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
-    "source": "google"
-  },
-  {
     "id": "google:101184946944516806",
     "slug": "google-data-center-operations-manager-101184946944516806",
     "company": "google",
@@ -4546,6 +4630,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/101184946944516806-data-center-operations-manager",
     "postedAt": "2026-12-07T06:07:46.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -4619,6 +4705,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/101613675948712646-senior-account-executive-mid-market-sales-gcs-english-mandarin",
     "postedAt": "2026-11-17T07:07:34.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -4665,7 +4753,7 @@
     "postedAt": "2026-12-02T22:08:34.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -4740,6 +4828,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/101947515166696134-social-insights-and-measurement-strategist-apac",
     "postedAt": "2026-12-14T06:44:02.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -4841,6 +4931,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/102323539553460934-digital-strategy-associate-accelerated-growth-google-customer-solutions-japanese",
     "postedAt": "2026-11-26T09:38:34.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -4929,7 +5021,7 @@
     "postedAt": "2026-11-13T20:40:42.000Z",
     "firstSeenAt": "2026-11-14T05:02:39.889Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -4970,6 +5062,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/102729755412832966-staff-software-engineer-google-ads-full-stack",
     "postedAt": "2026-11-06T22:41:22.000Z",
     "firstSeenAt": "2026-11-07T05:03:05.315Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -5004,6 +5098,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/102816690919613126-field-sales-representative-financial-services-google-cloud",
     "postedAt": "2026-12-04T15:08:48.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -5258,7 +5354,7 @@
     "postedAt": "2026-12-10T13:41:25.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -5403,6 +5499,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/106087574803489478-data-center-technician-i",
     "postedAt": "2026-12-11T15:37:48.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -5583,24 +5681,6 @@
     "source": "google"
   },
   {
-    "id": "google:107302549110825670",
-    "slug": "google-data-center-facilities-technician-controls-107302549110825670",
-    "company": "google",
-    "title": "Data Center Facilities Technician, Controls",
-    "locations": [
-      "West Memphis, AR, USA"
-    ],
-    "remote": false,
-    "category": "data",
-    "descriptionHtml": "<p>The Data Center team designs and operates some of the most sophisticated electrical engineering, mechanical engineering and HVAC systems in the world. Facilities Technicians at Google data centers operate, monitor and support physical facilities conditions. Some of these duties will include heating and cooling of air and water, power supply, generators, UPS systems, electrical distribution and control and monitoring systems. You regularly help inspect, maintain and repair various data center systems such as piping and non-critical electrical or mechanical system components).<br /><br />As an advocate for best practices, you develop creative approaches to reducing operational costs while improving overall data center efficiency. You ensure that environmental and safety standards are consistently met, identifying problems and making repairs quickly. In emergency situations or abnormal conditions, you manage data center performance issues and outages to minimize the recovery time from failures.<br /></p>\n<p>As a Facilities Technician, you will operate, monitor, and support physical facilities conditions for our data centers.</p><p>The AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide.</p><p>We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $105000 - $145000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Inspect, maintain, and repair various data center systems such as servers, network equipment, PLCs, system administration, access control, alarm investigation, and SCADA management.<br /></li>\n<li>Provide daily assistance to technicians as you read blueprints/schematics/ladder logic/sequence of operations, conduct tours of systems, and assess their working order.<br /></li>\n<li>Control, monitoring, logging, and alarming systems.<br /></li>\n<li>Operate, monitor, maintain, and respond to abnormal conditions in the data center facilities systems and equipment.<br /></li>\n<li>Support startup, commissioning, and integration of new controls equipment and systems into facilities infrastructure.<br /></li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Associate's degree, trade school certification, or other certified training in a related technical field, or equivalent practical experience.</li>\n<li>5 years of experience in controls/automation in an industrial or commercial environment.</li>\n<li>Experience in Project Management, Project Controls, Control Panels, Networking Equipment, Datacenter Networking and Servers.</li>\n<li>Ability to participate in material handling tasks such as lifting, carrying or moving up to 50 lbs of equipment, the required use of OSHA standard safety equipment such as limited weight bearing work platforms, ladders, step stools and personal protective equipment (PPE) like safety harnesses.<br /></li>\n<li>Ability to work non-standard hours and differing work rotations/shifts.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Industry standard certifications related to system administration (e.g., CompTIA A+, CompTIA Network+, CompTIA Security+, Certified Windows or Linux system administrator).</li>\n<li>5 years of experience in controls/automation, or construction/technical environment or a related field.<br /></li>\n<li>Experience in data centers, hospitals, power plants, or laboratories.</li>\n<li>Knowledge of meters, devices, sensors, relays and troubleshooting utilizing standard hand tools, digital metering, or calibration/diagnostic equipment.<br /></li>\n<li>Scripting language proficiency.<br /></li>\n<li>Ability to communicate with contractors who perform maintenance or upgrade work on the data center systems.<br /></li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/107302549110825670-data-center-facilities-technician-controls",
-    "postedAt": "2026-11-17T07:07:30.000Z",
-    "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
-    "source": "google"
-  },
-  {
     "id": "google:107402195573318342",
     "slug": "google-senior-soc-power-engineer-google-cloud-107402195573318342",
     "company": "google",
@@ -5704,6 +5784,28 @@
     "source": "google"
   },
   {
+    "id": "google:107907245072622278",
+    "slug": "google-technical-program-manager-google-enterprise-networks-workspace-delivery-107907245072622278",
+    "company": "google",
+    "title": "Technical Program Manager, Google Enterprise Networks Workspace Delivery",
+    "locations": [
+      "Dublin, Ireland"
+    ],
+    "remote": false,
+    "category": "product",
+    "salary": {
+      "currency": "EUR",
+      "min": 118000,
+      "max": 120000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>A problem isn’t truly solved until it’s solved for all. That’s why Googlers build products that help create opportunities for everyone, whether down the street or across the globe. As a Technical Program Manager at Google, you’ll use your technical expertise to lead complex, multi-disciplinary projects from start to finish. You’ll work with stakeholders to plan requirements, identify risks, manage project schedules, and communicate clearly with cross-functional partners across the company. You're equally comfortable explaining your team's analyses and recommendations to executives as you are discussing the technical tradeoffs in product development with engineers. </p>\n<p>Behind everything our users see online is the architecture built by the Technical Infrastructure team to keep it running. From developing and maintaining our data centers to building the next generation of Google platforms, we make Google's product portfolio possible. We're proud to be our engineers' engineers and love voiding warranties by taking things apart so we can rebuild them. We keep our networks up and running, ensuring our users have the best and fastest experience possible.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />Ireland: €118000 - €120000 (EUR) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Manage and drive the delivery of network infrastructure programs/projects while leveraging automation and software programs by coordinating with global delivery teams.</li>\n<li>Work with management to design and launch new processes, institute process improvements, and ensure the efficient/reliable achievement of process objectives.</li>\n<li>Develop reports to track scope, schedule, budget, risks, and overall project status; coordinate with stakeholders to manage, track, and control project issues to ensure timely delivery.</li>\n<li>Manage third-party vendors contracted for the monitoring and troubleshooting of network services. Facilitate the escalation of issues requiring engineering assistance with the vendors.</li>\n<li>Design and implement new delivery processes, enact process improvement measures, and ensure the efficient and reliable achievement of process objectives. Drive the engineering coordination and execution required to launch and evolve/iterate various network products through product life cycle (PLC) process.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>Certification in PMP, PRINCE2, or equivalent.</li>\n<li>5 years of experience in program or project management, leading multi-disciplinary projects.</li>\n<li>Experience in managing projects for critical data center infrastructure.</li>\n<li>Experience in networking hardware, managing infrastructure deployments across data centers and corporate environments.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Certification in PMP, Scrum, Agile project management CCNA, CCNP, or other certifications in network technologies or similar.</li>\n<li>Certification or experience in use of AI.</li>\n<li>Experience managing technical vendors and leading quarterly business reviews.</li>\n<li>Experience in planning, designing and implementation change/transformational programs.</li>\n<li>Experience in data analytics and presentation.</li>\n<li>Ability to work as a member of a cross-functional team composed of both technical and non-technical members.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/107907245072622278-technical-program-manager-google-enterprise-networks-workspace-delivery",
+    "postedAt": "2026-12-17T16:37:51.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
+    "source": "google"
+  },
+  {
     "id": "google:107911596948234950",
     "slug": "google-senior-staff-cpu-cache-subsystem-design-engineer-107911596948234950",
     "company": "google",
@@ -5728,24 +5830,6 @@
     "firstSeenAt": "2026-11-13T10:42:31.851Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
     "closedAt": "2026-12-16T05:02:14.758Z",
-    "source": "google"
-  },
-  {
-    "id": "google:108224755093381830",
-    "slug": "google-account-strategist-smb-sales-google-customer-solutions-norwegian-market-108224755093381830",
-    "company": "google",
-    "title": "Account Strategist, SMB Sales, Google Customer Solutions (Norwegian Market)",
-    "locations": [
-      "Dublinas, Ireland"
-    ],
-    "remote": false,
-    "category": "sales",
-    "descriptionHtml": "<p>Businesses of all shapes and sizes rely on Google’s unparalleled advertising solutions to help them grow in today's dynamic marketing environment. As an Account Strategist, you bring a passion for sales, knowledge of online media, and commitment to maximize customer success. You'll act like an owner, move with velocity through change, finding innovative and strategic ways to consistently deliver extraordinary and incremental outcomes for both Google and your customers. Building trusted relationships with customers along the way, you'll uncover their business needs and translate them into powerful solutions to achieve their most ambitious goals. You achieve as a team with sellers, shape the future of advertising in the AI-era, and make a real impact on the millions of companies and billions of users that trust Google with their most important goals.</p><p>Google Customer Solutions (GCS) sales teams are trusted advisors and competitive sellers who maintain a relentless focus on customer success by bringing the best Google has to offer to small- and medium-sized businesses (SMBs), which are the backbone of our communities. As a member of our team, you’ll have the opportunity to work with company owners and make a real difference in their businesses by helping them grow.  Together, we help shape the future of innovation for customers, partners, and sellers...and we have fun doing it.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />Ireland: €76000 - €77500 (EUR) + 35% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Deliver against ambitious quarterly business growth and product growth goals.<br /></li>\n<li>Establish relationships via phone calls or email marketing and conduct regular phone consultations with clients to advise them on how to get the best return on their Google Ads investment.<br /></li>\n<li>Own a portfolio of small businesses by thoroughly understanding growth drivers identifying opportunities for growth, managing risks and building quarterly plans for achievement.<br /></li>\n<li>Drive customer growth by delivering outstanding customer sales experience and achieving customer business and marketing objectives.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>2 years of experience in digital advertising, consultative sales, account management, digital media sales, business development, online media environment, or digital marketing role.</li>\n<li>Ability to communicate in English and Norwegian fluently to engage with clients in the region.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Familiarity with Google Ads and online advertising, with Google Digital Workshop certification or equivalent experience.</li>\n<li>Experience strategically assessing and achieving client success via sales techniques, including effective questioning, objection handling and engaged selling.<br /></li>\n<li>Knowledge of online marketing strategy and tactics; expertise in managing digital advertising campaigns with a focus on performance marketing.</li>\n<li>Ability to build compelling narratives and utilize storytelling as a client engagement strategy.</li>\n<li>Ability to own an advertising or media sales portfolio in Norway, and consistently overachieve quotas to drive growth.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/108224755093381830-account-strategist-smb-sales-google-customer-solutions-norwegian-market",
-    "postedAt": "2026-09-29T16:40:50.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "google"
   },
   {
@@ -5785,7 +5869,7 @@
     "postedAt": "2026-12-15T17:10:36.000Z",
     "firstSeenAt": "2026-12-16T05:02:14.758Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -5820,6 +5904,30 @@
     "firstSeenAt": "2026-11-02T18:51:23.567Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
     "closedAt": "2026-12-12T05:04:03.352Z",
+    "source": "google"
+  },
+  {
+    "id": "google:108647216398115526",
+    "slug": "google-gemini-customer-experience-sales-specialist-google-cloud-108647216398115526",
+    "company": "google",
+    "title": "Gemini Customer Experience Sales Specialist, Google Cloud",
+    "locations": [
+      "Hamburg, Germany",
+      "Berlin, Germany",
+      "Munich, Germany"
+    ],
+    "remote": false,
+    "category": "sales",
+    "salary": {
+      "currency": "EUR",
+      "min": 120000,
+      "max": 123000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "As a GCX Sales Specialist, you will be responsible for growing our Gemini for Customer Experience (GCX) business by building and expanding relationships with new and existing customers. You will possess the necessary selling skills to effectively build relationships with both AI Sales Specialists (AISS), Cloud Field Sales Representatives (FSRs), Customer Engineers (CEs) as well as new and existing customers. You will develop relationships with external customer stakeholders, identifying innovative ways to multiply your impact and the impact of the team as a whole. You will partner with internal Google Cloud sales teams to grow their Customer Experience (CX) businesses and drive overall value for Google Cloud business-cycles, including a combination of expansion agreement, as well as working with product teams to help our customers build new products leveraging our AI.Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />Germany: €120000 - €123000 (EUR) + 100% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Build and maintain executive relationships with customers as the Gemini Enterprise for customer experience subject matter expert, manage complex business-cycles, identify suitable use cases for Google Cloud solutions, and influence the long-term direction of your accounts.</li>\n<li>Manage objectives and key results to deliver against quota and achieve or exceed business and growth goals while accurately forecasting and reporting the state of the business for your assigned territory.</li>\n<li>Work with Google accounts and cross-functional teams (e.g., Customer Engineering, Marketing, Customer Success, Product, Engineering, and Partner Ecosystem) to develop go-to-market strategies, drive pipeline, understand the needs of the customer, and provide excellent prospect and customer experience.</li>\n<li>Assist customers in identifying GECX and AI use cases suitable for Google Cloud AI products and solutions. Articulate key solution differentiators and the measurable business impact.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>10 years of experience in a sales role in the enterprise software, cloud space, or AI space.</li>\n<li>Experience identifying AI use cases to solve customer issues or selling customer experience (e.g., digital, telephony, conversational AI, LLM, etc.) technology to clients.</li>\n<li>Experience engaging with, presenting to, and building relationships with executive leaders.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>5 years of experience in the financial services technology market as a sales or go-to-market leader.\n</li>\n<li>Experience promoting the customer experience, Generative AI and AI technology stack.<br /></li>\n<li>Experience working with cross-functional teams, including Product, Field Sales, Customer Engineering, Solution Architects to build business cases for transformation and accompanying plans for implementation.</li>\n<li>\nExperience working with and managing partners in complex implementation projects including global system integrators and packaged software vendors.</li>\n<li>Ability to engage and influence executive stakeholders as a business advisor and thought leader in AI.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/108647216398115526-gemini-customer-experience-sales-specialist-google-cloud",
+    "postedAt": "2026-12-17T13:36:15.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -5948,24 +6056,6 @@
     "source": "google"
   },
   {
-    "id": "google:109319139335512774",
-    "slug": "google-machine-leaning-engineer-google-image-search-modeling-109319139335512774",
-    "company": "google",
-    "title": "Machine Leaning Engineer, Google Image Search Modeling",
-    "locations": [
-      "Mountain View, CA, USA"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p>Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.</p>\n<p>This is a 0-to-1 initiative at the center of Google's Image Search strategy to evolve beyond the search box. As a ML Engineer on the team, you won't just be tweaking existing models; you will be building a net-new ranking and blending platform from the ground up. You will manage complex multi-objective optimization problems to curate a tailored user experience, while also driving the end-to-end development of novel, GenAI-powered features.</p><p>Join Google Search AI and work at the intersection of industry leading  <br />global scale. We apply breakthrough research, leveraging models like Gemini, to launch high-impact products that help billions ask any question and get things done. If you want to drive the future of AI in Search and work with world-class experts to deliver tangible, global impact and continuous innovation, this is the place.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $147000 - $210000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Apply advanced ML and multi-objective optimization techniques to curate a hyper-personalized, inspiring visual feed for global users.</li>\n<li>Drive the end-to-end machine learning lifecycle: data gathering, model training, offline/online evaluation, and deployment at scale.</li>\n<li>Lead the technical execution of novel, GenAI-driven user experiences from ideation to production rollout.</li>\n<li>Collaborate with PMs, UX, and cross-functional engineering teams to define technical paths to launch and deliver on the product roadmap.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.</li>\n<li>2 years of experience with software development in Python or C++.</li>\n<li>1 year of experience with Machine Learning, reinforcement learning (e.g., sequential decision making).<br /></li>\n<li>1 year of experience with LLM post training.<br /></li>\n<li>Experience integrating generative AI tools or LLM interfaces into workflows.<br /></li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree or PhD in Computer Science or related technical fields.</li>\n<li>Experience in building and deploying recommendation systems models (e.g., retrieval, prediction, ranking, personalization, search quality, embedding) in production.</li>\n<li>Experience in Multimodal Machine Learning or Large Learning Machines, building, and launching Machine Learning products.</li>\n<li>Experience developing accessible technologies.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/109319139335512774-machine-leaning-engineer-google-image-search-modeling",
-    "postedAt": "2026-11-19T20:41:00.000Z",
-    "firstSeenAt": "2026-11-20T05:03:19.201Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
-    "source": "google"
-  },
-  {
     "id": "google:109369278783726278",
     "slug": "google-product-strategy-and-operations-lead-google-play-109369278783726278",
     "company": "google",
@@ -6059,25 +6149,6 @@
     "firstSeenAt": "2026-11-05T14:04:53.510Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
     "closedAt": "2026-12-16T05:02:14.758Z",
-    "source": "google"
-  },
-  {
-    "id": "google:110059445668455110",
-    "slug": "google-analytical-lead-large-customer-sales-110059445668455110",
-    "company": "google",
-    "title": "Analytical Lead, Large Customer Sales",
-    "locations": [
-      "New York, NY, USA",
-      "Washington D.C., DC, USA"
-    ],
-    "remote": false,
-    "category": "sales",
-    "descriptionHtml": "<p>Businesses of all shapes and sizes rely on Google’s unparalleled advertising solutions to help them grow in today's dynamic marketing environment. You bring a passion for sales, knowledge of online media, and commitment to maximize customer success. You act like an owner, move with velocity through change, finding innovative and strategic ways to consistently deliver extraordinary and incremental outcomes for both Google and customers. You build trusted relationships with customers, uncovering their business needs and translating them into powerful solutions to achieve their most ambitious goals. You achieve as a team with sellers, shape the future of advertising in the AI-era, and make a real impact on the millions of companies and billions of users that trust Google with their most important goals.</p>\n<p>As an Analytical Lead, you will be accountable for measurement solution design and providing data-driven sales recommendations aligned with the customer's marketing objectives. You will establish modern measurement frameworks that will prove the value of Google's media and quantify the impact of AI Innovation through experimentation. You will drive executive influence by articulating the business value of testing and coordinate the efforts of external and internal resources to accelerate usage of recommended measurement techniques to drive better media outcomes. In this critical role, you will maximize the value of Google media and enable mutual growth for key customers. </p><p>Google's Large Customer Sales (LCS) teams are strategic partners and industry thought leaders to the world's leading brands and agencies. We continuously challenge how customers think about their business and how Google can support growth. We focus on helping these players navigate profound industry shifts and drive outsized business performance by competitively selling Google's full suite of advertising solutions across Search, YouTube, Measurement, and more. As a member of our LCS team, you'll have the unique opportunity to sell at the forefront of technology, collaborating with executives, influencing market-shaping strategies, and delivering tangible results that significantly impact major global businesses and drive the growth of Google.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $108000 - $154000 (USD) + 40% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Partner with sales teams to link media performance metrics to core customer business outcomes, ensuring clients believe in and understand the impact of Google media.</li>\n<li>Drive growth by developing the measurement strategy and analytical methods (A/B tests, Marketing Mix Modeling (MMM), and Multi-Touch Attribution (MTA)) to optimize client use of Google products.</li>\n<li>Collaborate with sales teams to drive business growth with clients/partners and support the development of go-to-market business pitch and marketing collateral.</li>\n<li>Navigate customer ambiguity and policy complexities.</li>\n<li>Educate, influence, and build relationships with relevant stakeholders.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.<br /></li>\n<li>5 years of experience in media analytics, advertising sales, digital media and marketing, consulting, or financial analysis.<br /></li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience with effectiveness measurement such as Incremental lift, Brand lift, Attribution, A/B testing, Marketing Mix Models and bespoke campaign effectiveness studies.</li>\n<li>Experience using Google's measurement suite products, website analytics platforms (Google Analytics) and brand analysis techniques.</li>\n<li>Demonstrated analytical background and experience with marketing analytics, return on investment/financial modeling, and statistical analysis.</li>\n<li>Strong knowledge of the advertising landscape, across all kinds of media channels and methods of buying. </li>\n<li>Demonstrated understanding and experience with spreadsheet software and presentation applications.</li>\n<li>Ability to analyze large datasets and translate them to a few actionable insights.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/110059445668455110-analytical-lead-large-customer-sales",
-    "postedAt": "2026-11-24T14:07:39.000Z",
-    "firstSeenAt": "2026-11-25T05:03:13.456Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "google"
   },
   {
@@ -6262,7 +6333,7 @@
     "postedAt": "2026-12-11T00:08:25.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -6375,25 +6446,6 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/111668240559547078-senior-data-scientist-responsible-development-and-innovation-deepmind",
     "postedAt": "2026-12-03T12:36:44.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
-    "source": "google"
-  },
-  {
-    "id": "google:111735487936242374",
-    "slug": "google-software-engineer-iii-connectivity-android-microxr-111735487936242374",
-    "company": "google",
-    "title": "Software Engineer III, Connectivity, Android microXR",
-    "locations": [
-      "San Jose, CA, USA",
-      "Seattle, WA, USA"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p>Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.</p>\n<p>Android microXR is the new platform for smart AI glasses. The platform is designed to provide seamless, ambient AR experiences by leveraging Google's exceptional AI. Our outlook is to create an always-connected thin client that intelligently offloads workloads to a smartphone to maximize battery life. As we build this future, establishing a reliable, high-speed wireless link is the foundation for our platform's success.</p>The microXR connectivity team is dedicated to build reliable connection between glasses and phone through Bluetooth and WiFi. We are looking for connectivity engineers to help us define our long-term strategy and lead the implementation of high-performance wireless solutions. In this role, you will work across a unique SOC architecture that integrates Android with a Microcontroller Unit (MCU) and solve technical challenges across the stack.<p>For decades, the computing revolution has reshaped our world driven by  <br />breakthroughs in compute, connectivity, mobile, and now, AI. Google's XR  <br />team is at the forefront of the next major leap – the convergence of AI and  <br />XR. This is more than just new devices – it's about reimagining how we  <br />interact with the world around us. We're building a future where  <br />lightweight XR devices like smart glasses and headsets pair with helpful AI  <br />to augment human intelligence, offering personalized, conversational, and  <br />contextually aware experiences.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $147000 - $210000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Take on some of the most critical and ambiguous problems surrounding connectivity, including the development of advanced pairing methods for glasses and phones to support AI, managing various wireless transports, and judiciously selecting the optimal communication medium depending on the user experience being exercised.</li>\n<li>Partner with WearOS, Android Auto, and Android Better Together to shape future iterations of the Android platform.</li>\n<li>Collaborate with our key stakeholders, glasses OEMs, Product Managers, and Technical Program Managers to drive the best decisions, coordinate efforts, and align expectations.</li>\n<li>Engage with glasses OEMs, Product Managers, Technical Program Managers, and other stakeholders to coordinate efforts, align expectations, and drive the best decisions.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor’s degree or equivalent practical experience.<br /></li>\n<li>2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.<br /></li>\n<li>2 years of experience with Android application development.<br /></li>\n<li>Experience with connectivity, bluetooth, and WiFi. </li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree or PhD in Computer Science or related technical fields.<br /></li>\n<li>2 years of experience with data structures and algorithms.</li>\n<li>Experience developing accessible technologies.<br /></li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/111735487936242374-software-engineer-iii-connectivity-android-microxr",
-    "postedAt": "2026-11-18T16:10:39.000Z",
-    "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "google"
   },
   {
@@ -6550,6 +6602,29 @@
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
     "lastSeenAt": "2026-12-14T05:03:52.262Z",
     "closedAt": "2026-12-16T05:02:14.758Z",
+    "source": "google"
+  },
+  {
+    "id": "google:112728947157803718",
+    "slug": "google-field-sales-representative-iii-enterprise-growth-google-cloud-112728947157803718",
+    "company": "google",
+    "title": "Field Sales Representative III, Enterprise Growth, Google Cloud",
+    "locations": [
+      "San Francisco, CA, USA",
+      "Sunnyvale, CA, USA"
+    ],
+    "remote": false,
+    "category": "sales",
+    "salary": {
+      "currency": "USD",
+      "min": 118000,
+      "max": 171000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>The Google Cloud Platform team helps customers transform and build what's next for their business — all with technology built in the cloud. Our products are developed for security, reliability and scalability, running the full stack from infrastructure to applications to devices and hardware. Our teams are dedicated to helping our customers — developers, small and large businesses, educational institutions and government agencies — see the benefits of our technology come to life. As part of an entrepreneurial team in this rapidly growing business, you will play a key role in understanding the needs of our customers and help shape the future of businesses of all sizes use technology to connect with customers, employees and partners.</p>\n<p>As a Field Sales Representative (FSR), you will serve as a strategic partner to Google Cloud customers in your territory. You will manage the growth strategy for enterprise accounts, engaging customers with consultative value selling methodology. You will drive long-term business growth by gaining a deep understanding of the customers' critical challenges and aligning them with Google Cloud's portfolio of solutions. </p>You will lead the end-to-end sales process, from initiating customer conversations to orchestrating internal and external teams to deliver business commitments and increased consumption. You will advocate the innovative power of the products and solutions to make organizations more productive, collaborative, and mobile.<p>Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $118000 - $171000 (USD) + 150% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Develop and implement business strategies to surpass targets and build trusted, consultative relationships with customers. Leverage emerging technology trends, market analysis, and knowledge of cloud solutions to showcase how Google Cloud can transform customers' business.</li>\n<li>Manage complex, multi-year contracts and formulate persuasive proposals that illustrate clear return on investment through customer business cases and comprehensive deployment plans.</li>\n<li>Manage and track the sales pipeline, from lead to close, ensuring health and accurate forecasting for clear visibility into expected outcomes.</li>\n<li>Mobilize internal experts (Customer Engineering, Partner, Post-Sales) and external partners at the right time to drive consumption and deliver a seamless customer experience.</li>\n<li>Execute strategic account plans that define clear paths to achieving customer business transformation.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>10 years of experience in quota-carrying cloud or software sales, or consultative account management at a B2B software company.</li>\n<li>Experience managing commercial negotiations and agreements.</li>\n<li>Experience engaging and building relationships with a wide range of internal teams and customer stakeholders.</li>\n<li>Experience delivering enterprise digital transformation projects to customers (e.g., cloud migrations or multi-cloud transformations across data warehousing and analytics, application development, or cybersecurity solutions).</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience with consultative selling to executives, asking insightful, visionary questions, presenting future-forward proposals, and building multi-year account strategies and plans.</li>\n<li>Experience qualifying leads and presenting the value proposition of cloud, data, and AI technologies against customers’ strategic business opportunities and challenges, and showcasing current technology trends and Google Cloud differentiators.</li>\n<li>Experience expanding existing accounts, securing new customers, and accelerating consumption revenue.</li>\n<li>Experience with complex agreement structuring, negotiating sophisticated commercial agreements, and supporting multi-year engagements.</li>\n<li>Experience leading cross-functional teams and partners in project implementation and negotiation.</li>\n<li>Understanding of business and finance (e.g., P&amp;L management, accurate forecasting).</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/112728947157803718-field-sales-representative-iii-enterprise-growth-google-cloud",
+    "postedAt": "2026-12-17T08:09:33.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -7140,7 +7215,7 @@
     "postedAt": "2026-12-15T15:38:02.000Z",
     "firstSeenAt": "2026-12-16T05:02:14.758Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -7212,26 +7287,6 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/116653598078575302-technical-program-manager-pixel-sw-lead",
     "postedAt": "2026-12-02T07:07:43.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
-    "source": "google"
-  },
-  {
-    "id": "google:116955290540090054",
-    "slug": "google-technical-program-manager-data-center-security-systems-116955290540090054",
-    "company": "google",
-    "title": "Technical Program Manager, Data Center Security Systems",
-    "locations": [
-      "Addison, TX, USA",
-      "Austin, TX, USA",
-      "Midlothian, TX, USA"
-    ],
-    "remote": false,
-    "category": "data",
-    "descriptionHtml": "<p>A problem isn’t truly solved until it’s solved for all. That’s why Googlers build products that help create opportunities for everyone, whether down the street or across the globe. As a Technical Program Manager at Google, you’ll use your technical expertise to lead complex, multi-disciplinary projects from start to finish. You’ll work with stakeholders to plan requirements, identify risks, manage project schedules, and communicate clearly with cross-functional partners across the company. You're equally comfortable explaining your team's analyses and recommendations to executives as you are discussing the technical tradeoffs in product development with engineers. </p>\n<p>The Texas Lead for Security Systems Design and Delivery will be responsible for design and implementation of the security systems across Google Technical Infrastructure within the state of Texas. The Technical Program Manager (TPM) must have professional project management experience along with know-how of large scale global/regional datacenter programs. This role leads critical business processes which have impacts across the region for Google’s Technical Infrastructure. </p><p>As a Texas Design and Delivery TPM, you will lead the team responsible for review of security systems designing and implementing security solutions, and testing and commissioning. You must have a strong understanding of security principles and technologies, and the ability to work independently and effectively with stakeholders.</p><p>You will work with internal teams and vendors to ensure the security system program is aligned with current policies and any updates or changes to project processes and guidelines are communicated and understood by stakeholders.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $163000 - $236000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Lead the efforts with partner teams for review and approval of security designs, specifications to ensure compliance to Google’s standards.</li>\n<li>Improve maturity and efficiency of security systems design, project execution processes, technical specifications and enable the Technical Operations team to protect the people and assets of Google TI through technology.</li>\n<li>Collaborate with partner team for implementation of security systems at Google’s Technical Infrastructure (TI) facilities across the region, exploring opportunities for increasing efficiencies for cost and schedule.</li>\n<li>Deliver security systems programs with the peer organization ensuring alignment of design and specifications meet the overall mission of the organization.</li>\n<li>Support security systems upgrade programs across the state, coordinating with various operations teams identifying the scope of work and working with leadership to seek approval, keeping in mind Google’s business continuity, uptime and lifecycle of the systems.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in a technical field, or equivalent practical experience. <br /></li>\n<li>5 years of experience in program management.<br /></li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>5 years of experience managing cross-functional or cross-team projects.</li>\n<li>5 years of experience managing security technology projects from evaluation to design and execution.</li>\n<li>Proven experience of successfully working across teams to drive business excellence.<br /></li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/116955290540090054-technical-program-manager-data-center-security-systems",
-    "postedAt": "2026-11-26T08:08:34.000Z",
-    "firstSeenAt": "2026-11-27T05:03:25.571Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "google"
   },
   {
@@ -8047,6 +8102,21 @@
     "source": "google"
   },
   {
+    "id": "google:122925474396414662",
+    "slug": "google-ky-su-quan-ly-chat-luong-san-pham-nhom-ien-thoai-122925474396414662",
+    "company": "google",
+    "title": "Kỹ sư quản lý chất lượng sản phẩm, Nhóm Điện thoại",
+    "locations": [
+      "Hanoi, Ha Noi, Vietnam"
+    ],
+    "remote": false,
+    "descriptionHtml": "Tham gia đội ngũ tiên phong chịu trách nhiệm phát triển các giải pháp silicon tuỳ chỉnh để định hình tương lai cho các sản phẩm Google phân phối trực tiếp tới người tiêu dùng. Bạn sẽ đóng góp vào quá trình cải tiến để tạo ra những sản phẩm được hàng triệu người trên toàn thế giới yêu thích. Kiến thức chuyên môn của bạn sẽ góp phần định hình thế hệ trải nghiệm phần cứng tiếp theo, mang đến hiệu năng, hiệu quả và khả năng tích hợp vượt trội.Sứ mệnh của Google là sắp xếp thông tin của thế giới và giúp thông tin đó trở nên hữu ích và dễ tiếp cận trên toàn cầu. Nhóm Thiết bị và Dịch vụ của chúng tôi kết hợp những điểm ưu việt nhất trong công nghệ AI, phần mềm và phần cứng của Google để tạo ra những trải nghiệm hữu ích vượt trội cho người dùng. Chúng tôi nghiên cứu, thiết kế và phát triển các công nghệ và phần cứng mới để mang đến cho người dùng trải nghiệm điện toán nhanh hơn, liền mạch hơn và mạnh mẽ hơn. Dù là tìm ra những cách mới để ghi lại và nhận biết thế giới xung quanh, cải tiến kiểu dáng thiết bị hay đổi mới cách thức tương tác, nhóm Thiết bị và Dịch vụ đều hướng đến mục tiêu cải thiện cuộc sống của mọi người bằng công nghệ.<h3>Responsibilities</h3><ul><li>Xác định các yếu tố trên dây chuyền sản xuất có vai trò quyết định đối với chất lượng và thiết lập các quy trình kiểm soát chất lượng sản xuất.</li><li>Quản lý việc báo cáo các vấn đề chất lượng tại nhà máy lên cấp trên, phân tích lỗi và đưa ra biện pháp khắc phục nguyên nhân gốc từ các khâu: kiểm thử loạt sản phẩm đầu tiên, quản lý chất lượng xuất hàng, kiểm thử độ tin cậy liên tục, sự cố sụt giảm tỷ lệ thành phẩm, khiếu nại của khách hàng và lỗi thiết bị trên thị trường trong giai đoạn NPI và sản xuất hàng loạt.</li><li>Thúc đẩy tiến trình thiết kế thử nghiệm và thu thập dữ liệu kiểm soát quy trình bằng phương pháp thống kê để làm tiền đề cho công tác đánh giá, kiểm định và xác minh tính hiệu quả về chi phí nhằm đạt được các mục tiêu chung về chất lượng sản xuất cùng với các phòng ban liên ngành.</li><li>Tham gia quy trình đánh giá Thiết kế để đảm bảo chất lượng (DFQ) với các đối tác thiết kế và sản xuất, bao gồm cả đội ngũ kỹ thuật phát triển nhà cung cấp mảng cơ khí và mô-đun.</li><li>Xác định và triển khai các thông số kỹ thuật về ngoại quan cho sản phẩm điện thoại, cũng như thiết kế các kế hoạch kiểm tra cho các trạm kiểm tra ngoại quan chất lượng thuộc khâu lắp ráp hoàn thiện, kiểm thử và đóng gói nhằm đảm bảo sản phẩm đáp ứng các thông số kỹ thuật.</li></ul><h3>Minimum qualifications:</h3><ul><li>Bằng cử nhân ngành Kỹ thuật công nghiệp, Kỹ thuật cơ khí, Kỹ thuật sản phẩm, Quản trị kinh doanh hoặc có kinh nghiệm thực tế tương đương.</li><li>5 năm kinh nghiệm trong lĩnh vực phát triển chất lượng sản phẩm hoặc kỹ thuật sản xuất cho sản phẩm điện tử gia dụng hoặc thiết bị di động.</li><li>5 năm kinh nghiệm ở vị trí kỹ sư quản lý chất lượng sản phẩm hoặc vị trí tương tự.</li><li>Kinh nghiệm làm việc với các nhà thầu sản xuất (CM) và nhà cung cấp.</li></ul><br /><h3>Preferred qualifications:</h3><ul><li>Bằng thạc sĩ ngành Kỹ thuật hoặc kinh nghiệm thực tế tương đương.</li><li>5 năm kinh nghiệm giám sát hoạt động cải thiện tỷ lệ thành phẩm và rút ngắn chu kỳ sản xuất cho các linh kiện có độ phức tạp cao và sản lượng lớn.</li><li>Kinh nghiệm về quy trình phát triển và sản xuất phần cứng cho sản phẩm tiêu dùng, quan hệ với nhà cung cấp và làm việc với các Nhà thầu sản xuất (CM).</li><li>Kiến thức về khâu quản lý chất lượng thống kê như Six Sigma, quen thuộc với các công cụ phân tích thống kê như JMP, Minitab, ngôn ngữ R.</li><li>Khả năng đọc và vẽ sơ đồ cơ khí và PCBA.</li></ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/122925474396414662-ky-su-quan-ly-chat-luong-san-pham-nhom-ien-thoai",
+    "postedAt": "2026-12-17T11:36:06.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
+    "source": "google"
+  },
+  {
     "id": "google:123032557594780358",
     "slug": "google-software-engineering-manager-ii-infrastructure-google-cloud-compute-123032557594780358",
     "company": "google",
@@ -8234,6 +8304,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/124508669134938822-marketing-data-analyst-global-partnerships",
     "postedAt": "2026-11-17T19:39:23.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -8251,7 +8323,7 @@
     "postedAt": "2026-12-03T23:37:48.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -8382,7 +8454,7 @@
     "postedAt": "2026-11-16T19:38:35.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -8406,6 +8478,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/125316947620307654-senior-product-manager-finance-data-products",
     "postedAt": "2026-11-17T07:07:29.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -8551,7 +8625,7 @@
     "postedAt": "2026-11-19T14:11:44.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -8671,6 +8745,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/127242742236357318-staff-ux-designer-ai-and-creation-slides",
     "postedAt": "2026-11-17T08:37:23.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -8688,6 +8764,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/127244477403144902-product-solutions-engineer-measurement-english-spanish",
     "postedAt": "2026-11-19T14:39:28.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -8936,7 +9014,7 @@
     "postedAt": "2026-12-14T10:37:58.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -8997,6 +9075,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/129090642251784902-cybersecurity-strategy-consultant-ai-tvm-applied-security-and-advisory",
     "postedAt": "2026-12-16T10:07:21.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -9020,6 +9100,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/129149161181192902-director-engineering-maps-and-views-xp",
     "postedAt": "2026-12-10T13:41:20.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -9043,7 +9125,7 @@
     "postedAt": "2026-11-16T09:37:15.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -9082,6 +9164,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/129684004868629190-technical-program-manager-enterprise-architecture",
     "postedAt": "2026-12-08T15:07:19.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -9200,7 +9284,7 @@
     "postedAt": "2026-12-09T12:38:23.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -9223,6 +9307,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/130740609773118150-program-manager-iii-supply-and-demand-planning-infrastructure-supply-chain",
     "postedAt": "2026-12-01T08:09:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -9294,6 +9380,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/131105020568314566-product-support-manager-android-platforms",
     "postedAt": "2026-12-07T06:36:17.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -9399,7 +9487,7 @@
     "postedAt": "2026-11-16T07:08:54.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -9434,7 +9522,7 @@
     "postedAt": "2026-12-14T12:39:56.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -9483,6 +9571,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/132090068096426694-senior-product-manager",
     "postedAt": "2026-11-26T09:06:38.000Z",
     "firstSeenAt": "2026-11-27T05:03:25.571Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -9566,28 +9656,6 @@
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
     "lastSeenAt": "2026-12-07T05:03:37.194Z",
     "closedAt": "2026-12-09T05:03:27.941Z",
-    "source": "google"
-  },
-  {
-    "id": "google:132867233838703302",
-    "slug": "google-ehs-hazard-management-program-manager-132867233838703302",
-    "company": "google",
-    "title": "EHS Hazard Management Program Manager",
-    "locations": [
-      "Reston, VA, USA",
-      "Atlanta, GA, USA",
-      "Kirkland, WA, USA",
-      "San Francisco, CA, USA",
-      "Sunnyvale, CA, USA"
-    ],
-    "remote": false,
-    "category": "product",
-    "descriptionHtml": "Our mission is to deliver and operate the safest, most secure, and resilient technical infrastructure through a comprehensive compliance, safety, and risk management program.<p>Our organization is committed to protecting the physical, emotional, and mental health of our teams through proactive and engaging Safety Programs and services. We partner across the entire Google Data Center and Cloud Supply chain to reduce our EHS risks.</p>Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $159000 - $230000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Own the global EHS Risk Register and programmatic risk assessment frameworks, ensuring standardized risk criteria, tooling, and data quality across all sites and business units.</li>\n<li>Aggregate risk assessments, incident/SIF data, and assurance findings into a ranked enterprise hazard profile, mapping ownership gaps and briefing leadership regularly.</li>\n<li>Develop and own global technical standards, critical controls, role-based competencies, and verification protocols for unowned, high-consequence hazards across operational and construction lifecycles.</li>\n<li>Lead data-driven annual safety campaigns and design a scalable, risk-based EHS self-assessment program to drive behavioral change, close control gaps, and inform audit scopes.</li>\n<li>Define leading/lagging KPIs, measure program value (cost avoidance, full-time equivalent savings), lead a network of field advocates, and benchmark against ISO 45001 best practices.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.<br /></li>\n<li>5 years of experience in program or project management within Environmental Health and Safety (EHS), including owning hazard identification and risk assessment programs and one or more high-hazard safety programs (e.g., lifting and rigging, working at heights, hazardous energy, mobile equipment) in a construction, technical infrastructure, energy, manufacturing, or industrial environment.</li>\n<li>Experience designing risk assessment methodologies (risk criteria, risk matrices, risk registers) and using them to prioritize risk across many sites.<br /></li>\n<li>Experience developing technical safety standards and identifying, implementing, and verifying critical controls.<br /></li>\n<li>Experience designing or running audit, inspection, or self-assessment programs.<br /></li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Credentials or certifications from the Board of Certified Safety Professionals, NEBOSH, or equivalent agency.<br /></li>\n<li>5 years of experience managing cross-functional or cross-team projects.<br /></li>\n<li>Experience with ISO 45001 hazard identification and risk assessment, and with ISO 31000 risk management principles.</li>\n<li>Experience in data center, hyperscale construction, or mission-critical facility environments.</li>\n<li>Experience with critical control management frameworks (e.g., ICMM Critical Control Management) and SIF/SIF-precursor programs.</li>\n<li>Familiarity with relevant EHS laws, regulations, consensus standards, and best practices (e.g., OSHA, ANSI/ASSP, ISO 45001).<br /></li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/132867233838703302-ehs-hazard-management-program-manager",
-    "postedAt": "2026-11-23T11:12:21.000Z",
-    "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "google"
   },
   {
@@ -9955,6 +10023,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/135707687911334598-senior-staff-research-scientist-genai-multimodal-deepmind",
     "postedAt": "2026-12-03T15:07:37.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -10241,6 +10311,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/137166267394990790-research-scientist-deepmind",
     "postedAt": "2026-12-15T14:37:59.000Z",
     "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -10411,6 +10483,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/138732638746616518-strategic-partnerships-manager-youtube-product-partnerships-english-korean",
     "postedAt": "2026-11-17T08:37:18.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -10538,7 +10612,7 @@
     "postedAt": "2026-11-24T10:08:31.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -10563,6 +10637,29 @@
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
     "lastSeenAt": "2026-12-15T05:04:05.133Z",
     "closedAt": "2026-12-17T05:02:24.007Z",
+    "source": "google"
+  },
+  {
+    "id": "google:140039166724317894",
+    "slug": "google-enforcement-detection-analyst-youtube-140039166724317894",
+    "company": "google",
+    "title": "Enforcement Detection Analyst, YouTube",
+    "locations": [
+      "San Bruno, CA, USA",
+      "Mountain View, CA, USA"
+    ],
+    "remote": false,
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 159000,
+      "max": 230000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "Fast-paced, dynamic, and proactive, YouTube’s Trust and Safety team is dedicated to making YouTube a safe place for users, viewers, and content creators around the world to create, and express themselves. Whether understanding and solving their online content concerns, navigating within global legal frameworks, or writing and enforcing worldwide policy, the Trust and Safety team is on the frontlines of enhancing the YouTube experience, building internet safety, and protecting free speech in our ever-evolving digital world.\n<p>As an Enforcement Detection Analyst on the YouTube Trust and Safety team, you will be directly responsible for ensuring that we effectively identify and remove disruptive content and users as quickly as possible, in an environment where hundreds of hours of new content is uploaded every minute, globally. You may also be exposed to graphic, controversial, and sometimes offensive video content during team escalations in line with YouTube’s Community Guidelines.</p>At YouTube, we believe that everyone deserves to have a voice, and that the world is a better place when we listen, share, and build community through our stories. We work together to give everyone the power to share their story, explore what they love, and connect with one another in the process. Working at the intersection of technology and boundless creativity, we move at the speed of culture with a shared goal to show people the world. We explore new ideas, solve real problems, and have fun — and we do it all together.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $159000 - $230000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Develop, implement, and lead strategies to enforce YouTube policies at scale, providing data-driven insights for effective abuse prevention using machine learning.</li>\n<li>Collaborate closely with stakeholders and partners in engineering, product and policy to drive complex anti-abuse solutions.</li>\n<li>Provide rapid incident response for abuse problems by operating separately, analyzing root causes, and implementing effective mitigation steps.</li>\n<li>Master complex technical concepts and systems to deliver impactful results, communicating technical findings clearly to various audiences.</li>\n<li>Design and refine prompts for Large Language Models (LLMs) to improve their accuracy in identifying and classifying abusive content through prompt engineering and data labeling.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>5 years of experience in data analysis, including identifying trends, generating summary statistics, and drawing insights from quantitative and qualitative data.</li>\n<li>5 years of experience with one or more of the following languages: SQL, R, Python, or C++.</li>\n<li>5 years of experience managing and leading projects, defining project scope, goals, and deliverables, and working with multiple stakeholders.</li>\n<li>Experience using Large Language Models (LLMs) to automate the detection and mitigation of platform abuse, including spam, phishing, or violative content.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's degree in Engineering, Computer Science, Mathematics, Statistics, a related technical field, or equivalent practical experience.</li>\n<li>5 years of experience or familiarity with machine learning systems.</li>\n<li>5 years of experience or familiarity with Trust and Safety scaled abuse detection.</li>\n<li>Developed problem-solving abilities with a proven history of going above and beyond to make operational improvements and solve complex problems.</li>\n<li>Demonstrated track record of leveraging LLMs and generative AI technologies to solve business problems.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/140039166724317894-enforcement-detection-analyst-youtube",
+    "postedAt": "2026-12-17T10:37:11.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -10790,6 +10887,8 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/141506151458972358-industry-head-travel-large-customer-sales",
     "postedAt": "2026-11-30T12:07:40.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "google"
   },
   {
@@ -10924,9 +11023,9 @@
       "Ho Chi Minh City, Ho Chi Minh, Vietnam"
     ],
     "remote": false,
-    "descriptionHtml": "<p>Businesses of all shapes and sizes rely on Google’s unparalleled advertising solutions to help them grow in today's dynamic marketing environment. You bring a passion for sales, knowledge of online media, and commitment to maximize customer success. You act like an owner, move with velocity through change, finding innovative and strategic ways to consistently deliver extraordinary and incremental outcomes for both Google and your customers. You build trusted relationships with customers, uncovering their business needs and translating them into powerful solutions to achieve their most ambitious goals. You achieve as a team with sellers, shape the future of advertising in the AI-era, and make a real impact on the millions of companies and billions of users that trust Google with their most important goals.</p>\n<p>The Planning and Measurement team at Google is a critical part of our advertising business, ensuring that our clients understand the value and impact of their campaigns. We're searching for a passionate and experienced Analytical Lead to join our team and help drive better measurement practices across a portfolio of clients in e-commerce, gaming and travel.<br /><br />In this role, you'll be a trusted advisor and consultant, working closely with both internal teams and external clients to develop and implement robust measurement strategies. You will leverage Google's data and technology to provide actionable insights that improve advertising effectiveness and drive business results. </p><br /><p>Google's Large Customer Sales (LCS) teams are strategic partners and industry thought leaders to the world's leading brands and agencies. We continuously challenge how customers think about their business and how Google can support growth. We focus on helping these players navigate profound industry shifts and drive outsized business performance by competitively selling Google's full suite of advertising solutions across Search, YouTube, Measurement, and more. As a member of our LCS team, you'll have the unique opportunity to sell at the forefront of technology, collaborating with executives, influencing market-shaping strategies, and delivering tangible results that significantly impact major global businesses and drive the growth of Google.</p><h3>Responsibilities</h3><ul>\n<li>Craft media plan guidance across performance and brand in accordance with customer business objectives.</li>\n<li>Conduct in-depth analysis of campaign performance data, leveraging statistical techniques and causal inference to uncover meaningful insights and recommendations.</li>\n<li>Design and execute A/B and multivariate tests to optimize campaign performance and demonstrate the value of different media channels and strategies.</li>\n<li>Build strong relationships with key client stakeholders, understanding their business objectives and measurement needs.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>5 years of experience in media analytics, advertising sales, digital media and marketing, consulting, or financial analysis in a customer-facing role.</li>\n<li>Experience with SQL for data extraction, transformation, and analysis.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>1 year of client-facing experience, with a track record of influencing across levels.</li>\n<li>Experience with digital advertising metrics, methodologies, and technologies including attribution, geo-experiments, incrementality, and online-to-offline measurement.</li>\n<li>Experience presenting insights to senior stakeholders and influencing decision-making.</li>\n<li>Experience using SQL or R for statistical analysis and data visualization.</li>\n<li>Experience with measurement and attribution methodologies (e.g., MMM, Brand Lift, Incrementality).</li>\n<li>Experience in media planning, media sales or cross-channel marketing plans or digital advertising products (e.g., Google Ads, YouTube, programmatic platforms).</li>\n</ul>",
+    "descriptionHtml": "<p>Businesses of all shapes and sizes rely on Google’s unparalleled advertising solutions to help them grow in today's dynamic marketing environment. You bring a passion for sales, knowledge of online media, and commitment to maximize customer success. You act like an owner, move with velocity through change, finding innovative and strategic ways to consistently deliver extraordinary and incremental outcomes for both Google and your customers. You build trusted relationships with customers, uncovering their business needs and translating them into powerful solutions to achieve their most ambitious goals. You achieve as a team with sellers, shape the future of advertising in the AI-era, and make a real impact on the millions of companies and billions of users that trust Google with their most important goals.</p>\n<p>The Planning and Measurement team at Google is a critical part of our advertising business, ensuring that our clients understand the value and impact of their campaigns. We're searching for a passionate and experienced Analytical Lead to join our team and help drive better measurement practices across a portfolio of clients in e-commerce, gaming and travel.<br /><br />In this role, you'll be a trusted advisor and consultant, working closely with both internal teams and external clients to develop and implement robust measurement strategies. You will leverage Google's data and technology to provide actionable insights that improve advertising effectiveness and drive business results.</p><p>Google's Large Customer Sales (LCS) teams are strategic partners and industry thought leaders to the world's leading brands and agencies. We continuously challenge how customers think about their business and how Google can support growth. We focus on helping these players navigate profound industry shifts and drive outsized business performance by competitively selling Google's full suite of advertising solutions across Search, YouTube, Measurement, and more. As a member of our LCS team, you'll have the unique opportunity to sell at the forefront of technology, collaborating with executives, influencing market-shaping strategies, and delivering tangible results that significantly impact major global businesses and drive the growth of Google.</p><h3>Responsibilities</h3><ul>\n<li>Craft media plan guidance across performance and brand in accordance with customer business objectives.</li>\n<li>Conduct in-depth analysis of campaign performance data, leveraging statistical techniques and causal inference to uncover meaningful insights and recommendations.</li>\n<li>Design and execute A/B and multivariate tests to optimize campaign performance and demonstrate the value of different media channels and strategies.</li>\n<li>Build strong relationships with key client stakeholders, understanding their business objectives and measurement needs.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree or equivalent practical experience.</li>\n<li>5 years of experience in media analytics, advertising sales, digital media and marketing, consulting, or financial analysis in a customer-facing role.</li>\n<li>Experience with SQL for data extraction, transformation, and analysis.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>1 year of client-facing experience, with a track record of influencing across levels.</li>\n<li>Experience with digital advertising metrics, methodologies, and technologies including attribution, geo-experiments, incrementality, and online-to-offline measurement.</li>\n<li>Experience presenting insights to senior stakeholders and influencing decision-making.</li>\n<li>Experience using SQL or R for statistical analysis and data visualization.</li>\n<li>Experience with measurement and attribution methodologies (e.g., MMM, Brand Lift, Incrementality).</li>\n<li>Experience in media planning, media sales or cross-channel marketing plans or digital advertising products (e.g., Google Ads, YouTube, programmatic platforms).</li>\n</ul>",
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/142624140036055750-analytical-lead-planning-and-measurement-large-customer-solutions",
-    "postedAt": "2026-12-11T14:06:32.000Z",
+    "postedAt": "2026-12-17T15:08:07.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
     "source": "google"
   },
@@ -11047,7 +11146,7 @@
     "postedAt": "2026-11-16T12:09:17.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   },
   {
@@ -11064,24 +11163,6 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/143404634377986758-customer-solutions-engineer-infrastructure-google-cloud-mandarin-english",
     "postedAt": "2026-12-16T14:37:06.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
-    "source": "google"
-  },
-  {
-    "id": "google:143507008144712390",
-    "slug": "google-senior-software-engineer-ml-performance-genai-deepmind-143507008144712390",
-    "company": "google",
-    "title": "Senior Software Engineer, ML Performance, GenAI, DeepMind",
-    "locations": [
-      "Mountain View, CA, USA"
-    ],
-    "remote": false,
-    "category": "data",
-    "descriptionHtml": "<p>At Google DeepMind our mission is to build the world's first general-purpose learning agent. Central to this mission is the complex task of measuring the intelligence of our prototypes. As a Software Engineer, you will be working with the cutting edge AI agents developed by our exceptional team of Machine Learning and Neuroscience research scientists. Your responsibilities will include everything from creating systems for agent testing using 2D and 3D games to developing test problems within physics simulators. You will create graphical visualization of results, build competitive agent leaderboards and test new algorithms on robots. To succeed in this role you will need to have a strong foundation in software engineering and enjoy working on a wide range of challenging problems within a mission-driven team.</p>\n<p>We focus on identifying and achieving performance improvements in production and research ML workloads, with an emphasis on LLM inference—including serving latency, throughput, and cost per token—as well as the emerging demands of agentic workflows on current and next-generation TPU platforms. We work across the entire stack, ranging from model architecture and sharding strategies to Pallas/Mosaic kernels and XLA. Additionally, we partner closely with the Gemini modeling, Deployment, Compiler, and TPU hardware teams to shape the capabilities of next-generation accelerators.</p><p>Artificial intelligence will be one of humanity’s most transformative inventions. At Google DeepMind, we are a pioneering AI lab with exceptional interdisciplinary teams focused on advancing AI development to solve complex global challenges and accelerate high-quality product innovation for billions of users. We use our technologies for widespread public benefit and scientific discovery, ensuring safety and ethics are always our highest priority.</p><br />We are pushing the boundaries across multiple domains. Our global teams offer diverse learning opportunities and varied career pathways for those driven to achieve exceptional results through collective effort.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $174000 - $252000 (USD) + 15% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Drive down the cost per token of Gemini inference by optimizing throughput, accelerator utilization, batching, scheduling, and KV cache efficiency. Achieve these gains through expert optimization and by building agentic workflows that enable AI agents to discover, implement, and validate performance improvements at scale.</li>\n<li>Be among the first to bring Gemini to new TPU generations by characterizing hardware at launch, tuning kernels, sharding, and serving configurations for specific memory hierarchies and interconnects, and delivering production-ready performance. Share these insights to influence future TPU hardware and compiler roadmaps.</li>\n<li>Implement model compression techniques—such as quantization and sparsity—to reduce the cost-per-token for production Gemini models. Evaluate new architectures, optimizers, and training methods to achieve target quality with reduced compute requirements.<br /></li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in Computer Science, Software Engineering, Mathematics, or a related STEM field or equivalent practical experience.</li>\n<li>5 years of experience in software development, systems programming, or applied ML engineering or equivalent education credit (e.g., internships, student research, pre-graduate working experience).</li>\n<li>3 years of experiencewith performance optimization, systems data analysis, visualization tools, or debugging.<br /></li>\n<li>3 years of experience with Generative AI, Large Language Models (LLMs), Machine Learning and related frameworks.</li>\n<li>1 year of experience designing and launching production software products or foundation AI systems.</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Master's or PhD in Computer Science, Artificial Intelligence, Robotics, or related technical field.</li>\n<li>3 years of experience in a technical leadership role setting architectural direction and guiding project teams.</li>\n<li>Experience developing, evaluating, or serving large language models, agentic workflows, multimodal pipelines, or AI runtime APIs (e.g., PyTorch, JAX, Triton, vLLM, Gemini API).</li>\n<li>Expertise or strong interest in the following areas: performance debugging and optimization of complex workloads, design of performance tools, compiler design and code optimization, high-performance software development techniques, concurrent programming, or multi-core computer architectures.</li>\n</ul>",
-    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/143507008144712390-senior-software-engineer-ml-performance-genai-deepmind",
-    "postedAt": "2026-11-05T13:09:59.000Z",
-    "firstSeenAt": "2026-11-05T14:04:53.510Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "google"
   },
   {
@@ -11164,6 +11245,31 @@
     "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/143713541310816966-music-label-business-development-and-partnerships-manager-youtube-japanese-engli",
     "postedAt": "2026-12-02T12:07:53.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "source": "google"
+  },
+  {
+    "id": "google:144072381533430470",
+    "slug": "google-staff-ux-writer-and-content-designer-deepmind-144072381533430470",
+    "company": "google",
+    "title": "Staff UX Writer and Content Designer, DeepMind",
+    "locations": [
+      "San Francisco, CA, USA",
+      "Mountain View, CA, USA",
+      "New York, NY, USA",
+      "Seattle, WA, USA"
+    ],
+    "remote": false,
+    "category": "design",
+    "salary": {
+      "currency": "USD",
+      "min": 171000,
+      "max": 247000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>The Gemini App Design team is instrumental in building the Gemini Universal Assistant, the conversational AI that people around the world use to collaborate with generative AI to fuel their imagination, expand their curiosity, and enhance their productivity. We're building innovative ways for people to get things done and enrich their lives. Our Design team is dedicated to developing the world's useful generative AI experiences. </p>As a UX Content Designer, you'll architect the voice and narrative framework for UI across the app and work closely with product and model designers.<p>Artificial intelligence will be one of humanity’s most transformative inventions. At Google DeepMind, we are a pioneering AI lab with exceptional interdisciplinary teams focused on advancing AI development to solve complex global challenges and accelerate high-quality product innovation for billions of users. We use our technologies for widespread public benefit and scientific discovery, ensuring safety and ethics are always our highest priority.</p>We are pushing the boundaries across multiple domains. Our global teams offer diverse learning opportunities and varied career pathways for those driven to achieve exceptional results through collective effort.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.  <br /><br />US: $171000 - $247000 (USD) + 20% bonus target + equity + benefits<br /><br />Learn more about <a href=\"https://www.google.com/about/careers/applications/benefits/\">benefits at Google</a>.<h3>Responsibilities</h3><ul>\n<li>Create high-quality user experiences by anticipating challenges and questions and communicating principles and well-reasoned or data-driven UX choices.</li>\n<li>Drive the development of innovative UX solutions to user, product, and business problems.</li>\n<li>Define and drive the creation of UX frameworks for user experiences, including principles, patterns, and systems.</li>\n</ul><h3>Minimum qualifications:</h3><ul>\n<li>Bachelor's degree in English, Communications, Journalism, Technical Writing, UX, HCI, or equivalent practical experience.</li>\n<li>8 years of experience working in a cross-functional organization and creating user-centered content from concept through execution, prototyping, and engineering implementation.</li>\n<li>Include a portfolio, website, or any other relevant link to your work in your resume (providing a viewable link or access instructions).</li>\n</ul><br /><h3>Preferred qualifications:</h3><ul>\n<li>Experience using generative AI tools to support content design workflows.</li>\n<li>Experience applying localization, privacy, and accessibility standards to complex software or conversational products.</li>\n<li>Create scalable solutions to UX and process challenges across teams.</li>\n</ul>",
+    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/144072381533430470-staff-ux-writer-and-content-designer-deepmind",
+    "postedAt": "2026-12-17T14:07:16.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "google"
   }
 ]

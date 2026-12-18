@@ -359,7 +359,7 @@
     "postedAt": "2026-06-25T23:32:06.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "greenhouse"
   },
   {
@@ -379,7 +379,7 @@
     "postedAt": "2026-06-25T23:32:07.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "greenhouse"
   },
   {
@@ -398,7 +398,7 @@
     "postedAt": "2026-07-16T18:11:01.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "greenhouse"
   },
   {
@@ -417,7 +417,7 @@
     "postedAt": "2026-07-16T18:13:32.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "greenhouse"
   },
   {
@@ -689,6 +689,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8197990",
     "postedAt": "2026-09-11T23:22:38.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -788,26 +790,6 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8234595",
     "postedAt": "2026-09-26T01:05:37.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8237393",
-    "slug": "instacart-sr-software-engineer-ii-ads-manager-front-end-8237393",
-    "company": "instacart",
-    "title": "Sr Software Engineer II - Ads Manager (Front End)",
-    "locations": [
-      "Canada - Remote (ON, AB, BC",
-      "NS Only)"
-    ],
-    "remote": true,
-    "department": "Software Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p><strong>We're transforming the grocery industry</strong></p>\n<p>At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</p>\n<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>\n<p><strong>Instacart is a Flex First team </strong></p>\n<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=\"https://www.instacart.careers/flex-first\">Learn more about our flexible approach to where we work.</a></p><p><strong>Overview</strong></p>\n<p>The Ads Manager team builds the core self-serve platform that brands, agencies, and retailers use to create, manage, and optimize their advertising campaigns on Instacart. We own the campaign creation flows, creative management, reporting dashboards, and design system foundations that power it.</p>\n<p>We are hiring a Senior Frontend Engineer II (L6) to co-own the technical roadmap for our advertiser-facing experience, modernize our frontend architecture, and scale complex campaign management and reporting interfaces while elevating our component library, design system, performance, and accessibility across the platform.</p>\n<p>You’ll partner closely with Product, Design, Backend, and Data Science teams to build reusable UI abstractions and deliver high-impact features across pillars such as Campaign Activation, Creative &amp; Reporting, Design System &amp; Platform, Performance &amp; Accessibility, and novel AI initiatives.</p>\n<h3><strong>About the Job</strong></h3>\n<p>As a Senior II Frontend Engineer (L6) on the Ads Manager team, you will own the team’s frontend technical direction and lead large, multi-quarter initiatives that shape how advertisers plan, launch, and optimize campaigns on Instacart. You’ll define key architectural patterns, improve developer productivity and observability, and act as a primary technical partner to product, design, data science, and backend teams.</p>\n<ul>\n<li>Lead the technical roadmap and architecture for Ads Manager’s web applications, balancing near-term delivery with long-term scalability and extensibility.</li>\n<li>Design, build, and maintain high-quality React UIs for campaign creation, management, reporting, and optimization.</li>\n<li>Define and evolve shared components, state management, and abstractions that make the surface easier to extend and maintain.</li>\n<li>Partner with backend teams on API and data contracts that enable robust, observable, and cost-efficient systems.</li>\n<li>Collaborate with other frontend leads and peers across the company to build alignment on frontend standards and best practices.</li>\n<li>Champion observability, performance, and reliability for Ads Manager, including metrics, logging, tracing, and on-call readiness for critical flows.</li>\n<li>Proactively drive modernization and technical debt paydown, including migrations and refactors of legacy frontend code.</li>\n<li>Embed security-by-design into frontend architecture and lead response for significant security or reliability issues touching Ads Manager UI.</li>\n<li>Propose and lead team-wide and cross-team initiatives on behalf of the EM, aligning stakeholders and driving execution across Ads and partner teams.</li>\n<li>Actively work with designers to build a best-in-class experience for users.</li>\n<li>Mentor and sponsor engineers up to L5, improve onboarding and team practices, and help resolve cross-team execution issues.</li>\n<li>Help define how the team uses AI-assisted development tools (for code, tests, and refactors), including patterns and best practices.</li>\n</ul>\n<h3><strong>About You</strong></h3>\n<h4><strong>Minimum Qualifications</strong></h4>\n<ul>\n<li>8+ years of experience building modern web applications, with substantial ownership of complex, user-facing products.</li>\n<li>Deep expertise in <a href=\"http://node.js\">Node.js</a> and React (hooks, state management, performance tuning) in large codebases.</li>\n<li>Strong skills in frontend architecture: modularization, shared components, routing, data fetching, and error handling.</li>\n<li>Experience designing and integrating with REST and/or GraphQL APIs, working closely with backend teams.</li>\n<li>Proven track record leading large, ambiguous, multi-stakeholder projects from design through rollout and operations.</li>\n<li>Demonstrated impact on team productivity and code health through abstractions, tooling, testing, and CI improvements.</li>\n<li>Experience with monitoring and observability for web apps (e.g., Datadog or similar).</li>\n<li>Comfortable using AI-assisted developer tools in day-to-day work and interested in scaling their use across the team.</li>\n<li>Excellent communication and collaboration skills with engineers, PMs, designers, and other partners.</li>\n</ul>\n<h4><strong>Preferred Qualifications</strong></h4>\n<ul>\n<li>Experience leading large-scale, data-heavy UIs such as analytics dashboards, editors, or complex workflows.</li>\n<li>Hands-on experience with GraphQL at scale (schemas, client patterns, performance).</li>\n<li>Experience with automation testing frameworks such as Selenium, Cypress, or Playwright.</li>\n<li>Deep experience with frontend performance and reliability (bundle optimization, code-splitting, resiliency patterns).</li>\n<li>Led modernization efforts or major migrations (framework upgrades, design system adoption, legacy deprecation).</li>\n<li>Experience with common design tools such as Figma.</li>\n<li>Track record mentoring L3–L5 engineers and acting as a go-to expert for a domain or surface area.</li>\n</ul>\n<p>#LI-Remote</p><p>Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy <a href=\"https://instacart.careers/flex-first/\">here</a>. Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia.</p>\n<p>Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings <a href=\"https://instacart.careers/taste-of-instacart/\">here</a>.</p>\n<p>For Canadian based candidates, the base pay ranges for a successful candidate are listed below.</p>CAN$196,000—$207,000 USD",
-    "applyUrl": "https://instacart.careers/job/?gh_jid=8237393",
-    "postedAt": "2026-09-28T16:37:46.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "greenhouse"
   },
   {
@@ -1155,24 +1137,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:8292764",
-    "slug": "instacart-public-engagement-manager-8292764",
-    "company": "instacart",
-    "title": "Public Engagement Manager",
-    "locations": [
-      "United States - Remote"
-    ],
-    "remote": true,
-    "department": "Policy & Government Affairs",
-    "descriptionHtml": "<p><strong>We're transforming the grocery industry</strong></p>\n<p>At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</p>\n<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>\n<p><strong>Instacart is a Flex First team </strong></p>\n<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=\"https://www.instacart.careers/flex-first\">Learn more about our flexible approach to where we work.</a></p><p><strong>Why this role is on the menu</strong></p>\n<p>As the policy landscape evolves, so does the need for Instacart to deepen its grassroots presence across key regions of the country. This role is focused on expanding our public engagement footprint in the Midwest, mid-Atlantic, and the South — connecting with shoppers, customers, and community members who care about issues like protecting the independence and flexibility of app-based workers, preserving access to online savings for customers, and improving access to food security programs. Imagine yourself building a network of Instacart advocates in new markets, leveraging digital tools to drive engagement and shape public opinion, surfacing proactive organizing opportunities before they become reactive scrambles, and showing up with speed and precision when policy windows open. This is a role for someone equally comfortable building relationships in person as they are running a sophisticated digital engagement program — and who thrives at the intersection of community organizing and public policy.</p>\n\n<p><strong>What you'll cook up in your first year</strong></p>\n<ul>\n<li>A structured cohort of Instacart shopper and customer advocates is established across priority Midwest, mid-Atlantic and Southern markets, with a consistent cadence of in-person and virtual touchpoints that build community, deepen relationships, and keep advocates informed and ready to act.</li>\n<li>Digital organizing levers — email, SMS, organic social, and other channels — are fully utilized to drive grassroots engagement, with clear benchmarks in place to measure performance and campaign learnings applied continuously to improve outcomes.</li>\n<li>Political and policy developments are monitored proactively, with strategic grassroots opportunities identified and surfaced to leadership before moments become reactive — not just executing on direction, but helping set it.</li>\n<li>Close collaboration with the Federal Affairs team results in targeted grassroots engagement with federal stakeholders, with shopper, customer, and community voices woven into federal advocacy efforts.</li>\n<li>Rapid response capacity is demonstrated through time-sensitive policy campaigns, with Instacart advocates mobilized quickly and effectively across multiple geographies.</li>\n</ul>\n\n<p><strong>Must-have pantry staples (Minimum Qualifications)</strong></p>\n<ul>\n<li><em>5+ years of experience in grassroots organizing, community engagement, digital strategy, political campaigns, or public affairs</em></li>\n<li><em>Demonstrated ability to recruit, train, develop, and deploy advocate networks at scale — aligning stakeholders' interests with organizational priorities and designing opportunities that deepen long-term engagement</em></li>\n<li><em>Subject matter expert on grassroots mobilization strategies, with the ability to provide briefings and recommendations to leadership</em></li>\n<li><em>Strong digital organizing skills — comfortable with CRM systems, advocacy platforms, email and SMS programs, and organic social engagement</em></li>\n<li><em>Metrics-driven mindset with experience tracking digital campaign performance and applying learnings for continuous improvement</em></li>\n<li><em>Excellent written and verbal communication skills, with the ability to craft compelling narratives for diverse audiences</em></li>\n<li><em>Proactive self-starter who monitors political developments, identifies organizing opportunities, and leads with results </em></li>\n<li><em>Proven ability to manage multiple projects in a fast-paced environment</em></li>\n<li><em>Willingness to travel regularly across the Midwest, the mid-Atlantic, and the South </em></li>\n</ul>\n<p><strong>Optional garnishes (Preferred Qualifications)</strong></p>\n<ul>\n<li><em>Experience with Quorum or similar CRM and advocacy platforms</em></li>\n<li><em>Background in gig economy, labor, food access or tech policy issues</em></li>\n<li><em>Experience supporting elected official or government affairs team engagement</em></li>\n<li><em>Familiarity with Slack, Google Workspace and AI tools</em></li>\n</ul>\n<p><em>#LI-Remote</em></p><p>Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy <a href=\"https://instacart.careers/flex-first/\">here</a>.</p>\n<p>Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings <a href=\"https://instacart.careers/taste-of-instacart/\">here</a>. <br /><br />For US based candidates, the base pay ranges for a successful candidate are listed below.</p>CA, NY, CT, NJ$153,000—$161,500 USDWA$147,000—$155,000 USDOR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI$140,000—$148,000 USDAll other states$128,000—$135,000 USD",
-    "applyUrl": "https://instacart.careers/job/?gh_jid=8292764",
-    "postedAt": "2026-10-16T23:07:01.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:8292786",
     "slug": "instacart-senior-sales-engineer-8292786",
     "company": "instacart",
@@ -1259,6 +1223,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8304279",
     "postedAt": "2026-10-20T20:00:23.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1306,6 +1272,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8315996",
     "postedAt": "2026-10-26T16:40:39.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1348,6 +1316,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8337981",
     "postedAt": "2026-10-30T21:42:38.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1634,6 +1604,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8373034",
     "postedAt": "2026-11-10T17:54:25.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1658,6 +1630,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8373036",
     "postedAt": "2026-11-10T17:54:27.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1682,6 +1656,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8379682",
     "postedAt": "2026-11-11T17:31:15.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1725,27 +1701,6 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8383333",
     "postedAt": "2026-11-12T17:03:36.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8383513",
-    "slug": "instacart-sr-software-engineer-ii-ads-manager-front-end-8383513",
-    "company": "instacart",
-    "title": "Sr Software Engineer II - Ads Manager (Front End)",
-    "locations": [
-      "United States - Remote"
-    ],
-    "remote": true,
-    "department": "Software Engineering",
-    "category": "engineering",
-    "descriptionHtml": "<p><strong>We're transforming the grocery industry</strong></p>\n<p>At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</p>\n<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>\n<p><strong>Instacart is a Flex First team </strong></p>\n<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=\"https://www.instacart.careers/flex-first\">Learn more about our flexible approach to where we work.</a></p><p><strong>Overview</strong></p>\n<p>The Ads Manager team builds the core self-serve platform that brands, agencies, and retailers use to create, manage, and optimize their advertising campaigns on Instacart. We own the campaign creation flows, creative management, reporting dashboards, and design system foundations that power it.</p>\n<p>We are hiring a Senior Frontend Engineer II (L6) to co-own the technical roadmap for our advertiser-facing experience, modernize our frontend architecture, and scale complex campaign management and reporting interfaces while elevating our component library, design system, performance, and accessibility across the platform.</p>\n<p>You’ll partner closely with Product, Design, Backend, and Data Science teams to build reusable UI abstractions and deliver high-impact features across pillars such as Campaign Activation, Creative &amp; Reporting, Design System &amp; Platform, Performance &amp; Accessibility, and novel AI initiatives.</p>\n<h3><strong>About the Job</strong></h3>\n<p>As a Senior II Frontend Engineer (L6) on the Ads Manager team, you will own the team’s frontend technical direction and lead large, multi-quarter initiatives that shape how advertisers plan, launch, and optimize campaigns on Instacart. You’ll define key architectural patterns, improve developer productivity and observability, and act as a primary technical partner to product, design, data science, and backend teams.</p>\n<ul>\n<li>Lead the technical roadmap and architecture for Ads Manager’s web applications, balancing near-term delivery with long-term scalability and extensibility.</li>\n<li>Design, build, and maintain high-quality React UIs for campaign creation, management, reporting, and optimization.</li>\n<li>Define and evolve shared components, state management, and abstractions that make the surface easier to extend and maintain.</li>\n<li>Partner with backend teams on API and data contracts that enable robust, observable, and cost-efficient systems.</li>\n<li>Collaborate with other frontend leads and peers across the company to build alignment on frontend standards and best practices.</li>\n<li>Champion observability, performance, and reliability for Ads Manager, including metrics, logging, tracing, and on-call readiness for critical flows.</li>\n<li>Proactively drive modernization and technical debt paydown, including migrations and refactors of legacy frontend code.</li>\n<li>Embed security-by-design into frontend architecture and lead response for significant security or reliability issues touching Ads Manager UI.</li>\n<li>Propose and lead team-wide and cross-team initiatives on behalf of the EM, aligning stakeholders and driving execution across Ads and partner teams.</li>\n<li>Actively work with designers to build a best-in-class experience for users.</li>\n<li>Mentor and sponsor engineers up to L5, improve onboarding and team practices, and help resolve cross-team execution issues.</li>\n<li>Help define how the team uses AI-assisted development tools (for code, tests, and refactors), including patterns and best practices.</li>\n</ul>\n<h3><strong>About You</strong></h3>\n<h4><strong>Minimum Qualifications</strong></h4>\n<ul>\n<li>8+ years of experience building modern web applications, with substantial ownership of complex, user-facing products.</li>\n<li>Deep expertise in <a href=\"http://node.js\">Node.js</a> and React (hooks, state management, performance tuning) in large codebases.</li>\n<li>Strong skills in frontend architecture: modularization, shared components, routing, data fetching, and error handling.</li>\n<li>Experience designing and integrating with REST and/or GraphQL APIs, working closely with backend teams.</li>\n<li>Proven track record leading large, ambiguous, multi-stakeholder projects from design through rollout and operations.</li>\n<li>Demonstrated impact on team productivity and code health through abstractions, tooling, testing, and CI improvements.</li>\n<li>Experience with monitoring and observability for web apps (e.g., Datadog or similar).</li>\n<li>Comfortable using AI-assisted developer tools in day-to-day work and interested in scaling their use across the team.</li>\n<li>Excellent communication and collaboration skills with engineers, PMs, designers, and other partners.</li>\n</ul>\n<h4><strong>Preferred Qualifications</strong></h4>\n<ul>\n<li>Experience leading large-scale, data-heavy UIs such as analytics dashboards, editors, or complex workflows.</li>\n<li>Hands-on experience with GraphQL at scale (schemas, client patterns, performance).</li>\n<li>Experience with automation testing frameworks such as Selenium, Cypress, or Playwright.</li>\n<li>Deep experience with frontend performance and reliability (bundle optimization, code-splitting, resiliency patterns).</li>\n<li>Led modernization efforts or major migrations (framework upgrades, design system adoption, legacy deprecation).</li>\n<li>Experience with common design tools such as Figma.</li>\n<li>Track record mentoring L3–L5 engineers and acting as a go-to expert for a domain or surface area.</li>\n</ul>\n<p>#LI-Remote</p><p>Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy <a href=\"https://instacart.careers/flex-first/\">here</a>.</p>\n<p>Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings <a href=\"https://instacart.careers/taste-of-instacart/\">here</a>. <br /><br />For US based candidates, the base pay ranges for a successful candidate are listed below.</p>CA, NY, CT, NJ$230,000—$242,500 USDWA$220,000—$232,000 USDOR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI$211,000—$222,500 USDAll other states$192,000—$202,500 USD",
-    "applyUrl": "https://instacart.careers/job/?gh_jid=8383513",
-    "postedAt": "2026-11-12T17:29:43.000Z",
-    "firstSeenAt": "2026-11-13T05:02:55.337Z",
-    "lastSeenAt": "2026-12-01T05:04:14.045Z",
-    "closedAt": "2026-12-03T05:02:37.869Z",
     "source": "greenhouse"
   },
   {
@@ -2033,6 +1988,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8412255",
     "postedAt": "2026-11-23T19:44:44.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2225,7 +2182,7 @@
     "postedAt": "2026-11-25T19:38:02.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "greenhouse"
   },
   {
@@ -2250,6 +2207,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8435070",
     "postedAt": "2026-12-04T17:29:04.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2352,6 +2311,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8443378",
     "postedAt": "2026-12-03T19:04:18.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2399,6 +2360,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8444149",
     "postedAt": "2026-12-03T23:01:08.000Z",
     "firstSeenAt": "2026-12-04T05:03:29.064Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2466,6 +2429,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8447856",
     "postedAt": "2026-12-04T19:56:59.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2683,7 +2648,7 @@
     "id": "greenhouse:8465037",
     "slug": "instacart-counsel-digital-media-and-ads-8465037",
     "company": "instacart",
-    "title": "Counsel, Digital Media & Ads",
+    "title": "Ads Counsel",
     "locations": [
       "United States - Remote"
     ],
@@ -2816,7 +2781,7 @@
     "postedAt": "2026-12-09T21:46:30.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "greenhouse"
   },
   {
@@ -2842,7 +2807,7 @@
     "postedAt": "2026-12-09T21:46:33.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "greenhouse"
   },
   {
@@ -3055,6 +3020,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8477637",
     "postedAt": "2026-12-14T15:38:49.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3078,6 +3045,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8477668",
     "postedAt": "2026-12-14T15:53:28.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3101,6 +3070,8 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8477852",
     "postedAt": "2026-12-14T16:06:15.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
+    "lastSeenAt": "2026-12-17T05:02:24.007Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3287,6 +3258,53 @@
     "applyUrl": "https://instacart.careers/job/?gh_jid=8488275",
     "postedAt": "2026-12-16T23:01:23.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8499294",
+    "slug": "instacart-senior-product-manager-order-quality-8499294",
+    "company": "instacart",
+    "title": "Senior Product Manager - Order Quality",
+    "locations": [
+      "United States - Remote"
+    ],
+    "remote": true,
+    "department": "Product Management",
+    "category": "product",
+    "salary": {
+      "currency": "USD",
+      "min": 221000,
+      "max": 233000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p><strong>We're transforming the grocery industry</strong></p>\n<p>At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</p>\n<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>\n<p><strong>Instacart is a Flex First team </strong></p>\n<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=\"https://www.instacart.careers/flex-first\">Learn more about our flexible approach to where we work.</a></p><h2><strong>Overview</strong></h2>\n\n<p>Instacart is the North American leader in online grocery, connecting millions of customers with the food they love through a platform built on speed, reliability, and trust. Behind every successful delivery is a complex web of systems working in harmony — and the Order Quality team sits at the heart of that experience.</p>\n<p>As a Senior Product Manager on the Order Quality team, you will own one of the most fundamental and customer-facing challenges in our business: ensuring that every order placed on Instacart meets the expectations of our customers, shoppers, and retail partners. This is a high-visibility, high-impact role where your work will directly shape the trust customers place in Instacart every time they hit \"place order.\"</p>\n<p>You'll work at the intersection of machine learning, operations, shopper behavior, and customer experience — partnering with engineering, data science, design, operations, and cross-functional business teams to define and drive the strategy for order quality at scale. If you're energized by deeply complex problems, thrive in ambiguous environments, and want your work to matter to millions of people, this is the role for you.</p>\n\n<h2><strong>About the Job</strong></h2>\n\n<ul>\n<li>Define and own the product vision and roadmap for Order Quality, identifying the highest-leverage opportunities to improve accuracy, reliability, and customer satisfaction across Instacart's fulfillment ecosystem.</li>\n<li>Partner closely with data science and engineering teams to build and refine models, tooling, and systems that detect, prevent, and resolve order quality issues at scale — balancing speed with precision in a fast-moving operational environment.</li>\n<li>Drive alignment across a broad set of cross-functional stakeholders including shopper experience, retail partnerships, customer support, and operations, ensuring that quality improvements create wins across the entire value chain.</li>\n<li>Dig deep into qualitative and quantitative signals — from customer feedback and shopper behavior to fulfillment data and defect rates — to surface root causes and translate insights into clear, actionable product solutions.</li>\n<li>Operate with a high degree of ownership in a fast-paced, constantly evolving environment, where priorities shift and ambiguity is the norm; you'll need to make confident decisions with incomplete information and course-correct quickly as you learn.</li>\n</ul>\n\n<h2><strong>About You</strong></h2>\n\n<p><strong>Minimum Qualifications</strong></p>\n<ul>\n<li>6+ years of product management experience, with a track record of shipping impactful products in a fast-paced, data-driven environment.</li>\n<li>Demonstrated experience working on consumer-facing or operationally complex products where quality, reliability, or trust was a central product challenge.</li>\n<li>Strong analytical skills with the ability to independently work with data to size opportunities, measure impact, and drive decision-making — including comfort with SQL or similar tools.</li>\n<li>Proven ability to lead cross-functional teams and influence without authority across engineering, data science, design, and operations stakeholders.</li>\n<li>Experience defining and owning end-to-end product roadmaps, from strategy through execution and iteration.</li>\n</ul>\n\n<p><strong>Preferred Qualifications</strong></p>\n<ul>\n<li>Experience working on marketplace, logistics, fulfillment, or e-commerce products where shopper or supply-side behavior directly impacts customer outcomes.</li>\n<li>Familiarity with machine learning or algorithmic systems as product inputs — you don't need to build the models, but you know how to partner effectively with data scientists to shape them.</li>\n<li>Experience navigating multi-sided marketplace dynamics, where changes to one side of the platform (e.g., shoppers) have downstream effects on another (e.g., customers or retailers).</li>\n<li>Demonstrated ability to operate independently in ambiguous, high-growth environments where the roadmap isn't handed to you — you build it.</li>\n</ul>\n\n<p>#LI-Remote</p><p>Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy <a href=\"https://instacart.careers/flex-first/\">here</a>.</p>\n<p>Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings <a href=\"https://instacart.careers/taste-of-instacart/\">here</a>. <br /><br />For US based candidates, the base pay ranges for a successful candidate are listed below.</p>CA, NY, CT, NJ$221,000—$233,000 USDWA$212,000—$223,500 USDOR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI$203,000—$214,000 USDAll other states$184,000—$194,000 USD",
+    "applyUrl": "https://instacart.careers/job/?gh_jid=8499294",
+    "postedAt": "2026-12-17T20:17:58.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8499296",
+    "slug": "instacart-senior-product-manager-order-quality-8499296",
+    "company": "instacart",
+    "title": "Senior Product Manager - Order Quality",
+    "locations": [
+      "Canada - Remote (ON, AB, BC",
+      "NS Only)"
+    ],
+    "remote": true,
+    "department": "Product Management",
+    "category": "product",
+    "salary": {
+      "currency": "CAD",
+      "min": 194000,
+      "max": 204500,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p><strong>We're transforming the grocery industry</strong></p>\n<p>At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</p>\n<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>\n<p><strong>Instacart is a Flex First team </strong></p>\n<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=\"https://www.instacart.careers/flex-first\">Learn more about our flexible approach to where we work.</a></p><h2><strong>Overview</strong></h2>\n\n<p>Instacart is the North American leader in online grocery, connecting millions of customers with the food they love through a platform built on speed, reliability, and trust. Behind every successful delivery is a complex web of systems working in harmony — and the Order Quality team sits at the heart of that experience.</p>\n<p>As a Senior Product Manager on the Order Quality team, you will own one of the most fundamental and customer-facing challenges in our business: ensuring that every order placed on Instacart meets the expectations of our customers, shoppers, and retail partners. This is a high-visibility, high-impact role where your work will directly shape the trust customers place in Instacart every time they hit \"place order.\"</p>\n<p>You'll work at the intersection of machine learning, operations, shopper behavior, and customer experience — partnering with engineering, data science, design, operations, and cross-functional business teams to define and drive the strategy for order quality at scale. If you're energized by deeply complex problems, thrive in ambiguous environments, and want your work to matter to millions of people, this is the role for you.</p>\n\n<h2><strong>About the Job</strong></h2>\n<ul>\n<li>Define and own the product vision and roadmap for Order Quality, identifying the highest-leverage opportunities to improve accuracy, reliability, and customer satisfaction across Instacart's fulfillment ecosystem.</li>\n<li>Partner closely with data science and engineering teams to build and refine models, tooling, and systems that detect, prevent, and resolve order quality issues at scale — balancing speed with precision in a fast-moving operational environment.</li>\n<li>Drive alignment across a broad set of cross-functional stakeholders including shopper experience, retail partnerships, customer support, and operations, ensuring that quality improvements create wins across the entire value chain.</li>\n<li>Dig deep into qualitative and quantitative signals — from customer feedback and shopper behavior to fulfillment data and defect rates — to surface root causes and translate insights into clear, actionable product solutions.</li>\n<li>Operate with a high degree of ownership in a fast-paced, constantly evolving environment, where priorities shift and ambiguity is the norm; you'll need to make confident decisions with incomplete information and course-correct quickly as you learn.</li>\n</ul>\n\n<h2><strong>About You</strong></h2>\n\n<p><strong>Minimum Qualifications</strong></p>\n<ul>\n<li>6+ years of product management experience, with a track record of shipping impactful products in a fast-paced, data-driven environment.</li>\n<li>Demonstrated experience working on consumer-facing or operationally complex products where quality, reliability, or trust was a central product challenge.</li>\n<li>Strong analytical skills with the ability to independently work with data to size opportunities, measure impact, and drive decision-making — including comfort with SQL or similar tools.</li>\n<li>Proven ability to lead cross-functional teams and influence without authority across engineering, data science, design, and operations stakeholders.</li>\n<li>Experience defining and owning end-to-end product roadmaps, from strategy through execution and iteration.</li>\n</ul>\n\n<p><strong>Preferred Qualifications</strong></p>\n<ul>\n<li>Experience working on marketplace, logistics, fulfillment, or e-commerce products where shopper or supply-side behavior directly impacts customer outcomes.</li>\n<li>Familiarity with machine learning or algorithmic systems as product inputs — you don't need to build the models, but you know how to partner effectively with data scientists to shape them.</li>\n<li>Experience navigating multi-sided marketplace dynamics, where changes to one side of the platform (e.g., shoppers) have downstream effects on another (e.g., customers or retailers).</li>\n<li>Demonstrated ability to operate independently in ambiguous, high-growth environments where the roadmap isn't handed to you — you build it.</li>\n</ul>\n\n<p>#LI-Remote</p><p>Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy <a href=\"https://instacart.careers/flex-first/\">here</a>. Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia.</p>\n<p>Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings <a href=\"https://instacart.careers/taste-of-instacart/\">here</a>.</p>\n<p>For Canadian based candidates, the base pay ranges for a successful candidate are listed below.</p>CAN$194,000—$204,500 CAD",
+    "applyUrl": "https://instacart.careers/job/?gh_jid=8499296",
+    "postedAt": "2026-12-17T20:18:00.000Z",
+    "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "source": "greenhouse"
   }
 ]
