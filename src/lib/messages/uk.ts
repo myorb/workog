@@ -164,6 +164,7 @@ export const uk = {
     heroLive: "Відкрито зараз",
     heroSplit: (t: number, d: number) => `${n(t)} ІТ · ${n(d)} медицина`,
     analyticsBrowse: "ІТ-аналітика →",
+    openLastDays: (days: number) => `Відкриті вакансії за останні ${days} днів`,
     analyticsCountries: "Країни",
     analyticsSpecialties: "Спеціальності",
     analyticsMedicineBrowse: "Звіт про ринок праці лікарів →",

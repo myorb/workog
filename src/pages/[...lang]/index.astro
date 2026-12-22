@@ -115,7 +115,7 @@ const aiPrompt = s.ai.prompt(new URL("/mcp", Astro.site).href, new URL(aiSetup, 
       {
         techSec.days.length >= TREND_MIN_DAYS && (
           <div class="trend">
-            <p class="chart-title">{a.openOverTime}</p>
+            <p class="chart-title">{s.openLastDays(TREND_WINDOW_DAYS)}</p>
             <LineChart points={techSec.days} unit={a.openJobsUnit} height={120} />
           </div>
         )
@@ -140,7 +140,7 @@ const aiPrompt = s.ai.prompt(new URL("/mcp", Astro.site).href, new URL(aiSetup, 
       {
         medSec.days.length >= TREND_MIN_DAYS && (
           <div class="trend">
-            <p class="chart-title">{a.openOverTime}</p>
+            <p class="chart-title">{s.openLastDays(TREND_WINDOW_DAYS)}</p>
             <LineChart points={medSec.days} unit={a.openJobsUnit} height={120} />
           </div>
         )

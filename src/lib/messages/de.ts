@@ -171,6 +171,7 @@ export const de = {
     heroLive: "Jetzt offen",
     heroSplit: (t: number, d: number) => `${n(t)} Tech · ${n(d)} Medizin`,
     analyticsBrowse: "Tech-Analysen ansehen →",
+    openLastDays: (days: number) => `Offene Stellen in den letzten ${days} Tagen`,
     analyticsCountries: "Länder",
     analyticsSpecialties: "Fachrichtungen",
     analyticsMedicineBrowse: "Bericht zum Ärzte-Stellenmarkt →",

@@ -190,6 +190,7 @@ export const fr = {
     heroLive: "Ouvertes en ce moment",
     heroSplit: (t: number, d: number) => `${n(t)} tech · ${n(d)} médecine`,
     analyticsBrowse: "Voir les statistiques tech →",
+    openLastDays: (days: number) => `Offres ouvertes sur les ${days} derniers jours`,
     analyticsCountries: "Pays",
     analyticsSpecialties: "Spécialités",
     analyticsMedicineBrowse: "Rapport sur l’emploi médical →",
