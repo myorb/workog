@@ -13,8 +13,9 @@ import { getLang, localizePath, t, withLangs } from "../../lib/i18n.ts";
 import { formatNumber } from "../../lib/locale.ts";
 import { website } from "../../lib/structured-data.ts";
 import { reportUrl } from "../../lib/reports.ts";
-import { dailyTotals } from "../../lib/analytics.ts";
+import { addDays, dailyTotals } from "../../lib/analytics.ts";
 import { TREND_MIN_DAYS } from "../../lib/constants.ts";
+import { TREND_WINDOW_DAYS } from "../../lib/trend.ts";
 import { AI_LOGOS } from "../../lib/ai-logos.ts";
 
 export const getStaticPaths = (() => withLangs([{ params: {} }])) satisfies GetStaticPaths;
@@ -55,6 +56,11 @@ const settled = <T extends { open: number }>(days: T[]) => {
   const peak = Math.max(0, ...days.map((d) => d.open));
   return days.slice(Math.max(0, days.findIndex((d) => d.open >= peak / 2)));
 };
+// the last 30 days only, the same span the summary lines compare over
+const recent = <T extends { date: string }>(days: T[]) => {
+  const from = addDays(days.at(-1)?.date ?? "", -TREND_WINDOW_DAYS);
+  return days.filter((d) => d.date >= from);
+};
 const medSnapshots = await getMedicineSnapshots();
 const medMonth = medSnapshots.at(-1)?.date.slice(0, 7);
 const sections = [
@@ -64,7 +70,7 @@ const sections = [
       { label: a.companiesHiring, value: formatNumber(companies, lang) },
       { label: a.remote, value: `${Math.round((remote / Math.max(1, techJobs.length)) * 100)}%` },
     ],
-    days: settled(dailyTotals(await getHistory())).map((d) => ({ date: d.date, value: d.open })),
+    days: recent(settled(dailyTotals(await getHistory()))).map((d) => ({ date: d.date, value: d.open })),
     href: "/analytics",
     browse: s.analyticsBrowse,
   },
@@ -74,7 +80,7 @@ const sections = [
       { label: s.analyticsCountries, value: formatNumber(med.countries.size, lang) },
       { label: s.analyticsSpecialties, value: formatNumber(med.specialties.size, lang) },
     ],
-    days: settled(medSnapshots).map((d) => ({ date: d.date, value: d.open })),
+    days: recent(settled(medSnapshots)).map((d) => ({ date: d.date, value: d.open })),
     href: medMonth ? reportUrl("medicine", medMonth) : "/medicine",
     browse: medMonth ? s.analyticsMedicineBrowse : s.medicineBrowse,
   },
