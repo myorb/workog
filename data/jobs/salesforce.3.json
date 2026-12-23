@@ -47,7 +47,7 @@
     "postedAt": "2026-11-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -518,6 +518,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Herndon/Account-Executive--Mulesoft--National-Security_JR341360-1",
     "postedAt": "2026-05-06T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -804,7 +806,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -980,6 +982,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Deployment-Strategist---Public-Sector--Nonprofit---Education_JR348859",
     "postedAt": "2026-11-04T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1148,6 +1152,23 @@
     "source": "workday"
   },
   {
+    "id": "workday:salesforce:JR349580",
+    "slug": "salesforce-senior-principal-forward-deployed-engineer-agentic-voice-jr349580",
+    "company": "salesforce",
+    "title": "Senior/Principal Forward Deployed Engineer - Agentic Voice",
+    "locations": [
+      "Australia - Sydney",
+      "Australia - Melbourne"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Sales<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword — it's a way of life. We're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Agentforce is the future of AI, and you are the future of Salesforce.</p><br /><h2><b>About the Role</b></h2><p>Technical depth and creativity required. Architectural judgment expected.</p><p>We are hiring a Senior/Principal Forward Deployed Engineer to build agentic voice solutions for complex contact-centre environments. You are a Technical Builder who designs, builds and deploys voice agents directly inside enterprise customer environments, from telephony integration and real-time speech models to human handoff and production monitoring. You will lead technical delivery, mentor the next wave of engineers, and set the standards for how voice agents are deployed at scale.</p><p>You partner closely with a Deployment Strategist (Strategic Builder), a customer-facing advisor who shapes AI strategy and drives adoption, and together you own outcomes end to end, from architecture decision to production. Voice has nuances that generalists take a long time to pick up, which is why this role is a specialist one: you bring agent-engineering fundamentals plus real depth in voice. You are curious and inventive, highly motivated and proactive: you find a better way to solve the problem, spot issues before the customer names them, and own them through to production.</p><br /><h2><b>Why This Role Exists</b></h2><p>Voice is working in ANZ and we want to grow it further. It is a nuanced field, and we need someone to help accelerate it and own it.</p><ul><li>Voice agents are already delivering results for ANZ customers.</li><li>You will own the voice practice in the region: shaping our approach, growing the pipeline with the Deployment Strategist, and building the playbook others follow.</li></ul><br /><h2><b>The Senior Builder Experience</b></h2><ul><li><b>Technical ownership:</b> Partner with a Deployment Strategist to own customer outcomes end to end. You are the senior technical authority in the room, ensuring every deliverable meets the highest engineering standard, whether an AI tool or a colleague generated it or you wrote it directly.</li><li><b>Surface specialist, team multiplier:</b> Delivering on surfaces is a core skill for every Builder on the team. You are the person the team turns to for the hard cases: identity and permissions across surfaces, surface-specific limits, and behaviour that differs between platforms. Your reference implementations become the team's patterns.</li><li><b>AI-supported engineering:</b> Cursor, Claude Code, Codex and other AI coding agents are embedded in your daily workflow. The conventions you develop propagate through the team because other Builders look to your work as reference.</li><li><b>Roadmap influence:</b> The gaps and edge cases you hit in real customer environments route directly to Product and Engineering. Forward Deployed Engineers are the most credible voice in agentic AI product evolution.</li><li><b>Continuous innovation:</b> You pilot emerging AI tools, models and frameworks, and share what you learn with your team and customers.</li></ul><h2><b>What You'll Actually Be Building</b></h2><ul><li><ul><li>Own end-to-end build and deployment of agentic solutions for Salesforce's most strategic customers, from architecture decisions through production handoff.</li><li>Design and ship agents that run natively on the surfaces your customers use, such as Slack, Claude, Microsoft Teams and Copilot, ChatGPT, Gemini, messaging and web channels, with one shared agent core underneath rather than a rebuild per surface.</li><li>Engineer the agent core: agent logic, tool calls and MCP servers, multi-agent orchestration, deterministic guardrails, and retrieval (RAG) grounded in customer data platforms such as Data 360, Snowflake and Databricks.</li><li>Make deliberate model choices. Compare how Claude, GPT, Gemini and other model families differ on tool use, instruction following, latency, cost and context limits, then route, prompt and evaluate accordingly.</li><li>Practise context engineering and agent memory design: what enters the context window and when, how it is retrieved, compacted and expired, and how short-term and long-term memory persist across sessions and across surfaces.</li><li>Solve enterprise identity and trust across surfaces: SSO and OAuth, permission propagation so the agent never exposes more than the user may see, data residency, audit trails, and admin governance.</li><li>Resolve the technical blockers other engineers can't: integration failures, surface API limits, model behaviour differences, orchestration breakdowns and performance regressions.</li><li>Build and maintain agent performance dashboards and customer KPI reporting to track adoption, deployment health and business outcomes across surfaces.</li><li>Develop proofs of concept and MVPs quickly, with the judgment to know which decisions can be deferred and which must be right the first time.</li><li>Codify what you learn into reusable patterns, assets and internal frameworks that become the playbooks the rest of the organisation draws from.</li><li>Mentor other engineers through code reviews, pair sessions and shared work, and surface field insights directly to Product and Engineering.</li></ul></li></ul><br /><h2><b>You're Our Senior/Principal Forward Deployed Engineer If…</b></h2><ul><li><ul><li>You have 6+ years of software engineering or technical delivery experience, with proven end-to-end ownership of scalable production systems in enterprise AI, cloud or SaaS environments.</li><li>You have a degree in Computer Science or a related field.</li><li>You are an expert in Python or TypeScript, and conversant in at least one other language such as Java or Go.</li><li>You have shipped LLM-based agents to production, with hands-on experience of retrieval (RAG), tool calling and MCP, multi-agent orchestration, and agent frameworks and SDKs</li><li>such as the Claude Agent SDK, OpenAI Agents SDK or LangGraph.</li><li>You understand models, not only APIs. You can explain how model families differ in tool use, reasoning, latency, cost and context limits, and you have made and defended model-selection, routing and evaluation decisions in production.</li><li>You have designed agent memory and context engineering in practice: short-term and long-term memory, retrieval and compaction strategies, context budgets, and prompt and tool-schema design that holds up at scale.</li><li>You have hands-on production experience on at least two or three agent surfaces, such as Slack apps, Claude connectors and MCP, Microsoft Teams and Copilot extensibility, ChatGPT apps and actions, or messaging and web channels, and you know each one's limits.</li><li>You have built agents with enterprise-grade identity, permissions, security and governance, and you have run evals, observability and incident reviews on live agents.</li><li>You build with AI coding agents every day (Cursor, Claude Code, Codex or similar) and understand how they call models and tools, so the standards you set for AI-generated code come from real use.</li><li>You are highly motivated and proactive, with an entrepreneurial, get-things-done mindset focused on fast, impactful delivery, and the judgment to know when fast is the wrong call.</li><li>You have mentored technical talent and created reusable assets such as frameworks, playbooks and internal tooling.</li><li>You communicate clearly and credibly with engineering peers, customer architects and executive stakeholders.</li><li>You tinker with the evolving AI landscape, piloting new tools and models and staying curious about what comes next.</li><li>You are excited to travel ~25% of the time, embedded with customer engineers.</li></ul></li></ul><br /><h2><b>Nice-to-Haves</b></h2><ul><li><ul><li>Certifications or delivery experience on other cloud AI platforms, such as Google or Microsoft</li><li>Experience with agent-native platforms or customer-service AI products</li><li>A confident point of view on the future of CRM and enterprise SaaS, including why meeting users in Claude, Slack, Teams and ChatGPT is critical to a platform like Salesforce</li><li>Familiarity with DevOps and CI/CD, observability tooling, or data governance frameworks</li><li>Experience architecting multi-system enterprise AI solutions for Global 500 customers</li><li>Open-source contributions, published technical writing, or conference presentations</li><li>Salesforce platform experience (Agentforce, Apex, LWC, Flows, APIs, Data 360) and certifications (Administrator, Platform Developer I/II, Agentforce Specialist, System Architect)</li></ul></li></ul><h2><b>Unleash Your Potential</b></h2><p>When you join Salesforce, you'll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Together, we'll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future, but to redefine what's possible, for yourself, for AI, and the world.</p><p>Standard Salesforce accommodations, AI-in-recruiting and equal opportunity statements from the baseline posting apply unchanged.</p><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>",
+    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Agentic-Voice_JR349580",
+    "postedAt": "2026-12-23T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T05:03:35.629Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:salesforce:JR349719",
     "slug": "salesforce-territory-account-executive-manufacturing-jr349719",
     "company": "salesforce",
@@ -1177,6 +1198,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Denmark---Copenhagen/Forward-Deployed-Engineer---Denmark_JR349984",
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1202,7 +1225,7 @@
     "postedAt": "2026-10-14T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -1269,24 +1292,6 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Account-Executive_JR350379",
     "postedAt": "2026-11-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:salesforce:JR350397",
-    "slug": "salesforce-account-executive-new-logo-mid-market-jr350397",
-    "company": "salesforce",
-    "title": "Account Executive - New Logo, Mid Market",
-    "locations": [
-      "Netherlands - Amsterdam"
-    ],
-    "remote": false,
-    "category": "sales",
-    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Sales<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p>The NL CBU team is looking for a curious and energetic Mid Market Account Executive with knowledge of technology and value-based solution selling. This Business Unit sells the entire Salesforce platform into a limited set of named accounts.<br /><br />Think of yourself as the \"General Manager\" in this role - mapping account strategies, aligning resources and acting as the extension of your customer. You will work closely with other product specialists to help map out the best strategy for your customer. You will have technical support from solutions architects and sales engineers.<br /><br /><b>What You'll Actually Be Doing</b><br /></p><ul><li>In this role, you will work closely with current and prospective customers as a trusted digital advisor to deeply understand their company challenges and goals.</li><li>You will collaborate with customers on the Salesforce Platform to evangelize solutions that will help them reach their business goals and blaze new trails within their organizations. You will contribute to our business, as a valued member of our Ohana.</li></ul><p><br /><br /><b>You're Our Person If...</b><br /></p><ul><li>Demonstrated success of quota carrying, technology solution-based direct sales experience.</li><li>Salesforce Smart: deep knowledge of Salesforce and its processes.</li><li>Account Planning and Strategies: Establishes plans to achieve sales objectives by effectively identifying and qualifying opportunities.</li><li>Research and Discovery: Uncovers a prospect's current processes, business challenges, and strategic goals based on customer use cases and value hypotheses.</li><li>Solutioning: Identifies compelling value propositions that address customer needs by demonstrating an understanding of technology solutions.</li><li>Communication: Fluency in Dutch and English. Interacting with customers in a clear, concise, and timely manner using a variety of communication methods.</li><li>Resource Application: Continuously runs toward results using the full capabilities of available resources and tools.</li><li>Team Selling: Aligns with the full capacities of the account team and partners to support the deal and customer success.</li><li>Must speak Fluent Dutch and English</li></ul><p><br /><br /><b>Even Better If...</b><br /></p><ul><li>Excellent interpersonal and communications skills</li><li>Deep understanding of business processes</li><li>Sales Methodology education</li><li>Passion for new business sales</li><li>Ability to balance account management and territory planning</li><li>Ability to develop cases and service requirements, while crafting and leading strategic alliances</li><li>Ability to thrive in a fast paced environment</li><li>Resilience and positive mindset</li><li>Track record of consistently achieving or surpassing quota</li><li>Managing and aligning an extended team</li></ul><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Netherlands---Amsterdam/Account-Executive---New-Logo--Mid-Market---Amsterdam_JR350397",
-    "postedAt": "2026-10-30T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-07T05:03:37.194Z",
-    "closedAt": "2026-12-09T05:03:27.941Z",
     "source": "workday"
   },
   {
@@ -1484,6 +1489,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Forward-Deployed-Engineer_JR353330",
     "postedAt": "2026-10-21T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1516,6 +1523,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Forward-Deployed-Engineer_JR353428",
     "postedAt": "2026-10-21T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1531,6 +1540,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Deployment-Strategist_JR353446",
     "postedAt": "2026-10-21T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1632,6 +1643,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Netherlands---Amsterdam/Deployment-Strategist---Public-Sector--Nonprofit---Education_JR354494",
     "postedAt": "2026-11-04T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1666,6 +1679,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Account-Executive---Marketing-Cloud---Italian-Market_JR354937-1",
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-05T05:03:16.544Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -1829,6 +1844,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Chile---Remote/Named-Account-Executive_JR357338",
     "postedAt": "2026-08-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -2134,7 +2151,7 @@
     "postedAt": "2026-09-14T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -2186,6 +2203,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Account-Executive--Marketing-Cloud---Public-Sector-France_JR359875",
     "postedAt": "2026-10-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -2253,7 +2272,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -2434,31 +2453,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:salesforce:JR360743",
-    "slug": "salesforce-program-executive-sr-director-health-life-science-jr360743",
-    "company": "salesforce",
-    "title": "Program Executive Sr. Director (Health Life Science)",
-    "locations": [
-      "Illinois - Chicago",
-      "Maryland - Remote",
-      "Massachusetts - Remote",
-      "Georgia - Remote",
-      "Illinois - Remote",
-      "Virginia - Remote",
-      "Washington - Remote",
-      "Texas - Remote"
-    ],
-    "remote": true,
-    "category": "management",
-    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Customer Success<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>About the Team</b></p><p>Salesforce Professional Services is seeking a Health Life Science Program Executive with the drive, experience, and skill set to lead our largest, most complex Professional Services Programs (both Advisory and Implementation) through to value realization for our customers. As the Salesforce Health Life Science Program Executive, you will be accountable for achieving the desired value and outcomes of the customer by leading the governance, execution and transformation. In addition to creating the program strategy, management approach, and governance, this role will guide our customers, at the executive &amp; program level, to align on overall objectives and outcomes of the engagement as well as the KPIs to measure its success.</p><p><br /><b>About the Role</b></p><p>The ideal candidate will bring a diverse IT and/or Management Consulting background and knowledge of industry trends, leveraging their credibility as a strategic advisor to our customers, partners, and internal teams across Salesforce. The candidate will be able to craft innovative, forward-looking strategies while clearly defining the path forward, leading the changes to IT strategy, policies, processes, people, governance and partnerships.</p><br /><p>As a Health &amp; Life Science Program Executive, you will spearhead the strategic integration of AI and Agentforce, revolutionizing patient outcomes and clinical workflows through autonomous, intelligent agents. You will lead cross-functional teams to deploy cutting-edge digital workforces that bridge the gap between complex biomedical data and actionable healthcare insights, driving the next frontier of life sciences innovation.</p><br /><p>In this role, you will be the voice of the customer to shape and execute a strategy to build mind-share and broad adoption of Salesforce technologies. Critical to the role is the ability to think strategically about business, product, and technical challenges as you drive customers’ efficiencies, cost savings, and quick innovation available on the Salesforce platform. </p><br /><p><b>Primary Responsibilities</b></p><ul><li>Work hand in hand with internal teams (Sales, Success, Technology &amp; Product, and Support) to develop and manage complex professional services program delivery and drive customer adoption initiatives. Maintain alignment as One Salesforce and leverage all necessary parties to ensure our customers’ success.</li><li>Responsible for communications with the client and within Salesforce up to the CxO level regarding expectations, performance, governance and issue escalation/resolution during the course of delivery to ensure success. </li><li>Accountable for overseeing end-to-end service delivery and ensuring all contractual commitments are met. Works with the customer to amend and approve changes as necessary. </li><li>Drive transformational changes needed to achieve the customers' objectives, informed by deep industry and product expertise.</li><li>Anticipates, mitigates, and manages risk to Salesforce and the customer. Takes decisive program action to address risk profiles ensuring every customer achieves successful desired outcomes.</li><li>Effectively leads and inspires the Salesforce Professional Services team members engaged in the services delivery. Provide coaching, inspiration, and uplift the respective skills of team members. </li><li>Participates in the continued development of internal processes, artifacts and methodologies to support service delivery to our most strategic customers.</li><li>Ensures alignment with Sales and is responsible for developing multi-threaded executive relationships within accounts to accelerate value and improve customer outcomes.</li><li>Drive the Program strategy as well as the alignment of outcomes and KPIs to measure the engagement’s success at the executive level.</li><li>Apply strong Salesforce product, business process, methodology &amp; ecosystem knowledge to drive success.</li><li>Deliver the Program as agreed and manage key stakeholders to achieve the aligned upon outcomes and/or contractual deliverables using Salesforce governance methodology, including identifying and mitigation of risks and driving key decisions required from senior and executive level stakeholders.</li><li>Partner with executive decision makers and functional consultants to deliver customer success and help our customers achieve business value.</li><li>Proactively build and expand business relationships which enable us to support, transform and win business that delivers mutual value.</li><li>Define and create foundational Program Management processes/documentation such as risk management, governance, communications , program and project planning, financial management including forecasting to budget, change order process, revenue control and management. </li><li>Understands the interworking dynamics of customer enterprise operations and is able to orchestrate respective stakeholder actions to mutual success. </li><li>Lead the Program and own the successful execution of that plan including all dependencies mitigation. </li><li>Work with program managers on planning, work-stream operations, deliverables, milestones, staffing and financials (i.e. forecasting, budgeting and revenue management).</li><li>Have difficult data-driven customer conversations regarding budget, resources, timelines and formally collect and communicate outcomes of those meetings.</li><li>Coordinate complex program operations across multiple enterprise customer departments, Solution Integrator teams, and direct the internal and external teams for overall complex program success.</li></ul><br /><p><b>The Ideal Candidate will have:</b></p><ul><li>A passion for Salesforce, our values, and especially the role the Salesforce Services organization plays in our success.</li><li>10+ years using/implementing the core Salesforce products (Sales Cloud, Service Cloud), ideally as a consultant.</li><li>5+ years leading a team of 40+ people across multiple geographies and workstreams.</li><li>A successful track record of leading large ($10MM +) and complex programs with measurable outcomes that have positively impacted the business.</li><li>A significant understanding of the Salesforce platform in order to influence strategic and value discussions at a management/executive level.</li><li>Knowledge of the concepts, practices, procedures, and deliverables associated with system development, implementation, and operational readiness. </li><li>Knowledge of technical acumen to work with technical teams to develop comprehensive operational plans and address technical issues.</li><li>Ability to devise a strong governance foundation and drive quantifiable and qualifiable accountability at customer and within internal teams.</li><li>A strong sense of vision for the customer with a maniacal focus on executing at speed.</li><li>A proven ability to generate trust and build senior and exec level relationships. </li><li>The ability to advise and lead teams through influence without positional authority.</li><li>Outstanding and effective interpersonal skills; along with strong communication skills, both verbal and written.</li><li>Degree or equivalent relevant experience required. Experience will be evaluated based on the core competencies for the role (e.g., extracurricular leadership roles, military experience, volunteer roles, work experience, etc.)</li><li>Travel is an integral part of this role, and will be based on individual customer needs. 20%+ travel to be expected.</li></ul><br /><p><b>Desired skills &amp; experience</b></p><ul><li>Ability to rapidly build senior level credibility with the customer in a true partnership relationship.</li><li>Ability to drive and shape the big picture while having prior experience that provides eye for the details.</li><li>Strong interpersonal skills, with demonstrated ability to work effectively and collaboratively with diverse team members and external parties operating in a matrix environment.</li><li>Ability to lead client, SIs, and internal teams from strategy to roadmap to execution.</li><li>Ability to lead large and/or enterprise-wide engagements, facilitate meetings, create action plans, mentor teams of junior team members and effectively manage client escalations.</li><li>Ability to lead high powered workshops and effectively tailor messaging based on the audience and subject matter</li><li>10+ years experience in the Program Management delivery role.</li><li>5-10 years experience in managing external client projects in positions of increasing responsibility in the delivery of business consulting and systems development with financial responsibility for those projects.</li><li>Demonstrated Program leadership skills, with direct responsibility for managing project teams, budget, financials, revenue management and scheduling.</li><li>Demonstrated negotiation, conflict management and leadership skills.</li><li>Demonstrated history of delivering successful Programs that result in measurable business value</li><li>CRM experience is strongly preferred.</li><li>PMP and SAFe Certifications are beneficial.</li><li>Salesforce certifications (Admin, Sales, Service, Marketing etc.) preferred but not necessary. These certifications will be a requirement as part of your role at Salesforce.</li></ul><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits.  Salesforce offers a variety of benefits to help you live well including: time off programs, medical, dental, vision, mental health support, paid parental leave, life and disability insurance, 401(k), and an employee stock purchasing program. More details about company benefits can be found at the following link: https://www.salesforcebenefits.com.At Salesforce, we believe in equitable compensation practices that reflect the dynamic nature of labor markets across various regions.&amp;#xa;&amp;#xa;The typical base salary range for this position is $181,700 - $304,700 annually. Your recruiter can share more about the specific salary range for the job location during the hiring process.&amp;#xa;&amp;#xa;There is a different range applicable to specific work locations. In California and New York, and select cities in the metropolitan areas of Boston, Chicago, Seattle, and Washington DC, the base pay range for this role in those locations is $218,100 - $332,600 per year.  Your recruiter can share more about the specific salary range for the job location during the hiring process.&amp;#xa;&amp;#xa;The range represents base salary only, and does not include company bonus, incentive for sales roles, equity or benefits, as applicable.",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Program-Executive-Sr-Director--Health-Life-Science-_JR360743",
-    "postedAt": "2026-12-01T00:00:00.000Z",
-    "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-07T05:03:37.194Z",
-    "closedAt": "2026-12-09T05:03:27.941Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:salesforce:JR360772",
     "slug": "salesforce-slack-cloud-account-executive-french-speaking-jr360772",
     "company": "salesforce",
@@ -2567,7 +2561,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -2612,7 +2606,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -2841,6 +2835,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015",
     "postedAt": "2026-11-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -2934,7 +2930,7 @@
     "postedAt": "2026-10-05T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -3034,6 +3030,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Strategic-Builder_JR362385-1",
     "postedAt": "2026-12-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-05T14:04:53.510Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -3123,7 +3121,7 @@
     "postedAt": "2026-10-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -3182,6 +3180,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Lead-Deployment-Strategist_JR362936",
     "postedAt": "2026-10-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -3598,7 +3598,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -3788,7 +3788,7 @@
     "postedAt": "2026-11-03T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -3812,26 +3812,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
-    "source": "workday"
-  },
-  {
-    "id": "workday:salesforce:JR364343",
-    "slug": "salesforce-senior-analyst-impact-jr364343",
-    "company": "salesforce",
-    "title": "Senior Analyst, Impact",
-    "locations": [
-      "Georgia - Atlanta",
-      "Illinois - Chicago"
-    ],
-    "remote": false,
-    "category": "data",
-    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Program &amp; Project Management<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>The Experience</b><br /><br />This role sits within Impact Operations, reporting to the VP of Impact Operations, Technology, and Governance, and owns customer-facing inquiries including RFP responses, questionnaires, and reporting.<br /><br />The Senior Analyst, Impact advances global customer engagement through deal support and targeted transparency, owning and iterating on agentic technologies to streamline the role. The ideal candidate excels at orchestrating complex projects across diverse stakeholders, with a proven ability to distill dense information into clear, factually rigorous deliverables.<br /><br /><b>What You'll Actually Be Doing</b><br /></p><ul><li>Impact-Related Customer RFPs<ul><li>Own end-to-end process and responses to customer requests for proposal (RFPs), requests for information (RFIs), and due diligence questionnaires covering impact, sustainability, and ESG topics leveraging agentic solutions</li><li>Establish a comprehensive understanding of Salesforce's policies and procedures as it relates to environmental, social, and governance topics</li><li>Engage directly with Account Executives to field requests, align on expectations (i.e. timing, roles and responsibilities), and document status</li><li>Communicate quarterly results to leadership and broader organization to track trends and monitor progress</li><li>Monitor, communicate, and respond as needed to country-specific or industry-specific customer requirements as they arise in partnership with legal, controllership, and relevant subject matter experts</li></ul></li><li>Voluntary Impact Disclosures<ul><li>Serve as the project manager of the annual Stakeholder Impact Report, mobilizing a cross-functional task force across key business areas</li><li>Lead the company's annual EcoVadis submission</li><li>Lead the company's annual S&amp;P 500 CSA sustainability survey submission</li><li>Partner with other leaders across the team on broader reporting alignment, e.g. CSRD</li><li>Foster and maintain a collaborative network of internal business partners to consult and inform</li></ul></li><li>General Customer-Facing Impact Compliance Support<ul><li>Provide flexible support on other customer-facing Impact compliance needs as they arise</li><li>Integrate agentic tooling across all workflows in partnership with technical leads</li></ul></li></ul><p><br /><b>You're Our Person If...</b><br /></p><ul><li>3-5 years of relevant experience in RFP/RFI response, ESG compliance, or sustainability reporting</li><li>Exceptional written communication and project management capabilities, with a track record of driving cross-stakeholder alignment and meeting tight deadlines.</li><li>Detail-oriented and highly organized</li><li>Familiarity with ESG reporting frameworks and platforms such as EcoVadis, GRI, SASB, or similar</li><li>Strong proficiency with Slack and Google Workspace</li><li>Ability to optimize processes and drive efficiency independently, including demonstrated experience working with agentic tools</li><li>Comfortable working cross-functionally with legal, sales, and procurement teams</li><li>Bachelor's degree in a related field preferred, but not required given relevant experience</li></ul><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits.  Salesforce offers a variety of benefits to help you live well including: time off programs, medical, dental, vision, mental health support, paid parental leave, life and disability insurance, 401(k), and an employee stock purchasing program. More details about company benefits can be found at the following link: https://www.salesforcebenefits.com.At Salesforce, we believe in equitable compensation practices that reflect the dynamic nature of labor markets across various regions.&amp;#xa;&amp;#xa;The typical base salary range for this position is $94,000 - $142,300 annually. &amp;#xa;&amp;#xa;The range represents base salary only, and does not include company bonus, incentive for sales roles, equity or benefits, as applicable.",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Senior-Analyst--Impact_JR364343",
-    "postedAt": "2026-10-26T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-07T05:03:37.194Z",
-    "closedAt": "2026-12-09T05:03:27.941Z",
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -4175,7 +4156,7 @@
     "postedAt": "2026-10-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -4311,7 +4292,7 @@
     "postedAt": "2026-10-21T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -4522,6 +4503,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Technical-Support-Engineer---German---English_JR365542",
     "postedAt": "2026-10-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -4634,6 +4617,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Manager--Global-Incentive-Compensation_JR365810",
     "postedAt": "2026-10-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -4686,7 +4671,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -4776,7 +4761,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -4818,7 +4803,7 @@
     "postedAt": "2026-10-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -4835,24 +4820,6 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Technical-Support-Engineer---Security_JR366082",
     "postedAt": "2026-10-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:salesforce:JR366154",
-    "slug": "salesforce-customer-success-manager-tableau-jr366154",
-    "company": "salesforce",
-    "title": "Customer Success Manager - Tableau",
-    "locations": [
-      "Ireland - Dublin"
-    ],
-    "remote": false,
-    "category": "support",
-    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Customer Success<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>The Experience</b><br /><br />For our customers who wish to get the most value out of Salesforce with an enterprise experience and the fastest support delivered by our most skilled experts, they purchase our Signature Success Plan. Signature drives the right insights and people at the right time - which can make all the difference. When you have Signature, you unlock our deepest level of partnership, most skilled expertise, and tools to stay agile.<br /><br />The Customer Success Manager (CSM), serves as a named resource and partner for Salesforce's customer organisations. The CSM is a trusted advisor, forging deep relationships with your customers and account teams, maintaining an awareness of key events, needs, potential risks, and value drivers. With a continual focus on your customers' business needs, you will help to improve their overall operational health, helping them to realise the maximum value out of their Salesforce investment.<br /><br />This CSM role will work with Tableau customers to understand their business objectives and provide strategic and technical guidance to deliver business value. They will partner with sales and orchestrate internal resources to drive customer health, increase user adoption, and reduce attrition.<br /><br />This will require knowledge of the Tableau platform or equivalent Business Intelligence and/or Analytics platforms, and the ability to work closely across internal and external teams to provide a unified Signature experience.<br /><br /><b>What You'll Actually Be Doing</b><br /></p><ul><li>Serve as the single point of customer accountability responsible for orchestration of all Signature deliverables, experience, and renewal, and expansion.</li><li>Cultivate and maintain stakeholder relationships with the customer's IT and business executive leadership, sponsors, and decision-makers within customer organizations that have purchased Signature.</li><li>Help your customers achieve their business goals and outcomes on the Salesforce platform by:Coordinating the completion of the Signature Success catalog of services as required for your customer.Providing timely, proactive Salesforce feature guidance based on the areas of interest for your customer.Acting as an advisor to your customers for the adoption of new features of Salesforce's annual release schedules and identifying potential challenges and risks to your customer's implementation.</li><li>Communicate the value of Signature Success. Be accountable for ensuring all collaborators understand this value so that customers continue to renew Signature Success.</li><li>Act as an advocate for customers during the triage and resolution of high severity cases to assist with the timely resolution of these issues.</li></ul><p><br /><br /><b>You're Our Person If...</b><br /></p><ul><li>Minimum of 7 years work experience in one or more of the following: Technical Customer Success, Customer Success, SaaS platform use or project leadership, Technology Consulting, Technology Solutions Development, Technical and/or Solutions Architecture.</li><li>Experience with Tableau products, and/or a competing platform (i.e. Microsoft Power BI, Looker, Qlik, MicroStrategy, Domo)</li><li>Exceptional communication and presentation skills with demonstrated ability to communicate and influence effectively at all levels of the organisation, including executive and C-level.</li><li>Skills for both analysing technical concepts and translating them into business terms and for mapping business requirements into technical features.</li><li>Ability to explain complex technical concepts in business-friendly terms to customers, then explain customer needs to internal partners.</li><li>Knowledge of software development process and design methodologies.</li><li>Experience leading efforts of cross-functional teams to facilitate resolution or disposition of customer needs or projects.</li></ul><p><br /><br /><b>Even Better If...</b><br /></p><ul><li>Salesforce product certifications are a plus (Tableau Desktop Associate, AI Associate, Administrator, Advanced Administrator, Platform App Builder, Sales Cloud Consultant</li></ul><p>*LI-Y</p><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Customer-Success-Manager---Tableau_JR366154",
-    "postedAt": "2026-10-30T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-07T05:03:37.194Z",
-    "closedAt": "2026-12-09T05:03:27.941Z",
     "source": "workday"
   },
   {
@@ -4988,24 +4955,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:salesforce:JR366341",
-    "slug": "salesforce-named-account-executive-jr366341",
-    "company": "salesforce",
-    "title": "Named Account Executive",
-    "locations": [
-      "Mexico - Mexico City"
-    ],
-    "remote": false,
-    "category": "sales",
-    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Sales<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p>We are looking for an Account Executive to manage some of the most important strategic accounts in Mexico, focused on the Retail sector. You will own executive relationships, account strategy, and revenue growth across Salesforce's portfolio.</p><p>Responsibilities</p><p>Lead strategic account planning and execution for key Retail customers in Mexico.</p><p>Build and maintain C-level and executive relationships.</p><p>Drive pipeline, new business, renewals, and expansions.</p><p>Forecast accurately and keep Salesforce data up to date.</p><p>Coordinate cross-functional teams (SE, Customer Success, Renewals, Deal Desk, Legal) on complex deals.</p><p>Requirements</p><p>8+ years of enterprise software or SaaS sales experience.</p><p>Proven track record with large strategic Retail or consumer accounts in Mexico.</p><p>Strong consultative selling, negotiation, and forecasting skills.</p><p>Fluent in Spanish and English.</p><p>Add required certifications if anyTabSuggestion: Add required certifications if any. Press Tab to accept.</p><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Named-Account-Executive_JR366341",
-    "postedAt": "2026-11-23T00:00:00.000Z",
-    "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-12-07T05:03:37.194Z",
-    "closedAt": "2026-12-09T05:03:27.941Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:salesforce:JR366378",
     "slug": "salesforce-senior-technical-support-engineer-integration-jr366378",
     "company": "salesforce",
@@ -5019,6 +4968,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Integration_JR366378",
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -5472,7 +5423,7 @@
     "postedAt": "2026-11-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -5566,6 +5517,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Argentina---Buenos-Aires/Customer-Risk-Manager--Argentina-_JR366918",
     "postedAt": "2026-11-12T00:00:00.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -5599,7 +5552,7 @@
     "postedAt": "2026-11-03T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T05:02:43.218Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -5857,25 +5810,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Escalation-Manager_JR367508-1",
     "postedAt": "2026-12-08T00:00:00.000Z",
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:salesforce:JR367539",
-    "slug": "salesforce-real-estate-strategic-initiatives-senior-manager-jr367539",
-    "company": "salesforce",
-    "title": "Real Estate Strategic Initiatives Senior Manager",
-    "locations": [
-      "California - San Francisco",
-      "Illinois - Chicago",
-      "New York - New York"
-    ],
-    "remote": false,
-    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Real Estate &amp; Facility Management<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>About Real Estate and Workplace Services</b></p><p>The Real Estate and Workplace Services (REWS) organization designs, operates, and evolves the environments and experiences that enable Salesforce employees and customers to do their best work. Spanning more than 30 countries, our Global Campus reflects our values and culture — integrating human connection, AI-enabled services, robotics, and intentional design to create inclusive, purpose-driven spaces where people feel a true sense of belonging. REWS plays a critical role in shaping the future of work at Salesforce while supporting scale, flexibility, and operational excellence across the enterprise.</p><br /><p><b>The Experience: </b></p><p>The REWS Strategic Initiatives Sr. Manager will be a key member of the Strategic Initiatives team within REWS, focused on Strategic Initiatives within REWS and cross functionally within the company. Projects are focused on driving operational excellence — including forward-looking, high-impact initiatives such as emerging AI and innovation programs that shape the future of our physical workplace. This position requires a demonstrated ability to manage multiple work streams to drive execution. The ideal candidate has a combination of Real Estate, project management, and process management experience, paired with a passion for the exciting business of Real Estate and curiosity about how emerging technology and AI are reshaping how and where we work. As a REWS Strategic Initiatives Sr. Manager you will play a critical role in ensuring the successful execution of projects, optimizing processes, and driving strategic initiatives that typically require global cross-functional resourcing and alignment. You will collaborate closely with the REWS team and various other functions across the company to develop and implement comprehensive solutions. This role will report to the Sr. Director of Real Estate Strategic Initiatives.</p><br /><p>Location: San Francisco, CA or Chicago, IL</p><p>Hybrid: 3 days in office</p><br /><p><b>What you'll Actually Be Doing: </b></p><p>* Drive projects that are ambiguous, ensuring that they ultimately achieve the stated strategic objective<br />* Be a trusted partner to REWS organization and cross-functional partners while obtaining approvals and influencing key decision making at all levels of the organization, including senior executive sponsors<br />* Leverage existing project management tools and technology to streamline project planning, tracking, and reporting<br />* Effectively manage project budgets, ensuring adherence to approved budgets and proactive tracking, including vendor and partner cost management for capital-intensive projects<br />* Create and maintain positive relationships across REWS and our cross-functional partner teams to ensure successful implementation of process improvements and initiatives, influencing through a deep understanding of Salesforce business and practices<br />* Execute strategic scenario planning and analysis to inform and guide critical decision-making<br />* Develop and present executive level presentations as a powerful storyteller, with input and alignment from cross-functional teams<br />* Develop and execute comprehensive communication plans, ensuring that all stakeholders are informed at the optimal times throughout the project<br />* Support change management strategies and plans that maximize employee adoption and usage of required changes<br />* Address issues, identify root causes, and implement solutions throughout a project<br />* Lead initiatives at the intersection of AI, innovation, and workplace strategy, translating emerging business needs into actionable plans</p><br /><p><b>You're Our Person If...</b></p><p><u>Experience &amp; Background</u></p><p>* 10+ years experience within the end to end Real Estate project management, consulting experience, in strategic/innovation program management<br />* Experience will be evaluated based on alignment to the Values &amp; Behaviors for the role (e.g. extracurricular leadership roles, military experience, volunteer work, etc.)</p><br /><p><u>Technical &amp; Analytical Skills</u></p><p>* Outstanding problem-solving and decision-making skills with a strong general business discernment and ability to distill sophisticated issues, develop solutions, and implement effective strategies<br />* Identify and execute on the implementation of process improvements to automate and scale real estate operations<br />* Leverage existing data sources to develop dashboard reporting on key metrics to monitor financial and operational performance against budget and industry benchmarks<br />* Experience leading internal approval processes and managing approval timelines<br />* Experience with project management software (e.g. Smartsheets/Asana/AirTable/Slack/Linear), and comfort working in AI-enabled collaboration tools (e.g. Slack, generative AI tools) to synthesize information and drive efficiency</p><br /><p><b>Even better if...</b></p><p><u>Project Management &amp; Leadership</u></p><p>* Flexible and comfortable pivoting quickly, ability to handle multiple high-visibility projects simultaneously<br />* Demonstrated experience of supporting and driving major initiatives across a diverse, geographically dispersed, multicultural environment while fostering effective relationships<br />* Experience in partnering with all Real Estate functions and key business partners in Employee Success, Finance, Procurement, Legal, Business Technology and Global Safety &amp; Security across all levels of the organization<br />* Ability to operate in a high impact, fast-paced environment with ambiguity<br />* Ability to think strategically and act in a detailed, hands-on manner<br />* Experience working in a results-driven, solutions-oriented, and fast-paced environment with competing priorities</p><br /><p><u>Communication &amp; Personal Attributes</u></p><p>* Excellent presentation, verbal, and written communication skills<br />* Outstanding organizational skills and attention to detail<br />* Proactive, self-starter and high degree of motivation<br />* Highly responsive and service-oriented demeanor</p><p>Preferred Qualifications</p><p>* PMP, Six Sigma, Change Management (Prosci) or similar project, process, and change management experience<br />* Curiosity about AI and emerging technology trends, and how they apply to workplace strategy</p><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits.  Salesforce offers a variety of benefits to help you live well including: time off programs, medical, dental, vision, mental health support, paid parental leave, life and disability insurance, 401(k), and an employee stock purchasing program. More details about company benefits can be found at the following link: https://www.salesforcebenefits.com.Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records.At Salesforce, we believe in equitable compensation practices that reflect the dynamic nature of labor markets across various regions.&amp;#xa;&amp;#xa;The typical base salary range for this position is $143,400 - $216,900 annually. In select cities within the San Francisco and New York City metropolitan area, the base salary range for this role is $172,200 - $236,700 annually.&amp;#xa;&amp;#xa;The range represents base salary only, and does not include company bonus, incentive for sales roles, equity or benefits, as applicable.",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Real-Estate-Strategic-Initiatives-Senior-Manager_JR367539",
-    "postedAt": "2026-11-05T00:00:00.000Z",
-    "firstSeenAt": "2026-11-06T05:03:01.973Z",
-    "lastSeenAt": "2026-12-07T05:03:37.194Z",
-    "closedAt": "2026-12-09T05:03:27.941Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -5893,6 +5829,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Agentforce-and-Data360-Consumption-Lead_JR367548",
     "postedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -6028,6 +5966,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Customer-Success-Manager-Tableau---Portuguese-Speaker_JR367672",
     "postedAt": "2026-12-02T00:00:00.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -6408,8 +6348,6 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
     "postedAt": "2026-11-13T00:00:00.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
-    "lastSeenAt": "2026-12-20T05:03:16.839Z",
-    "closedAt": "2026-12-22T05:03:20.894Z",
     "source": "workday"
   },
   {
@@ -6520,7 +6458,7 @@
     "postedAt": "2026-11-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-30T05:03:38.998Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -6712,7 +6650,7 @@
     "postedAt": "2026-12-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -6880,6 +6818,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Sweden---Stockholm/Forward-Deployed-Engineer---Sweden_JR368804",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -6896,6 +6836,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Belgium---Brussels/Forward-Deployed-Engineer_JR368808",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -6951,6 +6893,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Sweden---Stockholm/Deployment-Strategist----Sweden_JR368893",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -6967,6 +6911,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Colombia---Bogota/Lead-Solution-Engineer_JR368905",
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7073,6 +7019,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Customer-Success-Manager---Retail-Cloud-POS_JR368974",
     "postedAt": "2026-12-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7183,6 +7131,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-AI-Architect--Customer-Enablement---Strategic-Operations_JR369146",
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7323,6 +7273,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Netherlands---Amsterdam/Deployment-Strategist_JR369304",
     "postedAt": "2026-11-23T00:00:00.000Z",
     "firstSeenAt": "2026-11-24T05:03:30.764Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7444,37 +7396,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:salesforce:JR369384",
-    "slug": "salesforce-slack-solution-engineer-consumer-business-services-jr369384",
-    "company": "salesforce",
-    "title": "Slack Solution Engineer - Consumer Business Services",
-    "locations": [
-      "California - San Francisco",
-      "Massachusetts - Boston",
-      "Illinois - Chicago",
-      "Massachusetts - Burlington",
-      "District of Columbia - Washington",
-      "California - Irvine",
-      "Indiana - Indianapolis",
-      "New York - New York",
-      "Washington - Seattle",
-      "Texas - Dallas",
-      "Colorado - Denver",
-      "Georgia - Atlanta",
-      "Virginia - Mclean",
-      "Texas - Austin"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Sales<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p>Applications will be accepted until 01/31/2027.<p><b>What You'll Be Doing &amp; Why It Matters</b><br /><br />We're looking for a Solution Engineer to join our Slack team, someone who thrives on helping customers solve complex challenges and reimagine how work gets done.<br /><br />You will partner with Account Executives on complex deal cycles and help customers see how Slack, the Agentic OS (Slack's AI-powered platform for automating and connecting work across your organization), drives business impact.<br /><br /><b>Core Responsibilities &amp; Scope</b><br /></p><ul><li>Partner with Account Executives to drive complex, multi-stakeholder deal cycles, leading discovery to uncover customer pain points and align to their business objectives</li><li>Prepare and deliver high-impact presentations and demonstrations, and design Slack-based solutions that drive significant business impact</li><li>Support security, compliance, architecture, and AI conversations, address technical objections, and guide customers through the evaluation of Slack</li><li>Share customer feedback with Product, Marketing, and Sales to help craft the product roadmap, and mentor and coach other Solution Engineers, account teams, and partners</li></ul><p><br /><br /><b>Minimum Requirements</b><br /></p><ul><li>B.S., M.S. or PhD in Computer Science, Software Engineering or MIS</li><li>Typically 4-10 years of sales engineering or solution consulting experience in a SaaS or tech-first organization</li><li>Excellent written and verbal communication skills, with a consultative approach and a knack for compelling presentations and product demonstrations</li><li>Track record of overcoming technical and security objections and creatively solving complex problems, with extensive Slack and Salesforce experience, including Workflows and Integrations, and professional proficiency in English</li></ul><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits.  Salesforce offers a variety of benefits to help you live well including: time off programs, medical, dental, vision, mental health support, paid parental leave, life and disability insurance, 401(k), and an employee stock purchasing program. More details about company benefits can be found at the following link: https://www.salesforcebenefits.com.Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records.At Salesforce, we believe in equitable compensation practices that reflect the dynamic nature of labor markets across various regions.&amp;#xa;&amp;#xa;The typical base salary range for this position is $113,330 - $210,910 annually&amp;#xa;&amp;#xa;There is a different range applicable to specific work locations. In California and New York, and select cities in the metropolitan areas of Boston, Chicago, Seattle, and Washington DC, the base pay range for this role in those locations is $124,670 - $231,980 per year.  Your recruiter can share more about the specific salary range for the job location during the hiring process.&amp;#xa;&amp;#xa;The range represents base salary only, and does not include company bonus, incentive for sales roles, equity or benefits, as applicable.",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384",
-    "postedAt": "2026-11-30T00:00:00.000Z",
-    "firstSeenAt": "2026-12-01T05:04:14.045Z",
-    "lastSeenAt": "2026-12-07T05:03:37.194Z",
-    "closedAt": "2026-12-09T05:03:27.941Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:salesforce:JR369403",
     "slug": "salesforce-territory-account-executive-jr369403",
     "company": "salesforce",
@@ -7537,6 +7458,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Slack---Enterprise-Cloud-Account-Executive_JR369432",
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T05:03:13.456Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7764,6 +7687,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-Zealand---Auckland/Account-Executive---Data---Analytics_JR369713",
     "postedAt": "2026-11-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-28T05:03:12.153Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7808,6 +7733,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Account-Solution-Engineer---Higher-Education_JR369757",
     "postedAt": "2026-12-01T00:00:00.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7894,24 +7821,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Finland---Espoo/Deployment-Strategist----Finland_JR369942",
     "postedAt": "2026-12-01T00:00:00.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:salesforce:JR369946",
-    "slug": "salesforce-director-delivery-management-jr369946",
-    "company": "salesforce",
-    "title": "Director, Delivery Management",
-    "locations": [
-      "Mexico - Mexico City"
-    ],
-    "remote": false,
-    "category": "management",
-    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Customer Success<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>Director, Delivery Management </b><br />Global Delivery Center (GDC - MX)<br />Mexico City <br /><br /></p><p><b>DEPARTMENT DESCRIPTION</b><br />The Salesforce Professional Services Global Delivery Centers (GDCs) supports consistent high-quality delivery across the globe as Salesforce grows. To deliver on this promise, GDC is expanding its capability and scale to support rapidly growing professional services.</p><p><br /><b>OVERVIEW OF THE ROLE</b><br />The Director, GDC (Professional Services) - is a senior executive with a passion and experience for growing world-class high-performance teams and successfully delivering innovative IT professional services to enterprise customers. You’ll work as part of a highly matrixed, cross-functional teams in close partnership and collaboration across services sales, regional delivery teams, customers, and wider ecosystem across Salesforce.<br />We are looking for an experienced professional services leader with proven experience in scaling professional services delivery centers in LATAM (Mexico City) &amp; across the world.<br />As Director, you will lead the strategy for our LATAM GDC building &amp; scaling a global delivery organization that focuses on creating and executing against a delivery hub strategy that supports 25% YoY growth.<br />This role reports to the VP of WW GDCs.</p><p><br /><b>YOUR IMPACT</b><br />Salesforce is helping organizations around the world go digital and drive unprecedented business outcomes through transformation. Professional Services is instrumental in helping them achieve those outcomes. As we grow with the rest of the business, the need to continuously attract, develop, and retain exceptional talent is paramount.<br />Given our global footprint, our GDCs are crucial to our growth.</p><ul><li>Scaling our LATAM delivery center, attracting new talent, developing existing talent, and retaining employees by creating rewarding growth opportunities</li><li>Building deep technical &amp; consulting expertise in respective cloud practices</li><li>Assimilating new products &amp; technologies that are added to the portfolio through acquisitions</li><li>Leading team utilization and operational metrics</li><li>Constant focus on innovation, improve and enhance our global delivery offerings &amp; practices</li><li>Strong partnership with GEOs and OUs to drive GDC’s overall value proposition</li></ul><br /><p><b>REQUIRED QUALIFICATIONS</b></p><ul><li>15+ years of experience driving results across large company/multi functions.</li><li>10+ years in a leadership position in consulting / professional services.</li><li>10+ years of work experience in software-related professional services.</li><li>A senior leader able to operate effectively with C-level executives.</li><li>Significant experience with building, growing, and leading consulting delivery centers.</li><li>Strong business sense, strategic thinking, and analytical skills.</li><li>Willing to take action and results-driven.</li><li>Strong organizational and management skills to run multiple projects, responsibilities, and staff.</li><li>Proven ability to influence cross-functional teams without formal authority.</li><li>Exceptional relationship-building skills demonstrated by the ability to grow and nurture relationships with internal collaborators.</li><li>High energy and passion for the job.</li><li>Operational and financial management experience.</li><li>Strong interpersonal and soft skills.</li><li>Fluency in English is a must with Spanish or Portuguese first languages. </li></ul><br /><p><b>VALUES AND COMPETENCES</b>:</p><ul><li>Trust: Trusts the company’s core values; shows integrity, transparency, and reliability</li><li>Adaptable: Excels in high levels of uncertainty, ambiguity, and change.</li><li>Entrepreneurial Mindset: Always learning; approaches everything with an open mind; considers all opinions, looks to innovate and hands-on.</li><li>Multiplier: Amplifying and unleashing the potential and capabilities of others.</li><li>Leadership: Self-aware and strategic thinker; proficient at building strong relationships and growing people and leaders.</li><li>Compelling Communicator: Speaks and writes with clarity, brevity, and purpose; explains areas of expertise clearly and confidently to others; influences and engages C-Level with authority and confidence.</li><li>Team player: Proficient at high-impact teaming and working with members of a multi-functional team</li></ul><p>Experience will be evaluated based on the core competencies for the role (e.g. extracurricular leadership roles, military experience, volunteer roles, work experience, etc.)</p><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Director--Delivery-Management_JR369946",
-    "postedAt": "2026-12-01T00:00:00.000Z",
-    "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-07T05:03:37.194Z",
-    "closedAt": "2026-12-09T05:03:27.941Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7998,6 +7909,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Vancouver/Field-Marketing-Analyst_JR369995",
     "postedAt": "2026-12-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -8056,6 +7969,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Applied-AI-Architect--Lead-Principal----Consumer-Business-Services_JR370016",
     "postedAt": "2026-12-04T00:00:00.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -8201,7 +8116,7 @@
     "postedAt": "2026-12-06T00:00:00.000Z",
     "firstSeenAt": "2026-12-07T05:03:37.194Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -8446,7 +8361,7 @@
     "postedAt": "2026-12-09T00:00:00.000Z",
     "firstSeenAt": "2026-12-10T05:04:00.093Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -8594,7 +8509,7 @@
     "postedAt": "2026-12-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -8870,6 +8785,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Sweden---Stockholm/Customer-Success-Manager--Digital---Sweden_JR371406-1",
     "postedAt": "2026-12-10T00:00:00.000Z",
     "firstSeenAt": "2026-12-11T05:03:56.977Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -8903,6 +8820,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415",
     "postedAt": "2026-12-11T00:00:00.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -9032,6 +8951,27 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
     "postedAt": "2026-12-16T00:00:00.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:salesforce:JR371631",
+    "slug": "salesforce-summer-2027-intern-slack-research-undergrad-jr371631",
+    "company": "salesforce",
+    "title": "Summer 2027 Intern - Slack Research, Undergrad",
+    "locations": [
+      "California - San Francisco"
+    ],
+    "remote": false,
+    "salary": {
+      "currency": "USD",
+      "min": 57,
+      "max": 57,
+      "unit": "HOUR"
+    },
+    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p><b><b>About Futureforce University Recruiting</b></b></p><p>Our Futureforce University Recruiting program is dedicated to attracting, retaining and cultivating talent. Our interns and new graduates work on real projects that affect how our business runs, giving them the opportunity to make a tangible impact on the future of our company. With offices all over the world, our recruits have the chance to collaborate and connect with fellow employees on a global scale. We offer job shadowing, mentorship programs, talent development courses, and much more.</p><p><b>Job Category</b></p>Fixed Term &amp; Temporary<p><b>Job Details</b></p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>What You'll Be Doing &amp; Why It Matters</b><br /><br />Slack is on a mission to make your working life simpler, more pleasant, and more productive. We are hiring a User Research Intern for Summer 2027 to help design the future of Slack! Researchers serve a vital role here, from understanding the problems we're solving for users to guiding teams through iteration and feedback. We appreciate researchers who think deeply, speak clearly, and love collaboration and feedback. You will work with a small, collaborative team and be paired with one of our user researchers, who will act as your mentor throughout the program!<br /><br /><b>Core Responsibilities &amp; Scope</b><br /></p><ul><li>Work closely with your mentor and user research leadership to define the details of your projects and contribute to the overall direction of your product area</li><li>Collaborate with cross-functional partners such as design, engineering, and product management to understand the critical research questions and craft a research approach to best answer them</li><li>Conduct actionable research to help guide the product team's decision-making and design process</li><li>Solicit and incorporate feedback on your work from your mentor, other user researchers, and multi-functional team members</li></ul><p><br /><br /><b>Minimum Requirements</b><br /></p><ul><li>Graduating December 2027 or Spring 2028 with a Bachelor's degree</li><li>A strong portfolio showing foundational proficiency in different steps of a research process, such as qualitative data collection, cleaning and analysis, synthesis, and documenting and sharing findings</li><li>Commitment to learning from others, matched by a passion for sharing what you've learned</li><li>Self-awareness of your strengths and growth areas, and a desire to improve your skills</li><li>Experience working and collaborating with diverse teams in a dynamic environment</li><li>Experience collaborating with others (in research or other functions) to understand, explore, and answer research questions</li><li>Excellent written and verbal communication skills</li></ul><p><br /><br /><b>Preferred Qualifications</b><br /></p><ul><li>Experience using multiple research methodologies, such as user interviews, usability testing, surveys, diary studies, co-creation, and inferential statistics</li><li>Experience using a remote or digital research tool, such as Listen Labs, Outset, UserTesting.com, User Interviews, Qualtrics, SurveyMonkey, dscout, or Zoom</li></ul><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p><b><b><b><b>Posting Statement</b></b></b></b></p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits.  Salesforce offers a variety of benefits to help you live well including: time off programs, medical, dental, vision, mental health support, paid parental leave, life and disability insurance, 401(k), and an employee stock purchasing program. More details about company benefits can be found at the following link: https://www.salesforcebenefits.com.Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records.At Salesforce, we believe in equitable compensation practices that reflect the dynamic nature of labor markets across various regions.&amp;#xa;&amp;#xa;The typical base salary range for this position is $57 - $57 per hour.&amp;#xa;&amp;#xa;The range represents base salary only, and does not include company bonus, incentive for sales roles, equity or benefits, as applicable.",
+    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -9182,8 +9122,6 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
     "postedAt": "2026-12-14T00:00:00.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
-    "lastSeenAt": "2026-12-18T05:03:14.892Z",
-    "closedAt": "2026-12-20T05:03:16.839Z",
     "source": "workday"
   },
   {
@@ -9415,6 +9353,32 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Business-Consultant-7_JR372421",
     "postedAt": "2026-12-16T00:00:00.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
+    "source": "workday"
+  },
+  {
+    "id": "workday:salesforce:JR372429",
+    "slug": "salesforce-industry-security-executive-financial-services-office-of-the-ciso-jr372429",
+    "company": "salesforce",
+    "title": "Industry Security Executive, Financial Services, Office of the CISO",
+    "locations": [
+      "New York - New York",
+      "District of Columbia - Washington",
+      "Virginia - Mclean"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 218400,
+      "max": 365200,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Enterprise Technology &amp; Infrastructure<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>What You'll Be Doing &amp; Why It Matters</b><br /><br />The Office of the CISO is Salesforce's Customer Zero for security. As our global advisory CISO for Financial Services, you will own Salesforce's security trust relationship with the world's largest banks, insurers, and capital markets firms.<br /><br />You are a recognized security leader in the industry with security, engineering and relationship depth, particularly with industry CISOs, that you bring to bear and help us solve the most challenging issues our customers face.<br /><br />This is a senior individual contributor, with no direct reports, and you will lead through expertise, influence, and executive credibility. This position reports directly to the Deputy CISO of Salesforce and works closely with senior leadership across the company, in every market and geography.<br /><br /><b>Core Responsibilities &amp; Scope</b><br /></p><ul><li>Own the Financial Services security advisory portfolio. You are accountable for its outcomes and for a V2MOM tied to customer trust, regulatory readiness, and enterprise adoption in the industry.</li><li>You will work in partnership with regional leaders in the Office of the CISO, security product support and customer success, security product sales, professional services, and our Security team to drive a customer engagement, thought leadership, and solution strategy that generates security, commercial, satisfaction and community outcomes for Salesforce and customer ecosystem.</li><li>Have influence well beyond your own team. You are the executive-level security voice for Financial Services across Sales, Customer Success, Product, Legal, Compliance, and Trust.</li><li>Make high-stakes calls, such as how Salesforce responds to a major bank's regulatory requirement or exam, incidents, regulatory inquiries, and customer escalations</li><li>Establish yourself as the trusted partner to Salesforce's most senior leadership across the organization.</li><li>Advise at the executive level. Lead CISO briefings, workshops, and board-level discussions with Financial Services customers. Help them align security, risk, audit, legal, and IT stakeholders.</li><li>Support strategic deals and customer success. Join pursuits and renewals for top Financial Services accounts, and stay engaged through onboarding and expansion.</li><li>Lead regulatory engagement. Represent our controls accurately and in depth for DORA, FFIEC, OCC, PRA/EBA, and PCI DSS needs, including customer exams and audits. Set the standards the field uses for these engagements.</li><li>Shape the product and security strategy. Bring structured Financial Services requirements and field signals to Product, Engineering, and Security. Advocate for secure-by-default outcomes.</li><li>Support customers in a crisis. Act as the strategic advisor during incidents, working with CSIRT and Trust. Be transparent and ready.</li><li>Lead the industry. Produce guidance and talks, convene a Financial Services CISO advisory board, and represent Salesforce in groups such as FS-ISAC.</li><li>Enable others without managing them. Create playbooks, briefings, and mentoring that raise the security fluency of account teams and solution engineers.</li><li>Protect confidentiality. Keep customer work confidential, including from other parts of Salesforce.</li></ul><p><br /><b>Minimum Requirements</b><br /></p><ul><li>15+ years in security, risk, or compliance, with senior operating experience at a bank, insurer, or other financial institution. A CISO in institutional banking, retail banking, payments, or investments background is ideal.</li><li>Deeply connected with industry leadership and CISOs across F500 companies.</li><li>Deep knowledge of Financial Services regulation, third-party risk, and operational resilience.</li><li>A record of influencing C-level and board audiences without positional authority.</li><li>Working knowledge of cloud and SaaS security, identity, data protection, and AI/agent risk.</li><li>Excellent writing, presenting, and executive communication skills. You are humble, curious, and customer-first.</li><li>Willingness to travel up to 50%</li></ul><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits.  Salesforce offers a variety of benefits to help you live well including: time off programs, medical, dental, vision, mental health support, paid parental leave, life and disability insurance, 401(k), and an employee stock purchasing program. More details about company benefits can be found at the following link: https://www.salesforcebenefits.com.At Salesforce, we believe in equitable compensation practices that reflect the dynamic nature of labor markets across various regions.&amp;#xa;&amp;#xa;The typical base salary range for this position is $218,400 - $365,200 annually. In select cities within the San Francisco and New York City metropolitan area, the base salary range for this role is $263,200 - $401,400 annually.&amp;#xa;&amp;#xa;The range represents base salary only, and does not include company bonus, incentive for sales roles, equity or benefits, as applicable.",
+    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Industry-Security-Executive--Financial-Services--Office-of-the-CISO_JR372429",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -9575,6 +9539,22 @@
     "source": "workday"
   },
   {
+    "id": "workday:salesforce:JR372898",
+    "slug": "salesforce-senior-software-engineer-recover-team-platform-security-jr372898",
+    "company": "salesforce",
+    "title": "Senior Software Engineer - Recover Team, Platform Security",
+    "locations": [
+      "Israel - Tel Aviv"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Software Engineering<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>What You'll Be Doing &amp; Why It Matters</b><br /><br />We are looking for a Senior Software Engineer to join the Recover Salesforce team in Israel, part of our Platform Security organization. The team builds the restore side of Backup &amp; Recover Next, bringing customer data and metadata safely back into their Salesforce orgs.<br /><br />You will help customers recover their data when it matters most, working on restore, backup comparison, and restore performance and reliability. AI-assisted development is part of the team's daily work.<br /><br /><b>Core Responsibilities &amp; Scope</b><br /></p><ul><li>Build and ship high-quality, production-grade restore services in Java and Python using modern engineering practices, with AI as a core part of your development workflow by pushing the boundaries of AI development tools to deliver secure, optimized, and high-quality code.</li><li>Design and orchestrate complex distributed systems where AI agents integrate seamlessly into human workflows, driving efficiency and innovation at scale, including backup comparison, hierarchy and relationship handling, and restore performance and reliability.</li><li>Contribute to building and maintaining the shared system context, an explicit repository of system designs, constraints, and standards that enables AI to operate accurately and reliably, and propose and improve designs with the team.</li><li>Critically evaluate code (Human or AI-generated) for correctness, quality, security, and performance, and join the on-call rotation using tools such as Grafana and PagerDuty.</li></ul><p><br /><br /><b>Minimum Requirements</b><br /></p><ul><li>Strong experience building backend services in an object-oriented language such as Java, C#, C++, or Kotlin, including distributed systems at scale.</li><li>A demonstrated, genuine AI-first approach to engineering. Using AI to move faster, build fluency across the stack, and contribute well beyond your core specialty.</li><li>Experience using AI tools (e.g., Claude Code, GitHub Copilot, Codex, Cursor, etc.) in development workflows.</li><li>Advanced prompt engineering skills and the ability to write precise, structured prompts and cultivate the system context that makes AI outputs reliable, secure, and production-ready.</li><li>Degree or equivalent relevant experience required. Experience will be evaluated based on the core competencies for the role (e.g. extracurricular leadership roles, military experience, volunteer roles, work experience, etc.)</li></ul><p><br /><br /><b>Preferred Qualifications</b><br /></p><ul><li>Experience with Apache Spark and big data technologies such as Apache Iceberg.</li><li>Knowledge of the Salesforce platform and its APIs (Bulk, Partner, and Metadata).</li><li>Experience with Amazon Web Services (AWS), Kubernetes, Helm, ArgoCD, and Terraform.</li><li>Experience with PostgreSQL in multi-tenant environments.</li></ul><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>",
+    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Software-Engineer---Recover-Team--Platform-Security_JR372898",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T05:03:35.629Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:salesforce:JR372902",
     "slug": "salesforce-enterprise-and-mid-market-account-executive-agentic-analytics-jr372902",
     "company": "salesforce",
@@ -9642,6 +9622,8 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Director--Solutions-Marketing_JR373101",
     "postedAt": "2026-12-17T00:00:00.000Z",
     "firstSeenAt": "2026-12-18T05:03:14.892Z",
+    "lastSeenAt": "2026-12-22T05:03:20.894Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -9677,7 +9659,7 @@
     "postedAt": "2026-12-18T00:00:00.000Z",
     "firstSeenAt": "2026-12-19T05:03:13.203Z",
     "lastSeenAt": "2026-12-21T05:03:49.297Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   },
   {
@@ -9712,6 +9694,26 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR373268",
     "postedAt": "2026-12-18T00:00:00.000Z",
     "firstSeenAt": "2026-12-19T05:03:13.203Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:salesforce:JR373440",
+    "slug": "salesforce-salesforce-project-manager-jr373440",
+    "company": "salesforce",
+    "title": "Salesforce Project Manager",
+    "locations": [
+      "India - Hyderabad",
+      "India - Bangalore",
+      "India - Pune",
+      "India - Mumbai",
+      "India - Gurgaon"
+    ],
+    "remote": false,
+    "category": "sales",
+    "descriptionHtml": "<p><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p>Job Category</p>Customer Success<p>Job Details</p><p><b><b>About Salesforce</b></b></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.</p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p><b>The Experience</b><br /><br />As a Salesforce Project Manager (Individual contributor), you will lead &amp; own the end-to-end delivery of global, outcomes Salesforce implementations using Agile methodologies and modern, AI-enabled delivery practices. You will be accountable for delivery excellence, financial performance, governance, and stakeholder alignment, operating with a strong business-owner &amp; customer first mindset.<br /><br />This role requires strategic thinking, executive presence, and hands-on delivery leadership to manage complex Salesforce programs, protect project margins, and scale delivery impact across the organisation.<br /><br /><b>What You'll Actually Be Doing</b><br /></p><ul><li>End-to-End Salesforce Delivery &amp; Financial Ownership: Own the complete Salesforce delivery lifecycle, managing scope, timelines, risks, resourcing, and dependencies while ensuring high-quality outcomes and protecting Sold vs. Delivered margins.</li><li>Agile Delivery Leadership: Lead Agile delivery using frameworks such as Scrum and SAFe, driving sprint execution, backlog prioritisation, delivery predictability, and high-performing cross-functional Salesforce teams.</li><li>Program Planning &amp; Roadmap Management: Develop and manage integrated project plans and delivery roadmaps, ensuring transparent progress reporting, risk visibility, and dependency management across the engagement lifecycle.</li><li>Stakeholder &amp; Executive Management: Drive stakeholder alignment through effective communication, executive reporting, governance forums, and proactive escalation management in complex, global environments.</li><li>Quality Governance &amp; Delivery Excellence: Establish and enforce delivery governance, standards, and best practices, ensuring compliance, quality benchmarks, and continuous improvement across projects.</li><li>Resource &amp; Budget Management: Plan and optimise project resourcing, manage budgets and forecasts, track financials, and mitigate delivery and financial risks throughout the engagement.</li><li>AI-Driven Productivity Enhancement: Encourage the strategic adoption of authorised AI technologies to boost team efficiency and optimise overall project delivery cycles</li><li>Core Industry &amp; Domain Specialization: Direct experience leading complex, end-to-end digital transformation programs across key global industries, including Financial Services, Healthcare, Life Sciences, Manufacturing, Retail, and Consumer Goods.</li><li>Timezone flexibility : Timezone flexibility to ensure comprehensive support and alignment with global customer needs</li></ul><p><br /><br /><b>You're Our Person If...</b><br /></p><ul><li>10+ years of total experience in the IT industry, with 5+ years delivering Salesforce projects</li><li>Proven experience managing Salesforce implementations across Sales Cloud, Service Cloud, Experience Cloud and/or Industry clouds</li><li>Strong understanding of the Salesforce delivery lifecycle, with the ability to collaborate effectively with Architects and Technical Leads (hands-on configuration is not required)</li><li>Demonstrated ability to communicate clearly, confidently, and assertively with senior stakeholders and executives</li><li>Salesforce Certifications (any one):Sales Cloud ConsultantService Cloud ConsultantExperience Cloud Consultant</li><li>Project / Agile Management Certification (any one):PMP, PMI-ACP, SAFe Agilist, PRINCE2, CSM, or PSM</li><li>Hands-on experience with project management and collaboration tools such as JIRA, Azure DevOps (ADO), MS Project, Smartsheets, Google Workspace</li><li>Awareness and practical exposure to AI-enabled delivery tools (e.g., Gemini, Notebook LM) and an Agentic Delivery mindset</li><li>Willingness to travel on a need basis</li></ul><p><br /><br /><b>Even Better If...</b><br /></p><ul><li>Experience delivering Salesforce projects in Financial Services, Consumer Goods, Healthcare, or Life Sciences domain(s)</li><li>Exposure to MuleSoft, Salesforce Data Cloud, or related integration and data platforms</li><li>Salesforce Agentforce Specialist or Legend certifications, with experience managing Agentforce-enabled projects</li></ul><p>Unleash Your Potential</p><p>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and <i>be your best</i>, and our AI agents accelerate your impact so you can <i>do your best</i>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</p><p>Accommodations</p><p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga=2.139086459.912759425.1690463420-976932181.1684251251\"><u>Accommodations Request Form</u></a>.</p><p>Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our <a href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><u>Candidate Privacy Statement</u></a> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</p><p>Posting Statement</p><p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. <a href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>",
+    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T05:03:35.629Z",
     "source": "workday"
   }
 ]
