@@ -146,6 +146,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/486300",
     "postedAt": "2026-12-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -382,7 +384,7 @@
     "postedAt": "2026-04-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -1873,6 +1875,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/519606",
     "postedAt": "2026-08-25T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -2498,7 +2502,7 @@
     "postedAt": "2026-09-21T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -2567,6 +2571,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522644",
     "postedAt": "2026-09-17T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -2683,6 +2689,29 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522932",
     "postedAt": "2026-09-17T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:523023",
+    "slug": "siemens-principal-applied-scientist-523023",
+    "company": "siemens",
+    "title": "Principal Applied Scientist",
+    "locations": [
+      "Washington, United States of America"
+    ],
+    "remote": false,
+    "department": "Research & Development",
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 167178,
+      "max": 226236,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Siemens builds the systems the physical world runs on: factories, power grids, buildings, trains, hospitals. Industrial and physical AI is a major opportunity in applied AI, and one of the harder ones to get right. There is a generation of AI-powered products to build.</p> <p>We are an applied science organization building the science behind them. The work sits at the intersection of machine learning research, real world data, and production systems running in industrial environments.</p> <p>As Principal Applied Scientist, you lead the science on a major capability area inside the pod. You take ambiguous problems through hypothesis, method selection, experimentation, and into models that run in production. You are hands on with the modeling, and you are accountable for the rigor and the outcome.</p> <p>This is a senior individual contributor role. You will work in close partnership with engineers and product managers who turn your work into product.</p> <p><strong>Key responsibilities</strong></p> <ul> <li>Own one or more scientific capability areas end to end, for example perception, computer vision, language and agents, time series, control, planning, or evaluation</li> </ul> <ul> <li>Take problems from ambiguous product or system requirements through clear research questions, hypotheses, and success metrics</li> </ul> <ul> <li>Lead applied research projects: literature review, method selection, experimentation, ablation, error analysis, and productization</li> </ul> <ul> <li>Build and run the evaluation pipelines for the work you own: offline metrics, online experiments, robustness testing in industrial conditions</li> </ul> <ul> <li>Work with engineers to take models into production grade pipelines: data readiness, training infrastructure, inference, observability</li> </ul> <ul> <li>Make scientific tradeoffs in front of engineers and product managers, with evidence, and translate them into decisions the team can act on</li> </ul> <ul> <li>Identify and de-risk scaling challenges in your area: data quality, model drift, latency, throughput, cost, safety</li> </ul> <ul> <li>Raise the bar on experimentation rigor, reproducibility, and documentation across the team</li> </ul> <ul> <li>Apply responsible AI practices in your work: bias detection, model risk management, human in the loop controls</li> </ul> <p><strong>Basic qualifications</strong></p> <ul> <li>8+ years in applied machine learning, AI research, or data science, with models that shipped to production and made an impact</li> </ul> <ul> <li>Strong foundation in machine learning theory and practice across training, evaluation, and deployment</li> </ul> <ul> <li>Demonstrated experience taking research from a paper or prototype into a model that runs reliably in production</li> </ul> <ul> <li>Proficiency in Python and modern ML frameworks and toolchains</li> </ul> <ul> <li>Strong partnership track record with engineering teams on data, training infrastructure, and inference</li> </ul> <ul> <li>Clear written and verbal communication with engineers, product managers, and senior leaders</li> </ul> <p><strong>Preferred qualifications</strong></p> <ul> <li>Experience applying ML in industrial or physical domains: manufacturing, automation, robotics, energy, mobility, infrastructure, healthcare</li> </ul> <ul> <li>Deep expertise in one of: multimodal ML, generative AI, retrieval augmented generation, agentic workflows, time series, control, or planning</li> </ul> <ul> <li>Scientific ML for physical systems: surrogate modeling, operator learning, physics-informed ML, geometry-aware ML, differentiable simulation, AI for semiconductor/EDA</li> </ul> <ul> <li>Hands-on experience building evaluation pipelines, running online experiments, or instrumenting production monitoring for a model you owned</li> </ul> <ul> <li>Publications, patents, open source contributions, or significant internal technology transfers</li> </ul> <ul> <li>Experience mentoring more junior scientists and engineers</li> </ul> <ul> <li>Experience working with globally distributed research, product, or engineering organizations</li> </ul> <p><strong>About the Team: </strong></p> <p>We are an early-stage engineering team solving hard technical problems at the intersection of AI, systems, and real-world interaction. We operate with high autonomy, collaborate closely across functions, and maintain high technical standards. Principal Engineers at our company are expected to lead by example, model engineering excellence, and shape both what we build and how we build it.</p> <p><strong>Our Commitment to Equity and Inclusion in our Diverse Global Workforce: </strong></p> <p>We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us. </p>\n\n                                                                                    \n                                    \n                                                                                                                                                                    \n                                    \n                                        \n                                        \n                                                                                            <br /><strong>You’ll Benefit From</strong><br />Siemens offers a variety of health and wellness benefits to our employees. Details regarding our benefits can be found here: <a href=\"https://www.benefitsquickstart.com/siemens/index.html\">https://www.benefitsquickstart.com/siemens/index.html</a><br />The pay range for this position is $167,178 - $226,236 annually with a target incentive of 15% of the base salary. The actual wage offered may be lower or higher depending on budget and candidate experience, knowledge, skills, qualifications, and premium geographic location.<br />\n                                                                                    \n                                    \n                                                                                                                                                                    \n                                    \n                                        \n                                        \n                                                                                            <p><strong>Equal Employment Opportunity Statement</strong><br />Siemens is an Equal Opportunity Employer encouraging inclusion in the workplace. All qualified applicants will receive consideration for employment without regard to their race, color, creed, religion, national origin, citizenship status, ancestry, sex, age, physical or mental disability unrelated to ability, marital status, family responsibilities, pregnancy, genetic information, sexual orientation, gender expression, gender identity, transgender, sex stereotyping, order of protection status, protected veteran or military status, or an unfavorable discharge from military service, and other categories protected by federal, state or local law. <br />\n</p><p><br /><strong>EEO is the Law</strong><br />Applicants and employees are protected from discrimination on the basis of race, color, religion, sex, national origin, or any characteristic protected by Federal or other applicable law. </p><br /><p>\n<strong>Reasonable Accommodations</strong><br />If you require a reasonable accommodation in completing a job application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please fill out the accommodations form by clicking on this link <a href=\"https://www.siemens.com/us/en/company/jobs/search-careers/accommodation-for-disability.html\">Accommodation\nfor disability form</a>. If you’re unable to complete the form, you can reach out to our AskHR team for support at 1-866-743-6367. Please note our AskHR representatives do not have visibility of application or interview status.</p><br /><p>\n<strong>Pay Transparency</strong><br />Siemens follows Pay Transparency laws. <br /><br /></p><p><strong>Application Deadline </strong><br />This role will be posted for a minimum of five (5) days from the original posting date. The posting timeline may change based on applicant volume to ensure we attract and consider a strong and representative candidate pool.</p><p><br />\n<strong>California Privacy Notice</strong><br />\nCalifornia residents have the right to receive additional notices about their\npersonal information. To learn more, click <a href=\"https://new.siemens.com/us/en/general/legal/us-internet-privacy-notice-state-rights.html\">here</a>.</p><strong>Criminal History</strong><br />\nQualified applications with arrest or conviction records will be considered for\nemployment in accordance with applicable local and state laws.<br /><br />",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523023",
+    "postedAt": "2026-09-17T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -2807,7 +2836,7 @@
     "postedAt": "2026-09-22T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -3769,6 +3798,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525155",
     "postedAt": "2026-10-09T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -4507,7 +4538,7 @@
     "postedAt": "2026-12-02T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -4925,7 +4956,7 @@
     "id": "avature:siemens:527063",
     "slug": "siemens-electronics-simulation-internship-527063",
     "company": "siemens",
-    "title": "Electronics Simulation Internship (Katowice)",
+    "title": "Electronics Simulation Internship",
     "locations": [
       "Warsaw, Mazowieckie, Poland"
     ],
@@ -5096,6 +5127,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527333",
     "postedAt": "2026-10-27T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -5329,7 +5362,7 @@
     "postedAt": "2026-11-03T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -6435,6 +6468,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528466",
     "postedAt": "2026-11-05T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -6855,6 +6890,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528839",
     "postedAt": "2026-11-09T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -7008,15 +7045,23 @@
     "slug": "siemens-regional-category-manager-528996",
     "company": "siemens",
     "title": "Regional Category Manager",
-    "locations": [],
+    "locations": [
+      "Ashby-de-la-Zouch, Leicester, United Kingdom",
+      "Birmingham, Birmingham, United Kingdom",
+      "Derby, Derby, United Kingdom",
+      "Glasgow, Glasgow City, United Kingdom",
+      "Goole, East Riding of Yorkshire, United Kingdom",
+      "London, London City of, United Kingdom",
+      "Manchester, Manchester, United Kingdom",
+      "York, York, United Kingdom"
+    ],
     "remote": false,
     "department": "SCM-Procurement / Supply Chain Logistics",
     "category": "operations",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p><strong>Category Manager</strong></p><p>At Siemens Mobility, we believe our people are the cornerstone of our success. We are committed to nurturing a supportive and inclusive environment where every team member can thrive. Join our global community, where your growth and development are as important as our shared mission to innovate and transform the Rail industry. Ready to embark on this exciting journey with us?</p><p><strong>Looking for your next step?</strong><br />This is not just another procurement role! This is your chance to be at the heart of the UK rail network keeping fleets moving, passengers travelling and the future of mobility on track.If you’re an experienced Buyer or Procurement Specialist ready to step up into a Category Manager role, this is a fantastic opportunity to broaden your strategic impact. You’ll gain ownership of key categories, develop advanced negotiation and stakeholder leadership skills, and play a visible role in shaping procurement strategy within a critical UK infrastructure environment.</p><p><strong>You will make an impact by…</strong></p><ul><li>Developing and delivering strategic sourcing plans for high-value categories.</li><li>Managing supplier performance using Siemens tools and driving improvements.</li><li>Identifying and delivering cost‑reduction opportunities using advanced procurement methods.</li><li>Leading supplier negotiations for optimal commercial outcomes.</li><li>Drafting and managing supplier contracts with internal experts.</li><li>Embedding strong supply chain governance through KPI monitoring and continuous</li></ul><p><strong>Your success will be grounded by…</strong></p><ul><li>Strong procurement, commercial and financial knowledge with 3–5 years’ experience in category management and one or more of the following areas:</li><li>Applying your knowledge of Overhead Line Equipment (OLE).</li><li>Utilising your understanding of Electrical &amp; Power (E&amp;P) systems.</li><li>Demonstrating knowledge of Uninterruptible Power Supply (UPS) systems.</li><li>Applying your understanding of modular buildings.</li><li>Demonstrating knowledge of Relocatable Equipment Buildings (REBs).</li><li>Utilising your knowledge of power substations.</li><li>Applying your understanding of electrical feeders.</li><li>Demonstrating knowledge of switchgear systems.</li><li>Utilising your understanding of ASG25 switchgear.</li><li>Applying your knowledge of battery chargers.</li><li>Demonstrating an understanding of electrical distribution equipment.</li><li>Applying your knowledge of earthing and bonding systems.</li><li>Utilising your understanding of electrical components.</li><li>Demonstrating knowledge of substation equipment.</li><li>Ability to lead negotiations and manage complex stakeholder relationships.</li><li>Experience delivering sourcing strategies and cost‑reduction initiatives.</li><li>Strong communication, collaboration, and influencing skills.</li><li>Understanding of compliance, risk management and supply chain KPIs.</li><li>Preferred: Degree/CIPS qualification, SAP knowledge, multinational experience.</li><li>Rail industry experience preferred.</li></ul><p><strong>You'll benefit from…</strong></p><p>- Competitive salary</p><p>- 26 days holiday with the option to buy/sell up to 5 days per year</p><p>- Attractive pension scheme</p><p>- Subsidised BUPA Healthcare</p><p>#transformtheeverydaywithus</p><p>At Siemens, we promote a growth mindset. If you do not meet every requirement but feel you have transferable skills, we encourage you to apply. We value your unique identity and are committed to creating a workplace that reflects the diversity of society. We are a Disability Confident Employer and welcome applications from all individuals, including those with disabilities.</p>",
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528996",
+    "postedAt": "2026-11-13T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
-    "lastSeenAt": "2026-12-11T06:27:07.936Z",
-    "closedAt": "2026-12-13T06:24:02.240Z",
     "source": "avature"
   },
   {
@@ -7053,7 +7098,7 @@
     "postedAt": "2026-11-11T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -7455,7 +7500,7 @@
     "postedAt": "2026-11-13T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -7629,7 +7674,7 @@
     "postedAt": "2026-11-16T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -7815,7 +7860,7 @@
     "postedAt": "2026-11-20T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -8176,6 +8221,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530089",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -8283,8 +8330,6 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530188",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
-    "lastSeenAt": "2026-12-19T06:17:39.960Z",
-    "closedAt": "2026-12-21T06:27:25.539Z",
     "source": "avature"
   },
   {
@@ -8329,7 +8374,7 @@
     "id": "avature:siemens:530229",
     "slug": "siemens-opal-documentation-and-release-knowledge-manager-530229",
     "company": "siemens",
-    "title": "OPAL Documentation and Release Knowledge Manager",
+    "title": "Technical Documentation & Knowledge Manager",
     "locations": [
       "Gurugram, Haryana, India"
     ],
@@ -8390,7 +8435,7 @@
     "postedAt": "2026-11-23T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -8552,15 +8597,17 @@
     "slug": "siemens-sales-team-leader-bhubaneswar-and-jamshedpur-530395",
     "company": "siemens",
     "title": "Sales Team Leader - Bhubaneswar & Jamshedpur",
-    "locations": [],
+    "locations": [
+      "Bhubaneswar, Odisha, India",
+      "Kolkata, West Bengal, India"
+    ],
     "remote": false,
     "department": "Sales",
     "category": "sales",
-    "descriptionHtml": "",
+    "descriptionHtml": "Smart infrastructure from Siemens makes the world a more connected and caring place – where resources are valued, where impact on the world is considered, where sustainable energy is delivered reliably and efficiently. It provides the flexible infrastructure to allow society to evolve and respond to changing conditions. Technology and the ingenuity of people come together to be at one with our environments and to care for our world. We do this from the macro to the micro level, from physical products, components and systems to connected, cloud-based digital offerings and services. Siemens offers a broad portfolio of grid control and automation; low- and medium-voltage power distribution, switching and control; and building automation, fire safety and security, HVAC control and energy solutions.<br />Join us! We Make Real What Matters. This Is Your Role.<br />We don't need superheroes, just super minds! (a) 15+ years’ experience in Sales preferably with low voltage switchgear background of minimum 10 years and 5+ years in people management role. (b) To enhance market share for SI EP products (Low Voltage Switchgear in Industry norms) in assigned territories from various customer segments e.g. End user, OEMs, LV Panel Manufacturers, Retail &amp; Building. (c) Responsible to achieve defined annual business KPIs (Order Income, Revenue, Price improvement etc.)(d) Business segment wise, Group wise annual sales planning and carry out various product promotional activities and implementation of sales strategies in coordination with business unit. To prepare action plan and to monitor outcome along with team on a monthly / quarterly basis.   (e) Identifying opportunities / growth areas of the region, monitoring and extending timely support to team to generate revenue.(f) Sales systematic &amp; reporting in CRM tool - Regular review of business progression at office / group level, Opportunity pipeline, product &amp; customer wise business development.   (g) Should have an experience of handling partner network. Finalize annual their annual business plan, monitor and extend support to meet business objectives set for partners(h) Regular visits to important customers and ensure customer satisfaction managing successful business relationship.(i) Understand market trends, monitor competitor activities, and work out plans to counter/ increase business in coordination with business unit",
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530395",
+    "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
-    "lastSeenAt": "2026-12-11T06:27:07.936Z",
-    "closedAt": "2026-12-13T06:24:02.240Z",
     "source": "avature"
   },
   {
@@ -8592,11 +8639,10 @@
     "remote": false,
     "department": "Engineering",
     "category": "engineering",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Siemens Electrification &amp; Automation levererar produkter, system, lösningar och tjänster för hållbar, tillförlitlig och effektiv överföring, distribution och hantering av energi.</p><p>Nu söker vi en Anbudsingenjör till vårt team i Solna. Vi söker dig som vill bygga en långsiktig karriär inom elkraft, energidistribution och tekniska lösningar för framtidens energisystem.</p><p><strong>Om rollen</strong></p><p>Som Anbudsingenjör hos oss arbetar du med att ta fram tekniska lösningar för framtidens energisystem. Rollen kombinerar teknik, affär och kunddialog, där du ansvarar för att analysera kunders behov, ta fram kalkyler och konfigurera mellanspänningsställverk med hjälp av Siemens egna tekniska verktyg.</p><p>Mellanspänningsställverk används för att fördela och skydda el i bland annat elnät, industrier, kraftverk, anläggningar för förnybar energi samt samhällsviktiga verksamheter som sjukhus och flygplatser. Du blir därför en viktig del av arbetet med elektrifieringen och utvecklingen av ett mer hållbart energisystem. </p><p>I rollen har du många kontaktytor och samarbetar nära kunder, leverantörer, fabriker och kollegor både i Sverige och internationellt för att säkerställa att vi levererar rätt lösning utifrån kundens behov. När projekten kräver det kan du även ansvara för att samordna och driva leveransen vidare genom projektets olika faser. </p><p>Du blir en del av vårt team av systemingenjörer i Solna där kunskapsutbyte och samarbete är en naturlig del av vardagen. Rollen passar dig som trivs med att kombinera teknisk problemlösning med dialog och samarbete, och som motiveras av att omsätta komplexa krav till praktiska och genomförbara lösningar. </p><p>Vi förväntar oss inte att du ska kunna allt från start. Däremot tror vi att du har ett genuint intresse för elkraft och energisystem, tycker om att sätta dig in i nya tekniska områden och vill utveckla specialistkompetens över tid. Rollen ger stora möjligheter att växa och ta ett allt större ansvar inom både teknik, anbudsarbete och projektgenomförande.</p><p><strong>Vi tror att du</strong></p><ul><li>Har erfarenhet som anbudsingenjör och/eller examen som civilingenjör inom elteknik, elkraft, energisystem, energiteknik, teknisk fysik eller maskinteknik med inriktning mot energi, industriella system eller närliggande tekniskt område</li><li>Har ett starkt tekniskt intresse och drivs av att förstå hur komplexa tekniska system fungerar.</li><li>Är nyfiken och tar eget ansvar för att söka kunskap, ställa frågor och utvecklas inom nya teknikområden.</li><li>Arbetar strukturerat och noggrant, även när många detaljer behöver hanteras parallellt.</li><li>Trivs i en roll där du samarbetar med kunder, leverantörer och kollegor för att hitta den bästa tekniska lösningen.</li><li>Är flytande i svenska och har goda kunskaper i engelska, i både tal och skrift.</li></ul><p><strong>Särskilt meriterande är</strong></p><ul><li>Kurser eller specialisering inom elkraft eller energisystem.</li><li>Examensarbete inom energi-, elkrafts- eller industrirelaterat område.</li><li>Praktik, sommarjobb eller deltidsarbete inom energi-, industri- eller tekniksektorn.</li><li>Anbudsarbete, tekniska kalkyler eller projektarbete.</li><li>Ställverk, energidistribution eller elkraftsanläggningar.</li></ul><p>Vi ser gärna att du har visat initiativ och ansvarstagande även utanför studier eller arbete, exempelvis genom projekt, föreningsengagemang, studentverksamhet eller andra aktiviteter där du tagit ansvar och drivit frågor framåt.</p><p>Våra kunder finns i hela Sverige och våra fabriker och leverantörer både i Sverige och utomlands, så resor förekommer i tjänsten.</p><p><strong>Därför ska du välja oss</strong> </p><p>Hos oss får du: </p><ul>  <li>Flexibla      arbetsformer med möjlighet till hybridarbete </li> </ul><ul>  <li>Konkurrenskraftiga villkor och förmåner  </li> </ul><ul>  <li>Stora möjligheter      till kompetensutveckling och karriärvägar </li> </ul><ul>  <li>En inkluderande      arbetsmiljö där olika perspektiv värdesätts </li> </ul><ul>  <li>Chansen att arbeta      med spännande projekt som gör skillnad </li> </ul><ul>  <li>Pension och trygghetspaket för framtiden </li> </ul><ul>  <li>Försäkringar som kompletterar din anställning </li> </ul><ul>  <li>Friskvårdsbidrag och      stöd för hälsa och välmående </li> </ul><ul>  <li>Personalrabatter och förmånsplattformar </li> </ul><p><strong>Ansök idag</strong> </p><p>Låter det som nästa steg i din karriär?  Varmt välkommen med din ansökan önskar rekryterande chef Filip Björklund och TA-Partner Malin Nyberg!</p><p>Facklig kontakt: <a href=\"mailto:Facket.se@siemens.com\">Facket.se@siemens.com</a> </p><p>Placeringsort: Solna</p><p><strong>Var med och forma framtiden tillsammans med oss</strong> </p><p>Vi välkomnar sökande med olika bakgrund, erfarenheter och perspektiv. Vi är övertygade om att mångfald stärker vår verksamhet och bidrar till bättre lösningar. Hos oss ska alla känna sig inkluderade, respekterade och ha möjlighet att utvecklas. </p><p>Vi arbetar aktivt för en säker, hållbar och hälsosam arbetsmiljö där människor, samhälle och miljö står i fokus. </p><p><strong>Bakgrundskontroller:</strong> </p><p>Som en del av vår rekryteringsprocess genomför vi bakgrundskontroller som kan inkludera referenstagning, kontroll via Damex, kreditupplysning samt i vissa fall utdrag ur belastningsregistret. Dessa kontroller görs i enlighet med gällande lagstiftning och är anpassade efter tjänstens krav. Syftet är att säkerställa en trygg och pålitlig arbetsmiljö, samt att rekryteringen sker med hänsyn till tjänstens säkerhets- och ansvarsområden. </p><br /><br />",
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530434",
+    "postedAt": "2026-12-01T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
-    "lastSeenAt": "2026-12-15T06:25:51.009Z",
-    "closedAt": "2026-12-17T06:20:08.105Z",
     "source": "avature"
   },
   {
@@ -8834,6 +8880,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530614",
     "postedAt": "2026-11-24T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -9708,6 +9756,30 @@
     "firstSeenAt": "2026-12-08T12:22:53.089Z",
     "lastSeenAt": "2026-12-11T06:27:07.936Z",
     "closedAt": "2026-12-13T06:24:02.240Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:531204",
+    "slug": "siemens-industry-lead-alps-core-industries-m-w-d-531204",
+    "company": "siemens",
+    "title": "Industry Lead Alps - Core Industries (m/w/d)",
+    "locations": [
+      "Vienna, Wien, Austria",
+      "Zuerich, Zuerich, Switzerland"
+    ],
+    "remote": false,
+    "department": "Sales",
+    "category": "sales",
+    "salary": {
+      "currency": "CHF",
+      "min": 217400,
+      "max": 380200,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p><strong>Gestalte Wachstum und industrielle Transformation in Österreich und der Schweiz</strong></p> <p>Industrieunternehmen in Österreich und der Schweiz stehen vor tiefgreifenden Veränderungen. Software, AI, Digital Twin und datengetriebene Technologien verändern Produkte, Engineering und Produktion. Gleichzeitig erhöhen globaler Wettbewerb, neue Geschäftsmodelle und steigender Innovationsdruck die Anforderungen an Geschwindigkeit und Transformation.</p> <p>Als <strong>Industry Leader Alps – Core Industries</strong> übernimmst Du die strategische Entwicklung unseres Geschäfts mit führenden, diskret produzierenden Industrieunternehmen in Österreich und der Schweiz.</p> <p><strong><br /><br />Dein Verantwortungsbereich</strong></p> <ul> <li>Du verantwortest die strategische Entwicklung und das Wachstum unseres Core-Industries-Geschäfts in Österreich und der Schweiz und leitest daraus klare Markt-, Kunden- und Wachstumsprioritäten ab.</li> </ul> <ul> <li>Gemeinsam mit Deinem Account Teams entwickelst Du unsere strategisch wichtigsten Kunden weiter, erschließt neue Geschäftspotenziale und stärkst nachhaltig unsere Marktposition und Relevanz beim Kunden.</li> </ul> <ul> <li>Du entwickelst kunden- und industriebezogene Go-to-Market- und Wachstumsstrategien und stellst sicher, dass strategische Account-Pläne konsequent an den Geschäftsprioritäten unserer Kunden und messbaren Ergebnissen ausgerichtet sind.</li> </ul> <ul> <li>Als Executive Sponsor für ausgewählte Schlüsselkunden positionierst Du uns auf C-Level als strategischen Transformationspartner und unterstützt bei geschäftskritischen Initiativen, komplexen Großprojekten und strategischen Verhandlungen.</li> </ul> <ul> <li>Du erkennst relevante Markt- und Technologietrends, von AI und Software-defined Products über Digital Twin bis zu intelligenter Produktion, und verbindest Kundenanforderungen mit unserem Softwareportfolio, Services und Delivery-Kompetenzen zu konkreten Transformations- und Wachstumschancen.</li> </ul> <ul> <li>Du führst fachlich PreSales, Consulting, Customer Success, Services, Product Management und unser Partner-Ökosystem über Organisations- und Ländergrenzen hinweg und sorgst für klare Prioritäten, belastbare Pipeline und konsequente Umsetzung.</li> </ul> <p><strong>Was Du mitbringst</strong></p> <ul> <li>Du hast nachweislich <strong>Geschäft aufgebaut, transformiert oder skaliert</strong> und dabei nachhaltiges Wachstum in einem komplexen Enterprise-Software-, Technologie- oder Digitalisierungsumfeld erzielt.</li> </ul> <ul> <li>Du verfügst über fundierte <strong>Leadership- und Business-Development-Erfahrung auf Senior- oder Executive-Level</strong> und weißt, wie man in internationalen Matrixorganisationen Wirkung erzielt.</li> </ul> <ul> <li>Du verstehst die <strong>industrielle Wertschöpfung und die strategischen Herausforderungen produzierender Unternehmen</strong> und kannst Technologie mit konkreten Business-Prioritäten und Transformationsergebnissen verbinden.</li> </ul> <ul> <li>Du hast Erfahrung mit <strong>strategischen Großkunden und komplexen Enterprise-Geschäften</strong> und kannst belastbare Beziehungen zu Entscheidern auf Executive- und C-Level aufbauen und weiterentwickeln.</li> </ul> <ul> <li>Du denkst unternehmerisch und kommerziell: Du erkennst Marktpotenziale, setzt klare Prioritäten und übersetzt Kunden- und Marktverständnis in <strong>Wachstum, Marktanteil und langfristigen Customer Value</strong>.</li> </ul> <ul> <li>Du kannst unterschiedliche Funktionen, Länder und Partner auf gemeinsame Ziele ausrichten und komplexe Vorhaben von der strategischen Idee bis zur Umsetzung vorantreiben.</li> </ul> <ul> <li>Kenntnisse der <strong>Industrie- und Unternehmenslandschaft in Österreich und der Schweiz</strong> sowie Erfahrung mit relevanten Partner-Ökosystemen sind ein klarer Vorteil.</li> </ul> <ul> <li>Du kommunizierst souverän auf <strong>Deutsch und Englisch</strong> und bist bereit, regelmäßig bei unseren Kunden und Teams in Österreich und der Schweiz präsent zu sein.</li> </ul> <br /><br /> <p><strong>Bist du ein*e Ideengestalter*in? Dann werde jetzt Teil unseres Teams!</strong></p> <p>Wenn du erste Fragen mit unserem Recruiting Team klären möchtest, wende Dich gerne per Mail an: <a href=\"mailto:globaldiswcandidateexperience.ie@siemens.com\">globaldiswcandidateexperience.ie@siemens.com</a>. Aufgrund der Datenschutzbestimmungen (GDPR) können wir keine Lebensläufe per E-Mail annehmen. Bitte reiche Deine Bewerbung über unser Karriere-Portal ein.</p> <br /> <p>Ansprechperson dieser Stellenausschreibung ist Markus Kies.</p> <br /> <p>Du möchtest vor Deiner Bewerbung mehr über Siemens Digital Industries Software erfahren? <a href=\"https://www.sw.siemens.com/\">Mission / Vision und unser Software Portfolio</a> – oder besuche unsere <a href=\"https://www.plm.automation.siemens.com/global/de/\">Homepage</a>.</p> <br /> <p>Wir legen Wert auf Chancengleichheit für alle Menschen. Insbesondere möchten wir <a href=\"https://www.siemens.com/de/de/unternehmen/jobs/arbeiten-bei-siemens/inklusion.html\">Menschen mit Behinderung</a> ermutigen, sich zu bewerben.</p> <br /><br /> <strong>Pay Transparency</strong><br /> <p>Die Gesamtvergütung für diese Position liegt in der Schweiz im Bereich von CHF 217.400 bis CHF 380.200 und in Österreich im Bereich von €137.500 bis €261.200, wobei 40% davon aus einem jährlichen Anreizziel (100% Erreichung) bestehen. Die tatsächlich angebotene Vergütung basiert auf den jobspezifischen Fähigkeiten, der Erfahrung und der relevanten Ausbildung/Schulung des erfolgreichen Kandidaten. Siemens bietet Gesundheits- und Wellnessleistungen für Mitarbeiter an; Sie können auf die in Ihrem Land verfügbaren Leistungen über den folgenden Link zugreifen: <a href=\"https://jobs.sw.siemens.com/benefits/\">https://jobs.sw.siemens.com/benefits/</a></p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531204",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -10954,6 +11026,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532010",
     "postedAt": "2026-12-10T00:00:00.000Z",
     "firstSeenAt": "2026-12-11T06:27:07.936Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -11726,6 +11800,26 @@
     "source": "avature"
   },
   {
+    "id": "avature:siemens:532586",
+    "slug": "siemens-inbetriebsetzung-w-m-d-sicherheitstechnik-532586",
+    "company": "siemens",
+    "title": "Inbetriebsetzung (w/m/d) Sicherheitstechnik",
+    "locations": [
+      "Konstanz, Baden-Wuerttemberg, Germany",
+      "Radolfzell, Baden-Wuerttemberg, Germany",
+      "Singen, Baden-Wuerttemberg, Germany",
+      "Tuttlingen, Baden-Wuerttemberg, Germany"
+    ],
+    "remote": false,
+    "department": "Engineering",
+    "category": "engineering",
+    "descriptionHtml": "<p>Begeistert von nachhaltiger Technik mit Tiefgang.</p><p><br />Du hast Lust, weltweit bestehende Technologien in nachhaltige Zukunftstechnologien zu verwandeln? Dabei vertraust du auf deine eigenen Fähigkeiten und sorgfältige Arbeitsweise, kannst aber auch auf die Unterstützung eines regionalen Teams zurückgreifen. Komplexe Systeme? Große Projekte? Für dich kein Problem. Wir geben dir den Raum, eigenständige Entscheidungen zu treffen, welche Lösung für welchen Kunden die beste ist. Durch deine offene und empathische Art fällt es dir außerdem nicht schwer, mit anderen Kulturen und Mentalitäten zusammenzuarbeiten. Worauf wartest du noch? Lass uns gemeinsam die Zukunft gestalten. </p><p><strong>Was wir dir bieten: </strong></p><ul><li>Ein attraktives Vergütungspaket</li><li>Zugang zu Aktienplänen für Mitarbeitende</li><li>30 Tage Urlaub sowie vielfältige, flexible Arbeitszeitmodelle, die eine Auszeit für dich und deine Familie ermöglichen</li><li>Flexible Weiterbildungsmöglichkeiten sowohl für deine berufliche, als auch persönliche Entwicklung, die du auf deine Interessen abstimmen kannst</li><li>Barrierefreie Standorte</li></ul>Da jeder von uns 300.000 Mitarbeitenden andere Benefits als besonders wichtig empfindet und wir an dieser Stelle nicht unser ganzes Benefit-Portfolio auflisten können, findest du <a href=\"https://www.siemens.com/de/de/unternehmen/jobs/benefits-was-wir-bieten.html\">hier</a> weitere Informationen. <br />Die einzelnen Benefits unterliegen gesetzlichen, tarif-/vertraglichen oder betrieblichen Bedingungen. <br /><br />Als Inbetriebsetzer (w/m/d) sorgst du dafür, dass moderne Sicherheits- und Brandmeldeanlagen zuverlässig funktionieren, begleitest ihre Installation und Inbetriebnahme und unterstützt unsere Kunden mit deinem technischen Know-how.<br /><strong>Verändere die Welt von morgen: </strong><ul><li>Du installierst vor Ort Sicherheitsanlagen, insbesondere Brandmeldetechnik und nimmst diese frist- und fachgerecht in Betrieb.</li><li>Du führst Funktionsprüfungen der Geräte und Sicherheitssysteme unter Beachtung des vereinbarten vertraglichen Leistungsumfangs sowie einschlägiger Vorschriften durch.</li><li>Darüber hinaus steuerst du Inbetriebnahmen von IT-Komponenten und Anlagenteilen gemäß Leistungsverzeichnis und erstellst entsprechende Aufmaße.</li><li>Du überprüfst Material, Apparaturen und Betriebsmittel auf Vollständigkeit und meldest Abweichungen an die zuständigen Ansprechpartner.</li><li>Du führst servicebezogene Kundengespräche, übernimmst Abnahmen und berätst Kunden zu Service- und Erweiterungsmöglichkeiten im Bereich BMA.</li><li>Du unterstützt aktiv die Digitalisierung, insbesondere bei der Fernaufschaltung von Anlagen auf zentrale Management- und Remote-Service-Systeme.</li><li>Perspektivisch übernimmst du die Einarbeitung neuer Mitarbeitender in dieser Funktion. </li><li>Zu deinen zusätzlichen Aufgaben zählen Inspektion, Wartung und Betriebssicherheit der zugeordneten Gefahrenmeldesysteme mit Schwerpunkt Brandmeldetechnik.</li></ul><br /><strong>Diese Erfahrung bringst du mit:</strong><ul><li><strong>Ausbildung: </strong>Du verfügst über eine erfolgreich abgeschlossene Ausbildung im Bereich Elektrotechnik, Informationselektronik, Kommunikations- und Nachrichtentechnik oder eine vergleichbare Qualifikation.</li><li><strong>Erfahrungen und Kenntnisse:</strong></li><ul><li>Du bringst mehrjährige Berufserfahrung in der Inbetriebnahme, Montage und/oder Service von sicherheitstechnischen Anlagen mit, insbesondere Brandmeldeanlagen.</li><li>Fundierte Kenntnisse in der IT-Technik zeichnen dich aus – insbesondere in folgenden Bereichen:<ul><ul><ul><li>Netzwerktechnik (LAN/WAN)</li><li>Betriebssysteme (z. B. Windows-basierte Systeme)</li><li>Sicherer Umgang mit digitalen Endgeräten</li></ul></ul></ul></li></ul><li><strong>Arbeitsweise und </strong><strong>Sprachkenntnisse:</strong></li><ul><li>Darüber hinaus punktest du mit deiner zuverlässigen Arbeitsweise, einem kundenfreundlichen Auftreten, zukunftsorientierter Denkweise sowie mit sehr kooperativer Zusammenarbeit im Team.</li><li>Ein gültiger PKW-Führerschein und sehr gute Deutschkenntnisse runden dein Profil ab.</li><li>Du bringst die Bereitschaft zur Teilnahme an einer Rufbereitschaft mit.</li></ul></ul><br />Du bist viel mehr als deine Qualifikationen und wir glauben an das Potenzial jeder einzelnen Person. Wir freuen uns darauf, dich kennenzulernen!<br />Bei Siemens sind wir überzeugt: Wer sich wertgeschätzt und zugehörig fühlt, kann das eigene Potenzial voll entwickeln. Deshalb schaffen wir ein inklusives Arbeitsumfeld, in dem jede Person ein Gefühl der Zugehörigkeit erfährt und in dem individuelle Perspektiven und Erfahrungen geschätzt werden. Unser Engagement für Fairness und Respekt gilt für alle Bewerbenden. <br />Wir legen Wert auf <a href=\"https://www.siemens.com/de/de/unternehmen/jobs/arbeiten-bei-siemens/inklusion.html\">Chancengleichheit</a> und freuen uns über Bewerbungen von Menschen mit unterschiedlichen Hintergründen, ausdrücklich auch von Menschen mit Behinderung.<br /><br /><strong>Über uns </strong><br />Bist du bereit, in die Zukunft einzutauchen?<br />Im Bereich Smart Infrastructure Buildings bei Siemens geht es darum, Gebäude mit innovativen Lösungen intelligenter, sicherer und einfach besser zu machen. Hast du Lust, dabei zu sein? Nutze deine Chance, die Welt von morgen mitzugestalten.<br />Mehr Informationen zum Bereich und den Produkten findest du <a href=\"https://www.siemens.com/de-de/company/about/businesses/smart-infrastructure/\">hier</a>.<br /><a href=\"https://www.siemens.com/de/de/unternehmen/jobs.html\">www.siemens.de/karriere</a> – wenn du mehr Informationen zu Jobs &amp; Karriere bei Siemens erhalten möchtest. <a href=\"https://www.siemens.com/de-de/company/jobs/faq/\">FAQ</a> – wenn du eine Frage zum Thema Bewerbung bei Siemens hast.<br /><br /><br />\t#myabilityrcde \t<p> #rcde-ta</p> <p> #RC-DE_CM_REC_Campaign_Inbetriebsetzer</p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532586",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
     "id": "avature:siemens:532599",
     "slug": "siemens-werkstudent-in-transformation-and-change-m-w-d-532599",
     "company": "siemens",
@@ -11740,7 +11834,7 @@
     "postedAt": "2026-12-16T00:00:00.000Z",
     "firstSeenAt": "2026-12-18T06:19:35.026Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -11758,6 +11852,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532612",
     "postedAt": "2026-12-11T00:00:00.000Z",
     "firstSeenAt": "2026-12-12T06:24:19.831Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -11883,6 +11979,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532771",
     "postedAt": "2026-12-14T00:00:00.000Z",
     "firstSeenAt": "2026-12-14T06:35:58.174Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -12194,6 +12292,23 @@
     "source": "avature"
   },
   {
+    "id": "avature:siemens:532995",
+    "slug": "siemens-software-engineer-associate-532995",
+    "company": "siemens",
+    "title": "Software Engineer- Associate",
+    "locations": [
+      "Poznan, Wielkopolskie, Poland"
+    ],
+    "remote": false,
+    "department": "Research & Development",
+    "category": "engineering",
+    "descriptionHtml": "<p>Siemens EDA is a global technology leader in Electronic Design Automation software. Our software tools enable companies around the world to develop highly innovative electronic products faster and more cost-effectively. Our customers use our tools to push the boundaries of technology and physics to deliver better products in the increasingly complex world of chip, board, and system design.</p><p><strong>This is your Role!</strong></p><p>Tessent is looking for a highly motivated, creative, and energetic <strong>R&amp;D Engineer for Design-for-Test Software Products </strong>with a background in digital circuit design and verification to strengthen our software and hardware research and development team. You will be working in an international team with fellow software development engineers, as well as quality assurance, customer support, documentation, and product marketing engineers. Together we continuously strive to develop innovative products using the latest tools and technologies across different areas including Artificial Intelligence and Machine Learning. You will have the opportunity to contribute to projects that add significant new functionality and value to the products, and further improve your personal and professional skills and knowledge.</p><p><strong>Required experiences:</strong></p><ul>  <li>We      seek a graduate with BS/MS degree in Computer Science, Software      Engineering, Electrical Engineering, or another related technical field.</li>  <li>Required      work experience – Bachelors +2 years or a Master’s degree.</li>  <li>We      value a strong understanding of digital design and testing, as well as      proficiency in RTL languages (Verilog, System-Verilog, VHDL).</li>  <li><strong>Proficiency      in</strong> C/C++ languages, object-oriented programming, design patterns, and      data structures/algorithms is essential.</li>  <li>Expertise      in at least one scripting language (e.g. Tcl).</li>  <li>Strong      analytical and creative problem-solving skills.</li>  <li>User      experience in using source code management systems (such as GIT) is      needed.</li>  <li>Good      oral and written communication skills in English</li>  <li>Highly      developed communication skills, including the ability to present ideas and      share your knowledge with others.</li>  <li>Ability      to work independently without supervision.</li> </ul><p><strong>Additional experiences of advantage include:</strong></p><ul>  <li>Hands-on      experience in semiconductor design.</li>  <li>Knowledge      of Design-for-Test (DFT) technologies.</li>  <li>Knowledge      of EDA tools in some of these areas: HDL simulation, logic synthesis,      integrated circuit (IC) place and route, timing analysis (STA), logic      equivalence checking, CDC and RDC.</li> </ul><p><strong>We are Siemens:</strong></p><p>A collection of over 377,000 minds building the future one day at a time in over 200 countries. We're dedicated to equality, and we welcome applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit, and business need. Bring your curiosity and creativity and help us shape tomorrow!</p><p>We offer a comprehensive reward package which includes a competitive basic salary, bonus scheme, generous holiday allowance, pension, and private healthcare.</p><p><strong>Transform the everyday</strong></p><p><strong>Accelerate transformation</strong></p><p>#LI-EDA</p><p>#LI-Hybrid</p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532995",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
     "id": "avature:siemens:533000",
     "slug": "siemens-product-manager-fire-safety-detection-and-signaling-80-100-533000",
     "company": "siemens",
@@ -12409,6 +12524,8 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533130",
     "postedAt": "2026-12-17T00:00:00.000Z",
     "firstSeenAt": "2026-12-18T06:19:35.026Z",
+    "lastSeenAt": "2026-12-22T06:21:04.997Z",
+    "missedRuns": 1,
     "source": "avature"
   },
   {
@@ -12527,6 +12644,29 @@
     "source": "avature"
   },
   {
+    "id": "avature:siemens:533260",
+    "slug": "siemens-sales-account-executive-hvac-mechanical-services-533260",
+    "company": "siemens",
+    "title": "Sales Account Executive - HVAC Mechanical Services",
+    "locations": [
+      "Seattle, Washington, United States of America"
+    ],
+    "remote": false,
+    "department": "Sales",
+    "category": "sales",
+    "salary": {
+      "currency": "USD",
+      "min": 51000,
+      "max": 132000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p><strong>Position Location:</strong> This role supports our Bellevue, WA branch location, which serves customers throughout the greater Seattle, WA area.</p><p>Here at Siemens, we take pride in enabling sustainable progress through technology. We do this through empowering customers by combining the real and digital worlds. We're improving how we live, work, and move today and for the next generation! We know that the only way a business thrives is if our people are thriving. That’s why we always put our people first. Our global, diverse team would be happy to support you and challenge you to grow in new ways. Who knows where our shared journey will take you?</p><p>Our Smart Buildings help to create efficient, safe, adaptable, and responsible environments. Our aim isn’t just about improving buildings; it’s about creating perfect places that improve people’s lives. <strong>Transform the everyday with us!</strong></p><p>The <strong>Mechanical Service Senior Sales Executive</strong> grows Siemens market share by developing new customers and expanding mechanical services within existing Siemens accounts. You will deliver smart mechanical services that help customers reduce operating costs, improve uptime, and provide a comfortable and healthy indoor environment. This is an active outside sales role built on consistent cold calling, outbound prospecting, and collaboration with Siemens sales colleagues. It does not rely on incoming opportunities, existing mechanical customers, or bid invitations. You will achieve booking and profit goals by understanding customer business and facility needs, developing service and maintenance agreements, system improvements, and mechanical projects, and advancing opportunities from initial contact through customer decision. Our Senior Sales Executives are the face of Siemens, and your expertise and regular customer interaction will help customers save energy and money while creating a more sustainable future.</p><p><em><strong>This position can be an entry-level, mid-level, or senior-level role depending on directly related experience.</strong></em></p><h2><p><strong>As a</strong> <strong>Mechanical Services Senior Sales Executive, you will:</strong></p><ul><li>Achieve new order/booking and profit goals based on your assigned quota.</li><li>Build and maintain a qualified pipeline through consistent outbound activity, disciplined follow-up, and accurate CRM records. Forecast expected order intake and deliver on forecasted results consistently.</li><li>Develop a comprehensive understanding of the marketplace, competitor offerings, customers, and decision influencers across the region, segments, and verticals within the region. Keep current on mechanical market business and product trends.</li><li>Develop territory, vertical-market, and account plans that identify prospective commercial, industrial, and institutional customers and mechanical growth opportunities within existing Siemens accounts. Engage customers before projects are defined or RFPs are issued, helping shape solutions around their business needs.</li><li>Act as a consultant across the customer’s organization. Ask thoughtful questions, understand facility operations and business priorities, engage operational and financial decision-makers, and recommend mechanical services that improve reliability, cost, performance, and long-term planning.</li><li>Attend industry-specific networking events; actively participate in professional organizations such as ASHRAE, AEE or USGBC to build a network of contacts and to represent Siemens in the market.</li><li>Consult with the customer and determine budgeting and investment requirements.</li><li>Position Siemens as an industry leader among service providers, leveraging Siemens world-class digital service delivery as a key differentiator.</li><li>Collaborate with Siemens technical and operational teammates to develop service and maintenance agreements, system improvements, and mechanical projects. Bring the right expertise into customer conversations and coordinate a clear handoff to operations to support excellent customer outcomes.</li><li>Work with your internal sales support to enable you to spend more time with your customers.</li><li>Collaborate with sales estimators to prepare cost estimates and customer bid packages.</li><li>Partner with Siemens sales colleagues across other business teams to sell mechanical services to existing Siemens customers. Jointly prioritize accounts, share customer insights, coordinate introductions and joint customer meetings, and develop complementary opportunities while respecting established account relationships.</li><li>Set pricing based on identified value of the services offered to the customer.</li><li>Work with operations, finance, legal and other inside and outside resources to obtain the sale.</li><li>Actively participate in sales department meetings, workshops, and seminars to stay knowledgeable on current market, business, and product trends.</li><li>Expected to spend minimum 50% of time in customer-facing activities, performed in person and on customer site.</li><li>Proactively win new customers through cold calling, targeted email, digital research, networking, referrals, and in-person prospecting. Secure discovery meetings, remain professionally persistent through rejection and varying sales cycles, and continue growing customer relationships after the initial sale through additional mechanical services and Siemens capabilities.</li><li>Travel overnight ~10% for training and business development as required based on your assigned territory.</li></ul></h2><p><strong>You will make an impact with these qualifications:</strong></p><p><em>Basic Qualifications:</em></p><ul><li><strong>Entry-level:</strong> Experience in technical sales or a Bachelor's in Mechanical Engineering (or similar)</li><li><strong>Mid-level: </strong>3+ years of experience in the <strong>commercial HVAC or mechanical services industry</strong> in sales, business development, service operations, project management, or other customer-facing roles</li><li><strong>Senior-level:</strong> 8+ years of sales experience in the <strong>commercial HVAC or mechanical services industry</strong></li><li>Knowledge of commercial HVAC/mechanical systems such as chillers, boilers, air handlers, pumps, VFDs, and exhaust systems</li><li>Ability to explain HVAC service solutions, scope, and value proposition to customer stakeholders</li><li>Ability to initiate cold calls and new customer conversations, with the self-direction, resilience, curiosity, and discipline to sustain prospecting activity, manage follow-up, and remain accountable for pipeline development and sales results</li><li>Strong organizational, presentation, and negotiation skills</li><li>High school diploma or state-recognized GED</li><li>Must be 21 years of age and possess a valid driver’s license with limited violations; must meet eligibility requirements to participate in Siemens’ fleet vehicle program</li><li>Legally authorized to work in the United States on a continual and permanent basis without company sponsorship</li></ul><p><em>Preferred Qualifications:</em></p><ul><li>Associate or Bachelor’s Degree in Mechanical Engineering</li><li>Experience supporting or selling commercial HVAC mechanical services, including preventive maintenance/service agreements, repairs, upgrades, retrofits, or replacement projects</li><li>Experience installing and servicing commercial mechanical or HVAC equipment</li><li>Experience prospecting for and developing new business opportunities in a service or project-based commercial environment</li><li>Ability to read/understand design and construction documents</li><li>Knowledge of and strong networking relationships within the local building market such as building owners, maintenance contractors, and mechanical industry subcontractors</li><li>Experience in the life sciences, healthcare, education, data center, commercial office, and government facility vertical markets</li><li>Proficiency with Salesforce CRM</li></ul><p><strong>Ready to create your own journey? </strong>Join us today!</p><p><strong>About Siemens</strong> </p><p>We are a global technology company focused on industry, infrastructure, transport, and healthcare. From more resource-efficient factories, resilient supply chains, and smarter buildings and grids, to sustainable transportation as well as advanced healthcare, we create technology with purpose adding real value for customers.   </p><p><strong>Our Commitment to Equity and Inclusion in our Diverse Global Workforce</strong></p><p>We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us. #LI-SW1 #SIB2026LI</p><p><strong>You’ll Benefit From</strong></p><p>Siemens offers a variety of health and wellness benefits to our employees. Details regarding our benefits can be found here: <a href=\"https://www.benefitsquickstart.com/siemens/index.html\">https://www.benefitsquickstart.com/siemens/index.html</a></p><p>The pay range for this position is $51,000 - $132,000 annually plus an uncapped sales incentive structure. The actual wage offered may be lower or higher depending on budget and candidate experience, knowledge, skills, qualifications, and premium geographic location.</p>\n\n                                                                                    \n                                    \n                                                                                                                                                                    \n                                    \n                                        \n                                        \n                                                                                            <p><strong>Equal Employment Opportunity Statement</strong><br />Siemens is an Equal Opportunity Employer encouraging inclusion in the workplace. All qualified applicants will receive consideration for employment without regard to their race, color, creed, religion, national origin, citizenship status, ancestry, sex, age, physical or mental disability unrelated to ability, marital status, family responsibilities, pregnancy, genetic information, sexual orientation, gender expression, gender identity, transgender, sex stereotyping, order of protection status, protected veteran or military status, or an unfavorable discharge from military service, and other categories protected by federal, state or local law. <br />\n</p><p><br /><strong>EEO is the Law</strong><br />Applicants and employees are protected from discrimination on the basis of race, color, religion, sex, national origin, or any characteristic protected by Federal or other applicable law. </p><br /><p>\n<strong>Reasonable Accommodations</strong><br />If you require a reasonable accommodation in completing a job application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please fill out the accommodations form by clicking on this link <a href=\"https://www.siemens.com/us/en/company/jobs/search-careers/accommodation-for-disability.html\">Accommodation\nfor disability form</a>. If you’re unable to complete the form, you can reach out to our AskHR team for support at 1-866-743-6367. Please note our AskHR representatives do not have visibility of application or interview status.</p><br /><p>\n<strong>Pay Transparency</strong><br />Siemens follows Pay Transparency laws. <br /><br /></p><p><strong>Application Deadline </strong><br />This role will be posted for a minimum of five (5) days from the original posting date. The posting timeline may change based on applicant volume to ensure we attract and consider a strong and representative candidate pool.</p><p><br />\n<strong>California Privacy Notice</strong><br />\nCalifornia residents have the right to receive additional notices about their\npersonal information. To learn more, click <a href=\"https://new.siemens.com/us/en/general/legal/us-internet-privacy-notice-state-rights.html\">here</a>.</p><strong>Criminal History</strong><br />\nQualified applications with arrest or conviction records will be considered for\nemployment in accordance with applicable local and state laws.<br /><br />",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533260",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
     "id": "avature:siemens:533268",
     "slug": "siemens-application-engineer-protection-and-automation-proposals-533268",
     "company": "siemens",
@@ -12588,6 +12728,23 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533282",
     "postedAt": "2026-12-21T00:00:00.000Z",
     "firstSeenAt": "2026-12-22T06:21:04.997Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:533310",
+    "slug": "siemens-elektrotechnik-ingenieur-w-m-d-fur-inbetriebnahmen-in-der-energieversorgung-533310",
+    "company": "siemens",
+    "title": "Elektrotechnik Ingenieur (w/m/d) für Inbetriebnahmen in der Energieversorgung",
+    "locations": [
+      "Munich, - Germany"
+    ],
+    "remote": false,
+    "department": "Engineering",
+    "category": "engineering",
+    "descriptionHtml": "<p><strong>Wissen für die Welt von morgen.</strong></p><p>Wie werden eigentlich Windenergieanlagen und Solarparks an das Stromnetz angebunden? Und wie wird der erneuerbare Strom zu den Verbrauchern transportiert? Welchen Einfluss haben Elektroautos, Wärmepumpen, Elektrolyse und energieintensive Industrien auf das Netz? Und wie wird das Ganze intelligent gesteuert? </p><p>Die Business Unit Electrification &amp; Automation bietet SF6 freie / umweltfreundliche Energieverteilungssysteme und -lösungen für ein zuverlässiges und digitales Stromverteilnetz in Deutschland. Dazu gehört ein digitales, innovatives und intelligentes Portfolio mit Produkten für u.a. Schutztechnik, Stationsautomatisierung, Fernwirktechnik und IoT-Lösungen.</p><p>Wenn Du motiviert und engagiert bist diese Energiewende mitzugestalten und neue Wege in eine nachhaltige Zukunft mit uns gehen willst, bewirb dich bei uns!</p><br /><p><strong>Was wir dir bieten. </strong></p><ul><li>Ein attraktives Vergütungspaket</li><li>Zugang zu Aktienplänen für Mitarbeitende</li><li>30 Tage Urlaub sowie vielfältige, flexible Arbeitszeitmodelle, die eine Auszeit für dich und deine Familie ermöglichen</li><li>Flexible Weiterbildungsmöglichkeiten sowohl für deine berufliche, als auch persönliche Entwicklung, die du auf deine Interessen abstimmen kannst</li><li>Barrierefreie Standorte</li></ul>Da jeder von uns 300.000 Mitarbeitenden andere Benefits als besonders wichtig empfindet und wir an dieser Stelle nicht unser ganzes Benefit-Portfolio auflisten können, findest du <a href=\"https://www.siemens.com/de/de/unternehmen/jobs/benefits-was-wir-bieten.html\">hier</a> weitere Informationen. <br />Die einzelnen Benefits unterliegen gesetzlichen, tarif-/vertraglichen oder betrieblichen Bedingungen. <br /><br /><strong>Verändere die Welt von morgen.</strong><ul><li>Unsere Schutz- und Leittechnikexpertinnen und -experten unterstützen unsere Kunden aus der Ferne und auch vor Ort. Dafür suchen wir motivierte Persönlichkeiten.</li><li>Deine Aufgaben tragen zu einem wesentlichen Teil dazu bei die Versorgungssicherheit des Stromnetzes sicherzustellen und die Energiewende zu beschleunigen.</li><li>Du arbeitest in Umspann- und Schaltanlagen, um diese auf den neuesten Stand der Technik zu bringen. Cyber-Security-Anforderungen beherrschst Du bereits.</li><li>Du nimmst Verteilstationen zur Versorgung der Ladeinfrastruktur für Elektromobilität in Betrieb.</li><li>Du erstellst Visualisierungssysteme, prüfst die Sekundär- und Primärtechnik von der Niederspannung bis zur Höchstspannung, planst, parametrierst und prüfst Schutz-, Steuerungs- und Regelungstechnik und nimmst diese in Industrie- und Energieversorgungsnetzen in Betrieb.</li><li>Du begleitest deine Kunden während der Projektphase und unterstützt unsere Projektleitung mit deinem Fachwissen. Die Projektierung und Parametrierung führst Du gemäß des Projektumfangs durch und übergibst die Anlage nach erfolgreicher Inbetriebnahme an Deine Kunden.</li><li>Du kennst alle genannten Aufgaben bereits aus der Praxis und bringst das nötige Fachwissen mit</li></ul><strong>Dein Profil für \"Zukunft möglich machen\".</strong><ul><li><strong>Ausbildung: </strong>Du verfügst über ein abgeschlossenes Studium der Elektrotechnik, eine abgeschlossene Ausbildung zum staatlich geprüften Elektrotechniker (m/w/d) oder einem gleichwertigen Abschluss und hast mehrjährige Berufserfahrung in der Inbetriebnahme von Schutz- und Leittechnik.</li><li><strong>Erfahrungen und Kenntnisse:</strong></li><ul><li>Du beherrschst IT-Systeme und gängige Office-Tools sicher und eigenständig.</li><li>Du besitzt ausgeprägte Analysefähigkeiten für die Störungssuche und Problemlösung.</li><li>Du hast nachweislich Erfahrung in Planung, Parametrierung und Inbetriebnahme von Schutz-, Stationsautomatisierungs- und Fernwirktechnik und kannst Projekte ohne Anleitung selbstständig durchführen.</li></ul><li><strong>Arbeitsweise: </strong>Deine Kommunikationsfähigkeit, dein Kundenfokus, dein Selbstmanagement und deine offene Art ermöglichen es dir, sowohl allein als auch im Team zu arbeiten.</li><li><strong>Reisebereitschaft/Führerschein/Sprachkenntnisse: </strong>Du bringst uneingeschränkte Reisebereitschaft, einen Führerschein der Klasse B, sowie verhandlungssichere Deutschkenntnisse und gute Englischkenntnisse mit. </li></ul>Du bist viel mehr als deine Qualifikationen und wir glauben an das Potenzial jeder einzelnen Person. Wir freuen uns darauf, dich kennenzulernen!<br />Bei Siemens sind wir überzeugt: Wer sich wertgeschätzt und zugehörig fühlt, kann das eigene Potenzial voll entwickeln. Deshalb schaffen wir ein inklusives Arbeitsumfeld, in dem jede Person ein Gefühl der Zugehörigkeit erfährt und in dem individuelle Perspektiven und Erfahrungen geschätzt werden. Unser Engagement für Fairness und Respekt gilt für alle Bewerbenden. <br />Wir legen Wert auf <a href=\"https://www.siemens.com/de/de/unternehmen/jobs/arbeiten-bei-siemens/inklusion.html\">Chancengleichheit</a> und freuen uns über Bewerbungen von Menschen mit unterschiedlichen Hintergründen, ausdrücklich auch von Menschen mit Behinderung. <br /><br /><strong>Über uns. </strong><br />Bei Smart Infrastructure Electrification &amp; Automation ist es unsere Mission, innovative und nachhaltige Lösungen zu entwickeln, die sowohl Energieeinsparungen ermöglichen als auch den CO2-Fußabdruck von Gebäuden, Infrastrukturen und der Industrie reduzieren. Wir gestalten den Übergang zu einem nachhaltigen Energiesystem und stellen gleichzeitig eine zuverlässige und erschwingliche Energieversorgung sicher. Deshalb setzen wir alles daran, eine grünere Zukunft zu gestalten und unsere Lebens- und Arbeitsweise zu transformieren.<br /><a href=\"https://www.siemens.com/de/de/unternehmen/jobs.html\">www.siemens.de/karriere</a> – wenn du mehr Informationen zu Jobs &amp; Karriere bei Siemens erhalten möchtest. <br /><a href=\"https://www.siemens.com/de-de/company/jobs/faq/\">FAQ</a> – wenn du eine Frage zum Thema Bewerbung bei Siemens hast.<br /><br /> \t#myabilityrcde \t<p> #rcde-ta</p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533310",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -12777,6 +12934,23 @@
     "source": "avature"
   },
   {
+    "id": "avature:siemens:533479",
+    "slug": "siemens-interlocking-ai-engineer-533479",
+    "company": "siemens",
+    "title": "Interlocking AI Engineer",
+    "locations": [
+      "Bangalore, Karnataka, India"
+    ],
+    "remote": false,
+    "department": "Engineering",
+    "category": "engineering",
+    "descriptionHtml": "<p><strong>Hello Visionary!</strong></p><p>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make an outstanding addition to our vibrant team. Siemens Mobility is an independent run company of Siemens AG. Its core business includes rail vehicles, rail automation and electrification solutions, turnkey systems, intelligent road traffic technology and related services. In Mobility, we help our customers meet the need for hard-working mobility solutions. We’re making the lives of people who travel easier and more enjoyable while constantly developing new, intelligent mobility solutions!</p><p><strong>We are looking for Interlocking AI Engineer</strong></p><p>We are seeking a highly motivated and innovative Engineer to work on AI-driven solutions for special projects in the railway domain. The role requires strong expertise in Indian Railways signalling systems, hands-on experience with Electronic Interlocking (EI), and the ability to apply AI/ML techniques to improve operational efficiency, safety, and system intelligence.</p><p><strong>You’ll make a difference by</strong></p><ul><li>Develop and implement AI-based solutions for railway signaling and control systems.</li><li>Work on special projects involving predictive maintenance, anomaly detection, and operational optimization.</li><li>Analyze signaling data (track circuits, point machines, signals, interlocking logic) to derive actionable insights.</li><li>Collaborate with system engineering teams to integrate AI models into existing signaling infrastructure.</li><li>Design and validate algorithms for safety-critical railway applications.</li><li>Support testing, commissioning, and validation of Electronic Interlocking systems.</li><li>Prepare technical documentation, design reports, and performance analysis.</li><li>Ensure compliance with Indian Railways standards and safety requirements.</li></ul><p><strong>Desired Skills:</strong></p><ul><li>Bachelor’s or master’s degree in Electronics, Electrical, Computer Science, or related field.</li><li>3–8 years of experience in railway signaling projects.</li><li>Strong understanding of Indian Railways signaling concepts, including Interlocking principles, Route setting logic, Track circuits and point detection</li><li>Hands-on experience with Electronic Interlocking (EI) systems.</li><li>Knowledge of signaling standards, safety protocols, and fail-safe design principles.</li><li>Experience in AI/ML frameworks (Python, TensorFlow, PyTorch, etc.).</li><li>Strong programming skills in Python and/or C/C++.</li><li>Experience in data analysis, model development, and deployment.</li><li>Familiarity with Predictive analytics, Computer vision or anomaly detection (preferred) and Edge computing or embedded systems (added advantage)</li><li>Experience working on Indian Railways or metro signaling projects.</li><li>Exposure to digital twins, IoT-based monitoring, or smart rail solutions.</li><li>Experience with system integration and testing in safety-critical environments.</li><li>Problem-solving mindset with innovation focus</li><li>Strong analytical and debugging skills</li><li>Ability to work on cross-functional and special projects</li><li>Good communication and documentation skills</li><li>Understanding of safety-critical system development</li></ul><p><strong>Join us and be yourself!</strong></p><p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p><p><strong>Make your mark in our exciting world at Siemens.</strong></p><p>This role is based in Bangalore. You might be required to visit other locations within India and outside. In return, you'll get the chance to work with teams impacting - and the shape of things to come. We're Siemens. A collection of over 379,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we encourage applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit and business need. Bring your curiosity and creativity and help us shape tomorrow.</p><p>Find out more about mobility at: https://new.siemens.com/global/en/products/mobility.html and about Siemens careers at: www.siemens.com/careers.</p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533479",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
     "id": "avature:siemens:533484",
     "slug": "siemens-sr-engineer-plant-maintenance-services-533484",
     "company": "siemens",
@@ -12919,7 +13093,7 @@
     "postedAt": "2026-12-18T00:00:00.000Z",
     "firstSeenAt": "2026-12-19T06:17:39.960Z",
     "lastSeenAt": "2026-12-21T06:27:25.539Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   },
   {
@@ -13065,6 +13239,132 @@
     "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533743",
     "postedAt": "2026-12-02T00:00:00.000Z",
     "firstSeenAt": "2026-12-22T06:21:04.997Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:533758",
+    "slug": "siemens-chef-de-secteur-client-maintenance-et-service-des-systemes-de-securite-incendie-533758",
+    "company": "siemens",
+    "title": "Chef de Secteur Client – Maintenance et Service des Systèmes de Sécurité Incendie et Sureté f/h",
+    "locations": [
+      "Rouen, Normandie, France"
+    ],
+    "remote": false,
+    "department": "Customer Services",
+    "descriptionHtml": "<p><em>En combinant les mondes réel et numérique, Siemens Smart Infrastructure révolutionne les bâtiments, l’électrification et les réseaux intelligents. Notre technologie permet de créer des infrastructures plus performantes, résilientes et durables qui répondent aux défis de l’urbanisation et de la transition énergétique.</em></p> <p>En rejoignant nos équipes à Rouen, vous participez à des projets innovants qui transforment concrètement les infrastructures de demain. Vous êtes un pilier essentiel de la relation client, garantissant l’excellence opérationnelle et la satisfaction pour nos solutions de sécurité et de sûreté. Vous pilotez une équipe de techniciens et de chargés de contrats, tout en assurant la performance économique de votre portefeuille.</p> <p><strong>Vos missions principales</strong></p> <ul> <li>Manager et animer une équipe Services composée de techniciens et de chargés de contrats, en favorisant leur développement et leur engagement.</li> <li>Assurer la mise en œuvre et la bonne exécution des prestations de maintenance de votre portefeuille clients, dans le respect strict des engagements contractuels et des normes QHSE.</li> <li>Garantir l’application rigoureuse du devoir de conseil par votre équipe, en veillant à la pertinence et à la qualité des recommandations client.</li> <li>Prendre la responsabilité du chiffre d’affaires, de la rentabilité et de la facturation de votre portefeuille d’affaires, en optimisant les performances économiques.</li> <li>Être garant de la bonne application des processus internes et du suivi des indicateurs de performance opérationnelle, pour une efficacité maximale.</li> <li>Développer une relation de confiance et de partenariat durable avec les clients de votre secteur (Seine Maritime et Eure), en étant leur interlocuteur technique privilégié.</li> </ul> <p>Ce poste ouvert en CDI est rattaché à l’agence de Petit-Couronne (76).</p> <p><strong>Le profil que nous recherchons</strong></p> <p>Vous êtes titulaire d’une formation supérieure en électrotechnique et justifiez d’une expérience réussie dans l’animation d’équipe technique, la gestion de portefeuille de contrats clients ou le suivi d’affaires.</p> <p>Vous possédez des compétences solides en courants faibles, spécifiquement dans les domaines de la sécurité, de la sûreté, de l’automatisation des bâtiments, de la gestion technique des bâtiments ou de l’hypervision. Une connaissance en cybersécurité et en digitalisation serait un atout apprécié.</p> <p>Votre sens relationnel développé et votre dimension commerciale vous permettent d’animer efficacement vos équipes et de répondre aux besoins et à la satisfaction de nos clients.</p>   <p><strong>Bénéficiez d’avantages qui font la différence :</strong></p> <ul> <li>Une carrière sans frontières : Développez votre potentiel au sein d’un groupe international présent dans plus de 200 pays. Profitez d’opportunités de mobilité internationale et d’un environnement multiculturel stimulant.</li> <li>Développement et engagement durable : Nous investissons dans votre évolution professionnelle grâce à une formation continue personnalisée, tout en œuvrant ensemble pour un avenir plus responsable.</li> <li>Un équilibre vie pro/perso : Bénéficiez d’une organisation flexible avec télétravail partiel, horaires adaptables et nombreux RTT, pour une meilleure qualité de vie.</li> <li>Un package attractif et complet : Profitez d’une rémunération compétitive, complétée par un système d’intéressement, une mutuelle avantageuse, et de nombreux avantages sociaux via notre CSE dynamique.<br /> </li> </ul> <p>L’aventure vous attend ! Postulez maintenant !</p> <p>Nous valorisons la diversité des parcours, des identités et des talents comme moteur d’innovation et de performance. Nous nous engageons à offrir à chacun des opportunités équitables et un accès juste au développement professionnel, en supprimant toute barrière, quels que soient l’origine, le genre, l’âge ou la situation de handicap.<br /> Pour les candidats en situation de handicap, nous adaptons notre processus de recrutement. Pour un accompagnement personnalisé lors de votre candidature, contactez notre référent Mission Handicap : diversite.fr@siemens.com</p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533758",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:533826",
+    "slug": "siemens-building-automation-systems-specialist-533826",
+    "company": "siemens",
+    "title": "Building Automation Systems Specialist",
+    "locations": [
+      "Charlotte, North Carolina, United States of America"
+    ],
+    "remote": false,
+    "department": "Engineering",
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 50670,
+      "max": 86864,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p><strong>Position Location:</strong> This role supports our Charlotte, NC branch location, which serves customers throughout the greater Charlotte, NC area.</p> <p>Here at Siemens, we take pride in enabling sustainable progress through technology. We do this through empowering customers by combining the real and digital worlds. We are improving how we live, work, and move today and for the next generation! We know that the only way a business thrives is if our people are thriving. That’s why we always put our people first. Our global, diverse team would be happy to support you and challenge you to grow in new ways. Who knows where our shared journey will take you?</p> <p>Our Smart Buildings help to create efficient, safe, adaptable, and responsible environments. Our aim isn’t just about improving buildings; it’s about creating perfect places that improve people’s lives.  </p> <p><strong>Transform the everyday with us!</strong></p> <p>Our <strong>Systems Specialists </strong>participate in the installation, startup, and commissioning of building automation system equipment that has been newly installed and supports the verification of the system database and programming, ensuring consistency with the scope of work and sequence of operations. Our Systems Specialists are the face of Siemens, and your expertise and regular interaction with the customer will help them save energy and money, as well as create a more sustainable future for our environment.   </p>  <p><strong>As a Systems Specialist, you will:</strong>  </p><ul><li> Commission new distributed digital control systems on construction sites within planned timelines. Documents commissioning details; communicates deficiencies and progress</li> <li> Plan work with Lead Technician, and Team Leader</li><li> Network technologies: Assists with data back-up from data servers and the creation of automated back-up procedures. Supports troubleshooting and resolution of inconsistencies in the functions or sequence of operations. Assists with the set-up and configuration of PC workstations and user interfaces</li><li> Support the confirmation of proper network performance</li><li> Operational testing, verification, and acceptance: Runs routine reports to review system operation. Participates in final inspection and testing. Supports customer acceptance. Assists with customer training on system operations</li><li> Complete and submit routine written reports. Provides plans and control system documents to engineering for as-built drawings</li><li> Project site communication and coordination: May support others in the scheduling of trade contractors to coordinate startup services. Submits accurate time and expense reports</li><li> Work overtime when needed (Compressed schedule performance can be a factor and will require extended hours to meet commitments)</li><li> Work rotational on-call and/or minimal overnight travel</li><li> Adhere to local, corporate, and OSHA safety policies and procedures. Ability to work in a team environment providing dedicated support to our customers</li></ul>          <p><strong>You will make an impact with these qualifications: </strong> </p> <p><em>Basic Qualifications: </em></p><ul><li> 1+ years of experience installing and servicing electronic control or HVAC equipment </li> <li> Electro-mechanical experience (either in a previous role or through education) and user PC/software skill </li><li> On-the-job experience reading, understanding, and interpreting design and construction documents </li><li> Ability and willingness to work in a variety of circumstances including climbing ladders, scaffolds, and high lift equipment, working in ducts, crawl spaces, roofs, basements, above ceilings, and in various conditions</li><li> Must be able and willing to use hand tools, laptop, email, smartphone, and tablet as well as carrying and moving equipment and tools weighing up to 75 pounds unassisted</li><li> Experience with Microsoft Office (Word, Excel, and Outlook) </li><li> Ability and willingness to work overtime as needed</li><li> Must be 18 years of age and possess a valid driver's license with limited violations; must meet eligibility requirements to participate in Siemens' fleet vehicle program</li><li> Legally authorized to work in the United States on a continual and permanent basis without company sponsorship</li></ul>         <p><em>Preferred Qualifications:</em></p> <ul> <li>High school diploma or state-recognized GED; Associate or Bachelor’s degree in electronics, mechanical engineering, or related </li> </ul> <p>#LI-AK1 #VeteranCareers #TransitioningServiceMember #MilitarySpouse</p> <p><strong>Ready to create your own journey?</strong> Join us today!</p> <p><strong>About Siemens</strong></p> <p>We are a global technology company focused on industry, infrastructure, transport, and healthcare. From more resource-efficient factories, resilient supply chains, and smarter buildings and grids, to sustainable transportation as well as advanced healthcare, we create technology with purpose adding real value for customers.  </p> <p><strong>Our Commitment to Equity and Inclusion in our Diverse Global Workforce</strong></p> <p>We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us.</p> <p><strong>Curious to see what a Building Automation Specialist does every day?</strong></p><br /><br /><br /><strong>You’ll Benefit From</strong><p>Siemens offers a variety of health and wellness benefits to our employees. Details regarding our benefits can be found here: <a href=\"https://www.benefitsquickstart.com/siemens/index.html\">https://www.benefitsquickstart.com/siemens/index.html</a></p><p>The pay range for this position is $50,670 - $86,864 annually. The actual wage offered may be lower or higher depending on budget and candidate experience, knowledge, skills, qualifications, and premium geographic location.</p><br />\n\n                                                                                    \n                                    \n                                                                                                                                                                    \n                                    \n                                        \n                                        \n                                                                                            <p><strong>Equal Employment Opportunity Statement</strong><br />Siemens is an Equal Opportunity Employer encouraging inclusion in the workplace. All qualified applicants will receive consideration for employment without regard to their race, color, creed, religion, national origin, citizenship status, ancestry, sex, age, physical or mental disability unrelated to ability, marital status, family responsibilities, pregnancy, genetic information, sexual orientation, gender expression, gender identity, transgender, sex stereotyping, order of protection status, protected veteran or military status, or an unfavorable discharge from military service, and other categories protected by federal, state or local law. <br />\n</p><p><br /><strong>EEO is the Law</strong><br />Applicants and employees are protected from discrimination on the basis of race, color, religion, sex, national origin, or any characteristic protected by Federal or other applicable law. </p><br /><p>\n<strong>Reasonable Accommodations</strong><br />If you require a reasonable accommodation in completing a job application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please fill out the accommodations form by clicking on this link <a href=\"https://www.siemens.com/us/en/company/jobs/search-careers/accommodation-for-disability.html\">Accommodation\nfor disability form</a>. If you’re unable to complete the form, you can reach out to our AskHR team for support at 1-866-743-6367. Please note our AskHR representatives do not have visibility of application or interview status.</p><br /><p>\n<strong>Pay Transparency</strong><br />Siemens follows Pay Transparency laws. <br /><br /></p><p><strong>Application Deadline </strong><br />This role will be posted for a minimum of five (5) days from the original posting date. The posting timeline may change based on applicant volume to ensure we attract and consider a strong and representative candidate pool.</p><p><br />\n<strong>California Privacy Notice</strong><br />\nCalifornia residents have the right to receive additional notices about their\npersonal information. To learn more, click <a href=\"https://new.siemens.com/us/en/general/legal/us-internet-privacy-notice-state-rights.html\">here</a>.</p><strong>Criminal History</strong><br />\nQualified applications with arrest or conviction records will be considered for\nemployment in accordance with applicable local and state laws.<br /><br />",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533826",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:533844",
+    "slug": "siemens-inside-sales-manager-533844",
+    "company": "siemens",
+    "title": "Inside Sales Manager",
+    "locations": [
+      "Alpharetta, Georgia, United States of America",
+      "Atlanta, Georgia, United States of America",
+      "Peachtree Corners, Georgia, United States of America"
+    ],
+    "remote": false,
+    "department": "Sales",
+    "category": "sales",
+    "descriptionHtml": "<p><strong>Inside Sales Manager</strong></p> <p>Here at Siemens, we take pride in enabling sustainable progress through technology. We do this through empowering customers by combining the real and digital worlds, thereby improving how we live, work, and move today and for the next generation! We know that the only way a business thrives is if our people are thriving. That’s why we always put our people first. Our global, diverse team would be happy to support you and challenge you to grow in new ways. Who knows where our shared journey will take you?</p> <p><strong>Transform the everyday with us!</strong></p> <p><strong>We are looking for an Inside Sales Manager. This position will be based at Alpharetta, GA with 3 days per week in office.</strong></p> <p>As an Inside Sales Manager dedicated to Siemens Digital Industries, you ensure our Inside Sales Account Managers work closely with our B2B customers to provide innovative and environmentally friendly solutions through our digital channels. You guide your team to drive overall customer happiness and are responsible to achieve annual sales growth aspirations.</p> <p><strong>You’ll make an impact by:</strong></p> <ol> <li><strong>Lead with Growth Mindset &amp; Team Management</strong></li> <ul> <li>Leads Inside sales team in the hub ensuring alignment with regional and global sales strategies</li> <li>Provides direction, coaching, and performance management to teams.</li> <li>Oversees and manages recruitment, sales workforce and succession planning, ensuring an efficient team structure and the right skills, sales capabilities, expertise, and leadership pipeline aligned with business needs</li> <li>Oversees and drive team activity to support the adoption and implementation of established best practice processes and procedures for creating winning Sales teams</li> </ul> </ol> <ol> <li><strong>Sales Strategy &amp; Execution</strong></li> <ul> <li>Develops and implements a multi-year sales strategy</li> <li>Defines business plans broken down ensuring that sales teams are effectively positioned for success.</li> <li>Aligns inside sales teams and business functions with strategy and G2M approach</li> <li>Monitors and adjusts sales strategy based on market trends, customer insights, and competitive positioning</li> <li>Ensures the adoption of digital tools, CRM systems, and sales automation technologies</li> </ul> </ol> <ol> <li><strong>Business &amp; Financial Management</strong></li> <ul> <li>Oversees budgeting, investment priorities, and resource allocation</li> <li>Ensures that financial goals and revenue and order intake growth targets are met</li> <li>Implements risk management strategies to mitigate commercial risks and optimize profitability.</li> <li>Regularly reviews pipeline performance and adjusts resource distribution for maximum impact</li> </ul> </ol> <ol> <li><strong>Customer &amp; Market Engagement</strong></li> <ul> <li>Ensures Siemens’ value proposition is effectively communicated to customers</li> <li>Leads initiatives focused on customer retention</li> </ul> </ol> <ol> <li><strong>Internal Collaboration &amp; Compliance</strong></li> <ul> <li>Ensures strong collaboration with cross-functional teams involving sales organizations</li> <li>Implements governance frameworks to track and enforce compliance across all sales activities</li> <li>Implements sales reporting mechanisms and performance tracking to ensure transparency in execution</li> <li>Drives best-practice sharing across regions to optimize sales effectiveness</li> </ul> </ol> <p><strong>You’ll win us over by having the following qualifications: </strong></p> <p><strong>Basic Qualifications: </strong></p> <ul> <li>8+ years of relevant work experience with 3+ years of proven experience in inside sales, preferably in a B2B setup.</li> <li>Excel in team leadership and coaching, are motivated to be part of a fresh and innovative setup, and are eager to build and manage a team</li> <li>Demonstrate strong planning and execution skills, ability to lead from the front, mentor and coach team members to achieve desired goals</li> <li>Enjoy working in Sales and are inspired to see the vision for Inside Sales come alive.</li> <li>Have a customer-focused mindset with a proactive approach to problem-solving</li> <li>See Virtual Selling as more than a buzzword: You understand the seamless integration of digital engagement (e.g., Digital Selling, virtual communication, use of social media) with customers to ensure outstanding customer experience</li> <li>You share our passion for (Siemens) technology, software, products, and services within the area of industrial automation and digitalization. You understand their value and can help customers get the most out of our portfolio. (e.g., HMI, SINAMICS, TIA Portal, Mindsphere).</li> <li>Demonstrate excellent listening skills and have an open, communicative style that conveys excitement over phone or video calls.</li> <li>Have experience managing international teams spread across different countries</li> <li>Excel in data analytics and understand how to drive performance.</li> </ul> <p><strong>Preferred Qualifications: </strong></p> <ul> <li>Bachelor’s Degree or equal professional work experience.</li> <li>Industrial background in Technology sales</li> <li>Prior experience using Salesforce as a CRM</li> </ul> <p><strong>About Siemens:</strong></p> <p>We are a global technology company focused on industry, infrastructure, transport, and healthcare. From more resource-efficient factories, resilient supply chains, and smarter buildings and grids, to sustainable transportation as well as advanced healthcare, we create technology with purpose adding real value for customers. Learn more about Siemens <a href=\"https://www.siemens.com/global/en/company.html\">here</a>.</p> <p><strong>Our Commitment to Equity and Inclusion in our Diverse Global Workforce:</strong></p> <p>We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us.</p><br /><p><strong>#LI-VM1</strong></p>\n\n                                                                                    \n                                    \n                                                                                                                                                                    \n                                    \n                                        \n                                        \n                                                                                            <p><strong>Equal Employment Opportunity Statement</strong><br />Siemens is an Equal Opportunity Employer encouraging inclusion in the workplace. All qualified applicants will receive consideration for employment without regard to their race, color, creed, religion, national origin, citizenship status, ancestry, sex, age, physical or mental disability unrelated to ability, marital status, family responsibilities, pregnancy, genetic information, sexual orientation, gender expression, gender identity, transgender, sex stereotyping, order of protection status, protected veteran or military status, or an unfavorable discharge from military service, and other categories protected by federal, state or local law. <br />\n</p><p><br /><strong>EEO is the Law</strong><br />Applicants and employees are protected from discrimination on the basis of race, color, religion, sex, national origin, or any characteristic protected by Federal or other applicable law. </p><br /><p>\n<strong>Reasonable Accommodations</strong><br />If you require a reasonable accommodation in completing a job application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please fill out the accommodations form by clicking on this link <a href=\"https://www.siemens.com/us/en/company/jobs/search-careers/accommodation-for-disability.html\">Accommodation\nfor disability form</a>. If you’re unable to complete the form, you can reach out to our AskHR team for support at 1-866-743-6367. Please note our AskHR representatives do not have visibility of application or interview status.</p><br /><p>\n<strong>Pay Transparency</strong><br />Siemens follows Pay Transparency laws. <br /><br /></p><p><strong>Application Deadline </strong><br />This role will be posted for a minimum of five (5) days from the original posting date. The posting timeline may change based on applicant volume to ensure we attract and consider a strong and representative candidate pool.</p><p><br />\n<strong>California Privacy Notice</strong><br />\nCalifornia residents have the right to receive additional notices about their\npersonal information. To learn more, click <a href=\"https://new.siemens.com/us/en/general/legal/us-internet-privacy-notice-state-rights.html\">here</a>.</p><strong>Criminal History</strong><br />\nQualified applications with arrest or conviction records will be considered for\nemployment in accordance with applicable local and state laws.<br /><br />",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533844",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:533862",
+    "slug": "siemens-field-application-engineer-533862",
+    "company": "siemens",
+    "title": "Field Application Engineer",
+    "locations": [
+      "Tokyo, Tokyo, Japan"
+    ],
+    "remote": false,
+    "department": "Sales",
+    "category": "engineering",
+    "descriptionHtml": "<p>Siemens EDA is a global technology leader in Electronic Design Automation software. Our software tools enable companies around the world to develop highly innovative electronic products faster and more cost-effectively. Our customers use our tools to push the boundaries of technology and physics to deliver better products in the increasingly complex world of chip, board, and system design.</p><p>■業務内容</p><p>シーメンス・ワールドワイド・ファウンドリーチームでは、Calibre RET/OPCソリューションの普及・展開を支援する、アプリケーションエンジニアコンサルタントを募集しています。<br />テクニカルディレクターに報告し、クロスファンクショナルチームの一員として、顧客や社内関係者と密に関わり、再現性のある技術的成功を達成するためのサポートを行います。</p><p>担当業務には以下が含まれますが、これらに限定されるものではありません： </p><p>1. Calibre RET/OPC技術を実践的な技術的専門知識で推進する。</p><p>2. Calibre RET/OPCツールの評価、競合ベンチマーキング、トラブルシューティング、技術的障害の解決をオンサイトでサポートする。 </p><p>3. 顧客との技術的関係のネットワークを構築し、顧客との関係構築と長期的な満足度向上のための技術サービスを推進する。</p><p>4. 顧客の技術的要件と課題を特定し、優先順位を付け、テストケースと使用シナリオを通じ、Calibreのソリューションと製品ロードマップにつなげる。</p><p>5. 顧客要件を満たすために、製品の機能や機能強化を含むCalibreソリューションのテストと特性評価を行い、機能強化や次世代製品への道筋を見出すために、 　 製品開発チームへの提案とともに見識を提供する。</p><p>6. 顧客や利害関係者とコミュニケーションをとり、ダイナミックに変化する顧客の環境に応じて、優先順位を柔軟に設定、調整、管理する。</p><p>7. 製品や機能のアップデートに関するデモンストレーション、トレーニング、プレゼンテーションを顧客やフィールドエンジニアに行う。</p><p>■応募資格（必須要件）</p><p>1. 半導体業界での経験があり、IC製造プロセスを深く理解していること。</p><p>2. 主要EDAツールによるPost Tape Outフローの実務経験が必要です。Calibre DRC、RET、OPCまたはリソグラフィ・ソリューションの経験があれば尚可。</p><p>3. 新しい技術を学び、探求する能力が高く、優れた分析能力と問題解決能力を発揮できる。</p><p>4. ツールやフローの展開を成功させるために必要なスクリプト、ライブラリ、その他の機能を特徴付け、実装できる。</p><p>5. スクリプト言語（Tcl/Tk、Pythonまたは同等）が必要。C/C++プログラミングができれば尚可。</p><p>6. UNIX/Linux環境に精通していること。</p><p>7. 速いペースのチーム環境において効果的に業務を遂行し、高品質かつ期限内にプロジェクトを納品した実績があること。</p><p>8. 出張できる方</p><p>■学歴</p><p>・理工学における修士号または博士号</p><p>■言語力</p><p>▼英語：日常会話レベル（業務上さまざまな場面で使用します）</p><p>▼日本語：日本語能力試験 N1以上</p><p>■勤務地</p><p>・品川オフィス</p><p>※屋内の受動喫煙対策：有（禁煙）</p><p>※在宅勤務可だが週３回オフィス勤務、入社後数年はUSへの出張予定がございます。</p><p>■待遇</p><p>・基本給年額　768万円～1,840万円程度（月額給与は12分の1）（支払い日：毎月25日）</p><p>・基本給年額以外にターゲットインセンティブあり（当月分を翌月計算、翌々月支払い）</p><p>・深夜勤務手当</p><p>・賞与は（雇用契約書）に準ずる</p><p>・退職金：企業型確定拠出年金</p><p>■就業時間</p><p>・専門業務型裁量労働制（9:15～17:30を標準労働時間帯とする）</p><p>・時間外労働：概念なし</p><p>■休日</p><p>年間休日：124日</p><p>完全週休二日制（毎週土曜日・日曜日）、国民の祝日、年末年始</p><p>年次有給休暇、傷病休暇、慶弔休暇、特別休暇（事由による）、計画年休制度あり</p><p>産前産後休暇、生理休暇、介護休暇・子の看護休暇、育児及び介護休業</p><p>▼社会保険・労働保険</p><p>雇用保険、労災保険、厚生年金、健康保険</p><p>▼福利厚生</p><p>・通勤手当：特急料金を除き全額支給</p><p>・総合福祉団体定期保険</p><p>・団体長期障害所得補償保険</p><p>・福利厚生倶楽部（リロクラブ）</p><p>・慶弔金</p><p>・社内マッサージサービス（品川オフィスのみ）</p><p>■選考プロセス</p><p>・書類選考</p><p>・面接(Interview)：数回</p><p>・英語での面接：あり</p><p>※面接形式：対面またはWeb（Teams使用）</p><p>■応募書類</p><p>・履歴書（写真添付が望ましい）</p><p>・職務経歴書（英文必須）</p><p><strong>We are Siemens</strong></p><p>A collection of over 377,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we welcome applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit, and business need. Bring your curiosity and creativity and help us shape tomorrow!</p><p>We offer a comprehensive reward package which includes a competitive basic salary, bonus scheme, generous holiday allowance, pension, and private healthcare.</p><p>Siemens Software. Transform the everyday.</p><p>#LI-EDA</p><p>#LI-Hybrid</p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533862",
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:533880",
+    "slug": "siemens-country-head-of-people-and-organization-siemens-mobility-egypt-533880",
+    "company": "siemens",
+    "title": "Country Head of People & Organization @ Siemens Mobility Egypt",
+    "locations": [
+      "Cairo, Al Qahirah, Egypt"
+    ],
+    "remote": false,
+    "department": "People & Organization",
+    "category": "management",
+    "descriptionHtml": "Ready to shape the future of People &amp; Organization in your role as Head of P&amp;O for Country Egypt <p><strong>As Head of P&amp;O Egypt you will …</strong><br /> play a key role in shaping a connected, future-oriented P&amp;O ecosystem across the P&amp;O ecosystem and the Country. You will act as a trusted partner to the Country and Egypt High Sped Project Leadership Team, connecting local business needs with global P&amp;O priorities and fostering a “Act as ONE” mindset across all parts of the P&amp;O as well as the SMO organization. As an ambassador of P&amp;O Strategy 2030 and global people initiatives, you will ensure a consistent people experience across the country.</p> <p>In particular, you will …</p> <ul> <li><strong>Drive country‑specific complex topics</strong> by connecting different activity areas (e.g. within restructuring, M&amp;A, social activities) together with, People Partners and P&amp;O expert teams (e.g. TA, learning, TR)</li> <li><strong>Lead talent management</strong> in the country, including succession planning, internal mobility and leadership pipeline development for critical roles.</li> <li><strong>Lead organizational design</strong>, workforce planning and change initiatives that strengthen organisational effectiveness and support business growth. This also includes retention, competency transition and expansion of education programs across the country</li> <li><strong>ONE face of the P&amp;O ecosystem locally</strong>, representing Siemens P&amp;O internally and externally in the country.</li> <li><strong>Ensuring our people commitments in the country</strong>, incl. PX standards and orchestrating the delivery of the P&amp;O portfolio across businesses.</li> <li>Being the <strong>contact person for P&amp;O BPs</strong> for country topics to ensure aligned collaboration.</li> <li><strong>Taking on total cost-accountability</strong> for the respective P&amp;O cost block and related productivity measures (incl. costs of their organization and GBS H2R charges).</li> <li><strong>Challenging and assessing services</strong>, processes and systems end-to-end and address feedback to P&amp;O Expert Teams and H2R.</li> <li>Owning <strong>Enterprise Risk Management</strong>.</li> <li><strong>Ensuring compliance</strong> with local law and internal regulations.</li> <li>Steering the People Partner and Labor Relation activities.</li> </ul> <p><strong>This is how you'll win us over </strong></p> <p><strong>Experience &amp; Skills:</strong></p> <ul> <li>Understanding of financial drivers and the ability to challenge executive stakeholders with confidence.</li> <li>Using people analytics to influence and steer business direction.</li> <li>Driving practical change leadership with resistance, emotional intelligence and adaptability while operating with comfort in ambiguous environments</li> <li>A track record of navigating a distributed P&amp;O ecosystem to bring the best solutions to your business.</li> <li>Proven track record of leadership and the ability to empower teams, people management and collaboration, preferably across several countries.</li> <li>Bringing diverse perspectives and local experience in Egypt</li> <li>Deep understanding of Talent reward structures and ability to structure the P&amp;O processes</li> <li>Be a role model and walk the talk in terms of Siemens values and leadership behavior for our Siemens community as well as in your interaction with external organizations.</li> </ul> <ul> <li>5+ years P&amp;O experience with progressive leadership in employee relations/people partnering; prior multi-site responsibility preferred</li> </ul> <p><strong>Education </strong>Excellent academic background, with a master’s degree or comparable qualification, ideally in Business Administration, Human Resources, Organizational Development, or a related field.</p> <p><strong>Languages: </strong>Business proficiency in English is mandatory</p> <p><strong>You are much more than your qualifications, and we believe in the potential of every single candidate. We look forward to getting to know you!</strong></p> <p>Please note, this position will be based in Egypt. The actual compensation range will vary based on work location, applicable salary structure, experience, qualifications, and internal equity. Candidates will receive compensation information relevant to their location during the recruitment process in accordance with local legal requirements and Siemens compensation practices. For further information regarding the compensation details that apply to you and your country, please contact the recruiter directly.</p> <p><strong>Our Commitment to Equity and Inclusion in our Diverse Global Workforce</strong>. We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us.</p> <p><a href=\"http://www.siemens.com/de/en/company/jobs.html\">www.siemens.de/careers</a> – if you would like to find out more about jobs &amp; careers at Siemens.</p> <p><a href=\"http://www.siemens.com/de/de/unternehmen/jobs/karrieren-entdecken.html\">FAQ </a> – if you need further information on the application process.</p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533880",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:533893",
+    "slug": "siemens-stage-3-mois-finance-533893",
+    "company": "siemens",
+    "title": "Stage 3 mois Finance",
+    "locations": [
+      "Courbevoie, Île-de-France, France"
+    ],
+    "remote": false,
+    "department": "Finance",
+    "category": "finance",
+    "descriptionHtml": "Branche de financement B2B de Siemens, Siemens Financial Services n’est pas qu’un simple établissement financier mais un acteur clé de la transformation technologique et durable de l'économie mondiale. Notre mission ? Rendre accessibles les technologies qui façonnent l'avenir, de la transition énergétique à la santé, en passant par les infrastructures intelligentes, grâce à des solutions de financement sur mesure. En intégrant nos équipes, vous combinez expertise financière, vision stratégique et connaissance approfondie des secteurs industriels pour créer de la valeur durable. Rejoignez la Direction Financière de Siemens Financial Services pour piloter la performance de nos activités de financement. En tant que partenaire stratégique des équipes transverses, vous assurez la fiabilité du suivi d'activité et l'optimisation des flux financiers. Un rôle clé au cœ ur de la transformation digitale et de l'usage de l'intelligence artificielle dans la gestion de données. <br />Vos principales missions : <br />Rattaché directement au Responsable Contrôle de Gestion, vous contribuez activement au pilotage financier du périmètre. A ce titre vous :  • Contribuez au cycle budgétaire annuel et assurez la préparation mensuelle des prévisions ainsi que l'analyse du compte de résultat. • Évaluez les opportunités et les risques financiers liés à l'activité pour éclairer les décisions stratégiques de la Direction et de la Maison Mère. • Assurez le suivi rigoureux des frais généraux et des flux financiers clients et fournisseurs en tant que partenaire stratégique des équipes. • Réalisez des études financières spécifiques et accompagnez le pilotage des projets transverses. Le profil attendu : Vous possédez une formation supérieure de niveau Bac +5 en gestion des entreprises, comptabilité ou finance. Une expérience confirmée d'au moins 5 ans en contrôle de gestion est nécessaire pour occuper ce poste. La maîtrise de SAP, d'Excel et d'outils de visualisation de données comme Power BI est indispensable. Un fort intérêt pour la gestion de données et l'usage de l'intelligence artificielle est attendu pour faire évoluer nos processus. La connaissance du secteur bancaire constitue un avantage significatif pour comprendre les enjeux du périmètre. La maîtrise courante de l'anglais est nécessaire pour échanger quotidiennement avec des interlocuteurs internationaux. La rigueur, la curiosité et l'aisance relationnelle permettent de collaborer efficacement avec des profils variés, tant opérationnels que financiers. <br /><br /><br />",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533893",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
+    "source": "avature"
+  },
+  {
+    "id": "avature:siemens:533945",
+    "slug": "siemens-werkstudent-w-m-d-engineering-fur-steuerung-von-triebzugen-533945",
+    "company": "siemens",
+    "title": "Werkstudent (w/m/d) Engineering für Steuerung von Triebzügen",
+    "locations": [
+      "Erlangen, - Germany"
+    ],
+    "remote": false,
+    "department": "Engineering",
+    "category": "engineering",
+    "descriptionHtml": "<p><strong>Gemeinsam machen wir den Unterschied</strong></p> <p><strong>Siemens Mobility</strong> ist ein eigenständig geführtes Unternehmen der Siemens AG und seit über 160 Jahren ein führender Anbieter im Bereich Mobilität. Zu unserem Kerngeschäft gehören Schienenfahrzeuge, Bahnautomatisierungs- und Elektrifizierungslösungen, schlüsselfertige Systeme sowie die dazugehörigen Serviceleistungen. Wir waren schon immer sehr innovativ, um Reisen schneller, sicherer und komfortabler zu machen. Heute brauchen wir neue Lösungen für neue Herausforderungen wie den Klimawandel und weltweit steigende Bevölkerungszahlen. Das ist es, was uns antreibt. Deshalb gestalten wir Mobilität mit Leidenschaft und sind immer einen Schritt voraus. Durch Digitalisierung machen wir Infrastrukturen intelligent und schaffen Möglichkeiten, die uns nachhaltig und nahtlos von A nach B bringen. Unsere über 40.000 Mitarbeitenden sind Pioniere im Mobilitätswesen, die dabei helfen, die Welt in Bewegung zu halten.</p>   <p><strong>Was trägst Du bei?</strong></p> <ul> <li>Als unser neuer Werkstudent (w/m/d) unterstützt Du bei der Bearbeitung von Dokumenten.</li> <li>Du wirkst beim Controlling von Planungen und Forecasts mit.</li> <li>Du erstellst und pflegst SharePoint-Ablagen.</li> <li>Zudem unterstützt Du bei der Adaption von KI-Anwendungen und evaluierst verschiedene Large Language Models (LLMs).</li> <li>Du erstellst AI-Skills und AI-Agenten und trägst zur Umsetzung innovativer KI-basierter Lösungen bei.</li> <li>Außerdem übersetzt Du fachliche Anforderungen in klare Prompts, strukturierte Prozessschritte und geeignete Testkonzepte.</li> </ul>   <p><strong>Was bringst Du mit?</strong></p> <ul> <li>Du studierst Informatik, Elektrotechnik oder einen vergleichbaren Studiengang und stehst uns längerfristig zur Verfügung.</li> <li>Du bist sicher im Umgang mit Dokumentenformaten und Anwendungen wie PDF, Microsoft Word und Microsoft Excel.</li> <li>Du verfügst über erste Programmiererfahrung, idealerweise mit Python oder C.</li> <li>Du bringst Kenntnisse und praktische Erfahrungen im Umgang mit KI-Technologien mit.</li> <li>Du hast erste Erfahrungen mit APIs, Versionsverwaltungssystemen und Datenbanken gesammelt.</li> <li>Sehr gute Deutsch- und Englischkenntnisse runden Dein Profil ab.</li> </ul>   <p><strong>Was bieten wir Dir?</strong></p> <p><u>Inklusion &amp; Vielfalt</u></p> <p>Bei Siemens Mobility setzen wir uns engagiert für Gerechtigkeit und Gleichberechtigung ein. Vielfalt bereichert unser Team und fördert innovative Lösungen. Wir freuen uns über <a href=\"https://www.siemens.com/de/de/home/unternehmen/jobs/arbeiten-bei-siemens/jobs-ohne-barrieren.html\">Bewerbungen von Menschen mit Behinderung</a>.</p> <p><u>Purpose</u></p> <p>Wir sind Pioniere der Mobilität. Bei uns trägst Du in einem Zukunftsmarkt aktiv zu Verkehrswende und Klimaschutz bei, weil unsere Transportlösungen in aller Welt den CO2-Ausstoß verringern.</p> <p><u>Mobiles Arbeiten /Remote Working</u></p> <p>Bei uns hast Du die Möglichkeit, hybrid zu arbeiten. Das bedeutet, dass Du zu einem erheblichen Anteil mobil tätig sein kannst. Dies haben wir durch eine Betriebsvereinbarung offiziell geregelt.</p> <p><u>Attraktive Konditionen</u></p> <p>Bei uns erhältst Du eine attraktive Vergütung. Du startest mit circa 15 € je Stunde und erhältst ab dem 7. Monat circa 19 €.</p> <p>Eine Übersicht über unsere Benefits findest Du <a href=\"https://new.siemens.com/de/de/unternehmen/jobs/benefits-was-wir-bieten.html\">hier</a>.</p>   <p><strong>Wie trittst Du mit uns in Kontakt?</strong></p> <p><strong>www.siemens.de/mobility</strong><br /> wenn Du vor Deiner Bewerbung mehr über Siemens Mobility erfahren möchtest.<br /><a href=\"http://www.siemens.com/de/de/unternehmen/jobs/faq.html\"><strong>www.siemens.com/de/de/unternehmen/jobs/faq.html</strong></a><br /> wenn Du Informationen rund um das Thema Bewerbung mittels unseres FAQ’s einholen möchtest. <br /><strong>+49 (9131) 17 5243-0</strong><br /> wenn Du über unsere Bewerberhotline weitere Fragen zur Stelle klären möchtest.<br /><a href=\"http://www.siemens.com/mobility-jobs\"><strong>www.siemens.com/mobility-jobs</strong></a><br /> wenn Du mehr Informationen zu Jobs &amp; Karriere bei Siemens erhalten möchtest.</p> <p>Wir legen Wert auf Chancengleichheit und freuen uns über <a href=\"https://www.siemens.com/de/de/home/unternehmen/jobs/arbeiten-bei-siemens/jobs-ohne-barrieren.html\">Bewerbungen von Menschen mit Behinderung</a>.</p> <p>Ansprechpartner für diese Stellenausschreibung ist Frau Christin Hitz.</p>",
+    "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533945",
+    "postedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-23T06:20:30.781Z",
     "source": "avature"
   }
 ]
