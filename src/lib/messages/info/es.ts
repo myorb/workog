@@ -306,7 +306,7 @@ export const es = {
         `<strong>Google Analytics, solo con tu consentimiento.</strong> El aviso de cookies pregunta antes de que se cargue nada. Si aceptas, Google Analytics instala cookies y envía a Google las páginas que ves, tu navegador y tipo de dispositivo, la página desde la que llegaste, tu ubicación aproximada y, con ella, tu dirección IP. Workog lo usa para ver qué páginas usa la gente y de dónde vienen las visitas. Google lo trata conforme a la <a href="${v.google}">política de privacidad de Google</a>.`,
         `<strong>Tu elección.</strong> Tu navegador guarda tu respuesta como <code>analytics-consent</code> en el almacenamiento local para que el aviso no vuelva a aparecer. Nunca sale de tu dispositivo. Si rechazas, Google Analytics no se carga en absoluto.`,
         `<strong>Ajustes.</strong> Una cookie <code>list-sort</code> recuerda si ordenas las listas por más empleos o A–Z. Solo contiene esa elección. Todas las cookies y todos los ajustes almacenados se enumeran en la página de <a href="${v.cookies}">consentimiento de cookies</a>.`,
-        `<strong>Enlaces externos.</strong> Las páginas de empleos enlazan a la oferta original del empleador o del portal de empleo, y algunas páginas muestran un anuncio de cvsha.com identificado como tal. No se envía nada a esos sitios a menos que hagas clic; cuando lo haces, se aplican sus propias políticas de privacidad. El enlace del anuncio lleva etiquetas de campaña que indican desde qué espacio de Workog llegaste, no quién eres.`,
+        `<strong>Enlaces externos.</strong> Las páginas de empleos enlazan a la oferta original del empleador o del portal de empleo, y algunas páginas muestran un anuncio de cvsha.com o taskek.com identificado como tal. No se envía nada a esos sitios a menos que hagas clic; cuando lo haces, se aplican sus propias políticas de privacidad. El enlace del anuncio lleva etiquetas de campaña que indican desde qué espacio de Workog llegaste, no quién eres.`,
       ],
     },
     postings: {
@@ -438,7 +438,7 @@ export const es = {
     },
     ads: {
       heading: "Sin cookies publicitarias",
-      text: "Workog no usa cookies publicitarias ni de redes sociales. Algunas páginas muestran un anuncio de cvsha.com identificado como tal; es un enlace simple, y no se envía nada a cvsha.com a menos que hagas clic en él.",
+      text: "Workog no usa cookies publicitarias ni de redes sociales. Algunas páginas muestran un anuncio de cvsha.com o taskek.com identificado como tal; es un enlace simple, y no se envía nada a esos sitios a menos que hagas clic en él.",
     },
     changes: {
       heading: "Cambios y contacto",

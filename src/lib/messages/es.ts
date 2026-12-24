@@ -39,6 +39,13 @@ export const es = {
     short: "¿Vas a postularte? Crea un CV adaptado a la oferta con IA.",
     cta: "Crea tu CV en cvsha.com",
   },
+  // house ad for taskek.com, the project management workspace (src/components/TaskekAd.astro)
+  taskekAd: {
+    label: "Anuncio",
+    title: "El trabajo de tu equipo en un solo lugar",
+    text: "Tableros Kanban, documentos y pizarras en un mismo espacio, con un asistente de IA que convierte los planes en tareas. Gratis hasta 5 tableros.",
+    cta: "Prueba Taskek gratis",
+  },
   lastUpdated: "Última actualización",
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Última revisión ${time}: ${p(sources, { one: "fuente", other: "fuentes" })}, ${n(added)} nuevos, ${n(closed)} cerrados.`,

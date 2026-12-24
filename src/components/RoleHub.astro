@@ -8,13 +8,15 @@ import Base from "../layouts/Base.astro";
 import Breadcrumbs from "./Breadcrumbs.astro";
 import JobList from "./JobList.astro";
 import TagLinks from "./TagLinks.astro";
+import TaskekAd from "./TaskekAd.astro";
 import type { HubProps } from "../lib/role-pages.ts";
 import { getLang, localizePath, t } from "../lib/i18n.ts";
 import { LIST_PAGE_LIMIT, isThin } from "../lib/constants.ts";
 
-type Props = HubProps;
+/** taskekAd: the taskek.com card above the job list, on the /management pages */
+type Props = HubProps & { taskekAd?: boolean };
 
-const { title, description, jobs, trail, sections = [], see } = Astro.props;
+const { title, description, jobs, trail, sections = [], see, taskekAd } = Astro.props;
 const lang = getLang(Astro.params.lang);
 const m = t(lang);
 const remote = jobs.filter((j) => j.remote).length;
@@ -30,6 +32,7 @@ const remote = jobs.filter((j) => j.remote).length;
   </p>
   {see && <p><a href={localizePath(see.href, lang)}>{see.label} →</a></p>}
   {sections.filter((s) => s.links.length).map((s) => <><h2>{s.heading}</h2><TagLinks links={s.links} /></>)}
+  {taskekAd && <TaskekAd placement="management" />}
   <h2>{m.latestJobs}</h2>
   <JobList jobs={jobs.slice(0, LIST_PAGE_LIMIT)} />
 </Base>

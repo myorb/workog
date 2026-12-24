@@ -306,7 +306,7 @@ export const fr = {
         `<strong>Google Analytics, uniquement avec votre consentement.</strong> Le bandeau de cookies pose la question avant que quoi que ce soit ne soit chargé. Si vous acceptez, Google Analytics dépose des cookies et envoie à Google les pages que vous consultez, votre navigateur et votre type d’appareil, la page d’où vous venez, votre localisation approximative et, puisqu’elle en découle, votre adresse IP. Workog s’en sert pour voir quelles pages sont utilisées et d’où viennent les visites. Google traite ces données conformément à la <a href="${v.google}">politique de confidentialité de Google</a>.`,
         `<strong>Votre choix.</strong> Votre navigateur enregistre votre réponse sous le nom <code>analytics-consent</code> dans le stockage local, afin que le bandeau ne réapparaisse pas. Elle ne quitte jamais votre appareil. Si vous refusez, Google Analytics n’est pas chargé du tout.`,
         `<strong>Réglages.</strong> Un cookie <code>list-sort</code> retient si vous triez les listes par nombre d’offres ou de A à Z. Il ne contient que ce choix. Tous les cookies et réglages enregistrés sont listés sur la page <a href="${v.cookies}">Consentement aux cookies</a>.`,
-        `<strong>Liens sortants.</strong> Les pages d’offres renvoient à l’annonce d’origine sur le site de l’employeur ou du site d’emploi, et certaines pages affichent une publicité pour cvsha.com, signalée comme telle. Rien n’est envoyé à ces sites tant que vous ne cliquez pas ; si vous cliquez, leurs propres politiques de confidentialité s’appliquent. Le lien publicitaire porte des paramètres de campagne qui indiquent de quel emplacement de Workog vous venez, pas qui vous êtes.`,
+        `<strong>Liens sortants.</strong> Les pages d’offres renvoient à l’annonce d’origine sur le site de l’employeur ou du site d’emploi, et certaines pages affichent une publicité pour cvsha.com ou taskek.com, signalée comme telle. Rien n’est envoyé à ces sites tant que vous ne cliquez pas ; si vous cliquez, leurs propres politiques de confidentialité s’appliquent. Le lien publicitaire porte des paramètres de campagne qui indiquent de quel emplacement de Workog vous venez, pas qui vous êtes.`,
       ],
     },
     postings: {
@@ -438,7 +438,7 @@ export const fr = {
     },
     ads: {
       heading: "Pas de cookies publicitaires",
-      text: "Workog n’utilise pas de cookies publicitaires ni de cookies de réseaux sociaux. Certaines pages affichent une publicité pour cvsha.com, signalée comme telle ; c’est un simple lien, et rien n’est envoyé à cvsha.com tant que vous ne cliquez pas dessus.",
+      text: "Workog n’utilise pas de cookies publicitaires ni de cookies de réseaux sociaux. Certaines pages affichent une publicité pour cvsha.com ou taskek.com, signalée comme telle ; c’est un simple lien, et rien n’est envoyé à ces sites tant que vous ne cliquez pas dessus.",
     },
     changes: {
       heading: "Modifications et contact",

@@ -39,6 +39,13 @@ export const en = {
     short: "Applying? Build a CV that fits the job with AI.",
     cta: "Create your CV on cvsha.com",
   },
+  // house ad for taskek.com, the project management workspace (src/components/TaskekAd.astro)
+  taskekAd: {
+    label: "Ad",
+    title: "Keep your team's work in one place",
+    text: "Kanban boards, docs and whiteboards in one workspace, with an AI assistant that turns plans into tasks. Free for up to 5 boards.",
+    cta: "Try Taskek for free",
+  },
   lastUpdated: "Last updated",
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Last check ${time}: ${p(sources, { one: "source", other: "sources" })}, ${n(added)} new, ${n(closed)} closed.`,

@@ -306,7 +306,7 @@ export const de = {
         `<strong>Google Analytics, nur mit deiner Einwilligung.</strong> Der Cookie-Hinweis fragt, bevor irgendetwas geladen wird. Wenn du akzeptierst, setzt Google Analytics Cookies und sendet Google die Seiten, die du ansiehst, deinen Browser- und Gerätetyp, die Seite, von der du gekommen bist, deinen ungefähren Standort und, daraus abgeleitet, deine IP-Adresse. Workog nutzt das, um zu sehen, welche Seiten genutzt werden und woher die Besuche kommen. Google verarbeitet es nach der <a href="${v.google}">Datenschutzerklärung von Google</a>.`,
         `<strong>Deine Entscheidung.</strong> Dein Browser speichert deine Antwort als <code>analytics-consent</code> im lokalen Speicher, damit der Hinweis nicht wieder erscheint. Sie verlässt dein Gerät nie. Wenn du ablehnst, wird Google Analytics gar nicht erst geladen.`,
         `<strong>Einstellungen.</strong> Ein Cookie namens <code>list-sort</code> merkt sich, ob du Listen nach den meisten Jobs oder von A–Z sortierst. Es enthält nur diese Auswahl. Alle Cookies und gespeicherten Einstellungen sind auf der Seite <a href="${v.cookies}">Cookie-Einwilligung</a> aufgeführt.`,
-        `<strong>Links nach außen.</strong> Stellenseiten verlinken auf die eigene Anzeige des Arbeitgebers oder der Jobbörse, und manche Seiten zeigen eine gekennzeichnete Anzeige für cvsha.com. An diese Seiten wird nichts gesendet, solange du nicht klickst; wenn du klickst, gelten deren eigene Datenschutzerklärungen. Der Link der Anzeige trägt Kampagnen-Tags, die angeben, von welcher Workog-Platzierung du gekommen bist, nicht, wer du bist.`,
+        `<strong>Links nach außen.</strong> Stellenseiten verlinken auf die eigene Anzeige des Arbeitgebers oder der Jobbörse, und manche Seiten zeigen eine gekennzeichnete Anzeige für cvsha.com oder taskek.com. An diese Seiten wird nichts gesendet, solange du nicht klickst; wenn du klickst, gelten deren eigene Datenschutzerklärungen. Der Link der Anzeige trägt Kampagnen-Tags, die angeben, von welcher Workog-Platzierung du gekommen bist, nicht, wer du bist.`,
       ],
     },
     postings: {
@@ -438,7 +438,7 @@ export const de = {
     },
     ads: {
       heading: "Keine Werbe-Cookies",
-      text: "Workog verwendet keine Werbe- oder Social-Media-Cookies. Manche Seiten zeigen eine gekennzeichnete Anzeige für cvsha.com; sie ist ein einfacher Link, und an cvsha.com wird nichts gesendet, solange du nicht darauf klickst.",
+      text: "Workog verwendet keine Werbe- oder Social-Media-Cookies. Manche Seiten zeigen eine gekennzeichnete Anzeige für cvsha.com oder taskek.com; sie ist ein einfacher Link, und an diese Seiten wird nichts gesendet, solange du nicht darauf klickst.",
     },
     changes: {
       heading: "Änderungen und Kontakt",

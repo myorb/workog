@@ -1,6 +1,7 @@
 ---
 import type { GetStaticPaths } from "astro";
 import Base from "../../../../layouts/Base.astro";
+import TaskekAd from "../../../../components/TaskekAd.astro";
 import ReportTable from "../../../../components/ReportTable.astro";
 import ShareButtons from "../../../../components/ShareButtons.astro";
 import { getCompanies, getSnapshots } from "../../../../lib/jobs.ts";
@@ -85,6 +86,8 @@ const jsonLd = [
       {findings.map((f) => <li>{f.replace(/\.\.$/, ".")}</li>)}
     </ul>
   </section>
+
+  <TaskekAd placement="reports" />
 
   <div class="grid">
     <ReportTable heading={a.byCompany} rows={companies.slice(0, 20)} since={since} />

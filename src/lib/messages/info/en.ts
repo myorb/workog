@@ -304,7 +304,7 @@ export const en = {
         `<strong>Google Analytics, only with your consent.</strong> The cookie notice asks before anything is loaded. If you accept, Google Analytics sets cookies and sends Google the pages you view, your browser and device type, the page that sent you, your approximate location and, from it, your IP address. Workog uses this to see which pages people use and where visits come from. Google processes it under <a href="${v.google}">Google's privacy policy</a>.`,
         `<strong>Your choice.</strong> Your browser stores your answer as <code>analytics-consent</code> in local storage so the notice doesn't come back. It never leaves your device. If you decline, Google Analytics isn't loaded at all.`,
         `<strong>Settings.</strong> A <code>list-sort</code> cookie remembers whether you sort lists by most jobs or A–Z. It holds only that choice. Every cookie and stored setting is listed on the <a href="${v.cookies}">cookie consent</a> page.`,
-        `<strong>Links out.</strong> Job pages link to the employer's or job board's own posting, and some pages show a labelled ad for cvsha.com. Nothing is sent to those sites unless you click; when you do, their own privacy policies apply. The ad link carries campaign tags saying which Workog placement you came from, not who you are.`,
+        `<strong>Links out.</strong> Job pages link to the employer's or job board's own posting, and some pages show a labelled ad for cvsha.com or taskek.com. Nothing is sent to those sites unless you click; when you do, their own privacy policies apply. The ad link carries campaign tags saying which Workog placement you came from, not who you are.`,
       ],
     },
     postings: {
@@ -436,7 +436,7 @@ export const en = {
     },
     ads: {
       heading: "No advertising cookies",
-      text: "Workog doesn't use advertising or social media cookies. Some pages show a labelled ad for cvsha.com; it's a plain link, and nothing is sent to cvsha.com unless you click it.",
+      text: "Workog doesn't use advertising or social media cookies. Some pages show a labelled ad for cvsha.com or taskek.com; it's a plain link, and nothing is sent to those sites unless you click it.",
     },
     changes: {
       heading: "Changes and contact",

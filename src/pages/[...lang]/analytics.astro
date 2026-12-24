@@ -1,6 +1,7 @@
 ---
 import type { GetStaticPaths } from "astro";
 import Base from "../../layouts/Base.astro";
+import TaskekAd from "../../components/TaskekAd.astro";
 import AsOf from "../../components/AsOf.astro";
 import ShareButtons from "../../components/ShareButtons.astro";
 import BarList from "../../components/BarList.astro";
@@ -112,6 +113,8 @@ const pct = (n: number) => `${Math.round((n / Math.max(1, jobs.length)) * 100)}%
     <div><dt>{a.remote}</dt><dd>{pct(remoteCount)}</dd></div>
     <div><dt>{a.latestRun}</dt><dd>+{newInRun} <span class="muted">/ −{closedInRun}</span></dd></div>
   </dl>
+
+  <TaskekAd placement="analytics" />
 
   <section>
     <h2>{a.trends}</h2>
