@@ -981,25 +981,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:8142278",
-    "slug": "robinhood-senior-staff-software-developer-core-infrastructure-8142278",
-    "company": "robinhood",
-    "title": "Senior Staff Software Developer, Core Infrastructure",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "remote": false,
-    "department": "ENG Infrastructure",
-    "category": "engineering",
-    "descriptionHtml": "<h2>Join us in building the future of finance.</h2>\n<p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048\">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p><h2>About the team + role</h2>\n<p>We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>\n<p>The Core Infrastructure team's mission is to build and evolve the foundational platform that every Robinhood engineering team builds on — owning the systems, primitives, and developer-facing abstractions that power 24/7 trading, crypto, and global expansion. We treat infrastructure as a product: reliable, fast to provision, and invisible to the teams above it.</p>\n<p>As a Senior Staff Software Developer on Core Infrastructure, you will own the architectural evolution of three deeply interconnected domains: service mesh and connectivity, compute platform, and infrastructure provisioning. Your decisions will directly shape engineering velocity, operational reliability, and Robinhood's ability to expand to new regions and markets. This is not an operations role — it's a once-in-a-platform-lifecycle opportunity to redesign the foundation before complexity becomes permanent!</p>\n<p>This role is based in our <strong>Toronto, ON</strong> office, with in-person attendance expected at least 3 days per week.</p>\n<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>\n<h2>What you'll do</h2>\n<ul>\n<li>Own service mesh architecture end-to-end — standardize and evolve Robinhood's Istio and Envoy deployment, eliminate deprecated communication patterns, and build the networking foundation for multi-region operation</li>\n<li>Drive Kubernetes compute platform evolution — define the long-term direction for cluster lifecycle, scheduling strategy, control plane architecture, and multi-region resiliency across Robinhood's entire compute fleet</li>\n<li>Redesign infrastructure provisioning — transform Terraform from a collection of ad-hoc configurations into a scalable, self-service platform capability that enables rapid region provisioning and developer autonomy</li>\n<li>Operate with source-level depth — diagnose and resolve issues at the Kubernetes API machinery, etcd, Envoy xDS, and Terraform provider layer, and contribute upstream where it serves the platform</li>\n<li>Define technical direction across teams — produce architecture proposals, lead design reviews, and drive cross-functional alignment on infrastructure decisions that affect every engineering organization at Robinhood</li>\n</ul>\n<h2>What you bring</h2>\n<ul>\n<li>Deep, hands-on expertise with Kubernetes internals — API server, controller reconciliation, etcd watch propagation, scheduler mechanics, and admission control</li>\n<li>Deep working knowledge of Istio and/or Envoy at the source code level — including the xDS API as a protocol; experience debugging at the control-plane/data-plane boundary</li>\n<li>HTTP/2 and gRPC wire-level knowledge — connection management, flow control, stream multiplexing, and observability</li>\n<li>Terraform at architectural scale — module design patterns, provider internals, remote state management, and multi-region provisioning</li>\n<li>Production Go or Python for infrastructure tooling; strong fundamentals in writing well-structured, tested, operationally sound code</li>\n<li>Proven ability to drive cross-functional architectural change across large or complex engineering organizations — influencing without authority and shipping durable decisions</li>\n</ul>\n<h2>What we offer</h2>\n<ul>\n<li>Challenging, high-impact work to grow your career</li>\n<li>Performance driven compensation with multipliers for outsized impact, bonus programs, and equity ownership</li>\n<li>Top tier benefits to fuel your work, including supplemental health insurance, ancillary insurance, and mental health support programs</li>\n<li>Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not</li>\n<li>Lifestyle wallet — a highly flexible employer-paid benefits spending account for expenses beyond traditional benefits such as wellness, childcare, learning, and more</li>\n<li>Time off to recharge including company holidays, paid time off, sick time, paid volunteer time off, parental leave, and more!</li>\n<li>Exceptional office experience with catered meals, events, and comfortable workspaces</li>\n<li>Monthly commuter stipend to help offset in-office commuting costs</li>\n</ul>\n\n<p>Our team is committed to providing an inclusive and welcoming interview experience for all candidates. If you require a specific accommodation during the application or interview process due to a physical or mental condition, please complete this <a href=\"https://robinhood.hracuity.net/webform/index/752875e4-42ba-4dff-9951-fd51e315997e\">Applicant Accommodation Form</a> to notify our team. The form should only be completed if you need a specific accommodation.</p>\n<p><strong>Vacancy Notice:</strong> This job posting represents an existing vacancy that we are actively seeking to fill.</p><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>\n<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed.</p>\n<p>Base Pay Range:</p>Toronto, ON$234,000—$275,000 CAD<p>Click <a href=\"https://careers.robinhood.com/benefits\">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>\n<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>\n<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>\n<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>\n<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the <a href=\"https://careers.robinhood.com/applicantprivacypolicy\">Privacy Policy</a> for your country of application.</p>",
-    "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8142278?t=gh_src=&gh_jid=8142278",
-    "postedAt": "2026-08-21T14:57:09.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-12-08T05:03:15.413Z",
-    "closedAt": "2026-12-10T05:04:00.093Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:8142961",
     "slug": "robinhood-software-engineering-intern-android-summer-2027-8142961",
     "company": "robinhood",
@@ -1402,7 +1383,7 @@
     "postedAt": "2026-09-16T14:39:21.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-23T05:03:35.629Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-25T05:03:41.675Z",
     "source": "greenhouse"
   },
   {
@@ -1501,25 +1482,6 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8205579?t=gh_src=&gh_jid=8205579",
     "postedAt": "2026-09-29T00:05:28.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8205711",
-    "slug": "robinhood-customer-experience-team-lead-money-8205711",
-    "company": "robinhood",
-    "title": "Customer Experience Team Lead, Money",
-    "locations": [
-      "Westlake, TX"
-    ],
-    "remote": false,
-    "department": "Customer Care",
-    "category": "management",
-    "descriptionHtml": "<h2>Join us in building the future of finance.</h2>\n<p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048\">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p><h2><strong>About the team + role</strong></h2>\n<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. Robinhood’s Customer Experience team plays a critical role in Democratizing Finance for All. Our customer experience team supports customers across a wide range of account needs, delivering timely, accurate, and empathetic support across multiple channels.</p>\n<p>As a Customer Experience Team Lead, you will help lead a team of customer support representatives responsible for delivering high-quality service and resolving customer issues efficiently. You will coach and develop team members focusing on technical coaching and driving subject matter expertise. You’ll support the Customer Experience Manager to ensure operational excellence, and act as a point of contact for escalations and complex customer situations. In this role, you will help drive performance through coaching, quality standards, and service-level accountability while partnering with operations, quality assurance, and compliance teams to continuously improve the customer experience.</p>\n<p>The Money (Credit and Banking) team supports our customers as they utilize Robinhood’s growing suite of banking and credit features. As the Money Team Lead, you will lead a newly growing desk focused on banking, credit, and money movement. You will play a crucial role in building the foundation of this team, navigating changes as this business area scales rapidly.</p>\n<p><strong>Schedule &amp; Work Environment</strong><strong><em>This role is based in our Westlake, TX office, with in-person attendance expected at least 3 days a week.</em></strong></p>\n<p><strong><em>The team operates on a 7:00am - 9:00pm EST.</em></strong><strong><em> Employees will work either five 8-hour shifts or four 10-hour shifts per week, depending on business needs. Specific schedules will be determined after hire.</em></strong></p>\n<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>\n<h2><strong>What you’ll do</strong></h2>\n<ul>\n<li>Help develop a team of customer experience representatives delivering support directly to our customers</li>\n<li>Provide ongoing coaching and performance feedback to drive strong customer outcomes and team development</li>\n<li>Handle escalated customer concerns and resolve complex issues with urgency and professionalism</li>\n<li>Oversee daily operations including queue management, workforce coordination, and service-level adherence</li>\n<li>Monitor team performance metrics and partner with leadership to drive continuous improvement</li>\n<li>Collaborate with QA, operations leaders, and compliance teams to maintain quality standards and ensure regulatory alignment</li>\n<li>Lead by example by supporting the queues and our customers directly during times of surges</li>\n</ul>\n<h2><strong>What you bring</strong></h2>\n<ul>\n<li>Strong coaching and leadership skills with a passion for developing frontline talent</li>\n<li>Excellent written and verbal communication skills</li>\n<li>Proven ability to operate in a fast-paced, high-volume environment while managing competing priorities</li>\n<li>Strong analytical and problem-solving skills with attention to detail</li>\n<li>Flexibility in scheduling to support business needs</li>\n</ul>\n<h2><strong>What we offer</strong></h2>\n<ul>\n<li>Challenging, high-impact work to grow your career</li>\n<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>\n<li>Top Tier benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>\n<li>Access to the Robinhood Employee Fund that gives eligible US employees the opportunity to invest in a private employee fund that provides exposure to Robinhood Ventures funds.</li>\n<li>Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not. </li>\n<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more</li>\n<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>\n<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>\n<li>Exceptional office experience with catered meals, events, and comfortable workspaces.</li>\n</ul><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + benefits.</strong></p>\n<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>\n<p>Base Pay Range:</p>Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)$34—$40 USDZone 2 (Denver, CO; Westlake, TX; Chicago, IL)$34—$40 USDZone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)$33.15—$39 USD<p>Click <a href=\"https://careers.robinhood.com/benefits\">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>\n<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>\n<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>\n<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>\n<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the <a href=\"https://careers.robinhood.com/applicantprivacypolicy\">Privacy Policy</a> for your country of application.</p>",
-    "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8205711?t=gh_src=&gh_jid=8205711",
-    "postedAt": "2026-11-12T20:46:44.000Z",
-    "firstSeenAt": "2026-11-13T05:02:55.337Z",
-    "lastSeenAt": "2026-12-08T05:03:15.413Z",
-    "closedAt": "2026-12-10T05:04:00.093Z",
     "source": "greenhouse"
   },
   {
@@ -1774,7 +1736,7 @@
     "postedAt": "2026-09-28T06:40:31.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-23T05:03:35.629Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-25T05:03:41.675Z",
     "source": "greenhouse"
   },
   {
@@ -2024,7 +1986,7 @@
     "postedAt": "2026-10-26T19:37:54.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-23T05:03:35.629Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-25T05:03:41.675Z",
     "source": "greenhouse"
   },
   {
@@ -2328,7 +2290,7 @@
     "postedAt": "2026-10-22T22:37:11.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-23T05:03:35.629Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-25T05:03:41.675Z",
     "source": "greenhouse"
   },
   {
@@ -2353,7 +2315,7 @@
     "postedAt": "2026-12-14T18:38:53.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
     "lastSeenAt": "2026-12-23T05:03:35.629Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-25T05:03:41.675Z",
     "source": "greenhouse"
   },
   {
@@ -4325,7 +4287,7 @@
     "postedAt": "2026-12-02T18:15:27.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-23T05:03:35.629Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-25T05:03:41.675Z",
     "source": "greenhouse"
   },
   {

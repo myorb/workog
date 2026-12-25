@@ -1309,7 +1309,7 @@
     "postedAt": "2026-11-02T17:41:51.849Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
     "lastSeenAt": "2026-12-23T05:03:35.629Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-25T05:03:41.675Z",
     "source": "lever"
   },
   {
@@ -1344,25 +1344,6 @@
     "applyUrl": "https://jobs.lever.co/zoox/8df66250-f2bd-4e4f-a807-239916ce84e6",
     "postedAt": "2025-07-08T19:02:42.870Z",
     "firstSeenAt": "2026-11-03T15:13:06.901Z",
-    "source": "lever"
-  },
-  {
-    "id": "lever:8e9a200c-3557-44a4-9f2b-3ad86136118d",
-    "slug": "zoox-hardware-software-integration-engineer-8e9a200c-3557-44a4-9f2b-3ad86136118d",
-    "company": "zoox",
-    "title": "Hardware Software Integration Engineer",
-    "locations": [
-      "Foster City, CA"
-    ],
-    "remote": false,
-    "department": "Software Platforms and Product",
-    "category": "engineering",
-    "descriptionHtml": "<p>Zoox's Hardware Software Integration team is responsible for ensuring various hardware subsystems work reliably on our vehicle platform on a day-to-day basis. You will oversee the deployment of next-generation compute, sensor, and data networking systems for autonomous vehicles.  </p>\n \n<p>This role is essential and fundamental to the execution stage of Zoox's vehicle program, ensuring that hardware systems operate predictably at all times. You will also be responsible for supporting bring-up and manufacturing operations for the vehicle. You will have excellent communication skills and are excited about being the first responder to triage and debug difficult hardware-software integration issues. </p><h3>In this role, you will:</h3><ul>\n<li>\n<p>Lead and drive debugging of hardware-software issues to closure. Identify and work with key cross-functional partners to root cause and provide resolution</p>\n</li>\n<li>\n<p>Provide feedback to engineering teams to improve future product versions</p>\n</li>\n<li>\n<p>Understand the vehicle assembly and test requirements and come up with test plans and specifications to support manufacturing operations</p>\n</li>\n<li>\n<p>Develop test automation, leverage in-house analysis tools to perform debugging and improve test coverage, and enhance test infrastructure</p>\n</li>\n<li>\n<p>Develop new processes and human workflows to improve fleet stability</p>\n</li>\n</ul><h3>Qualifications</h3><ul>\n<li>\n<p>BS or MS in Electrical Engineering, Computer Science, or related fields with a minimum of 2+ years of relevant industry experience</p>\n</li>\n<li>\n<p>Experience and skill in determining the root cause of complex issues involving HW, FW, and SW</p>\n</li>\n<li>\n<p>Experience with hardware interfaces such as Ethernet, CAN, USB, UART, LIN. I2C, SPI, etc and related testing/debugging tools</p>\n</li>\n<li>\n<p>Familiarity with requirements and test case development</p>\n</li>\n<li>\n<p>Fluency in Python or similar scripting language, git/version management tools, SW debugging tool</p>\n</li>\n</ul><h3>Bonus Qualifications</h3><ul>\n<li>\n<p>Working knowledge of requirements management tools such as Polarion/JIRA</p>\n</li>\n<li>\n<p>Strong EE fundamentals with familiarity in microcontroller-based systems, high-speed signals, sensing, and power electronics</p>\n</li>\n<li>\n<p>Working knowledge of schematic design, PCB layout, and electrical characterization equipment (oscilloscopes, spectrum analyzers, etc.)</p>\n</li>\n<li>\n<p>Exposure to any Failure Mode and Effect Analysis</p>\n</li>\n</ul><b>About Zoox</b>Zoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.<br /><a href=\"https://www.linkedin.com/company/zoox-inc\">Follow us on LinkedIn</a><br /><b>Accommodations</b>If you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.<br /><i><b>A Final Note:</b></i><i>You do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.</i>",
-    "applyUrl": "https://jobs.lever.co/zoox/8e9a200c-3557-44a4-9f2b-3ad86136118d",
-    "postedAt": "2026-07-28T20:03:01.760Z",
-    "firstSeenAt": "2026-11-03T15:13:06.901Z",
-    "lastSeenAt": "2026-12-08T05:03:15.413Z",
-    "closedAt": "2026-12-10T05:04:00.093Z",
     "source": "lever"
   },
   {
@@ -3189,25 +3170,6 @@
     "source": "lever"
   },
   {
-    "id": "lever:63307a27-f2b1-43dc-8e78-a2e09d0eba2b",
-    "slug": "zoox-software-engineer-embedded-linux-operating-systems-63307a27-f2b1-43dc-8e78-a2e09d0eba2b",
-    "company": "zoox",
-    "title": "Software Engineer - Embedded Linux Operating Systems",
-    "locations": [
-      "Foster City, CA"
-    ],
-    "remote": false,
-    "department": "Software Systems",
-    "category": "engineering",
-    "descriptionHtml": "<p>Zoox's Robot Software Infrastructure team is seeking a passionate software engineer to help develop and advance the common performant operating system that powers several devices on our Robotaxi including onboard AI systems running Autonomy software. This team develops platform-level software and services, including custom operating systems that enable complex, hardware-accelerated workloads critical for autonomous driving on automotive-grade hardware.</p>\n<p>We work closely with cross-functional teams—including other software developers, hardware engineering, release management, manufacturing and operations—to support vehicle development and deployment at scale. If you are excited to explore a broad problem space and are mindful of how components fit within a larger system, you may be a great fit!</p>\n<h3>In this role, you will:</h3><ul>\n<li> Design, develop, and maintain the operating system platform that powers various on-bot devices and applications</li>\n<li>Configure and manage embedded Linux build systems (e.g., Yocto) and bootloader processes (e.g., U-Boot) to ensure reliable system startup and maintenance</li>\n<li>Develop and optimize device drivers and kernel-space components using C, C++, or Rust to meet performance and reliability requirements</li>\n<li>Collaborate cross-functionally to support seamless integration and delivery of the OS platform, triage issues, support new hardware bring-up and manufacturing functions</li>\n\n </ul><h3>Qualifications</h3><ul>\n<li>4+ years delivering embedded software for production systems </li>\n<li>Have a deep understanding of Linux, build systems like Yocto, and bootloaders like U-Boot</li>\n<li>Be familiar with Linux init systems (e.g., systemd), containerization concepts (e.g., chroot, cgroups, Linux namespaces), and filesystems</li>\n<li>Understand device drivers and kernel-space code and proficiency in a language without automatic memory management (e.g., C or C++), and in multiple scripting languages like bash and Python</li>\n<li>Strong written and verbal communication skills along with a bachelor’s degree or equivalent practical experience</li>\n</ul><h3>Bonus Qualifications</h3><ul>\n<li>Experience with embedded Linux in a robotics application</li>\n<li>Familiarity with security software: PKI, secure boot, OTA software update, hardware key storage, etc.</li>\n<li>2+ years of delivering custom Embedded Linux operating systems</li>\n</ul><b>About Zoox</b>Zoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.<br /><a href=\"https://www.linkedin.com/company/zoox-inc\">Follow us on LinkedIn</a><br /><b>Accommodations</b>If you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.<br /><i><b>A Final Note:</b></i><i>You do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.</i>",
-    "applyUrl": "https://jobs.lever.co/zoox/63307a27-f2b1-43dc-8e78-a2e09d0eba2b",
-    "postedAt": "2026-09-29T17:32:13.863Z",
-    "firstSeenAt": "2026-11-03T15:13:06.901Z",
-    "lastSeenAt": "2026-12-08T05:03:15.413Z",
-    "closedAt": "2026-12-10T05:04:00.093Z",
-    "source": "lever"
-  },
-  {
     "id": "lever:066512a6-d034-4a56-8228-4789fbd5bf7f",
     "slug": "zoox-shift-team-lead-readiness-and-response-2nd-shift-066512a6-d034-4a56-8228-4789fbd5bf7f",
     "company": "zoox",
@@ -4560,25 +4522,6 @@
     "applyUrl": "https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452",
     "postedAt": "2026-12-07T20:39:48.528Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
-    "source": "lever"
-  },
-  {
-    "id": "lever:c82ee292-da57-4801-ab41-7a8daf78ff65",
-    "slug": "zoox-team-lead-readiness-and-response-c82ee292-da57-4801-ab41-7a8daf78ff65",
-    "company": "zoox",
-    "title": "Team Lead, Readiness & Response",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "remote": false,
-    "department": "Robotaxi Operations",
-    "category": "management",
-    "descriptionHtml": "As a Team Lead for Readiness and Response within Zoox’s Fleet Operations organization, you are at the forefront of the autonomous mobility revolution. You will be a key leader in our expansion into new markets, responsible for the end-to-end operational integrity of the Zoox Robotaxi and Mapping Vehicle Fleet. This role unifies the technical preparation of our vehicles (Readiness) with high-level oversight of live field incidents (Response), ensuring every Zoox vehicle is \"service ready\" and every mission is supported with operational excellence.\n<br />Your leadership will bridge the gap between structured depot workflows and the dynamic environment of real-time fleet response. Rather than performing hands-on technical tasks, you will drive strategy and performance by managing a hybrid workforce of Full-Time Shift Leads and contingent associates. Serving as the primary on-site escalation path for critical field incidents and holding third-party recovery partners accountable, you will directly impact Zoox’s fleet availability, safety standards, and our ability to deliver a seamless experience to our riders.\n \n<strong>Shift</strong>: 1st Shift, 7am - 4pm, Tuesday - Saturday\n \n<strong>Travel Requirements</strong>: less than 20%<h3>In this role, you will:</h3><ul>\n<li>Collaborate with Leadership: Work with Fleet Ops leaders in market, as well as Fleet Ops Program Teams, to ensure optimization of fleet utilization while driving market needs.</li>\n<li>Drive Unified Fleet Strategy: Oversee the execution of operational strategies for both vehicle preparation (Readiness) and incident response (Response), ensuring alignment with broader organizational uptime goals.</li>\n<li>Lead through Shift Leadership: Directly manage and mentor FTE Shift Leads &amp; a contingent workforce, empowering them to oversee daily floor operations while you focus on high-level strategy, performance coaching, and site-wide operational health.</li>\n<li>Manage On-Site Escalations: Serve as the primary leadership escalation path for critical field incidents and service interferences, providing guidance to the team and making high-level decisions to resolve complex vehicle or rider issues.</li>\n<li>Manage a Hybrid Workforce: Provide administrative and people leadership for a multidisciplinary team, including onboarding, training, and performance management for contingent (contract) workforces.</li>\n<li>Coordinate Third-Party Vendors On The Ground: Serve as the local point of contact for vehicle recovery, roadside assistance, and facility vendors — verifying on-site service quality and response time, and flagging no-shows, defects, or service misses to the relevant Program team, who owns vendor standards, governance, and corrective action.</li>\n<li>Optimize Operational Workflows: Identify bottlenecks in depot workflows (software deployment, sensor cleaning), field response protocols, and work with cross-functional partners to implement process innovations to reduce vehicle downtime.</li>\n<li>Ensure Regulatory &amp; Safety Compliance: Oversee adherence to all health and safety policies (OSHA) within the workshop and ensure all vehicle documentation and \"Up/Down\" status reporting are accurate and audit-ready.</li>\n<li>Synthesize Operational Data: Own the analysis and reporting of site-specific KPIs, providing leadership with data-driven insights into fleet health, team efficiency, and vendor performance.</li>\n</ul><h3>Qualifications</h3><ul>\n<li>8+ years of relevant work experience in an operations-based environment</li>\n<li>Experience Managing People Leaders: Demonstrated ability to manage and develop direct reports at the Shift Lead or Supervisor level.</li>\n<li>Contingent Workforce Management: Extensive experience leading, onboarding, and managing the performance of contractor or contingent workforces.</li>\n<li>Vendor &amp; Partner Management: Demonstrated experience managing 3rd party service providers and holding external partners accountable to Service Level Agreements (SLAs).</li>\n<li>Critical Thinking under Pressure: Ability to manage high-priority escalations and make sound, data-driven decisions in fast-paced or ambiguous situations.</li>\n<li>Technical Aptitude: Ability to understand complex technical systems (autonomous vehicle hardware/software) to effectively lead technical teams and communicate with engineering stakeholders.</li>\n<li>Process Improvement Mindset: Experience facilitating Lean Six Sigma projects or similar methodologies to improve operational efficiency.</li>\n<li>Safety Excellence: Commitment to maintaining a culture of safety and compliance; must have a clean driving record.</li>\n</ul><h3>Bonus Qualifications</h3><ul>\n<li>Bachelor's Degree in a relevant field (business management, operations, finance, etc.)</li>\n<li>Experience with autonomous vehicles, or a similar safety-critical industry</li>\n<li>Experience in a fast-paced and dynamic service environment.</li>\n<li>Experience with Lean Six Sigma or other process optimization methodologies.</li>\n<li>Familiarity with fleet management software.</li>\n</ul>",
-    "applyUrl": "https://jobs.lever.co/zoox/c82ee292-da57-4801-ab41-7a8daf78ff65",
-    "postedAt": "2026-11-12T16:45:56.253Z",
-    "firstSeenAt": "2026-11-13T05:02:55.337Z",
-    "lastSeenAt": "2026-12-08T05:03:15.413Z",
-    "closedAt": "2026-12-10T05:04:00.093Z",
     "source": "lever"
   },
   {
