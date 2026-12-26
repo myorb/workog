@@ -1961,6 +1961,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Next-Generation-Architecture---EDA-Infrastructure_JR2014880",
     "postedAt": "2026-11-02T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-25T05:03:41.675Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -7353,35 +7355,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:nvidia:JR2025008",
-    "slug": "nvidia-senior-compiler-engineer-jr2025008",
-    "company": "nvidia",
-    "title": "Senior Compiler Engineer",
-    "locations": [
-      "US, CA, Santa Clara",
-      "US, TX, Austin",
-      "US, TX, Remote",
-      "US, WA, Remote",
-      "US, CA, Remote",
-      "US, WA, Seattle"
-    ],
-    "remote": true,
-    "category": "engineering",
-    "salary": {
-      "currency": "USD",
-      "min": 152000,
-      "max": 241500,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>NVIDIA is dedicated to reinvent accelerated computing. Reinvention requires great technology and amazing people. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.</p><p>NVIDIA is hiring a Senior Compiler Engineer to join our team driving the next generation of GPU systems programming. We are redefining how developers write high-performance GPU software by bringing the safety, expressiveness, and modern tooling of Rust to native GPU and CUDA development. On this team, you will build cutting-edge compiler pipelines, custom intermediate representation (IR) frameworks, and JIT compilation systems that bridge host and device execution—allowing developers to write memory-safe, high-performance GPU kernels in idiomatic Rust.</p><p><b>What you’ll be doing:</b></p><ul><li><p>Develop Rust-to-GPU Compiler Pipelines: Design, implement, and maintain custom compiler backends (such as rustc codegen backends and proc-macros) and Rust-native intermediate representation (IR) frameworks to compile standard Rust directly to high-performance CUDA PTX and machine code.</p></li><li><p>Build compiler IRs and Optimizers: Work with modern compiler architectures to lower Rust AST and MIR into IRs including MLIR, PTX, and LLVM, including GPU-specific optimizations.</p></li><li><p>Support complex ahead-of-time, just-in-time, and link time optimization workflows: Build state-of-the-art tooling to support users targeting a broad family of NVIDIA GPUs, host platforms, and feature sets.</p></li><li><p>Define Safe Parallel Abstractions: Architect innovative compiler-enforced safety models that extend Rust's ownership, borrowing, and lifetime disciplines across the GPU launch boundary—preventing data races and enforcing memory safety during asynchronous GPU execution.</p></li><li><p>Expose Next-Gen Hardware Features: Implement type-safe, ergonomic device-side abstractions in Rust for low-level GPU hardware primitives, including shared memory, barriers, scoped atomics, Tensor Memory Accelerator (TMA), and warp/cluster-level operations.</p></li><li><p>Build the future: Supporting today’s accelerated computing applications is not sufficient. We have to build composable building blocks for others around us to build the applications of tomorrow.</p></li></ul><p><b>What we need to see:</b></p><ul><li><p>Bachelor's, Master's, or Ph.D. in Computer Science, Computer Engineering, a related field, or equivalent experience.</p></li><li><p>5+ years of relevant work or research experience in compiler development, language design, or GPU code generation.</p></li><li><p>Deep expertise in the Rust programming language, including a strong grasp of compiler internals (rustc), Rust MIR, procedural macros, and Rust's borrow-checker/lifetime model.</p></li><li><p>Hands-on experience with compiler infrastructures, intermediate representations (IRs), and code generation (such as LLVM IR, MLIR, or custom IR systems).</p></li><li><p>Solid understanding of parallel programming models, GPU architectures, and CUDA programming.</p></li><li><p>Strong software design skills, including debugging, profiling, and benchmarking compilers and GPU kernels.</p></li><li><p>Ability to orchestrate agents for product requirement design, architecture, code development, testing, code review, and issue triage.</p></li><li><p>Ability to work independently, define project goals and scope, and drive complex compiler-engineering efforts from research to production.</p></li></ul><p><b>Ways to stand out from the crowd:</b></p><ul><li><p>A track record of contributing to the Rust compiler (rustc), Cargo tooling, or open-source Rust-to-GPU projects.</p></li><li><p>Experience building custom compiler front-ends, AST translators, or JIT engines.</p></li><li><p>Familiarity with MLIR or other extensible compiler frameworks.</p></li><li><p>Deep proficiency in low-level GPU programming, including the use of modern hardware features (e.g., Tensor Cores, warp-level shuffles, or asynchronous transfer pipelines).</p></li><li><p>Experience designing Domain-Specific Languages (DSLs) or tile-based programming abstractions for tensor processing.</p></li></ul><p>With competitive salaries and a generous benefits package, we are widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our exclusive engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for programming languages and systems technology, we want to hear from you.</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 152,000 USD – 241,500 USD.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until November 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Compiler-Engineer_JR2025008-1",
-    "postedAt": "2026-10-30T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:nvidia:JR2025022",
     "slug": "nvidia-physical-design-intern-vlsi-2027-jr2025022",
     "company": "nvidia",
@@ -7643,34 +7616,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Server-CPU-Product-Architecture_JR2025321",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2025376",
-    "slug": "nvidia-tech-lead-cryptographic-asset-platform-jr2025376",
-    "company": "nvidia",
-    "title": "Tech Lead - Cryptographic Asset Platform",
-    "locations": [
-      "US, CA, Santa Clara",
-      "US, TX, Austin",
-      "US, TX, Remote",
-      "US, CA, Remote",
-      "US, WA, Redmond"
-    ],
-    "remote": true,
-    "category": "engineering",
-    "salary": {
-      "currency": "USD",
-      "min": 184000,
-      "max": 287500,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work .Join the team and discover how you can build a lasting impact on the world.</p><p>The Cryptographic Services team implements and operates our hardware-rooted cryptographic asset lifecycle platform — the system of record for every key, certificate and PKI chain we hold. Our company requires a technical engineering lead to take the platform forward across technology, process and people. Can you make a high-assurance cryptographic service self-service, without giving up a single control? This is for you!</p><p><b>What you'll be doing:</b></p><p>Build cryptographic asset registry</p><ul><li><p>Build key and certificate inventory, lifecycle tracking, and the interfaces that make them usable.</p></li><li><p>Instrument it and govern it: telemetry, audit evidence, and policy-based authorization for sensitive material.</p></li></ul><p>Grow into — leadership</p><ul><li><p>Own signing flows end to end: job type design, API and CLI surfaces, and the customer experience on top of them.</p></li><li><p>Support post-quantum in production signing: ML-DSA dual signing on HSM-backed keys, LMS software keys, and hybrid flows.</p></li></ul><p>Throughout — self-service and agentic automation</p><ul><li><p>Build the agent-assisted paths that let customers help themselves, and be rigorous about where a human must stay in the loop.</p></li><li><p>Measure it — deflection rate, time to first signature, onboarding time. If it does not move a number, it did not work.</p></li></ul><p><b>What we need to see:</b></p><ul><li><p>Bachelor's or Master's degree or equivalent experience in Computer Science, Engineering or a related field (or equivalent experience).</p></li><li><p>8+ years building and operating production software, including ownership of a service with real availability expectations.</p></li><li><p>Strong hands-on engineering in Python, Java, Go or similar, across the full stack of a cloud service.</p></li><li><p>Working knowledge of applied cryptography — PKI, key management, digital signatures, HSM-backed systems. Depth here matters more than breadth elsewhere.</p></li><li><p>Practical experience applying AI and agentic workflows to real engineering problems, with an honest view of where they help and where they do not.</p></li><li><p>Clear written communication and proactive habits. Our customers work to fixed silicon schedules and should hear from us before they have to ask.</p></li></ul><p><b>Ways to stand out from the crowd:</b></p><ul><li><p>Hands-on experience with code signing, HSM-backed key management, or software supply chain security.</p></li><li><p>You have replaced a ticket-driven process with genuine self-service, and can say what actually moved the needle.</p></li><li><p>Interest in growing into broader technical leadership. The scope of this role is designed to expand.</p></li></ul><p>Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family <a href=\"http://www.nvidiabenefits.com/\">www.nvidiabenefits.com/</a> </p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />184,000 USD – 287,500 USD for Level 4; and 224,000 USD – 356,500 USD for Level 5.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until November 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Tech-Lead---Cryptographic-Asset-Platform_JR2025376",
-    "postedAt": "2026-10-30T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "workday"
   },
   {
@@ -8472,26 +8417,6 @@
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
     "closedAt": "2026-12-13T05:03:48.795Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2026261",
-    "slug": "nvidia-developer-technology-engineer-ai-jr2026261",
-    "company": "nvidia",
-    "title": "Developer Technology Engineer – AI",
-    "locations": [
-      "China, Shanghai",
-      "China, Beijing",
-      "China, Shenzhen"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p>NVIDIA is looking for a passionate, world-class computer scientists and engineers to work in its Compute Developer Technology (DevTech) team. DevTech is an elite team bridging customer requirements and NVIDIA solutions. Inside this team, you will conquer engineering and applied research challenges originated from real-world use cases together with talented, skilled and warm-hearted teammates. All talents of different backgrounds are welcome! We don't assume you know everything about GPU and CUDA. Especially, if you consider yourself an excellent C++ engineer and really love programming, please do submit your resume!</p><p><b>What you'll be doing:</b> </p><ul><li><p>Research and develop cutting-edge techniques in deep learning, machine learning, HPC (High Performance Computing), graphs and data analytics, and perform in-depth analysis and optimization to ensure the best performance on NVIDIA current- and next-generation accelerated computing platform, including GPU, CPU and DPU. </p></li><li><p>Work directly with key customers to understand the current and future problems they are solving and optimize their workloads to maximize performance on our platform. </p></li><li><p>Collaborate closely with the architecture, research, libraries, tools, and system software teams at NVIDIA to design and develop next-generation architectures, software platforms, and programming models. </p></li></ul><p><b>What we need to see:</b> </p><ul><li><p>MS or PhD from university in engineering or computer science or related disciplines. </p></li><li><p>2+ years working experience</p></li><li><p>Strong knowledge of C/C++, software design, programming techniques, or AI algorithms and system. </p></li><li><p>Experience with accelerated computing, ideally CUDA C/C++/Python. </p></li><li><p>Good communication and problem-solving skills.  </p></li></ul><p>With highly competitive salaries and a comprehensive benefits package, NVIDIA is widely considered to be one of the technology industry's most desirable employers. We have some of the most brilliant and talented people on the planet working with us and our engineering teams are expanding fast. If you're a creative and autonomous computer scientist with a genuine passion for parallel computing, we want to hear from you. </p>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Developer-Technology-Engineer---AI_JR2026261",
-    "postedAt": "2026-09-23T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "workday"
   },
   {
@@ -9524,24 +9449,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Developer-Intern---Interconnect-Hardware-Frontend--2027_JR2027468",
     "postedAt": "2026-10-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2027477",
-    "slug": "nvidia-software-engineering-intern-ai-agent-test-development-2027-jr2027477",
-    "company": "nvidia",
-    "title": "Software Engineering Intern, AI Agent Test Development - 2027",
-    "locations": [
-      "China, Shanghai"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.</p><br /><p><b>What you’ll be doing:</b></p><ul><li>Test cutting-edge AI agents and end-to-end agentic workflows across NV GPU Platform.</li><li>Validate models across inference runtimes, model formats, precision and quantization settings, and hardware/software configurations.</li><li>Design and execute functional, integration, end-to-end, reliability, and performance tests.</li><li>Develop automated tests and evaluation frameworks for capabilities such as reasoning, tool use, multi-turn interactions, memory, and retrieval.</li><li>Use AI development tools to improve productivity across test planning, test case development, execution, analysis, and automation.</li><li>Collaborate with development teams to triage issues, perform root-cause analysis, verify fixes, and improve test coverage and quality.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>Currently pursuing a master’s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.</li><li>Strong software development potential, with proficiency in Python and shell scripting.</li><li>Hands-on experience downloading, configuring, and running open-source models—such as models from Hugging Face—have used at least one local inference runtime or framework.</li><li>Experience using AI development tools to improve quality and productivity across the end-to-end QA workflow.</li><li>Good knowledge of Linux,software development and testing methodologies.</li><li>Fluent written and spoken English and strong problem-solving, communication, and interpersonal skills.</li><li>A proactive, innovative, and self-motivated attitude with a passion for learning cutting-edge technologies.</li><li>Ability to work full-time, on-site five days per week, for one year.</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>Experience with LLM applications, AI agents, or agentic workflows.</li><li>Experience developing AI evaluation or test automation frameworks.</li><li>Knowledge of RAG, tool calling, prompt engineering, or multi-agent systems.</li><li>Experience with Docker, Kubernetes, OpenStack, or other cloud-native technologies.</li><li>Experience with NVIDIA GPU hardware, CUDA, or parallel programming.</li><li>Experience evaluating quantized or optimized models on workstation, embedded, or edge GPU platforms.</li></ul>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--AI-Agent-Test-Development---2027_JR2027477",
-    "postedAt": "2026-10-12T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "workday"
   },
   {

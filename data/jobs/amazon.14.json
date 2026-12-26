@@ -185,6 +185,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/3206409/program-manager-central-operation",
     "postedAt": "2026-03-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-25T05:03:41.675Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -210,33 +212,6 @@
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
     "closedAt": "2026-12-12T05:04:03.352Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10375239",
-    "slug": "amazon-senior-soc-systems-software-engineer-annapurna-labs-machine-learning-accelerator-10375239",
-    "company": "amazon",
-    "title": "Senior SoC Systems Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS",
-    "locations": [
-      "Austin, TX, United States",
-      "San Diego, CA, United States",
-      "Cupertino, CA, United States"
-    ],
-    "remote": false,
-    "department": "Software Development",
-    "category": "data",
-    "salary": {
-      "currency": "USD",
-      "min": 193300,
-      "max": 261500,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>AWS designs custom SoCs (System on Chips) that power the world's largest machine learning training and inference clusters. Our organization builds both the SoCs and the low-level software stack that brings these chips to life — drivers that expose the hardware to the OS, runtime libraries that orchestrate computation, and collective communication software that coordinates thousands of chips working together across a network.<br /><br />We're looking for a Systems Software Engineer who wants to work at the boundary between hardware and software in both pre-silicon and post-silicon, where the problems are hard, the debugging is deep, and the impact is enormous.<br /><br />Our team develops SoC models and infrastructure to enable SoC validation, accelerate system software development, and enable architectural exploration. As part of the ML accelerator systems modeling software team, you will:<br /><br />- Develop and own components of our SoC models, both single-chip and at the datacenter-scale level<br />- Debug complex hardware/software interactions across the full software stack — from register-level bring-up on functional models and emulators, to performance analysis on live silicon<br />- Collaborate with chip architects, RTL designers, modelers, compiler engineers, and ML framework teams to co-design and validate the hardware/software interface<br />- Contribute to the design of hardware features by providing a software perspective early in the chip development cycle<br />- Build tooling, test infrastructure, and automation that accelerates development for yourself and your teammates<br /><br />Annapurna Labs, our organization within AWS, designs and deploys some of the largest custom silicon in the world. You'll work on software that runs on chips no one outside the team has seen yet, solving problems that don't have Stack Overflow answers. You'll see your code running in production on infrastructure that serves millions of ML workloads.<br /><br />You will thrive in this role if you:<br /><br />- Are comfortable reading hardware specs and translating them into working software<br />- Have debugged problems where the root cause could be in hardware, software, or the interface between them<br />- Have built firmware, drivers, runtime software, or communication libraries for SoCs, ASICs, GPUs, CPUs, or FPGAs<br />- Care about performance and have experience profiling and optimizing latency-sensitive or throughput-critical code paths<br />- Are comfortable in C++ close to the hardware and use Python for tooling and automation<br />- Enjoy working on a small, high-impact team where you own significant pieces of the stack end-to-end<br /><br />Although we are building machine learning chips, no machine learning background is needed for this role. Any ML knowledge required can be learned on the job — what matters is your ability to write great low-level software and reason about hardware.<br /><br />This role can be based in either Cupertino, CA or Austin, TX.</p><h3>Basic qualifications</h3><p>- 6+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience<br />- Experience as a mentor, tech lead or leading an engineering team<br />- 7+ years of professional experience developing firmware, drivers, runtime software, or low-level systems software for custom hardware (SoCs, ASICs, GPUs, CPUs, FPGAs)<br />- Experience programming in C++, Python, and/or Rust (preference for at least 2)<br />- Knowledge of SoC, CPU, GPU, and/or ASIC architecture and micro-architecture</p><h3>Preferred qualifications</h3><p>- Experience with collective communication libraries or distributed systems primitives (MPI, NCCL, RCCL, or similar)<br />- Experience debugging using functional models, QEMU, FPGA, or emulators<br />- Experience with Linux kernel development, device drivers, or bare-metal firmware<br />- Experience building functional or performance models of SoCs<br />- Experience co-designing hardware/software interfaces with architecture or RTL teams<br />- Familiarity with PCIe, DMA engines, on-chip interconnects, or network-on-chip architectures<br />- Experience with performance profiling and optimization of latency-sensitive software<br />- Experience with multi-threaded, multi-process, or asynchronous programming models<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, CA, Cupertino - 193,300.00 - 261,500.00 USD annually<br />USA, CA, San Diego - 168,100.00 - 227,400.00 USD annually<br />USA, TX, Austin - 168,100.00 - 227,400.00 USD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10375239/senior-soc-systems-software-engineer-annapurna-labs-machine-learning-accelerators-aws",
-    "postedAt": "2026-03-24T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -302,7 +277,7 @@
     "postedAt": "2026-04-03T00:00:00.000Z",
     "firstSeenAt": "2026-11-06T05:03:01.973Z",
     "lastSeenAt": "2026-12-24T05:03:19.673Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-26T05:03:08.593Z",
     "source": "amazon"
   },
   {
@@ -425,6 +400,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10391178/infradelivery-technician",
     "postedAt": "2026-04-14T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-25T05:03:41.675Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -2385,25 +2362,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10498433",
-    "slug": "amazon-electrical-mechanical-engineering-technician-data-center-tlc-dceo-10498433",
-    "company": "amazon",
-    "title": "Electrical/Mechanical Engineering Technician - Data Center, TLV DCEO",
-    "locations": [
-      "Tel Aviv, Israel"
-    ],
-    "remote": false,
-    "department": "Operations, IT, & Support Engineering",
-    "category": "data",
-    "descriptionHtml": "<p>Amazon is looking for an energetic, detail-oriented individual to join  our Data Center Engineering Operations Team. This committed group works  to maintain the critical physical infrastructure that supports Amazon  Web Services. Specifically, this team works to ensure that the data  center's MEP operates at 100% availability while maintaining first-class  customer service to the teams and groups within the data centers. <br />The Data Center Engineering Operations Facility Engineer is responsible  for operating and maintaining all electrical, mechanical, and fire/life  safety equipment within the data center. This person serves as a technical  resource to support Amazon within its owned and operated data centers.  Data center equipment that supports mission-critical servers must  maintain better than 99.999% uptime. DCEO Facility Engineers are also tasked with driving  innovation while reducing operational costs in the facilities. <br /> <br />DCEO Facility Engineer’s are Amazon’s front line responders for hands-on electrical and  mechanical equipment troubleshooting and operation. This equipment  includes, but is not limited to, stand-by diesel generators, switchgear,  UPS’s, PDU’s, AHU’s, chillers, cooling towers, chemical treatment  systems, pumps, motors, VFD’s, and building automation systems.<br /><br /><br />Key job responsibilities<br /> - Operate and maintain mechanical and electrical equipment.<br /> - Perform root cause analysis of equipment failures.<br /> - Troubleshooting of facility and rack-level events within internal SLA.<br /> - Ensure all safety procedures are adhered to while performing work.<br /> - Able to work shifts (rotating work days during the weeks).<br /> - Take daily operational readings of all mechanical and electrical equipment.<br /> - Utilize internal CMMS to manage building workflows.  </p><h3>Basic qualifications</h3><p>- High school or equivalent diploma<br />- 1+ years of electrical or mechanical experience</p><h3>Preferred qualifications</h3><p>- Experience leading and managing operations of critical facilities which require in-depth knowledge in electrical, mechanical, and control systems<br />- Knowledge of generic mechanical room infrastructure such as chillers, cooler units, and fan controls<br />- Knowledge of mechanical systems (Mechanical, HVAC systems, Controls)<br />- Knowledge of key electrical competencies and theory<br />- Electrical or mechanical journeyman license<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br />null</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10498433/electrical-mechanical-engineering-technician-data-center-tlv-dceo",
-    "postedAt": "2026-08-11T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10498598",
     "slug": "amazon-engineering-operation-technician-dcc-communities-10498598",
     "company": "amazon",
@@ -2611,6 +2569,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10501919/software-development-engineer-ring-ai-edge-ai-rbks-ai",
     "postedAt": "2026-08-14T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-25T05:03:41.675Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -3277,6 +3237,8 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10517581/delivery-consultant-ai-ml-professional-services-aws-industries",
     "postedAt": "2026-08-27T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
+    "lastSeenAt": "2026-12-25T05:03:41.675Z",
+    "missedRuns": 1,
     "source": "amazon"
   },
   {
@@ -3388,25 +3350,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10521254/senior-software-development-engineer-amazon-leo-developer-productivity-ai-test-and-simulation",
     "postedAt": "2026-08-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10521283",
-    "slug": "amazon-aws-academy-regional-lead-aws-academy-10521283",
-    "company": "amazon",
-    "title": "AWS Academy Regional Lead, AWS Academy",
-    "locations": [
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "department": "Project/Program/Product Management--Technical",
-    "category": "product",
-    "descriptionHtml": "<p>As part of the AWS Applied AI Solutions organization, we have a vision to provide business applications, leveraging Amazon's unique experience and expertise, that are used by millions of companies worldwide to manage day-to-day operations. We will accomplish this by accelerating our customers' businesses through delivery of intuitive and differentiated technology solutions that solve enduring business challenges. We blend vision with curiosity and Amazon's real-world experience to build opinionated, turnkey solutions. Where customers prefer to buy over build, we become their trusted partner with solutions that are no-brainers to buy and easy to use.\r<br />\r<br />The Regional Higher Ed Lead is the single point of ownership for AWS Academy within an assigned geographic territory. This role is accountable for growing and managing a portfolio of higher education institutions, advising on technical curriculum and cloud/AI strategy, and serving as the trusted advisor connecting institutions to the right combination of AWS education programs. You will own the institutional relationship end-to-end - from pipeline development through onboarding through long-term account health - while defining the technical standards and requirements that ensure institutions successfully implement and deliver Academy courses. You will work across AWS teams (sales, public sector, partner organizations, curriculum, and platform engineering) to bring coordinated value to higher education institutions in your region.<br /><br />Key job responsibilities<br />Institution Pipeline &amp; Business Development Identify prospect and onboard new institutions into AWS Academy. Build and manage a pipeline of prospective institutions from inquiry through active enrollment. Grow adoption within existing accounts by expanding program presence into new departments and degree programs. Coordinate with AWS Sales field teams on Academy opportunities and identify areas of collaboration with public sector, public policy, and partner organizations to create scalability.\r<br />\r<br />Account Management &amp; Relationship Ownership Serve as the primary point of contact for all institutions within the territory. Drive retention expansion and educator readiness across assigned accounts. Build long-term relationships with institutional stakeholders - department chairs, deans, and provost-level leadership. Shepherd dormant institutions back to active status. Ensure educator nominations and readiness-to-teach milestones are met. Track regional KPIs including learner completions, institution growth, and educator engagement.\r<br />\r<br />Technical Advisory &amp; Curriculum Strategy Advise institutions and educators on AWS cloud and AI curriculum architecture, course sequencing, and how Academy programs map to degree requirements. Communicate technical training standards and curriculum development best practices to institutional partners. Understand and articulate technical aspects of LMS integration (LTI protocols, Canvas configuration, SSO/SAML), lab environment requirements (Vocareum, AWS Labs), and platform capabilities. Define technical requirements for institution setup and ensure institutions can successfully deploy and deliver Academy courses.\r<br />\r<br />Program Execution &amp; Cross-Functional Coordination Execute global business development and event playbooks locally - including AWS Jams, hackathons, and vibe coding sessions. Coordinate with the Technical Enablement Lead on content standards and educator readiness requirements. Work with the Business Development &amp; Strategy Lead on go-to-market motions and marketing activities in-region. Advocate internally for institutional needs across AWS teams. Connect institutions to the right combination of AWS programs — Academy, Education Equity Initiative, Cloud Clubs, Skills to Jobs — based on institutional needs.<br /><br />A day in the life<br />As a Regional Higher Ed Lead you own AWS Academy across your territory. You start by reviewing portfolio health: pipeline, learner completions, educator readiness. You advise a department chair on how AWS cloud and AI curriculum maps to their degree programs then dive into technical setup: LMS integration, SSO/SAML, and lab environments in Vocareum. In the afternoon you sync with Sales on a joint opportunity align with the Technical Enablement Lead on educator readiness and plan an in-region AWS Jam. You re-engage a dormant institution and connect a new prospect to the right AWS programs. You own each relationship end-to-end.<br /><br />About the team<br />Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn't followed a traditional path, or includes alternative experiences, don't let it stop you from applying.\r<br />\r<br />Amazon Web Services (AWS) is the world's most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that's why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.\r<br />\r<br />We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why flexible work hours and arrangements are part of our culture. When we feel supported in the workplace and at home, there's nothing we can't achieve in the cloud.\r<br />\r<br />Here at AWS, it's in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity and AmazeCon conferences, inspire us to never stop embracing our uniqueness.\r<br />\r<br />We're continuously raising our performance bar as we strive to become Earth's Best Employer. That's why you'll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.</p><h3>Basic qualifications</h3><p>- Experience in project management disciplines including scope, schedule, budget, quality, along with risk and critical path management<br />- Experience managing programs across cross functional teams, building processes and coordinating release schedules<br />- Experience managing cross-functional programs and release schedules<br />- Experience developing and executing/delivering product and technical roadmaps<br />- Experience managing technical programs across cross-functional teams, building processes and coordinating release schedules<br />- Speak, write, and read fluently in French and English at C1 level or above</p><h3>Preferred qualifications</h3><p>- Experience building and evaluating system-level technical design<br /><br />Amazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (<a href=\"https://www.amazon.jobs/en/privacy_page\">https://www.amazon.jobs/en/privacy_page</a>) to know more about how we collect, use and transfer the personal data of our candidates.<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10521283/aws-academy-regional-lead-aws-academy",
-    "postedAt": "2026-08-30T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -4204,49 +4147,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10542550",
-    "slug": "amazon-area-manager-dmh4-10542550",
-    "company": "amazon",
-    "title": "Area Manager, DMH4",
-    "locations": [
-      "Canton, MA, United States"
-    ],
-    "remote": false,
-    "department": "Fulfillment & Operations Management",
-    "category": "operations",
-    "salary": {
-      "currency": "USD",
-      "min": 70000,
-      "max": 90900,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>External job description<br />Our WW Operations network delivers millions of packages and smiles to Amazon customers every day. We are looking for motivated, customer-focused individuals who want to join our team as an Area Manager. In this role, you will lead a team of hourly workforce and will be responsible for engaging your team during their shifts to maintain the highest levels of safety, quality, attendance, and performance. You will also play a key role in maintaining our customer expectations to ensure customer orders are delivered at the right time, to the right location.<br />Our Operation’s workflow has three major components: First mile - where the product is housed and ready for order; Middle mile - where the order is hauled to your area; and Last mile - when the product is delivered to the customer’s door. Please note that all workflows have slight building variations, but one thing is constant: our vision and dedication to the customer.<br /><br />Our fulfillment network launches new Operations sites every year, providing various opportunities for your professional growth. We hire Area Managers based on location preference and the business’ current openings.<br /><br /><br />Key job responsibilities<br />Key Responsibilities and Job Elements:<br /><br /><br />Support, mentor, and motivate your hourly workforce<br /><br />Manage safety, quality, productivity, and customer delivery promises<br /><br />Collaborate with all support teams including Safety, Engineering, Loss Prevention, Quality Assurance, Human Resources to develop plans to meet business objectives<br /><br />Lift up to 49 pounds and frequently push, pull, squat, bend, and reach<br /><br />Stand/walk for up to 12 hours during shifts<br /><br />Work in an environment where the noise level varies and can be loud<br /><br />Work in an environment that is subject to variable temperatures and weather (delivery stations include outside loading departments)<br /><br />Continuously climb and descend stairs (applies to sites with stairs)</p><h3>Basic qualifications</h3><p>- 2+ years of employee and performance management experience<br />- Bachelor's degree or equivalent, or 2+ years of Amazon (blue badge/FTE) experience<br />- Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays<br />- Do you currently hold a valid and active USA state drivers license?</p><h3>Preferred qualifications</h3><p>- 1+ years of performance metrics, process improvement or lean techniques experience<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, MA, Canton - 70,000.00 - 90,900.00 USD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10542550/area-manager-dmh4",
-    "postedAt": "2026-09-15T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10543751",
-    "slug": "amazon-analista-de-operacoes-dia-outbound-10543751",
-    "company": "amazon",
-    "title": "Analista de Operações Dia, Outbound",
-    "locations": [
-      "Betim, MG, Brazil"
-    ],
-    "remote": false,
-    "department": "Fulfillment / Warehouse Associate",
-    "descriptionHtml": "<p>A Amazon está no Brasil desde 2012, estabelecendo parte de sua operação no centro de distribuição em Betim - MG. Somos reconhecidos como uma empresa obcecada em trazer inovações para o cliente. Para manter essa crença precisamos de pessoas que gostem de aprender e inovar, trazendo consistência e mergulhando profundo em seus propósitos.<br /><br />Você tem paixão por mergulhar fundo nos dados e nos números? Você está motivado a trabalhar em situações desafiadoras? Gosta de lidar com pessoas? Se você respondeu sim às perguntas acima, por favor, continue lendo!<br /><br />Disponibilidade de trabalho: a jornada de trabalho para essa posição será 3x2, podendo trabalhar das 7:00 às 19:00 ou das 19:00 às 6:00. O PA deve estar disposto a trabalhar em qualquer umas das escalas e horários.<br /><br /><br /><br /><br /><br />Key job responsibilities<br />• Gerenciar o fluxo dos pedidos através de múltiplos processos;<br />• Ser responsável pela comunicação com os Ops Lead e pelo escalonamento de qualquer risco a experiência do cliente ou falha;<br />•Acompanhar e monitorar produtividade e qualidade dos processos.<br />• Facilitar a comunicação entre as múltiplas áreas da operação;<br />• Monitorar e comunicar os riscos / oportunidades;<br />• Analisar e tomar decisões com base em dados/números<br /><br />A day in the life<br />- Acompanhamento dos associados;<br />- Acompanhamento hora a hora dos números de produtividade, qualidade, tempo ocioso no processo, tempo de start para o processo e etc.<br />- Reportar barreiras para a Liderança;<br />- Agir de forma proativa para extinguir situações que envolvem risco de segurança;<br />- Auditorias comportamentais relacionados ao processo padrão de trabalho;</p><h3>Basic qualifications</h3><p>- High school or equivalent<br />- 1+ years of Microsoft Office (Word, Excel, and Outlook) experience<br />- Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays</p><h3>Preferred qualifications</h3><p>- Can lift up to 49 pounds, stand/walk during shifts lasting up to 12 hours, and be able to frequently push, pull, squat, bend, and reach<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10543751/analista-de-operacoes-dia-outbound",
-    "postedAt": "2026-09-15T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10543841",
     "slug": "amazon-sr-oem-success-manager-amazon-autos-10543841",
     "company": "amazon",
@@ -5039,7 +4939,7 @@
     "postedAt": "2026-09-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-24T05:03:19.673Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-26T05:03:08.593Z",
     "source": "amazon"
   },
   {
@@ -5105,25 +5005,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10562318/systems-development-engineer-ii-us-amazon-dedicated-cloud-security-engineering",
     "postedAt": "2026-09-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10562390",
-    "slug": "amazon-software-dev-engineer-ies-latech-and-gis-10562390",
-    "company": "amazon",
-    "title": "Software Dev Engineer, IES LATECH & GIS",
-    "locations": [
-      "Belo Horizonte, MG, Brazil"
-    ],
-    "remote": false,
-    "department": "Software Development",
-    "category": "engineering",
-    "descriptionHtml": "<p>We’re on the lookout for the curious, those who think big and want to define the world of tomorrow. At Amazon, you will grow into the high impact, visionary person you know you’re ready to be. Every day will be filled with exciting new challenges, developing new skills, and achieving personal growth. How often can you say that your work changes the world? At Amazon, you’ll say it often. Join us and define tomorrow.<br />Do you want to solve business challenges through innovative technology? Do you enjoy working on cutting-edge, scalable services technology in a team environment? Do you like working on industry-defining projects that move the needle?<br />At Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. The focus we have on our customers is why we are one of the world’s most beloved brands – customer obsession is part of our company DNA. Our Software Development Engineers (SDEs) use cutting-edge technology to solve complex problems and get to see the impact of their work first-hand.<br />The challenges SDEs solve for at Amazon are big and influence millions of customers, sellers, and products around the world. We are looking for individuals who are passionate about creating new products, features, and services from scratch while managing ambiguity and the pace of a company where development cycles are measured in weeks, not years.<br />If this sounds interesting to you, apply and come chart your own path at Amazon.<br /><br />Key job responsibilities<br />KEY JOB RESPONSIBILITIES<br />•    Collaborate with experienced cross-disciplinary Amazonians to conceive, design, and bring innovative products and services to market.<br />•    Design and build innovative technologies in a large distributed computing environment and help lead fundamental changes in the industry.<br />•    Create solutions to run predictions on distributed systems with exposure to innovative technologies at incredible scale and speed.<br />•    Build distributed storage, index, and query systems that are scalable, fault-tolerant, low cost, and easy to manage/use.<br />•    Design and code the right solutions starting with broadly defined problems.<br />•    Work in an agile environment to deliver high-quality software.</p><h3>Basic qualifications</h3><p>- Experience (non-internship) in professional software development<br />- Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems<br />- Experience programming with at least one software programming language</p><h3>Preferred qualifications</h3><p>- Experience with full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations<br />- Bachelor's degree in computer science or equivalent<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br />null</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10562390/software-dev-engineer-ies-latech-gis",
-    "postedAt": "2026-09-28T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -5954,25 +5835,6 @@
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
     "lastSeenAt": "2026-12-11T05:03:56.977Z",
     "closedAt": "2026-12-13T05:03:48.795Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10571585",
-    "slug": "amazon-supply-chain-manager-ii-inbound-and-mm-topology-10571585",
-    "company": "amazon",
-    "title": "Supply Chain Manager II, Inbound and MM Topology（輸送ネットワーク企画）",
-    "locations": [
-      "Tokyo, 13, Japan"
-    ],
-    "remote": false,
-    "department": "Project/Program/Product Management--Non-Tech",
-    "category": "operations",
-    "descriptionHtml": "<p>Build the transportation networks that keep Amazon's Japan business moving. As a Supply Chain Manager II, you will design long-term network plans for return flows and reusable assets, shaping both everyday operations and Peak readiness.<br />You will turn data into scalable operating models, reduce unnecessary movements, and connect planning with procurement and operations. This role offers visible ownership of a new planning area and the chance to improve customer experience, sustainability, and cost efficiency at national scale.<br /><br /><br />Key job responsibilities<br />Own the annual and multi-year transportation network strategy for return flows and reusable assets across Japan.<br />• Use data to identify network complexity, capacity constraints, cost drivers, and utilization opportunities.<br />• Design scalable hub-and-spoke network models that reduce unnecessary lanes and transportation movements.<br />• Develop separate Business as Usual and Peak network plans, including capacity assumptions, operating rules, and risk mitigation.<br />• Build planning mechanisms and performance metrics that link long-term design with daily execution.<br />• Partner with transportation procurement, operations, technology, and fulfillment teams to translate plans into action.<br />• Lead pilots, measure results, resolve trade-offs, and scale successful network changes.<br />• Communicate recommendations, risks, and results clearly to senior leaders and cross-functional stakeholders.<br /><br /><br />A day in the life<br />On a typical day, you will analyze transportation flows, test network scenarios, and turn findings into clear decisions. You will work with procurement and operations partners to review capacity, operating constraints, and execution results. You will also lead working sessions, remove blockers, and update the network plan as business conditions change.<br /><br />About the team<br />The Transport Inbound and MM Topology team designs scalable supply chain networks for Amazon's Japan business. We combine data, customer thinking, and practical operations knowledge to improve how goods move across the network. We value ownership, strong judgment, and respectful debate. Our team members turn ambiguous problems into simple mechanisms that deliver durable results.</p><h3>Basic qualifications</h3><p>- 3+ years of program or project management experience<br />- 3+ years of working cross functionally with tech and non-tech teams experience<br />- 3+ years of defining and implementing process improvement initiatives using data and metrics experience<br />- Bachelor's degree<br />- Knowledge of Excel (Pivot Tables, VLookUps) at an advanced level and SQL<br />- Business-level Japanese language proficiency in reading, writing, and meetings<br />- Business-level English language proficiency in reading, writing, and meetings</p><h3>Preferred qualifications</h3><p>- 3+ years of driving end to end delivery, and communicating results to senior leadership experience<br />- 3+ years of driving process improvements experience<br />- Experience in stakeholder management, dealing with multiple stakeholders at varied levels of the organization<br />- Experience building processes, project management, and schedules<br />- Experience in supply chain<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10571585/supply-chain-manager-ii-inbound-and-mm-topology",
-    "postedAt": "2026-10-07T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -7105,34 +6967,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10584439",
-    "slug": "amazon-software-dev-engineer-ii-aws-emerging-planning-solutions-10584439",
-    "company": "amazon",
-    "title": "Software Dev Engineer II, AWS Emerging Planning Solutions",
-    "locations": [
-      "Boston, MA, United States",
-      "Arlington, VA, United States",
-      "SEATTLE, WA, United States",
-      "Dallas, TX, United States"
-    ],
-    "remote": false,
-    "department": "Software Development",
-    "category": "engineering",
-    "salary": {
-      "currency": "USD",
-      "min": 143700,
-      "max": 194400,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>The AWS Sales, Marketing, and Global Services (SMGS) -AWS Field Experiences (AFX) Planning Tools team is looking for a passionate, innovative, results-oriented Software Developer II to build solutions that make it simpler for our field team to manage and operate at scale. As a Software Developer II on the AFX Planning Tools team, you'll contribute to defining and building the next go-to-market (GTM) platform for the AWS Sales organization. In addition to working on the latest AWS technologies, you'll have the opportunity to innovate in the space of Sales Planning and Management. You'll be chartered with creating and operating applications that deliver critical capabilities to the field, and with embedding operational knowledge and encoding best practices into everything we do.<br /><br />The AFX Planning Tools team shares a passion for delivering superior products, innovating using advanced technologies, and impacting the AWS business in a meaningful way. We're eager to connect with individuals who are comfortable with ambiguity, enjoy solving large-scale business challenges, and thrive in a startup-like environment.<br /><br />Sales, Marketing and Global Services (SMGS)<br />AWS Sales, Marketing, and Global Services (SMGS) is responsible for driving revenue, adoption, and growth from the largest and fastest growing small- and mid-market accounts to enterprise-level customers including public sector. The AWS Global Support team interacts with leading companies and believes that world-class support is critical to customer success. AWS Support also partners with a global list of customers that are building mission-critical applications on top of AWS services.<br />Key job responsibilities<br />Perform technical analysis, design, development, implementation of applications with necessary customization<br />Participate in the planning and analysis of requirements for system enhancements, translating requirements into well-architecture solutions<br />Support cross systems and related integrations across Sales Planning Domain<br />Troubleshoot and fix defects for planned releases and production issues<br />Research and find opportunities to utilize AWS best practices, guidelines to improve system productivity, scaling and monitoring<br /><br />Key job responsibilities<br />4+ years of non-internship professional software development experience<br />2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience<br />1+ years of software development engineer or related occupational experience<br />1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience<br />1+ years of Object Oriented Design experience<br />Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field<br />Experience programming with at least one software programming language<br /><br />About the team<br />About AWS<br />Diverse Experiences<br />AWS values diverse experiences. Even if you do not meet all of the qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. <br /> <br />Why AWS?<br />Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.<br /> <br />Inclusive Team Culture<br />Here at AWS, it’s in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon (gender diversity) conferences, inspire us to never stop embracing our uniqueness.<br /> <br />Mentorship &amp; Career Growth<br />We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional. <br /> <br />Work/Life Balance<br />We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud. <br /> <br />AWS Sales, Marketing, and Global Services (SMGS) is responsible for driving revenue, adoption, and growth from the largest and fastest growing small- and mid-market accounts to enterprise-level customers including public sector. The AWS Global Support team interacts with leading companies and believes that world-class support is critical to customer success. AWS Support also partners with a global list of customers that are building mission-critical applications on top of AWS services.<br /></p><h3>Basic qualifications</h3><p>- 3+ years of non-internship professional software development experience<br />- 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience<br />- 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience<br />- 1+ years of Object Oriented Design experience<br />- Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field</p><h3>Preferred qualifications</h3><p>- 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience<br />- Bachelor's degree in computer science or equivalent<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, MA, Boston - 143,700.00 - 194,400.00 USD annually<br />USA, TX, Dallas - 143,700.00 - 194,400.00 USD annually<br />USA, VA, Arlington - 143,700.00 - 194,400.00 USD annually<br />USA, WA, SEATTLE - 143,700.00 - 194,400.00 USD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10584439/software-dev-engineer-ii-aws-emerging-planning-solutions",
-    "postedAt": "2026-10-20T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10584505",
     "slug": "amazon-sr-technical-program-manager-networking-operational-excellence-10584505",
     "company": "amazon",
@@ -7366,25 +7200,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10586002/ait-auditor-ii-audits-insights-team-audit-and-insights",
     "postedAt": "2026-10-22T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10586154",
-    "slug": "amazon-data-center-technician-dcc-communities-10586154",
-    "company": "amazon",
-    "title": "Data Center Technician, DCC Communities",
-    "locations": [
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "department": "Operations, IT, & Support Engineering",
-    "category": "data",
-    "descriptionHtml": "<p>AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. <br />You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.<br /><br />We're expanding our Infrastructure Operations team and seeking Data Center Technicians. <br />In this role, you'll: <br /><br />•\tServe as a primary technical resolver for data center infrastructure challenges<br /><br />•\tWork within the Data Center Operations (DCO) team to maintain IT infrastructure and hardware<br /><br />•\tDevelop expertise in various hardware and software troubleshooting scenarios<br /><br />•\tLead resolution of infrastructure issues and coordinate with solution teams on complex cases<br /><br />•\tHelp drive continuous improvements<br /><br />This position will include shift work and will require rotation between locations over 25 miles apart. <br /><br /><br />Key job responsibilities<br />SAFETY <br />•\tFollow and maintain the highest safety standards and diligently encourage a world-class safety culture. Own the safety initiatives and projects to foster a strong safety culture.<br /><br />DATA CENTER OPERATIONS (DCO) <br /><br />•\tDiagnosing hardware and network problems followed by physical repairs<br /><br />•\tTroubleshooting events within internal Service Level Agreements (SLAs)<br /><br />•\tPerforming root cause analysis of equipment failures<br /><br />•\tManual handling and lifting of equipment may be required (weight limits in accordance with regulations)<br /><br />•\tOn-shift first responder, responding to and supporting site operational emergencies (24/7/365 shift-based role)<br /><br /><br />A day in the life<br />A day in the life<br />Diverse Experiences<br />AWS values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying.<br /><br />Why AWS?<br />Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.<br /><br />Inclusive Team Culture<br /><br />AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do.<br /><br />Mentorship &amp; Career Growth<br />We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.<br /><br />Work/Life Balance<br />We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud.<br /><br />About the team<br />Data Center Operations designs, installs &amp; maintains the world’s largest Cloud Computing Infrastructure.<br /><br />About the team<br />Data Center Operations designs, installs &amp; maintains the world’s largest Cloud Computing Infrastructure.</p><h3>Basic qualifications</h3><p>- Knowledge of IT system hardware and network concepts<br />- Experience with computer hardware troubleshooting and repair<br />- High school or equivalent diploma, or experience in a relevant field (e.g., Computer Science, Networking Engineering)</p><h3>Preferred qualifications</h3><p>- Experience dealing effectively with customers during problem resolution and operating efficiently under pressure<br />- Experience in a relevant field (e.g., Computer Science, Networking Engineering)<br />- Experience working in a colocation data center facility<br /><br />Amazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (<a href=\"https://www.amazon.jobs/en/privacy_page\">https://www.amazon.jobs/en/privacy_page</a>) to know more about how we collect, use and transfer the personal data of our candidates.<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10586154/data-center-technician-dcc-communities",
-    "postedAt": "2026-12-01T00:00:00.000Z",
-    "firstSeenAt": "2026-12-02T05:04:20.449Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -7677,31 +7492,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10588480/program-manager-last-mile-retrofits-ftc-amzl-launch-expansion",
     "postedAt": "2026-10-26T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10588985",
-    "slug": "amazon-infraops-support-eng-i-operations-management-center-omc-10588985",
-    "company": "amazon",
-    "title": "InfraOps Support Eng I, Operations Management Center (OMC)",
-    "locations": [
-      "Vancouver, BC, Canada"
-    ],
-    "remote": false,
-    "department": "Operations, IT, & Support Engineering",
-    "category": "support",
-    "salary": {
-      "currency": "CAD",
-      "min": 57400,
-      "max": 95900,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>We are looking to hire a highly motivated, best-in-class ITS Support Eng I (OMC) to join our growing team within Corporate Infrastructure Services. The ITS Support Eng I (OMC) will work closely with both internal customers, on-prem technicians and service owners to provide Tier I support for large scale, enterprise class network, AV, and print services. This position serves as the first line of response for infrastructure incidents and is responsible for ensuring an exceptional Amazonian in-office experience, proactively addressing issues before customers are even aware of them. ITS Support Eng I (OMC) engineers are expected to follow established best practices and standard operating procedures to triage incidents, perform initial troubleshooting, and escalate complex issues when necessary. The desire and ability to work in a fast-paced, collaborative environment is essential for success.<br /><br />Key job responsibilities<br />- Triage incoming Incidents related to office infrastructure within the defined target times, using judgment to determine if an incident requires troubleshooting, or routing to a service manager team.<br />- Correlate concurrent Incidents that are related to a common root cause, and aggregate them into a single parent incident.<br />- Effectively use runbook and judgement to determine the scope and severity of an incident, and involve stakeholder teams as necessary.<br />- Effectively communicate regarding office infrastructure health trends as they happen, but also for weekly, monthly and quarterly business reviews.<br />- Ability to spot potential improvements to existing processes and procedures. Advocate for an ever improving in office customer experience.<br /><br />About the team<br />Operations Management Center (OMC) within IT Services is the primary point of triage for corporate incidents across Network, Print, and AV (Audio Visuals) infrastructure systems. Triaging is a critical process enabling correlation, alerting, and engagement to reduce infrastructure down time. Our responsibility is to process incoming volumes by adhering to Standard Operating Procedures (SOPs), dispatching, triaging, resolving issues, or escalating to cross-functional teams or higher tiers of support, following a 24/7/365 follow-the-sun model.</p><h3>Basic qualifications</h3><p>- 2+ years of software development, or 2+ years of technical support experience<br />- Experience scripting in modern program languages<br />- Experience troubleshooting and debugging technical systems</p><h3>Preferred qualifications</h3><p>- Knowledge of web services, distributed systems, and web application development<br />- Experience troubleshooting &amp; maintaining hardware &amp; software RAID<br />- Experience with REST web services, XML, JSON<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. As a total compensation company, Amazon's package may include other elements such as sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon offers comprehensive benefits including health insurance (medical, dental, vision, prescription, basic life &amp; AD&amp;D insurance), Registered Retirement Savings Plan (RRSP), Deferred Profit Sharing Plan (DPSP), paid time off, and other resources to improve health and well-being. We thank all applicants for their interest, however only those interviewed will be advised as to hiring status.</p><br /><br />CAN, BC, Vancouver - 57,400.00 - 95,900.00 CAD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10588985/infraops-support-eng-i-operations-management-center-omc",
-    "postedAt": "2026-10-26T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T09:27:31.661Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -8848,25 +8638,6 @@
     "firstSeenAt": "2026-11-04T05:02:43.218Z",
     "lastSeenAt": "2026-12-10T05:04:00.093Z",
     "closedAt": "2026-12-12T05:04:03.352Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10596410",
-    "slug": "amazon-risk-manager-risc-regulatory-intelligence-safety-and-compliance-10596410",
-    "company": "amazon",
-    "title": "Risk Manager, RISC (Regulatory Intelligence Safety & Compliance)",
-    "locations": [
-      "Sao Paulo, SP, Brazil"
-    ],
-    "remote": false,
-    "department": "Project/Program/Product Management--Non-Tech",
-    "category": "legal",
-    "descriptionHtml": "<p>The Acting on Behalf of Selling Partners (ABS) team within Regulatory Intelligence Safety and Compliance (RISC), is seeking a Risk Manager to drive global product compliance programs that reduce Selling Partner friction while maintaining customer trust and safety.<br /><br />The Risk Manager will be responsible for managing difficult risk programs and projects where the risk strategy is defined but business problems and solutions require scoping. This includes partnering with external teams and service providers and internal partner teams (e.g., engineering, Legal, product) to solve risk problems, performing deep dives into compliance gaps, leading data-driven mitigation initiatives, identifying and defining key performance metrics, and supporting product and service launches that bring risk within tolerance levels across global marketplaces.<br /><br />Key job responsibilities<br />The Risk Manager will serve as a subject matter expert for their program area, staying current on industry trends including changing regulations and innovations in risk mitigation. They will assess risks, identify gaps in compliance processes, and lead initiatives that mitigate these risks through process improvement and risk-mitigation methodologies such as risk assessments and Lean.<br /><br />Day-to-day responsibilities include measuring and testing controls to inform program-level risk assessments, identifying key performance indicators, making data-driven recommendations on risk tolerance levels, and contributing to program documentation including narratives, escalation responses, and risk assessments. The candidate will manage overall project schedules, overcome blockers, and escalate effectively through established mechanisms.<br /><br />The ideal candidate should possess excellent business, communication, and writing skills with the ability to drive teams to adopt risk-reducing controls through data-driven documentation. They should be proficient in influencing stakeholders, educating partner teams on risk and regulatory tradeoffs, and delivering independently while seeking guidance to ensure alignment with organizational objectives.<br /><br />About the team<br />The Acting on Behalf of Selling Partners (ABS) team within RISC, works to reduce Selling Partner friction while maintaining customer trust and safety across global marketplaces.<br /><br />We focus on streamlining product compliance processes, building scalable risk mitigation mechanisms, partnering with external and internal stakeholders, and driving operational excellence. We strive to empower Selling Partners in providing customers the widest range of safe and compliant products.<br /><br />Our culture values data-driven decision making, cross-functional collaboration, comfort with ambiguity, and balancing speed with safety.</p><h3>Basic qualifications</h3><p>- Experience in compliance program management, legal, governance, audit, risk/loss prevention, or equivalent<br />- Bachelor's degree or equivalent<br />- Speak, write, and read fluently in English</p><h3>Preferred qualifications</h3><p>- Professional auditing qualification, or similar risk or compliance credentials<br />- Experience with SQL and Excel<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br />null</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10596410/risk-manager-risc-regulatory-intelligence-safety-compliance",
-    "postedAt": "2026-11-04T00:00:00.000Z",
-    "firstSeenAt": "2026-11-04T16:46:50.666Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -10164,31 +9935,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10603343",
-    "slug": "amazon-software-development-engineer-middle-mile-transportation-middle-mile-transportat-10603343",
-    "company": "amazon",
-    "title": "Software Development Engineer, Middle Mile Transportation, Middle Mile Transportation, Relay Yard Automation",
-    "locations": [
-      "Vancouver, BC, Canada"
-    ],
-    "remote": false,
-    "department": "Software Development",
-    "category": "engineering",
-    "salary": {
-      "currency": "CAD",
-      "min": 114800,
-      "max": 191800,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>Do you want to help build the next-generation transportation network that delivers packages to doorsteps worldwide? Ready for this challenge?<br /><br />Amazon's Middle Mile Transportation Technology team creates sophisticated software solutions across vendors, warehouses, and carriers to optimize delivery time and cost. Our services process thousands of requests per second, influence decisions worth billions annually, integrate with carriers large and small worldwide, manage business rules for millions of products, and enhance the shopping experience for millions of customers.<br /><br />Our mission is to develop the most efficient transportation solution globally, with technology as our competitive advantage. We implement innovative technologies, advanced optimization techniques, and maintain high-volume, low-latency services with exceptional availability. And we need talented engineers like you to help lead the way.<br /><br />You'll develop real-time systems to monitor transportation network execution, collaborate with customers and leadership teams, and drive technology projects and operational excellence initiatives.<br /><br />This role requires building highly scalable systems, strong communication skills, and delivering results in a dynamic environment. The ideal candidate enjoys complex system challenges, prioritizes customer needs, and is passionate about creating quality software that meets operational goals. Experience with distributed systems and web services at scale is particularly valuable.<br /><br />Come and see for yourself why we are one of the most admired company in the US, rated #1 in Innovation and # 1 in Customer Service, and be part of our tradition of working hard, having fun and making history!<br /><br />About the team<br />The Yard Automation team empowers Amazon associates and drivers with our products to safely and swiftly perform their duties in the yard. Our products enable yard and gate operations at more than 6K onsite and offsite Amazon yards worldwide including FCs, IXDs, SCs, DS, Air Gateways, Offsites and AMZL. During 2025, Amazon associates performed 90MM check-ins and check-outs, including 6.3MM of remote and automated gate transactions in NA, and completed 49MM trailer moves in the yard.<br /><br />Our vision is an autonomous yard. In an autonomous yard we will: 1) delight our drivers with an intuitive and automated check-in/check-out experience as soon as they arrive, 2) keep our drivers alert and safe through a guided experience in the yard, 3) use autonomous vehicles to perform in-yard movements to keep our associates safe, and 4) consistently maintain an accurate state of the yard to help other Amazon systems make smart decisions. We measure our success through reduced yard cycle time and dwell time, improved automation, reduced safety incidents and enhanced driver and associate experience. <br /><br />About the team<br />The Yard Automation team empowers Amazon associates and drivers with our products to safely and swiftly perform their duties in the yard. Our products enable yard and gate operations at more than 6K onsite and offsite Amazon yards worldwide including FCs, IXDs, SCs, DS, Air Gateways, Offsites and AMZL. During 2025, Amazon associates performed 100MM check-ins and check-outs, including 6.3MM of remote and automated gate transactions in NA, and completed 49MM trailer moves in the yard.<br /><br />Our vision is an autonomous yard. In an autonomous yard we will: 1) delight our drivers with an intuitive and automated check-in/check-out experience as soon as they arrive, 2) keep our drivers alert and safe through a guided experience in the yard, 3) use autonomous vehicles to perform in-yard movements to keep our associates safe, and 4) consistently maintain an accurate state of the yard to help other Amazon systems make smart decisions. We measure our success through reduced yard cycle time and dwell time, improved automation, reduced safety incidents and enhanced driver and associate experience. </p><h3>Basic qualifications</h3><p>- 3+ years of non-internship professional software development experience<br />- 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience<br />- Experience programming with at least one software programming language</p><h3>Preferred qualifications</h3><p>- 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience<br />- Bachelor's degree in computer science or equivalent<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. As a total compensation company, Amazon's package may include other elements such as sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon offers comprehensive benefits including health insurance (medical, dental, vision, prescription, basic life &amp; AD&amp;D insurance), Registered Retirement Savings Plan (RRSP), Deferred Profit Sharing Plan (DPSP), paid time off, and other resources to improve health and well-being. We thank all applicants for their interest, however only those interviewed will be advised as to hiring status.</p><br /><br />CAN, BC, Vancouver - 114,800.00 - 191,800.00 CAD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10603343/software-development-engineer-middle-mile-transportation-middle-mile-transportation-relay-yard-automation",
-    "postedAt": "2026-11-12T00:00:00.000Z",
-    "firstSeenAt": "2026-11-13T05:02:55.337Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10603394",
     "slug": "amazon-sr-genai-specialist-hcls-aws-specialist-and-partner-industries-10603394",
     "company": "amazon",
@@ -10748,25 +10494,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10606818/product-lifecycle-electrical-engineer-data-center-electrical-products-and-services",
     "postedAt": "2026-11-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10606861",
-    "slug": "amazon-data-engineer-i-data-engineer-i-10606861",
-    "company": "amazon",
-    "title": "Data Engineer I, Data Engineer I",
-    "locations": [
-      "Bengaluru, KA, India"
-    ],
-    "remote": false,
-    "department": "Operations, IT, & Support Engineering",
-    "category": "data",
-    "descriptionHtml": "<p>AWS Infrastructure Services (AIS)<br />AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.<br /><br />You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.<br /><br />AIS is seeking a highly motivated and passionate Back End Data Engineer who is responsible for designing, developing, testing, and deploying Supply Chain Application and Process Automation. In this role you will collaborate with business leaders, work backwards from customers, identify problems, propose innovative solutions, relentlessly raise standards, and have a positive impact on AWS Infrastructure Supply Chain &amp; Procurement. In this, you will work closely with a team of Business Intelligence Engineers and Data Scientists to architect the application programming interface (API) and user Interface (UI) in context with the business outcomes. You will be using the best of available tools, including EC2, Lambda, DynamoDB, and Elastic Search. You will be responsible for the full software development life cycle to build scalable application and deploy in AWS Cloud.<br /><br />Key job responsibilities<br />- Design and develop the pipelines required for optimal extraction, transformation, and loading of data from a wide variety of data sources using SQL, Python and AWS big data technologies.<br />- Oversee and continually improve production operations, including optimizing data delivery, re-designing infrastructure for greater scalability, code deployments, bug fixes and overall release management and coordination.<br />- Establish and maintain best practices for the design, development and support of data integration solutions, including documentation.<br />- Work closely with Product teams, Data Scientists, Software developers and Business Intelligence Engineer to explore new data sources and deliver the data.<br />- Able to read, write, and debug data processing and orchestration code written in SQL/Python following best coding standards (e.g. version controlled, code reviewed, etc.)<br /><br />About the team<br />About AWS<br />Diverse Experiences<br />AWS values diverse experiences. Even if you do not meet all of the qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying.<br /><br />Why AWS?<br />Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.<br /><br />Inclusive Team Culture<br />Here at AWS, it’s in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon conferences, inspire us to never stop embracing our uniqueness.<br /><br />Mentorship &amp; Career Growth<br />We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.<br /><br />Work/Life Balance<br />We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud.</p><h3>Basic qualifications</h3><p>- 3+ years of data engineering experience<br />- Experience with data modeling, warehousing and building ETL pipelines<br />- Experience with one or more query language (e.g., SQL, PL/SQL, DDL, MDX, HiveQL, SparkSQL, Scala)<br />- Experience with one or more scripting language (e.g., Python, KornShell)</p><h3>Preferred qualifications</h3><p>- Experience with big data technologies such as: Hadoop, Hive, Spark, EMR<br />- Experience with any ETL tool like, Informatica, ODI, SSIS, BODI, Datastage, etc.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br />null</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10606861/data-engineer-i-data-engineer-i",
-    "postedAt": "2026-11-23T00:00:00.000Z",
-    "firstSeenAt": "2026-11-24T05:03:30.764Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -12684,25 +12411,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10615779",
-    "slug": "amazon-sr-software-dev-engineer-amazon-freight-10615779",
-    "company": "amazon",
-    "title": "Sr. Software Dev Engineer, Amazon Freight",
-    "locations": [
-      "Hyderabad, TS, India"
-    ],
-    "remote": false,
-    "department": "Software Development",
-    "category": "engineering",
-    "descriptionHtml": "<p>Amazon Freight is building an innovative transportation network with the vision of redefining shipping for its customers. As our Less-Than-Truckload (LTL) and Truckload (TL) business continues to grow, booking and execution efficiency is a critical capability that enables us to deliver competitive service offering while optimizing network utilization, carrier performance, and long-term profitability.<br />You will be working on a range of challenging tech opportunities that includes (1) building a new quotation architecture (2) Building shipper identities and profile (3) Improving shipper communication architecture (4) core network challenges like network design and demand mismatch (5) Scheduling reliability and service quality (6) A new operator tooling application.<br /><br />This position requires strong business judgment, exceptional analytical and problem-solving skills. The ideal candidate combines strategic thinking with operational excellence, is comfortable making data-driven decisions in ambiguous environments, and has experience translating complex transportation economics into scalable network execution strategies. If you are passionate about solving complex transportation problems, influencing cross-functional partners, and building innovative supply chain capabilities that create value for customers while driving sustainable business growth, we'd love to speak with you.<br /><br /><br />Key job responsibilities<br />•Design and develop highly secure, scalable, and fault-tolerant distributed systems for compliance and verification solutions using cloud computing technologies<br />•Drive the overall development lifecycle of solutions and manage complex projects from inception to delivery<br />•Collaborate with security engineers and product managers to develop strategy and roadmaps for secure, customer-facing solutions<br />•Partner with engineering peers to develop technical designs and approaches for new product development<br />•Establish and promote best practices for software development, documentation, and code quality<br />•Ensure designs meet requirements and deliver high-quality work within defined timelines<br />•Manage project prioritization, planning of features, stakeholder communication, and tracking of commitments<br />•Drive operational excellence through monitoring and operation of production services<br /><br />A day in the life<br />As a Senior Software Development Engineer, your day typically involves designing or researching technical solutions and alternatives for your team's most critical and complex features and projects. As a team leader, you will review your peers' code and dive deep into their design documents to provide feedback on software architecture, scalability, and security. You will code the critical code path on your projects and coordinate with peers on tasks you delegate to them. You advise your manager on trade-offs and product direction.</p><h3>Basic qualifications</h3><p>- 5+ years of non-internship professional software development experience<br />- 5+ years of programming with at least one software programming language experience<br />- 5+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience<br />- Experience as a mentor, tech lead or leading an engineering team</p><h3>Preferred qualifications</h3><p>- 5+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience<br />- Bachelor's degree in computer science or equivalent<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br />null</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10615779/sr-software-dev-engineer-amazon-freight",
-    "postedAt": "2026-11-27T00:00:00.000Z",
-    "firstSeenAt": "2026-11-28T05:03:12.153Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10615955",
     "slug": "amazon-payroll-analyst-israel-israel-payroll-10615955",
     "company": "amazon",
@@ -12859,24 +12567,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10616576/analyst-in-tax-operations-product-classification-services-tax-engine",
     "postedAt": "2026-12-21T00:00:00.000Z",
     "firstSeenAt": "2026-12-22T05:03:20.894Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10616635",
-    "slug": "amazon-tier-2-technical-care-associate-french-speaker-amazon-leo-10616635",
-    "company": "amazon",
-    "title": "Tier 2 Technical Care Associate (French speaker), Amazon Leo",
-    "locations": [
-      "Cairo, Egypt"
-    ],
-    "remote": false,
-    "department": "Customer Service",
-    "descriptionHtml": "<p>Amazon Leo is an initiative to increase global broadband access through a constellation of 3,236 satellites in low Earth orbit (LEO). Its mission is to bring fast, affordable broadband to unserved and underserved communities around the world. Amazon Leo will help close the digital divide by delivering fast, affordable broadband to a wide range of customers, including consumers, businesses, government agencies, and other organizations operating in places without reliable connectivity.<br /><br />At Amazon Leo, our Technical Care Associates (TCA) deliver timely, accurate, and professional general and technical support to all Amazon Leo customers. The Amazon Leo Customer Support (CS) team is looking for driven individuals who are up to the challenge of solving customer issues while providing positive customer experience. TCA are technically savvy problem-solvers with a focus on customer account security. An ideal candidate would be an excellent listener, handle change easily, be a quick learner and critical thinker, and be able to handle ambiguity. The position requires the ability to communicate professionally, with maturity and self-confidence, in German and English.<br /><br />Shifts are assigned on a rotational basis and may include early mornings, evenings, overnights, weekends and public holidays. You will be required to work all shift patterns.<br /><br />This position may require access to export-controlled information (ECI) subject to EAR and ITAR. Final employment decision is contingent upon satisfactory completion of export control screenings and obtaining any necessary export licenses or approvals, based on nationality, citizenship, and other factors considered by applicable export control regulations<br /><br /><br />Key job responsibilities<br />• Receive and manage customer escalations from Tier 1 support, delivering timely and effective resolutions across phone, email, and chat channels.<br />• Offer detailed technical support with clear and professional communication<br />• Collaborate with other customer support teams to resolve complex issues<br />• Document steps and resolutions in a clear, easy-to-follow format<br />• Identify trends in customer issues and propose improvements to support processes<br />• Help create knowledge base articles and team documentation<br />• Stay current on new Amazon Leo products and features<br /><br /><br />A day in the life<br />As a Tier 2 TCA, you'll be at the heart of our global connectivity mission. Your day will be dynamic, and purpose driven. You'll engage with customers, troubleshoot intricate technical issues, and collaborate with leadership and cross-functional teams to ensure seamless service delivery. Each interaction is an opportunity to make a tangible difference in someone's ability to connect, learn, and grow.<br /><br /><br />About the team<br />Amazon Leo Global Operations is part of the Worldwide Consumer team. Our mission is to plan, develop and execute strategies to launch and operate Amazon Leo services globally through multiple distribution channels. Our team fosters a collaborative environment where you will work with regional and local operations to develop business models, partnerships, and fixed service operations.<br /><br /></p><h3>Basic qualifications</h3><p>- 2+ years of customer service experience<br />- Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays<br />- Experience with Microsoft Office products and applications<br />- Speak, write, and read fluently in French<br />- Speak, write, and read fluently in English</p><h3>Preferred qualifications</h3><p>- Experience in direct to consumer or business ISP and/or Satellite technical support<br />- Experience working in a fast-paced, rapidly changing operations environment<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10616635/tier-2-technical-care-associate-french-speaker-amazon-leo",
-    "postedAt": "2026-11-30T00:00:00.000Z",
-    "firstSeenAt": "2026-12-01T05:04:14.045Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -13058,34 +12748,6 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10617302/sr-safety-design-engineer-rrl-governance-assurance-and-compliance",
     "postedAt": "2026-12-18T00:00:00.000Z",
     "firstSeenAt": "2026-12-19T05:03:13.203Z",
-    "source": "amazon"
-  },
-  {
-    "id": "amazon:10617351",
-    "slug": "amazon-risk-manager-dangerous-goods-dg-10617351",
-    "company": "amazon",
-    "title": "Risk Manager, Dangerous Goods (DG)",
-    "locations": [
-      "Nashville, TN, United States",
-      "Bellevue, WA, United States",
-      "Arlington, VA, United States",
-      "Chicago, IL, United States"
-    ],
-    "remote": false,
-    "department": "Corporate Operations",
-    "category": "operations",
-    "salary": {
-      "currency": "USD",
-      "min": 74200,
-      "max": 129800,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>At Amazon, we're working to be the most customer-centric company on earth and to grow in a safe environment for both our customers and our associates. To get there, we need exceptionally talented, bright, dynamic, and passionate people.<br /><br />The Dangerous Goods (DG) team is looking for a motivated Risk Manager with operational knowledge, analytical and communication capabilities, and a hands-on passion to dive deep into processes that support Amazon's growth in a safe environment for customers, partners, and associates.<br /><br />This Risk Manager will support process development, continuous improvement, and technology integration for the compliant handling, storage, and transportation of Dangerous Goods across Amazon's US network. The role requires the ability to work cross-functionally with operational and technical teams to ensure the safety of our customers, associates, and carrier partners by delivering innovative solutions for the safe and compliant movement of DG.<br /><br />The successful candidate can work in an ambiguous environment, manage multiple projects simultaneously, and dive deep into operations. The role requires an aptitude to adapt to scope changes, propose solutions, and drive processes across Amazon's expanding US network while linking into global initiatives.<br /><br />This Risk Manager will help represent DG risk management programs to internal and external partners and build relationships with key stakeholders, including regulators, industry associations, and partners, to advance Amazon's commitment to safety excellence. The successful candidate will demonstrate strong judgment, excellent communication skills, sound decision-making instincts, and will proactively deepen their knowledge of Amazon's business and relevant technologies.<br /><br />The successful candidate will work closely with Amazon Technology, Transportation, Legal, Retail, Fulfillment by Amazon, and our Fulfillment Center teams.<br /><br />Key job responsibilities<br />Develop, implement, and maintain standard operational processes for US Dangerous Goods, and align these processes across the US network.<br />Drive scalable solutions to ensure compliance with applicable US regulatory requirements (e.g., DOT/PHMSA 49 CFR, IATA, ICAO, IMDG) and relevant state and local requirements.<br />Lead continuous improvement: identify, analyze, develop, and deploy cross-functional opportunities to improve processes, safety, and customer experience.<br />Partner with operational and technical teams to design compliance controls, best-in-class processes and systems, and drive continual improvement.<br />Make recommendations to management on opportunities for operational and business-level risk mitigation related to compliance.<br />Maintain subject matter expertise and current industry knowledge; advise stakeholders on emerging trends and regulatory requirements and their impact on the business.<br />Communicate clearly, precisely, and regularly with all stakeholders, including ongoing project and program status reports, while capturing requirements from stakeholders.<br />Monitor project execution to ensure delivery meets quality standards and target dates, maintaining overall program integrity.<br />Earn the trust of business partners by proactively engaging to understand business plans and providing support aligned with the business roadmap and deliverables.<br />Help build and maintain relationships with regulators and industry trade bodies.</p><h3>Basic qualifications</h3><p>- 4+ years of compliance program management, legal, governance, audit, risk/loss prevention, or equivalent experience<br />- Bachelor's degree or equivalent<br />- Experience handling confidential information<br />- Experience in auditing, risk management, compliance, program management, or quality management systems</p><h3>Preferred qualifications</h3><p>- 3+ years of program requirements definition and data and metrics leveraging to drive improvements experience<br />- Professional auditing qualification, or similar risk or compliance credentials<br />- Experience with SQL and Excel<br />- Experience with Dangerous Goods / hazardous materials regulations (DOT/PHMSA 49 CFR, IATA, ICAO, IMDG)<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, IL, Chicago - 74,200.00 - 129,800.00 USD annually<br />USA, TN, Nashville - 66,800.00 - 116,800.00 USD annually<br />USA, VA, Arlington - 74,200.00 - 129,800.00 USD annually<br />USA, WA, Bellevue - 82,700.00 - 129,800.00 USD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10617351/risk-manager-dangerous-goods-dg",
-    "postedAt": "2026-12-01T00:00:00.000Z",
-    "firstSeenAt": "2026-12-01T05:04:14.045Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
     "source": "amazon"
   },
   {
@@ -14244,31 +13906,6 @@
     "source": "amazon"
   },
   {
-    "id": "amazon:10622126",
-    "slug": "amazon-dco-manager-network-and-cable-decommission-10622126",
-    "company": "amazon",
-    "title": "DCO Manager, Network and Cable Decommission",
-    "locations": [
-      "Ashburn, VA, United States"
-    ],
-    "remote": false,
-    "department": "Systems, Quality, & Security Engineering",
-    "category": "engineering",
-    "salary": {
-      "currency": "USD",
-      "min": 107700,
-      "max": 188500,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. <br /> <br />You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.<br /><br />Amazon Web Services (AWS) is seeking a Network Decommissioning Manager to join our rapidly growing network and Cable Decommissioning team (NCD). As a manager in this team, you will work directly with engineers and managers across the company to support and scale removal of Networking gear from data centers in the Northern Virginia region. You will also work with existing local and global teams to develop innovative solutions to decommission networks and manage the implementation of solutions. This is an opportunity to leverage and grow your existing engineering and leadership experience in an innovative and highly collaborative environment where the results of your work will directly impact AWS and its customers.<br /><br />Responsibilities:<br />  - Manage and develop a team of Network Decommissioning techs<br /> - Ensure non-impactful and timely removal of existing network infrastructure. <br /><br /> - Collaborate with internal stakeholders to define plans and process to achieve required capacity and network requirements via decommissioning efforts.<br /> - Partner with peer leaders within the NCD organization to create and perpetuate a true lifecyle approach to standardizing and maintaining internal cabling throughout the data center environments. <br /><br /> - Identify and respond to risks and high-priority issues; leading high-profile/visibility projects, as required, to enable new capacity and services. <br /><br /> - Support new  automation introduction activities that, reduce cost and decommissioning time; obsessing over reducing risk and legacy constraints inherent in existing facilities. <br /><br /> - Travel 20% or more to review projects and coordinate with onsite personnel and contractors at AWS data centers<br /><br /><br /><br />About the team<br />Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.<br />Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying.<br /><br />We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud.<br /><br />Here at AWS, it’s in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon (diversity) conferences, inspire us to never stop embracing our uniqueness.<br /><br />We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.</p><h3>Basic qualifications</h3><p>- Associate's degree or above<br />- 2+ years of people management and team development experience<br />- 5+ years of engineering work managing large-scale services experience<br />- Experience operating a mission-critical team or product<br />- Experience maintaining SLAs through the implementation of proactive issue detection and</p><h3>Preferred qualifications</h3><p>- 3+ years of work in a management position with 5 or more direct reports experience<br />- 5+ years of work in data centers with an emphasis on building and equipment operation experience<br />- Bachelor's degree in Electrical Engineering, Mechanical Engineering, or a related field<br />- Knowledge of the electrical and mechanical systems involved in critical data center operations including systems such as feeders, transformers, generators, switchgear, UPS systems, ATS units, PDU units, chillers, pumps, air handling units, and CRAC units<br /><br />Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.<br /><br /></p><p>The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at <a href=\"https://amazon.jobs/en/benefits\">https://amazon.jobs/en/benefits</a>.</p><br /><br />USA, VA, Ashburn - 107,700.00 - 188,500.00 USD annually",
-    "applyUrl": "https://www.amazon.jobs/en/jobs/10622126/dco-manager-network-and-cable-decommission",
-    "postedAt": "2026-12-07T00:00:00.000Z",
-    "firstSeenAt": "2026-12-08T05:03:15.413Z",
-    "lastSeenAt": "2026-12-09T05:03:27.941Z",
-    "closedAt": "2026-12-11T05:03:56.977Z",
-    "source": "amazon"
-  },
-  {
     "id": "amazon:10622197",
     "slug": "amazon-software-development-engineer-ads-agentic-targeting-experience-ads-demand-tech-p-10622197",
     "company": "amazon",
@@ -14293,7 +13930,7 @@
     "postedAt": "2026-12-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "lastSeenAt": "2026-12-24T05:03:19.673Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-26T05:03:08.593Z",
     "source": "amazon"
   },
   {
@@ -16768,7 +16405,7 @@
     "postedAt": "2026-12-17T00:00:00.000Z",
     "firstSeenAt": "2026-12-18T05:03:14.892Z",
     "lastSeenAt": "2026-12-24T05:03:19.673Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-26T05:03:08.593Z",
     "source": "amazon"
   },
   {
@@ -17642,6 +17279,23 @@
     "applyUrl": "https://www.amazon.jobs/en/jobs/10637199/data-center-technician",
     "postedAt": "2026-12-24T00:00:00.000Z",
     "firstSeenAt": "2026-12-25T05:03:41.675Z",
+    "source": "amazon"
+  },
+  {
+    "id": "amazon:10637238",
+    "slug": "amazon-program-manager-ii-dex-amazon-now-10637238",
+    "company": "amazon",
+    "title": "Program Manager II, DEX, Amazon-Now",
+    "locations": [
+      "Riyadh, Saudi Arabia"
+    ],
+    "remote": false,
+    "department": "Project/Program/Product Management--Non-Tech",
+    "category": "product",
+    "descriptionHtml": "<p>Amazon Now is Amazon’s quick-commerce (QC) business in MENA, delivering groceries and everyday essentials. As the network scales, the single biggest driver of customer love - and the hardest to hold - is delivery experience: how fast we promise, how reliably we hit that promise, and what it costs us to do so. This role owns that charter - Delivery Experience (KSA) and is the single-threaded owner of the Delivery Experience agenda for Amazon Now MENA. <br />This is a builder-operator role that partners daily with Product, Operations, S&amp;OP, Finance. The owner owns the DEX product roadmap and is accountable for moving the headline reliability metrics while protecting last-mile cost. Success requires obsessing over the customer, navigating ambiguity, influencing without authority across a global stakeholder group, and a high bias for action.<br /><br /><br />Key job responsibilities<br />Delivery Experience<br />•\tOwn the Amazon Now KSA delivery experience strategy and roadmap. Design the annual operating plan (OP1/OP2), set goals, and prioritise across doorstep experience, rider experience and defect reduction to drive perfect-delivery quality. <br />•\tOwn the customer-to-delivery speed and reliability as promised. Drive programs to improve OTP+2 , OTP+5 , OTP +10 delayed delivery metrics. Own OTP adherence governance. Maintain the OTP measurement framework (disambiguating system-reported from actual CX times) with store/slot-level tracking and audit mechanisms.<br />•\tDrive adoption of delivery preferences such as unattended delivery, security-desk handoff and contact preferences<br />•\tUse Voice of Customer, contact drivers and data to find and fix the root causes of \"where is my order?\", \"Did Not receive\" contacts, invalid or fake delivery scans, delivered-not-received claims, OTP friction at the door and late deliveries.<br />•\tPartner with On-ground Operations team and LM Tech and Improve the rider experience and efficiency. Work on routing, parking and building-access guidance, and delivery context memory, to reduce service time per order.  <br />•\tImprove perfect delivery ratio, early scans, and related DA execution signals that underpin a trustworthy promise.<br />•\tPartner with Core team to improve proactive communication for A-Now customers. Improve WhatsApp-first and IVR notification flows for the order flow. <br /><br /><br />Cost &amp; Efficiency Levers<br />•\tOwn last-mile cost-per-order (CPO) levers alongside S&amp;OP manager and AECS (Operations). Balance speed-versus-cost explicitly rather than optimizing either in isolation.<br />•\tScale efficiency mechanisms - Drive Multimode of transport share, mesh-network utilization, order batching etc<br /><br />Program management<br />•\tIdentify, scope and deliver large end-to-end programs. Break significantly complex, ambiguous problems into manageable pieces and deliver them on time; anticipate bottlenecks, manage escalations, and make the right business-versus-technical trade-offs.</p><h3>Basic qualifications</h3><p>- 5+ years of Product/Program management experience (Preferably in Operations/Supply chain), including owning program strategy, end-to-end delivery of projects.<br />- Experience using data and metrics to determine, drive and measure improvements; working knowledge of SQL, and AI tools  to be self-sufficient with large, varied datasets.<br />- Experience managing cross-organizational stakeholders and juggling competing priorities in a broad, global organization.</p><h3>Preferred qualifications</h3><p>- Master’s degree or MBA in business, operations, supply chain.<br />- Experience in q-commerce, delivery operations/LM, or network design.<br />- MENA market context (UAE/KSA ) and familiarity with multi-country operating complexity.<br />- Proficiency with AI tools for rapid data analysis and insight generation, and a track record of embedding AI-first ways of working in a team.<br /><br />Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit <a href=\"https://amazon.jobs/content/en/how-we-hire/accommodations\">https://amazon.jobs/content/en/how-we-hire/accommodations</a> for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>",
+    "applyUrl": "https://www.amazon.jobs/en/jobs/10637238/program-manager-ii-dex-amazon-now",
+    "postedAt": "2026-12-25T00:00:00.000Z",
+    "firstSeenAt": "2026-12-26T05:03:08.593Z",
     "source": "amazon"
   },
   {
