@@ -2,7 +2,7 @@ import { expect, test } from "bun:test";
 import { addDays } from "../src/lib/analytics.ts";
 import type { Job, Snapshot } from "../src/lib/schema.ts";
 import { chartSvg } from "./linkedin-chart.ts";
-import { comparableEmployers, draftPost, levelOf, STORIES, storyFor, weekBefore } from "./linkedin-daily.ts";
+import { comparableEmployers, draftPost, levelOf, templateKey, TEMPLATES, weekBefore } from "./linkedin-daily.ts";
 
 const companies = [
   { key: "a", name: "Acme" },
@@ -53,14 +53,14 @@ test("counts direct employers' jobs that were open that day, and nothing else", 
     job({ firstSeenAt: "2026-10-19T05:00:00.000Z" }),
     job({ closedAt: "2026-10-17T05:00:00.000Z" }),
   ];
-  const { text, notes } = draftPost(week({ a: 10, b: 5 }), jobs, END, companies, new Set(["b"]), "juniors");
+  const { text, notes } = draftPost(week({ a: 10, b: 5 }), jobs, END, companies, new Set(["b"]), { story: "juniors", template: 1 });
   expect(text).toStartWith("For every junior job in tech, there are 4 senior ones.");
   expect(text).toContain("10 open jobs on the careers sites of 1 tech companies");
   expect(notes.join()).toContain("Not counted: Bolt");
 });
 
 test("movers leave the job boards out", () => {
-  const { text } = draftPost(week({ a: 110, b: 45, jobs: 100 }), times(3, {}), END, companies, new Set(), "movers");
+  const { text } = draftPost(week({ a: 110, b: 45, jobs: 100 }), times(3, {}), END, companies, new Set(), { story: "movers", template: 1 });
   expect(text).toStartWith("Tech companies added 3.3% more job listings this week. 1 of them went the other way.");
   expect(text).toContain("• Acme: +10 (+10%)");
   expect(text).toContain("• Bolt: −5 (−10%)");
@@ -78,7 +78,7 @@ test("a story whose claim doesn't hold steps aside, and fails when asked for by 
   const jobs = [...times(9, {}), ...times(1, { title: "Junior Engineer" })];
   const all = [snap(END, { a: 10 })];
   // no week to compare with
-  expect(() => draftPost(all, jobs, END, companies, new Set(), "movers")).toThrow(/doesn't hold/);
+  expect(() => draftPost(all, jobs, END, companies, new Set(), { story: "movers" })).toThrow(/doesn't hold/);
   const { story, notes } = draftPost(all, jobs, END, companies, new Set());
   expect(story).not.toBe("movers");
   expect(notes[0]).toContain(`Story: ${story}`);
@@ -93,10 +93,34 @@ test("a missing day falls back a few days, not further", () => {
   expect(weekBefore([snap("2026-10-07", {})], END)).toBeUndefined();
 });
 
-test("two weeks of days have 14 different stories, before the first day too", () => {
-  for (const start of ["2026-12-27", "2026-12-01"]) {
-    expect(new Set(STORIES.map((_, i) => storyFor(addDays(start, i)))).size).toBe(STORIES.length);
-  }
+/** A market where juniors and fresh hold every day, and movers */
+const steady = () => ({ all: week({ a: 100, b: 50 }), jobs: [...times(90, {}), ...times(10, { title: "Junior Engineer" })] });
+
+test("a story rests for a week after it was told", () => {
+  const { all, jobs } = steady();
+  const first = draftPost(all, jobs, END, companies, new Set());
+  const used = new Map([[templateKey(first.story, first.template), addDays(END, -2)]]);
+  expect(draftPost(all, jobs, END, companies, new Set(), { used }).story).not.toBe(first.story);
+  expect(draftPost(all, jobs, END, companies, new Set(), { story: first.story, template: 2 }).template).toBe(2);
+});
+
+test("every template gets its turn before one comes back", () => {
+  const { all, jobs } = steady();
+  const used = new Map<string, string>();
+  const seen = Array.from({ length: TEMPLATES }, (_, i) => {
+    const { template } = draftPost(all, jobs, END, companies, new Set(), { story: "juniors", used });
+    used.set(templateKey("juniors", template), addDays(END, i - 30));
+    return template;
+  });
+  expect(new Set(seen).size).toBe(TEMPLATES);
+});
+
+test("says how the number moved, unless the older jobs are gone", () => {
+  const jobs = [...times(90, {}), ...times(10, { title: "Junior Engineer" }), ...times(5, { title: "Junior Engineer", closedAt: `${addDays(END, -3)}T05:00:00.000Z` })];
+  const all = week({ a: 100, b: 50 }, { a: 105, b: 50 });
+  const draft = (oldest?: string) => draftPost(all, jobs, END, companies, new Set(), { story: "juniors", oldest }).text;
+  expect(draft()).toContain("A week ago, there were 6 senior jobs for every junior one.\n\n");
+  expect(draft(END)).not.toContain("A week ago");
 });
 
 test("reads the level from a title", () => {

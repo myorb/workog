@@ -138,7 +138,8 @@ bun run alert            # send a webhook alert for sources that fell back in th
 bun run geocode          # add coordinates for new medical job places to data/geo/places.json (or: --retry the misses)
 bun run snapshot         # rewrite today's data/history snapshot (or: bun run snapshot 2026-11-02)
 bun run ping             # tell search engines about the last run's job changes once it's live (or: --no-wait; or one task: wait, sitemap, google, indexnow)
-bun run linkedin:daily   # draft a LinkedIn post and chart from yesterday's snapshot (or: bun run linkedin:daily 2026-12-27 --story=juniors)
+bun run linkedin:daily   # draft a LinkedIn post and chart from yesterday's snapshot (or: bun run linkedin:daily 2026-12-27 --story=juniors; --dry-run shows what --publish would post on your profile)
+bun run linkedin:token   # sign in to LinkedIn and save a 60-day access token in .env, for --publish
 bun run mcp:build        # rebuild the MCP server bundle after changing plugins/workog/server
 bun scripts/postal-states.ts  # regenerate the postal code → German state table (rarely needed)
 bun scripts/nuts-names.ts     # regenerate the EU region names EURES locations use (rarely needed)
@@ -151,7 +152,7 @@ EURES_MAX_DETAILS=20000 bun run fetch eures  # one-off backfill of EURES job tex
 | --- | --- | --- |
 | `.github/workflows/daily.yml` | 05:00 UTC daily, or "Run workflow" | one fetch job per board → combine them → one commit of `data/` to `main` → start `indexing.yml` → alert |
 | `.github/workflows/indexing.yml` | started by the daily update when it pushes new data, or "Run workflow" | wait for the deploy, checking every 10 minutes → sitemap, Google Indexing API and IndexNow, one job each |
-| `.github/workflows/linkedin.yml` | 07:47 UTC daily, or "Run workflow" | draft a LinkedIn post from the previous day's snapshot, shown on the run's page with its chart under Artifacts, and saved as a draft in Buffer; it publishes nothing |
+| `.github/workflows/linkedin.yml` | 07:47 UTC daily, or "Run workflow" | draft a LinkedIn post from the previous day's snapshot, shown on the run's page with its chart under Artifacts; once approved there, publish it on the LinkedIn profile |
 | DigitalOcean App Platform (`.do/app.yaml`) | push to `main` | test → build → deploy, via `Dockerfile` |
 
 App Platform watches `main` through its GitHub app, so the daily data commit deploys the same way a developer push does. A failing `bun test` fails the App Platform build, and the previous deployment keeps serving.
@@ -181,7 +182,7 @@ App Platform watches `main` through its GitHub app, so the daily data commit dep
    ```
 3. Point `workog.com` at the app as shown under the app's Settings → Domains.
 4. Add the repository secret:
-   - `BUFFER_API_KEY` (optional): a key from https://publish.buffer.com/settings/api with the scopes `account:read`, `posts:read`, `posts:write` and `assets:write`, for the daily LinkedIn drafts
+   - `LINKEDIN_ACCESS_TOKEN` (optional): from `bun run linkedin:token`, for the daily LinkedIn post. Put it in an environment named `linkedin` with yourself as required reviewer, not among the repository secrets, so nothing is posted without your approval. It lasts 60 days.
    - `ALERT_WEBHOOK_URL`: a Slack or Discord incoming webhook, or `https://api.telegram.org/bot<token>/sendMessage?chat_id=<id>`
    - `GOOGLE_INDEXING_KEY` (optional): the JSON key of a Google Cloud service account with the Indexing API and the Search Console API enabled (the second one submits the sitemap). Add the service account's email as an **Owner** of the site in Search Console. Without it, only IndexNow is pinged.
 5. Set the `SITE_URL` build-time env var in `.do/app.yaml` if the site isn't served at `https://workog.com`.

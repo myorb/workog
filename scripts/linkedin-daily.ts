@@ -1,21 +1,28 @@
 /**
  * Drafts a LinkedIn post from one day's open tech jobs, with a chart, for a
- * person to check and post; nothing is sent to LinkedIn. With --buffer it is
- * also saved as a draft in Buffer (scripts/linkedin-buffer.ts), given BUFFER_API_KEY.
+ * person to check. Nothing is sent to LinkedIn, except with --publish, which
+ * puts the post on your own profile (scripts/linkedin-api.ts) given
+ * LINKEDIN_ACCESS_TOKEN, from bun run linkedin:token. With --page as well it goes
+ * to the company page LINKEDIN_ORGANIZATION_ID. Both can stand in .env, which
+ * git ignores. --dry-run shows what --publish would send.
  *
- *   bun scripts/linkedin-daily.ts [YYYY-MM-DD] [--story=juniors]
+ *   bun scripts/linkedin-daily.ts [YYYY-MM-DD] [--story=juniors] [--template=2]
  *
- * Without a date it takes yesterday (UTC). There are 14 stories, one a day
- * over two weeks. Each opens with a claim computed from that day's jobs; when
- * the claim doesn't hold that day, the story steps aside for the next one, so
- * a post never says something the numbers don't.
+ * Without a date it takes yesterday (UTC). The market picks the story: of the
+ * 14, the one whose number changed most in a week goes first, balanced with how
+ * long ago each was last posted, and none comes back within a week. Each story
+ * has three templates, and the one unused for longest is taken. What was posted
+ * is read from the receipts of scripts/linkedin-publish.ts, given GITHUB_TOKEN.
+ *
+ * Each story makes a claim computed from that day's jobs; when the claim doesn't
+ * hold, the story steps aside, so a post never says something the numbers don't.
  *
  * Only direct employers count. The job boards (Arbeitnow, We Work Remotely...)
  * swing by hundreds of jobs a day and repeat other companies' jobs.
  *
  * Writes marketing/linkedin/daily/<date>.md, or to the file in --out=, with
- * the chart in a .png beside it. In GitHub Actions it also adds the draft to
- * the run's page, where the chart is under Artifacts.
+ * the chart in a .png and the post in a .json beside it. In GitHub Actions it
+ * also adds the draft to the run's page, where the chart is under Artifacts.
  */
 import { appendFile, mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
@@ -31,21 +38,30 @@ import { renderPng } from "../src/lib/share-image.ts";
 import { getTechnology, technologiesOf } from "../src/lib/technologies.ts";
 import { daysBetween, roundPct } from "../src/lib/trend.ts";
 import { listArg } from "./args.ts";
-import { saveDraft } from "./linkedin-buffer.ts";
+import { postBody, publish } from "./linkedin-api.ts";
 import { type Chart, type ChartRow, chartSvg } from "./linkedin-chart.ts";
+import { postedTemplates } from "./linkedin-publish.ts";
 
 const SITE = process.env.SITE_URL ?? "https://workog.com";
 
-/** In the order they run; neighbours differ in subject */
+/** Neighbours differ in subject: the order decides between stories that are equally due */
 export const STORIES = ["juniors", "giant", "pay", "remote", "titles", "movers", "ai", "cities", "age", "sales", "skills", "interns", "fresh", "countries"] as const;
 export type Story = (typeof STORIES)[number];
 
+/** Templates each story has */
+export const TEMPLATES = 3;
+
 /** The day the first story ran */
 const FIRST_DAY = "2026-12-27";
-export function storyFor(date: string): Story {
-  const n = STORIES.length;
-  return STORIES[((daysBetween(FIRST_DAY, date) % n) + n) % n]!;
-}
+/** A number below `size` that goes up by one a day */
+const turn = (date: string, size: number) => ((daysBetween(FIRST_DAY, date) % size) + size) % size;
+
+/** A story isn't told again within this many days */
+const REST_DAYS = 7;
+/** After this many days a story is as due as one never told */
+const DUE_DAYS = 28;
+/** A bigger weekly change than this, in percent, counts no more */
+const NEWS_CAP = 10;
 
 /** A one-day move this large in one company is more likely a fetch problem than hiring */
 const JUMP_PCT = 25;
@@ -85,6 +101,17 @@ function median(values: number[]): number {
   const mid = sorted.length >> 1;
   return sorted.length % 2 ? sorted[mid]! : (sorted[mid - 1]! + sorted[mid]!) / 2;
 }
+
+/** Remembers the answer for each job: a post looks at the same jobs several times */
+function perJob<T>(answer: (job: Job) => T): (job: Job) => T {
+  const known = new WeakMap<Job, T>();
+  return (job) => {
+    if (!known.has(job)) known.set(job, answer(job));
+    return known.get(job)!;
+  };
+}
+const placesIn = perJob((job) => placesOf(job.locations));
+const skillsIn = perJob((job) => [...technologiesOf(job)]);
 
 /** How many jobs have each key, most first */
 function tally(jobs: Job[], keys: (job: Job) => Iterable<string>): [key: string, count: number][] {
@@ -140,8 +167,15 @@ export function comparableEmployers(snapshots: Snapshot[], base: Snapshot, end: 
 }
 
 interface Post {
-  lines: string[];
+  /** the same claim told in different ways; each ends with a question. One that doesn't fit the day is undefined */
+  templates: (string[] | undefined)[];
   chart: Chart;
+  /** the story's main number, to see how much it moved in a week */
+  signal: number;
+  /** that number in words, to follow "A week ago," */
+  fact?: string;
+  /** how newsworthy the day is, in percent, where that isn't the move of the signal */
+  news?: number;
 }
 
 interface Context {
@@ -171,19 +205,45 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
       ] as const
     ).map(([label, l]) => ({ label, value: count(l), text: n(count(l)) }));
     return {
-      lines: [
-        `For every junior job in tech, there are ${n(ratio)} senior ones.`,
-        "",
-        "That is what the job titles say:",
-        "",
-        ...bullets(rows),
-        "",
-        'Some entry-level jobs don\'t say "junior", so the real gap is smaller. But this is what a graduate sees when they search.',
-        "",
-        "Everyone wants experience. Who is giving it?",
-        "",
-        "How did you get your first job in tech?",
+      templates: [
+        [
+          `For every junior job in tech, there are ${n(ratio)} senior ones.`,
+          "",
+          "That is what the job titles say:",
+          "",
+          ...bullets(rows),
+          "",
+          'Some entry-level jobs don\'t say "junior", so the real gap is smaller. But this is what a graduate sees when they search.',
+          "",
+          "Everyone wants experience. Who is giving it?",
+          "",
+          "How did you get your first job in tech?",
+        ],
+        [
+          `${n(count("junior"))} junior jobs. ${n(count("senior"))} senior jobs. That is tech hiring right now.`,
+          "",
+          "Open jobs by the level in their title:",
+          "",
+          ...bullets(rows),
+          "",
+          "Many titles name no level, so these aren't all the jobs. But today's juniors are the seniors everyone will be looking for in a few years.",
+          "",
+          "Who took a chance on you early in your career?",
+        ],
+        [
+          `Looking for your first tech job? Only ${pct(count("junior"), jobs.length)} of open jobs say "junior" or "new grad" in the title.`,
+          "",
+          "What the titles say instead:",
+          "",
+          ...bullets(rows),
+          "",
+          "So don't search for the word alone. Some entry-level jobs never use it.",
+          "",
+          "What would you tell someone who is applying for a first job?",
+        ],
       ],
+      signal: count("senior") / count("junior"),
+      fact: `there were ${n(ratio)} senior jobs for every junior one`,
       chart: { title: `${n(ratio)} senior jobs for every junior one`, subtitle: "Open tech jobs by the level in their title", rows },
     };
   },
@@ -198,15 +258,39 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
     const name = names.get(first[0])!;
     const rows = [first, ...others.slice(0, 5)].map(([k, v]) => ({ label: names.get(k)!, value: v, text: n(v) }));
     return {
-      lines: [
-        `${name} has more open jobs than the next ${n(beaten)} tech companies combined.`,
-        "",
-        ...bullets(rows),
-        "",
-        `That is ${pct(first[1], jobs.length)} of everything we count. So when you read that "tech hiring is up" or "down", ask how much of it is one company.`,
-        "",
-        "Does the market feel different when you look past the giants?",
+      templates: [
+        [
+          `${name} has more open jobs than the next ${n(beaten)} tech companies combined.`,
+          "",
+          ...bullets(rows),
+          "",
+          `That is ${pct(first[1], jobs.length)} of everything we count. So when you read that "tech hiring is up" or "down", ask how much of it is one company.`,
+          "",
+          "Does the market feel different when you look past the giants?",
+        ],
+        [
+          `${pct(first[1], jobs.length)} of the open tech jobs we count are at one company: ${name}.`,
+          "",
+          "The longest job lists:",
+          "",
+          ...bullets(rows),
+          "",
+          `The next ${n(beaten)} companies together don't reach the first one.`,
+          "",
+          "Would you rather be one of many at a giant or one of a few at a startup?",
+        ],
+        [
+          `Take ${name} away, and ${n(first[1])} open tech jobs disappear from our count.`,
+          "",
+          ...bullets(rows),
+          "",
+          `One employer has ${pct(first[1], jobs.length)} of all the openings. Many headlines about the tech job market are really about a few very large companies.`,
+          "",
+          "Which of these would you apply to?",
+        ],
       ],
+      signal: first[1] / jobs.length,
+      fact: `it was ${pct(first[1], jobs.length)}`,
       chart: { title: `${name} vs. the rest of tech hiring`, subtitle: "Open jobs on each company's careers site", rows },
     };
   },
@@ -221,19 +305,48 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
     pay.sort((a, b) => b.value - a.value);
     if (pay.length < 8) return undefined;
     const middle = median(pay.map((p) => p.value));
+    const caveat = `These are the middles of the salary ranges in US dollar job ads, at ${n(pay.length)} companies that publish enough of them. Ranges can be very wide, and stock and bonuses may come on top.`;
+    // from the rounded figures, so that it adds up for the reader
+    const gap = `$${n(Math.round(pay[0]!.value / 1000) - Math.round(middle / 1000))}k`;
     const rows = [...pay.slice(0, 5), { label: "Middle company", value: middle }].map((p) => ({ ...p, text: thousands(p.value) }));
     return {
-      lines: [
-        `${rows[0]!.label} lists a typical engineering job at ${rows[0]!.text}. The middle tech company lists ${thousands(middle)}.`,
-        "",
-        "Highest listed pay for engineers:",
-        "",
-        ...bullets(rows.slice(0, 5)),
-        "",
-        `These are the middles of the salary ranges in US dollar job ads, at ${n(pay.length)} companies that publish enough of them. Ranges can be very wide, and stock and bonuses may come on top.`,
-        "",
-        "Do you skip job ads that don't show the salary?",
+      templates: [
+        [
+          `${rows[0]!.label} lists a typical engineering job at ${rows[0]!.text}. The middle tech company lists ${thousands(middle)}.`,
+          "",
+          "Highest listed pay for engineers:",
+          "",
+          ...bullets(rows.slice(0, 5)),
+          "",
+          caveat,
+          "",
+          "Do you skip job ads that don't show the salary?",
+        ],
+        [
+          `${thousands(middle)} a year. That is what the middle tech company lists for an engineering job.`,
+          "",
+          "At the top, it looks like this:",
+          "",
+          ...bullets(rows.slice(0, 5)),
+          "",
+          caveat,
+          "",
+          "Is that more or less than you expected?",
+        ],
+        [
+          `From the middle tech company to the best-paying one: ${gap} more a year for an engineer.`,
+          "",
+          "Typical listed pay:",
+          "",
+          ...bullets(rows),
+          "",
+          caveat,
+          "",
+          "Would you change jobs for that difference?",
+        ],
       ],
+      signal: middle,
+      fact: `the middle company listed ${thousands(middle)}`,
       chart: { title: "Who lists the highest pay for engineers", subtitle: "Typical midpoint of the salary range in US dollar job ads", rows },
     };
   },
@@ -241,20 +354,46 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
   remote: ({ jobs, names }) => {
     const remote = jobs.filter((j) => j.remote).length;
     const rates = ratesOf(jobs, names, (j) => j.remote).slice(0, 5);
-    if (!rates[0] || rates[0].value < 50) return undefined;
+    if (!rates[0] || rates[0].value < 50 || remote > jobs.length / 4) return undefined;
     const all = { label: "All employers", value: (remote / jobs.length) * 100, text: pct(remote, jobs.length) };
     return {
-      lines: [
-        `Only ${all.text} of open jobs at tech companies are remote. At ${rates[0].label}, it's ${rates[0].text}.`,
-        "",
-        "Most remote-friendly employers, by share of their open jobs:",
-        "",
-        ...bullets(rates),
-        "",
-        "If you want to work from home, start with the company, not the job board.",
-        "",
-        "Which company would you add to this list?",
+      templates: [
+        [
+          `Only ${all.text} of open jobs at tech companies are remote. At ${rates[0].label}, it's ${rates[0].text}.`,
+          "",
+          "Most remote-friendly employers, by share of their open jobs:",
+          "",
+          ...bullets(rates),
+          "",
+          "If you want to work from home, start with the company, not the job board.",
+          "",
+          "Which company would you add to this list?",
+        ],
+        [
+          `${n(remote)} of ${n(jobs.length)} open tech jobs are remote.`,
+          "",
+          "The companies where it's most common:",
+          "",
+          ...bullets(rates),
+          "",
+          `At these companies remote is normal. Across the whole market it's ${all.text}.`,
+          "",
+          "Would you take a lower salary to work from home?",
+        ],
+        [
+          "Want a remote tech job? Start with these five companies.",
+          "",
+          "Remote share of their open jobs:",
+          "",
+          ...bullets(rates),
+          "",
+          `Elsewhere it gets harder: across all the companies we track, only ${all.text} of open jobs are remote.`,
+          "",
+          "Remote, hybrid or office: what do you look for?",
+        ],
       ],
+      signal: remote / jobs.length,
+      fact: `${all.text} of all open jobs were remote`,
       chart: { title: "Where the remote tech jobs are", subtitle: `Remote share of open jobs, companies with ${RATE_MIN_JOBS}+ jobs`, rows: [...rates, all] },
     };
   },
@@ -268,19 +407,45 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
     const engineering = jobs.filter((j) => j.category === "engineering");
     const versions = new Set(engineering.map((j) => j.title.trim())).size;
     return {
-      lines: [
-        `The most common job title in tech isn't "Software Engineer". It's "${top[0][0]}".`,
-        "",
-        "The titles we see most often, word for word:",
-        "",
-        ...bullets(rows),
-        "",
-        `Engineering is still much bigger, with ${n(engineering.length)} open jobs, but they come under ${n(versions)} different titles.${mostly}`,
-        "",
-        "Someone has to keep the cloud running.",
-        "",
-        "Would you have guessed this one?",
+      templates: [
+        [
+          `The most common job title in tech isn't "Software Engineer". It's "${top[0][0]}".`,
+          "",
+          "The titles we see most often, word for word:",
+          "",
+          ...bullets(rows),
+          "",
+          `Engineering is still much bigger, with ${n(engineering.length)} open jobs, but they come under ${n(versions)} different titles.${mostly}`,
+          "",
+          "Someone has to keep the cloud running.",
+          "",
+          "Would you have guessed this one?",
+        ],
+        [
+          `${n(top[0][1])} open tech jobs have exactly the same title: "${top[0][0]}".`,
+          "",
+          "No other title comes up as often:",
+          "",
+          ...bullets(rows),
+          "",
+          `Engineers have more jobs to choose from, ${n(engineering.length)} in all, but under ${n(versions)} different titles.${mostly}`,
+          "",
+          "What is the strangest job title you've seen?",
+        ],
+        [
+          "Quick quiz: what is the most common job title in tech?",
+          "",
+          "The answer, word for word from the job ads:",
+          "",
+          ...bullets(rows),
+          "",
+          `"Software Engineer" isn't first because companies write it in so many ways. We count ${n(versions)} different titles in engineering alone.${mostly}`,
+          "",
+          "Did you get it right?",
+        ],
       ],
+      signal: top[0][1],
+      fact: `the top title had ${n(top[0][1])} open jobs`,
       chart: { title: "The most common job titles in tech", subtitle: "Open jobs with exactly this title", rows },
     };
   },
@@ -296,20 +461,53 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
     const rows = [...down.slice(0, 3), ...up.slice(0, 3)].map(row);
     const market = change < 0 ? `Tech companies cut their job listings by ${n(-change)}% this week` : change > 0 ? `Tech companies added ${n(change)}% more job listings this week` : "Tech job listings barely moved this week";
     const against = change < 0 ? up : down;
+    const biggest = -diff(down[0]) > diff(up[0]) ? down[0] : up[0];
+    const overall = `All ${n(week.moves.length)} companies we could compare: ${change ? signedPct(change) : "no change"}. A listing that disappears can be a filled job, an expired ad or a cancelled one. It is not the same as a layoff.`;
     return {
-      lines: [
-        `${market}. ${n(against.length)} of them went the other way.`,
-        "",
-        "Biggest cuts:",
-        ...bullets(down.slice(0, 3).map(row)),
-        "",
-        "Biggest gains:",
-        ...bullets(up.slice(0, 3).map(row)),
-        "",
-        "A listing that disappears can be a filled job, an expired ad or a cancelled one. It is not the same as a layoff.",
-        "",
-        "Is your team hiring or waiting?",
+      templates: [
+        [
+          `${market}. ${n(against.length)} of them went the other way.`,
+          "",
+          "Biggest cuts:",
+          ...bullets(down.slice(0, 3).map(row)),
+          "",
+          "Biggest gains:",
+          ...bullets(up.slice(0, 3).map(row)),
+          "",
+          "A listing that disappears can be a filled job, an expired ad or a cancelled one. It is not the same as a layoff.",
+          "",
+          "Is your team hiring or waiting?",
+        ],
+        [
+          `${biggest.label} made the biggest move in tech hiring this week: ${row(biggest).text} open jobs.`,
+          "",
+          "Up:",
+          ...bullets(up.slice(0, 3).map(row)),
+          "",
+          "Down:",
+          ...bullets(down.slice(0, 3).map(row)),
+          "",
+          overall,
+          "",
+          "Did you expect that?",
+        ],
+        [
+          `${n(up.length)} tech companies have more open jobs than a week ago. ${n(down.length)} have fewer.`,
+          "",
+          "Biggest gains:",
+          ...bullets(up.slice(0, 3).map(row)),
+          "",
+          "Biggest cuts:",
+          ...bullets(down.slice(0, 3).map(row)),
+          "",
+          overall,
+          "",
+          "Which side is your company on?",
+        ],
       ],
+      signal: pctOf(total),
+      // a normal week moves the total by a percent or two
+      news: Math.abs(pctOf(total)) * 3,
       chart: { title: "Who added and who cut job listings", subtitle: `Change in open jobs since ${formatShortDate(week.since)}`, rows },
     };
   },
@@ -323,39 +521,91 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
     const all = { label: "All employers", value: (total / jobs.length) * 100, text: pct(total, jobs.length) };
     const functions = tally(jobs.filter((j) => names.get(j.company) === "OpenAI" && !isAi(j) && j.category), (j) => [j.category!]).slice(0, 3);
     return {
-      lines: [
-        `Only ${openai.text} of OpenAI's open jobs have AI in the title.`,
-        "",
-        `The biggest groups among the rest: ${list(functions.map(([k]) => k))}. Building AI takes a whole company around it.`,
-        "",
-        "Highest share of AI and machine learning titles:",
-        "",
-        ...bullets(rates),
-        "",
-        `Across all the companies we track, it's ${all.text}.`,
-        "",
-        "Has AI made it into your job title yet?",
+      templates: [
+        [
+          `Only ${openai.text} of OpenAI's open jobs have AI in the title.`,
+          "",
+          `The biggest groups among the rest: ${list(functions.map(([k]) => k))}. Building AI takes a whole company around it.`,
+          "",
+          "Highest share of AI and machine learning titles:",
+          "",
+          ...bullets(rates),
+          "",
+          `Across all the companies we track, it's ${all.text}.`,
+          "",
+          "Has AI made it into your job title yet?",
+        ],
+        [
+          `${all.text} of open tech jobs have AI or machine learning in the title.`,
+          "",
+          "Where it's most common:",
+          "",
+          ...bullets(rates),
+          "",
+          `And at OpenAI? Only ${openai.text}. Its biggest groups among the rest: ${list(functions.map(([k]) => k))}.`,
+          "",
+          "Is AI in a job title a plus for you or a warning sign?",
+        ],
+        rates[0]!.label !== "OpenAI"
+          ? [
+            `${rates[0]!.label} has AI in ${rates[0]!.text} of its job titles. OpenAI has it in ${openai.text}.`,
+              "",
+              "The highest shares among the companies we track:",
+              "",
+              ...bullets(rates),
+              "",
+              `The average is ${all.text}. A title says little about how much AI work is in the job, so read the description.`,
+              "",
+              "Would you apply to a job because it says AI?",
+            ]
+          : undefined,
       ],
+      signal: total / jobs.length,
+      fact: `the average was ${all.text}`,
       chart: { title: "Who puts AI in the job title", subtitle: "Share of open jobs with AI or machine learning in the title", rows: [...rates, all] },
     };
   },
 
   cities: ({ jobs }) => {
-    const cities = (js: Job[]) => tally(js, (j) => placesOf(j.locations).cities).flatMap(([k, v]) => (getCity(k) ? [{ label: getCity(k)!.name, value: v, text: n(v) }] : []));
+    const cities = (js: Job[]) => tally(js, (j) => placesIn(j).cities).flatMap(([k, v]) => (getCity(k) ? [{ label: getCity(k)!.name, value: v, text: n(v) }] : []));
     const r = withoutAmazon(jobs, cities);
     if (!r) return undefined;
     return {
-      lines: [
-        `${r.top} has the most open tech jobs of any city. Take away one company and it drops to number ${r.rank}.`,
-        "",
-        "That company is Amazon. Without it, the list looks like this:",
-        "",
-        ...bullets(r.rows),
-        "",
-        "One employer can make a whole city look like a hiring boom. If you plan to move for work, check how many companies are hiring there, not just how many jobs.",
-        "",
-        "Which city would you move to for work?",
+      templates: [
+        [
+          `${r.top} has the most open tech jobs of any city. Take away one company and it drops to number ${r.rank}.`,
+          "",
+          "That company is Amazon. Without it, the list looks like this:",
+          "",
+          ...bullets(r.rows),
+          "",
+          "One employer can make a whole city look like a hiring boom. If you plan to move for work, check how many companies are hiring there, not just how many jobs.",
+          "",
+          "Which city would you move to for work?",
+        ],
+        [
+          `Without Amazon, the top city for tech jobs is ${r.rows[0]!.label}, not ${r.top}.`,
+          "",
+          "Open jobs at everyone else:",
+          "",
+          ...bullets(r.rows),
+          "",
+          `Count Amazon too, and ${r.top} jumps from number ${r.rank} to number 1.`,
+          "",
+          "Is your city on the list?",
+        ],
+        [
+          "Thinking of moving for a tech job? These five cities have the most openings.",
+          "",
+          ...bullets(r.rows),
+          "",
+          `Amazon isn't counted here. Its own jobs alone would put ${r.top} first, and that says more about Amazon than about the city.`,
+          "",
+          "What matters more to you, the city or the job?",
+        ],
       ],
+      signal: r.rows[0]!.value,
+      fact: `${r.rows[0]!.label} had ${r.rows[0]!.text} open jobs`,
       chart: { title: "Top cities for tech jobs, without Amazon", subtitle: `With Amazon, ${r.top} is number 1. Without it, number ${r.rank}`, rows: r.rows },
     };
   },
@@ -376,17 +626,43 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
       return { label, value: v, text: `${n(v)} (${pct(v, ages.length)})` };
     });
     return {
-      lines: [
-        `1 in ${n(Math.round(ages.length / old))} open tech jobs was posted more than six months ago.`,
-        "",
-        "How long today's open jobs have been up:",
-        "",
-        ...bullets(rows),
-        "",
-        "An old ad isn't always a dead one. Some companies keep one ad open and hire from it all year. But if you applied to one and heard nothing, it may not be about you.",
-        "",
-        "Do you check the posting date before you apply?",
+      templates: [
+        [
+          `1 in ${n(Math.round(ages.length / old))} open tech jobs was posted more than six months ago.`,
+          "",
+          "How long today's open jobs have been up:",
+          "",
+          ...bullets(rows),
+          "",
+          "An old ad isn't always a dead one. Some companies keep one ad open and hire from it all year. But if you applied to one and heard nothing, it may not be about you.",
+          "",
+          "Do you check the posting date before you apply?",
+        ],
+        [
+          `${n(old)} open tech jobs were posted more than six months ago.`,
+          "",
+          `That is ${pct(old, ages.length)} of them. The full picture:`,
+          "",
+          ...bullets(rows),
+          "",
+          "Some are ads that a company keeps open all year. Others may just be forgotten. From the outside you can't tell, so ask before you spend an evening on the application.",
+          "",
+          "Have you ever got an answer from an old job ad?",
+        ],
+        [
+          `${pct(rows[0]!.value, ages.length)} of open tech jobs were posted in the past 30 days.`,
+          "",
+          "How old the ads are:",
+          "",
+          ...bullets(rows),
+          "",
+          `At the other end, ${pct(old, ages.length)} have been up for more than six months. The posting date is worth a look before you write a cover letter.`,
+          "",
+          "What is the oldest job ad you've applied to?",
+        ],
       ],
+      signal: old / ages.length,
+      fact: `${pct(old, ages.length)} of them were older than six months`,
       chart: { title: "How old are open tech jobs?", subtitle: "Open jobs by time since they were posted", rows },
     };
   },
@@ -403,39 +679,89 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
     if (found.length < 3 || !lead) return undefined;
     const rows = found.slice(0, 5).map((c) => ({ label: c.label, value: c.sales, text: `${n(c.sales)} vs. ${n(c.engineering)}` }));
     return {
-      lines: [
-        `${lead.label} has more open jobs in sales than in engineering.`,
-        "",
-        `It isn't alone. ${n(found.length)} of the tech companies we track do. Sales vs. engineering:`,
-        "",
-        ...bullets(rows),
-        "",
-        "Building the product is half the work. Someone has to sell it.",
-        "",
-        "If you don't write code, tech is hiring you too.",
-        "",
-        "What is the most underrated non-engineering job in tech?",
+      templates: [
+        [
+          `${lead.label} has more open jobs in sales than in engineering.`,
+          "",
+          `It isn't alone. ${n(found.length)} of the tech companies we track do. Sales vs. engineering:`,
+          "",
+          ...bullets(rows),
+          "",
+          "Building the product is half the work. Someone has to sell it.",
+          "",
+          "If you don't write code, tech is hiring you too.",
+          "",
+          "What is the most underrated non-engineering job in tech?",
+        ],
+        [
+          `At ${n(found.length)} tech companies, sales has more open jobs than engineering.`,
+          "",
+          "Sales vs. engineering:",
+          "",
+          ...bullets(rows),
+          "",
+          "Tech companies don't only need people who code.",
+          "",
+          "Building or selling: which side are you on?",
+        ],
+        [
+          `${lead.label} is looking for ${n(lead.sales)} people in sales and ${n(lead.engineering)} in engineering.`,
+          "",
+          "More tech companies where sales is ahead:",
+          "",
+          ...bullets(rows.filter((x) => x.label !== lead.label)),
+          "",
+          "If you're good with people, there is a place for you in tech.",
+          "",
+          "Did you come to tech from another field?",
+        ],
       ],
+      signal: lead.sales / Math.max(1, lead.engineering),
+      fact: `${lead.label} had ${n(lead.sales)} in sales and ${n(lead.engineering)} in engineering`,
       chart: { title: "More sales jobs than engineering jobs", subtitle: "Open jobs in sales vs. engineering; bars show sales", rows },
     };
   },
 
   skills: ({ jobs }) => {
-    const skills = (js: Job[]) => tally(js, technologiesOf).flatMap(([k, v]) => (getTechnology(k) ? [{ label: getTechnology(k)!.name, value: v, text: n(v) }] : []));
+    const skills = (js: Job[]) => tally(js, skillsIn).flatMap(([k, v]) => (getTechnology(k) ? [{ label: getTechnology(k)!.name, value: v, text: n(v) }] : []));
     const r = withoutAmazon(jobs, skills);
     if (!r) return undefined;
     return {
-      lines: [
-        `${r.top} looks like the most wanted skill in tech. It's an illusion.`,
-        "",
-        `Take out Amazon's own jobs and it falls to number ${r.rank}. What everyone else asks for:`,
-        "",
-        ...bullets(r.rows),
-        "",
-        'Next time you see a "top skills" list, ask who was counted.',
-        "",
-        "Which skill got you your current job?",
+      templates: [
+        [
+          `${r.top} looks like the most wanted skill in tech. It's an illusion.`,
+          "",
+          `Take out Amazon's own jobs and it falls to number ${r.rank}. What everyone else asks for:`,
+          "",
+          ...bullets(r.rows),
+          "",
+          'Next time you see a "top skills" list, ask who was counted.',
+          "",
+          "Which skill got you your current job?",
+        ],
+        [
+          `Leave out Amazon, and the skill most tech jobs ask for is ${r.rows[0]!.label}.`,
+          "",
+          "Open jobs that name each one:",
+          "",
+          ...bullets(r.rows),
+          "",
+          `With Amazon it would be ${r.top}, which is only number ${r.rank} everywhere else.`,
+          "",
+          "Which of these do you use every day?",
+        ],
+        [
+          "What should you learn next? This is what tech job ads ask for most.",
+          "",
+          ...bullets(r.rows),
+          "",
+          `We left out Amazon's jobs, because they alone lift ${r.top} from number ${r.rank} to number 1.`,
+          "",
+          "Which one would you learn first?",
+        ],
       ],
+      signal: r.rows[0]!.value,
+      fact: `${r.rows[0]!.text} jobs asked for ${r.rows[0]!.label}`,
       chart: { title: "Top skills in tech jobs, without Amazon", subtitle: `Open jobs that name each one. ${r.top} is number 1 only with Amazon`, rows: r.rows },
     };
   },
@@ -446,41 +772,93 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
     if (interns.length < 100 || rows.length < 5) return undefined;
     const held = rows.reduce((s, r) => s + r.value, 0);
     return {
-      lines: [
-        `There are ${n(interns.length)} tech internships open right now. Five companies have ${pct(held, interns.length)} of them.`,
-        "",
-        ...bullets(rows),
-        "",
-        `Internships are only ${pct(interns.length, jobs.length)} of all open jobs at the companies we track, so it pays to know where to look.`,
-        "",
-        "Know a student who is searching? Send them this list.",
+      templates: [
+        [
+          `There are ${n(interns.length)} tech internships open right now. Five companies have ${pct(held, interns.length)} of them.`,
+          "",
+          ...bullets(rows),
+          "",
+          `Internships are only ${pct(interns.length, jobs.length)} of all open jobs at the companies we track, so it pays to know where to look.`,
+          "",
+          "Know a student who is searching? Send them this list.",
+        ],
+        [
+          `Students: these five companies have ${pct(held, interns.length)} of the tech internships open right now.`,
+          "",
+          ...bullets(rows),
+          "",
+          `We count ${n(interns.length)} internships in all, ${pct(interns.length, jobs.length)} of every open job on our list.`,
+          "",
+          "Where did you do your first internship?",
+        ],
+        [
+          `1 in ${n(Math.round(jobs.length / interns.length))} open tech jobs is an internship.`,
+          "",
+          "The companies with the most:",
+          "",
+          ...bullets(rows),
+          "",
+          `Together they have ${pct(held, interns.length)} of all ${n(interns.length)}. If you're a student, start there, then look at the smaller names.`,
+          "",
+          "What should every intern ask in the first week?",
+        ],
       ],
+      signal: interns.length,
+      fact: `there were ${n(interns.length)} internships`,
       chart: { title: "Who has the most tech internships open", subtitle: "Open jobs with an internship in the title", rows },
     };
   },
 
   fresh: ({ jobs, names, date }) => {
-    const fresh = jobs.filter((j) => j.postedAt && daysBetween(j.postedAt.slice(0, 10), date) < 7);
+    const fresh = jobs.filter((j) => {
+      const age = j.postedAt ? daysBetween(j.postedAt.slice(0, 10), date) : -1;
+      // some employers move the date later when they renew an ad
+      return age >= 0 && age < 7;
+    });
     const rows = tally(fresh, (j) => [j.company]).slice(0, 5).map(([k, v]) => ({ label: names.get(k)!, value: v, text: n(v) }));
     if (rows.length < 5) return undefined;
     return {
-      lines: [
-        `Only ${pct(fresh.length, jobs.length)} of open tech jobs were posted in the past week.`,
-        "",
-        `That is ${n(fresh.length)} fresh jobs out of ${n(jobs.length)}. Most came from:`,
-        "",
-        ...bullets(rows),
-        "",
-        "The rest have been collecting applications for longer. If your search feels crowded, sort by date first.",
-        "",
-        "How old is too old for a job ad?",
+      templates: [
+        [
+          `Only ${pct(fresh.length, jobs.length)} of open tech jobs were posted in the past week.`,
+          "",
+          `That is ${n(fresh.length)} fresh jobs out of ${n(jobs.length)}. Most came from:`,
+          "",
+          ...bullets(rows),
+          "",
+          "The rest have been collecting applications for longer. If your search feels crowded, sort by date first.",
+          "",
+          "How old is too old for a job ad?",
+        ],
+        [
+          `${n(fresh.length)} open tech jobs are less than a week old.`,
+          "",
+          "Most came from:",
+          "",
+          ...bullets(rows),
+          "",
+          `That is ${pct(fresh.length, jobs.length)} of everything open. If you're searching, look at the new ones first.`,
+          "",
+          "How soon after a job is posted do you apply?",
+        ],
+        [
+          "Who is hiring this week? These five companies posted the most new tech jobs.",
+          "",
+          ...bullets(rows),
+          "",
+          `In total, ${n(fresh.length)} open jobs were posted in the past seven days, ${pct(fresh.length, jobs.length)} of all we count.`,
+          "",
+          "Would you work at one of them?",
+        ],
       ],
+      signal: fresh.length / jobs.length,
+      fact: `it was ${pct(fresh.length, jobs.length)}`,
       chart: { title: "Who posted the most new jobs this week", subtitle: "Jobs posted in the past 7 days and still open", rows },
     };
   },
 
   countries: ({ jobs }) => {
-    const all = tally(jobs, (j) => placesOf(j.locations).countries).flatMap(([k, v]) => (getCountry(k) ? [{ label: getCountry(k)!.name, value: v, text: n(v) }] : []));
+    const all = tally(jobs, (j) => placesIn(j).countries).flatMap(([k, v]) => (getCountry(k) ? [{ label: getCountry(k)!.name, value: v, text: n(v) }] : []));
     const us = all.find((c) => c.label === "United States");
     const [first, ...others] = all.filter((c) => c !== us);
     if (!us || !first) return undefined;
@@ -490,17 +868,41 @@ const stories: Record<Story, (c: Context) => Post | undefined> = {
     if (beaten < 2) return undefined;
     const rows = [first, ...others.slice(0, 5)];
     return {
-      lines: [
-        `${first.label} has more open tech jobs than ${list(others.slice(0, beaten).map((c) => the(c.label)))} combined.`,
-        "",
-        `The United States still leads by far, with ${pct(us.value, jobs.length)} of all openings. After it:`,
-        "",
-        ...bullets(rows),
-        "",
-        "Most of the companies we track are American, so this shows where they choose to hire abroad.",
-        "",
-        "Which country would surprise you on this list next year?",
+      templates: [
+        [
+          `${first.label} has more open tech jobs than ${list(others.slice(0, beaten).map((c) => the(c.label)))} combined.`,
+          "",
+          `The United States still leads by far, with ${pct(us.value, jobs.length)} of all openings. After it:`,
+          "",
+          ...bullets(rows),
+          "",
+          "Most of the companies we track are American, so this shows where they choose to hire abroad.",
+          "",
+          "Which country would surprise you on this list next year?",
+        ],
+        [
+          `Outside the United States, tech companies hire most in ${the(first.label)}.`,
+          "",
+          ...bullets(rows),
+          "",
+          `That is more than ${list(others.slice(0, beaten).map((c) => the(c.label)))} together. The United States has ${pct(us.value, jobs.length)} of all openings, and most of the companies we track are American.`,
+          "",
+          "Is your country on the list?",
+        ],
+        [
+          `${first.text} open tech jobs are in ${the(first.label)}. No other country outside the US comes close.`,
+          "",
+          "The next ones:",
+          "",
+          ...bullets(rows.slice(1)),
+          "",
+          `The United States has ${pct(us.value, jobs.length)} of all openings. Most of the companies we track are American, so this is a picture of where they hire abroad.`,
+          "",
+          "Which country do you think will be next?",
+        ],
       ],
+      signal: first.value,
+      fact: `${the(first.label)} had ${first.text} open tech jobs`,
       chart: { title: "Where tech hires outside the US", subtitle: "Open jobs by country", rows },
     };
   },
@@ -525,13 +927,29 @@ function withoutAmazon(jobs: Job[], ranking: (jobs: Job[]) => ChartRow[]) {
 
 export interface Draft {
   story: Story;
+  /** 1 to TEMPLATES */
+  template: number;
   text: string;
   url: string;
   chart: Chart;
   notes: string[];
 }
 
-export function draftPost(all: Snapshot[], allJobs: Job[], date: string, companies: CompanyInfo[], failing: ReadonlySet<string>, wanted?: Story): Draft {
+export interface Choice {
+  /** tell this story, or fail when its claim doesn't hold */
+  story?: Story;
+  template?: number;
+  /** the day each template was last posted */
+  used?: ReadonlyMap<string, string>;
+  /** the first day whose open jobs can still be recounted */
+  oldest?: string;
+}
+
+/** The key of a template in Choice.used */
+export const templateKey = (story: string, template: number) => `${story}-${template}`;
+
+export function draftPost(all: Snapshot[], allJobs: Job[], date: string, companies: CompanyInfo[], failing: ReadonlySet<string>, choice: Choice = {}): Draft {
+  const { used = new Map<string, string>(), oldest = "" } = choice;
   const snapshots = all.filter((s) => s.date <= date);
   const end = snapshots.at(-1);
   // never an older day's numbers under this date
@@ -543,25 +961,50 @@ export function draftPost(all: Snapshot[], allJobs: Job[], date: string, compani
   const compared = base && comparableEmployers(snapshots, base, end, companies, failing);
   const context: Context = { date, jobs, names, week: base && compared && { since: base.date, moves: compared.moves } };
 
-  const first = STORIES.indexOf(wanted ?? storyFor(date));
-  const order = wanted ? [wanted] : [...STORIES.slice(first), ...STORIES.slice(0, first)];
-  for (const story of order) {
+  // the same stories now and a week ago, at the employers that can be compared
+  const steady = new Set(compared?.moves.map((m) => m.label));
+  const isSteady = (j: Job) => steady.has(names.get(j.company) ?? "");
+  const past = base && base.date >= oldest ? allJobs.filter((j) => isSteady(j) && openOn(j, base.date)) : [];
+  const now = past.length ? jobs.filter(isSteady) : [];
+
+  const candidates = STORIES.flatMap((story, i) => {
+    if (choice.story && story !== choice.story) return [];
     const post = stories[story](context);
-    if (!post) continue;
-    const employers = new Set(jobs.map((j) => j.company)).size;
-    const source = `Source: ${n(jobs.length)} open jobs on the careers sites of ${n(employers)} tech companies, counted by Workog on ${formatShortDate(date)}.`;
-    const url = `${SITE}/analytics/history/${date}`;
-    const frozen = companies.filter((c) => !c.board && failing.has(c.key)).map((c) => c.name);
-    const notes = [
-      `Story: ${story}${story === order[0] ? "" : ` (${order[0]} didn't hold on this day)`}.`,
-      ...(frozen.length ? [`Not counted: ${list(frozen)}, because the source is failing and the count is out of date.`] : []),
-      ...(story === "movers" ? compared!.left.filter((x) => !frozen.includes(x.label)).map((x) => `Left out ${x.label}: ${x.reason}.`) : []),
-      ...(story === "movers" && /-(12-2[2-9]|12-3[01]|01-0[1-9])$/.test(date) ? ["Holiday period: listings usually dip, so be careful calling it a trend."] : []),
-      "The linked page counts job boards as well, so its numbers are higher than the post's.",
-    ];
-    return { story, text: [...post.lines, "", source, `More: ${url}`, "", "#TechJobs #Hiring #JobMarket"].join("\n"), url, chart: post.chart, notes };
-  }
-  throw new Error(`the story ${wanted ?? ""} doesn't hold on ${date}`);
+    if (!post) return [];
+    const before = past.length ? stories[story]({ date: base!.date, jobs: past, names }) : undefined;
+    const after = before && stories[story]({ date, jobs: now, names });
+    const change = before?.signal && after ? (after.signal / before.signal - 1) * 100 : undefined;
+    const last = Array.from({ length: TEMPLATES }, (_, t) => used.get(templateKey(story, t + 1)) ?? "").sort().at(-1)!;
+    const rested = last ? Math.max(0, daysBetween(last, date)) : DUE_DAYS;
+    const score = Math.min(post.news ?? Math.abs(change ?? 0), NEWS_CAP) + Math.min(rested, DUE_DAYS) / 4;
+    // only when leaving some employers out doesn't change the number in the post
+    const trend = before?.fact && after?.fact === post.fact && before.fact !== post.fact ? `A week ago, ${before.fact}.` : undefined;
+    return [{ story, post, change, rested, score, trend, order: (i - turn(date, STORIES.length) + STORIES.length) % STORIES.length }];
+  });
+  const rested = candidates.filter((c) => c.rested >= REST_DAYS);
+  const pick = (rested.length ? rested : candidates).sort((a, b) => b.score - a.score || a.order - b.order)[0];
+  if (!pick) throw new Error(`the story ${choice.story ?? ""} doesn't hold on ${date}`);
+  const { story, post, change, trend } = pick;
+
+  const fitting = post.templates.flatMap((lines, t) => (lines ? [{ lines, template: t + 1, last: used.get(templateKey(story, t + 1)) ?? "", order: (t - turn(date, TEMPLATES) + TEMPLATES) % TEMPLATES }] : []));
+  const chosen = choice.template ? fitting.find((x) => x.template === choice.template) : fitting.sort((a, b) => a.last.localeCompare(b.last) || a.order - b.order)[0];
+  if (!chosen) throw new Error(`the story ${story} has no template ${choice.template} for ${date}`);
+  const { lines, template } = chosen;
+
+  const employers = new Set(jobs.map((j) => j.company)).size;
+  const source = `Source: ${n(jobs.length)} open jobs on the careers sites of ${n(employers)} tech companies, counted by Workog on ${formatShortDate(date)}.`;
+  const url = `${SITE}/analytics/history/${date}`;
+  const frozen = companies.filter((c) => !c.board && failing.has(c.key)).map((c) => c.name);
+  const why = choice.story ? "asked for" : post.news !== undefined ? `total listings moved ${signedPct(post.signal)} in a week` : change === undefined ? "its turn" : `its main number moved ${signedPct(change)} in a week`;
+  const notes = [
+    `Story: ${story}, template ${template} of ${TEMPLATES} (${why}).`,
+    ...(frozen.length ? [`Not counted: ${list(frozen)}, because the source is failing and the count is out of date.`] : []),
+    ...(story === "movers" ? compared!.left.filter((x) => !frozen.includes(x.label)).map((x) => `Left out ${x.label}: ${x.reason}.`) : []),
+    ...(story === "movers" && /-(12-2[2-9]|12-3[01]|01-0[1-9])$/.test(date) ? ["Holiday period: listings usually dip, so be careful calling it a trend."] : []),
+    "The linked page counts job boards as well, so its numbers are higher than the post's.",
+  ];
+  const body = trend ? [...lines.slice(0, -1), trend, "", lines.at(-1)!] : lines;
+  return { story, template, text: [...body, "", source, `More: ${url}`, "", "#TechJobs #Hiring #JobMarket"].join("\n"), url, chart: post.chart, notes };
 }
 
 const altText = ({ chart }: Draft) => `${chart.title}. ${chart.subtitle}: ${chart.rows.map((x) => `${x.label} ${x.text}`).join(", ")}.`;
@@ -593,24 +1036,41 @@ async function main() {
   if (daysBetween(date, today) > MAX_AGE_DAYS) throw new Error(`${date} is too long ago: jobs closed since then are gone from data/jobs`);
   const [story] = listArg(args, "story");
   if (story && !STORIES.includes(story as Story)) throw new Error(`unknown story ${story}; one of: ${STORIES.join(", ")}`);
+  const [template] = [...listArg(args, "template")].map(Number);
+  if (template !== undefined && !(Number.isInteger(template) && template >= 1 && template <= TEMPLATES)) throw new Error(`--template takes a number from 1 to ${TEMPLATES}`);
+  const { GITHUB_REPOSITORY: repo, GITHUB_TOKEN: githubToken } = process.env;
+  const used = repo && githubToken ? await postedTemplates(STORIES, TEMPLATES, repo, githubToken) : undefined;
   const run = RunSchema.parse(JSON.parse(await readFile(join(root, "data/runs/latest.json"), "utf8")));
   const jobs = (await readAllJobs(join(root, "data"))).filter((j) => !isMedicine(j));
-  const draft = draftPost(await getSnapshots(), jobs, date, await getCompanies(), failingSources(run), story as Story | undefined);
+  const draft = draftPost(await getSnapshots(), jobs, date, await getCompanies(), failingSources(run), { story: story as Story | undefined, template, used, oldest: addDays(today, -MAX_AGE_DAYS) });
   const md = draftMarkdown(date, draft);
   const [out = join(root, "marketing/linkedin/daily", `${date}.md`)] = listArg(args, "out");
   await mkdir(dirname(out), { recursive: true });
   await writeFile(out, md);
   const png = renderPng(chartSvg(draft.chart));
   await writeFile(`${out.replace(/\.md$/, "")}.png`, png);
+  // what scripts/linkedin-publish.ts posts once the draft is approved
+  await writeFile(`${out.replace(/\.md$/, "")}.json`, JSON.stringify({ date, story: draft.story, template: draft.template, text: draft.text, url: draft.url, alt: altText(draft) }, null, 2));
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, md);
+  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `date=${date}\nstory=${draft.story}\ntemplate=${draft.template}\n`);
   console.log(md);
-  if (args.includes("--buffer")) {
-    const key = process.env.BUFFER_API_KEY;
-    if (!key) console.log("(BUFFER_API_KEY not set, no draft saved in Buffer)");
-    else {
-      const id = await saveDraft({ date, text: draft.text, url: draft.url, alt: altText(draft), png }, key);
-      console.log(id ? "Saved as a draft in Buffer." : `Buffer already has a post for ${date}; delete it there to send another.`);
-    }
+  const token = process.env.LINKEDIN_ACCESS_TOKEN;
+  const onPage = args.includes("--page");
+  const organization = onPage ? process.env.LINKEDIN_ORGANIZATION_ID : undefined;
+  const where = onPage ? "the company page" : "your own profile";
+  const receipt = join(root, "marketing/linkedin/daily", `${date}.${onPage ? "page" : "profile"}.published`);
+  if (args.includes("--publish")) {
+    if (!token || (onPage && !organization)) throw new Error(`--publish needs LINKEDIN_ACCESS_TOKEN${onPage ? " and LINKEDIN_ORGANIZATION_ID" : ""}`);
+    const before = await readFile(receipt, "utf8").catch(() => undefined);
+    if (before) return console.log(`Already published on ${where}: ${before.trim()}\nNothing sent. To post it again, delete ${receipt}`);
+    const link = await publish({ text: draft.text, url: draft.url, alt: altText(draft), png }, token, organization);
+    if (link) await writeFile(receipt, `${link}\n`);
+    console.log(link ? `Published on ${where}: ${link}` : `The page already has a post for ${date}; nothing published.`);
+  } else if (args.includes("--dry-run")) {
+    const author = onPage ? `urn:li:organization:${organization ?? "<LINKEDIN_ORGANIZATION_ID>"}` : "urn:li:person:<your profile's ID>";
+    const body = postBody({ text: draft.text, alt: altText(draft) }, author, "<the uploaded image>");
+    console.log(`Dry run: nothing was sent. --publish would upload the image (${n(png.byteLength)} bytes) and post on ${where}:\n${JSON.stringify(body, null, 2)}`);
+    console.log(`Access token: ${!token ? "not set" : token.startsWith("WPL_AP") ? "wrong, this is the app's client secret" : "set"}.${onPage ? ` Organization ID: ${organization ? "set" : "not set"}.` : ""}`);
   }
 }
 
