@@ -93,6 +93,11 @@ export class StagedWrites {
     if (!this.writes.has(path)) this.removals.add(path);
   }
 
+  /** The files commit() will write and remove, sorted. */
+  paths(): { written: string[]; removed: string[] } {
+    return { written: [...this.writes].sort(), removed: [...this.removals].sort() };
+  }
+
   /**
    * Moves every staged file into place, then removes the dropped ones. Only
    * renames are left by now, so the window for a crash is a few milliseconds;

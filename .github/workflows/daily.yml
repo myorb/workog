@@ -1,5 +1,12 @@
 name: Daily update
 
+# One fetch job per board, then a single commit to main with all their results,
+# so the site deploys once a day however many boards there are:
+#
+#   plan → fetch (one job per board in data/companies.json) → publish
+#
+# publish starts indexing.yml, which updates search engines once the deploy is live.
+
 on:
   schedule:
     - cron: "0 5 * * *" # 05:00 UTC; GitHub may start it 10-30 minutes late
@@ -11,83 +18,149 @@ on:
         default: false
 
 permissions:
-  contents: write
+  contents: read
 
-# Shared with siemens.yml, so the two never fetch, commit or wait for a deploy at the same time
 concurrency:
   group: daily
   cancel-in-progress: false
 
 jobs:
-  update:
+  plan:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 5
     outputs:
-      changed: ${{ steps.fetch.outputs.changed }}
+      boards: ${{ steps.plan.outputs.boards }}
+      started-at: ${{ steps.plan.outputs.started-at }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: /data/companies.json
+          sparse-checkout-cone-mode: false
+
+      # Siemens (avature) is the slowest, 10-20 minutes, so it starts first
+      - name: List boards
+        id: plan
+        run: |
+          echo "boards=$(jq -c 'sort_by(.source != "avature") | map(.key)' data/companies.json)" >> "$GITHUB_OUTPUT"
+          echo "started-at=$(date -u +%FT%T.000Z)" >> "$GITHUB_OUTPUT"
+
+  fetch:
+    name: ${{ matrix.board }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # A source that fails keeps its previous jobs and the job still passes. If the
+    # job itself crashes, publish does the same for that board and reports it.
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        board: ${{ fromJSON(needs.plan.outputs.boards) }}
+    steps:
+      # Only this board's data; all of it takes 90 seconds to check out
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /package.json
+            /bun.lock
+            /tsconfig.json
+            /scripts/
+            /src/
+            /data/companies.json
+            /data/runs/
+            /data/jobs/**/${{ matrix.board }}.*
+            /data/archive/${{ matrix.board }}/
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+
+      - run: bun install --frozen-lockfile
+
+      - name: Fetch jobs
+        env:
+          BOARD: ${{ matrix.board }}
+          STARTED_AT: ${{ needs.plan.outputs.started-at }}
+        run: bun run fetch "$BOARD" --part=out --started-at="$STARTED_AT" ${{ inputs.all && '--all' || '' }}
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: board-${{ matrix.board }}
+          path: out
+          if-no-files-found: error
+          retention-days: 3
+          overwrite: true
+
+  publish:
+    needs: [plan, fetch]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: write # to start indexing.yml
     env:
       ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
     steps:
       - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 24
-
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version-file: package.json
 
       - run: bun install --frozen-lockfile
 
-      # Siemens takes 10-20 minutes and has its own workflow (siemens.yml)
-      - name: Fetch jobs
-        id: fetch
-        run: bun run fetch --skip=siemens ${{ inputs.all && '--all' || '' }}
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: board-*
+          path: ${{ runner.temp }}/boards
+          merge-multiple: true
+
+      - name: Combine the boards
+        id: collect
+        env:
+          STARTED_AT: ${{ needs.plan.outputs.started-at }}
+        run: bun run collect "$RUNNER_TEMP/boards" --started-at="$STARTED_AT"
 
       # Coordinates for new medical job places, for /medicine/near (data/geo/places.json)
       - name: Geocode new places
-        if: steps.fetch.outputs.changed == 'true'
+        if: steps.collect.outputs.changed == 'true'
         run: bun run geocode
 
-      # DigitalOcean App Platform rebuilds and deploys the site on every push to
-      # main (see .do/app.yaml), so this job only commits the data.
-      - name: Commit data
-        if: steps.fetch.outputs.changed == 'true'
+      # The branch keeps the day's data if main can't take it; it is deleted once merged
+      - name: Commit to the data-update branch
+        if: steps.collect.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C data-update
           git add data
           git commit -m "data: daily update $(date -u +%F)"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          git push --force origin data-update
+
+      # DigitalOcean App Platform rebuilds and deploys the site on every push to
+      # main (see .do/app.yaml), so this is the day's one deploy.
+      - name: Merge into main
+        if: steps.collect.outputs.changed == 'true'
+        run: |
+          git pull --rebase origin main
+          git push origin HEAD:main
+          git push origin --delete data-update || true
+
+      # Runs on its own (indexing.yml): it waits for the deploy, and its result doesn't affect this run
+      - name: Start search indexing
+        if: steps.collect.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run indexing.yml --ref main
 
       - name: Alert on source fallbacks
-        if: always() && steps.fetch.outcome == 'success'
-        run: bun run alert --skip=siemens
+        if: always() && steps.collect.outcome == 'success'
+        run: bun run alert
 
       - name: Alert on workflow failure
         if: failure()
         run: bun run alert "🚨 Workog daily update failed; the site keeps serving the previous version."
-
-  # Separate job so waiting for the deploy doesn't count against the fetch's timeout
-  ping:
-    needs: update
-    if: needs.update.outputs.changed == 'true'
-    runs-on: ubuntu-latest
-    timeout-minutes: 25
-    env:
-      GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: ${{ github.ref_name }}
-
-      - uses: oven-sh/setup-bun@v2
-        with:
-          bun-version-file: package.json
-
-      - run: bun install --frozen-lockfile
-
-      - name: Notify search engines once the deploy is live
-        run: bun run ping

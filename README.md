@@ -137,7 +137,7 @@ bun run check            # type-check Astro pages and scripts
 bun run alert            # send a webhook alert for sources that fell back in the last run (or: --only=siemens, --skip=siemens)
 bun run geocode          # add coordinates for new medical job places to data/geo/places.json (or: --retry the misses)
 bun run snapshot         # rewrite today's data/history snapshot (or: bun run snapshot 2026-11-02)
-bun run ping             # tell search engines about the last run's job changes once it's live (or: --no-wait)
+bun run ping             # tell search engines about the last run's job changes once it's live (or: --no-wait; or one task: wait, sitemap, google, indexnow)
 bun run mcp:build        # rebuild the MCP server bundle after changing plugins/workog/server
 bun scripts/postal-states.ts  # regenerate the postal code → German state table (rarely needed)
 bun scripts/nuts-names.ts     # regenerate the EU region names EURES locations use (rarely needed)
@@ -148,15 +148,15 @@ EURES_MAX_DETAILS=20000 bun run fetch eures  # one-off backfill of EURES job tex
 
 | Workflow | Trigger | Does |
 | --- | --- | --- |
-| `.github/workflows/daily.yml` | 05:00 UTC daily, or "Run workflow" | fetch every source but Siemens → commit `data/` → alert; then, in a second job, wait for the deploy → ping search engines |
-| `.github/workflows/siemens.yml` | 06:00 UTC daily, or "Run workflow" | the same for Siemens alone, whose fetch takes 10–20 minutes |
+| `.github/workflows/daily.yml` | 05:00 UTC daily, or "Run workflow" | one fetch job per board → combine them → one commit of `data/` to `main` → start `indexing.yml` → alert |
+| `.github/workflows/indexing.yml` | started by the daily update when it pushes new data, or "Run workflow" | wait for the deploy → sitemap, Google Indexing API and IndexNow, one job each |
 | DigitalOcean App Platform (`.do/app.yaml`) | push to `main` | test → build → deploy, via `Dockerfile` |
 
 App Platform watches `main` through its GitHub app, so the daily data commit deploys the same way a developer push does. A failing `bun test` fails the App Platform build, and the previous deployment keeps serving.
 
-**Two workflows.** The daily update runs `bun run fetch --skip=siemens` and the Siemens update `bun run fetch siemens`, so the other sources are committed and deployed without waiting for Siemens. They share one concurrency group: the Siemens update waits until the daily one, its deploy and its ping are done, and the two never push at once. Each commit deploys the site, so most days deploy twice. A run of some companies keeps the last status of the others in `data/runs/latest.json`, so each workflow alerts only for its own sources (`bun run alert --skip=siemens`, `bun run alert --only=siemens`). To move another slow source out, add it to `--skip` and give it a workflow like `siemens.yml`.
+**One job per board, one deploy.** The daily update starts a job for every company in `data/companies.json`, so adding a company adds its job. Each job checks out only its own board's files, runs `bun run fetch <key> --part=out`, and uploads the result as an artifact. The `publish` job then runs `bun run collect`, which puts the boards' files into `data/` and writes the files they share (`data/runs/`, `data/history/`), commits everything to the `data-update` branch, and merges that into `main` once, so the site deploys once. If the merge fails, the branch stays with the day's data. A board whose job crashes or runs out of time keeps its previous jobs and counts as a fallback, so the others still go out. GitHub runs about 20 jobs at a time; Siemens, the slowest at 10–20 minutes, starts first. The run's page has a table with each board's status.
 
-**Stopping early.** `scripts/fetch.ts` sets the step output `changed`, ignoring `lastSeenAt` because it moves on every run. When nothing else changed, the run stops before committing, so nothing is deployed. On those days the committed `data/runs/seen.json` and the site's "last updated" time stay at the last run that changed something.
+**Stopping early.** `scripts/fetch.ts` sets the step output `changed`, ignoring `lastSeenAt` because it moves on every run. When nothing else changed, the workflow stops before committing, so nothing is deployed. On those days the committed `data/runs/seen.json` and the site's "last updated" time stay at the last run that changed something.
 
 **Sanity checks.** A source falls back, keeping yesterday's file, if:
 - the fetch fails,
@@ -180,7 +180,7 @@ App Platform watches `main` through its GitHub app, so the daily data commit dep
 3. Point `workog.com` at the app as shown under the app's Settings → Domains.
 4. Add the repository secret:
    - `ALERT_WEBHOOK_URL`: a Slack or Discord incoming webhook, or `https://api.telegram.org/bot<token>/sendMessage?chat_id=<id>`
-   - `GOOGLE_INDEXING_KEY` (optional): the JSON key of a Google Cloud service account with the Indexing API enabled. Add the service account's email as an **Owner** of the site in Search Console. Without it, only IndexNow is pinged.
+   - `GOOGLE_INDEXING_KEY` (optional): the JSON key of a Google Cloud service account with the Indexing API and the Search Console API enabled (the second one submits the sitemap). Add the service account's email as an **Owner** of the site in Search Console. Without it, only IndexNow is pinged.
 5. Set the `SITE_URL` build-time env var in `.do/app.yaml` if the site isn't served at `https://workog.com`.
 6. Start the first run from Actions → Daily update → Run workflow.
 
@@ -227,7 +227,8 @@ Search results have no description, so the fetcher reads each new job's details 
 - Job pages carry JobPosting markup with `validThrough` set to 30 days after the job was last seen, so postings expire from Google for Jobs if the pipeline stops or stops checking a job (a capped company's job outside its newest `maxJobs`).
 - Crosslinks: hub pages list only the newest 50 jobs, so each job page links to the next 5 open jobs on its team (same company and category) and in its place (first city, else country, else remote), wrapping around (`src/lib/related.ts`). Every open job is then linked from at least one other page. Job pages also link to their technology, place and employment hubs; hub pages link to the companies hiring there, related technologies and the country's other cities.
 - Company filter pages: a company's jobs in one city, with one technology, or both, at `/companies/<key>/locations/<country>/<city>`, `/companies/<key>/technologies/<tech>` and `/companies/<key>/technologies/<tech>/<country>/<city>` (`src/lib/company-pages.ts`). Only combinations with open jobs get a page, about 7,500 per language, and the ones with fewer than 5 jobs are `noindex`. The company page links its cities and technologies to them, and a city or technology page links each company hiring there to that company's page for it.
-- `scripts/ping.ts` polls `/version.json` until the site serves the new run, then sends the changed job URLs to IndexNow (key file `public/bf6f1d24d876292da4961a3ae984ea98.txt`) and to the Google Indexing API. Google's default quota is 200 URLs a day: new jobs go first, then closed ones (`URL_UPDATED`, since the page is now `noindex`), then ones dropped after the 14-day retention, whose pages are gone and whose records are in the archive (`URL_DELETED`). A failed ping is logged and doesn't fail the workflow.
+- Every build writes the sitemap anew. After a deploy, `bun run ping sitemap` checks that the live one lists the new jobs and submits it to Google again.
+- `scripts/ping.ts` polls `/version.json` until the site serves the new run (deploys take about 20 minutes; it gives up after 40 and the run fails), then sends the changed job URLs to IndexNow (key file `public/bf6f1d24d876292da4961a3ae984ea98.txt`) and to the Google Indexing API. Google's default quota is 200 URLs a day: new jobs go first, then closed ones (`URL_UPDATED`, since the page is now `noindex`), then ones dropped after the 14-day retention, whose pages are gone and whose records are in the archive (`URL_DELETED`). A failed ping is logged and doesn't fail the workflow.
 
 ### MCP server
 

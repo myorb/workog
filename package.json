@@ -5,6 +5,7 @@
   "packageManager": "bun@1.4.2",
   "scripts": {
     "fetch": "bun scripts/fetch.ts",
+    "collect": "bun scripts/collect.ts",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",

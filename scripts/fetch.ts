@@ -9,7 +9,8 @@
  *   bun scripts/fetch.ts            # all companies
  *   bun scripts/fetch.ts figma      # only the listed company keys
  *   bun scripts/fetch.ts --all      # ignore maxJobs and fetch every job
- *   bun scripts/fetch.ts --skip=siemens  # every company but these keys, which have a workflow of their own
+ *   bun scripts/fetch.ts --skip=siemens  # every company but these keys, to leave slow or broken ones out
+ *   bun scripts/fetch.ts figma --part=out --started-at=<time>  # one board's result, for scripts/collect.ts
  *
  * A source that fails or fails a sanity check keeps yesterday's file and is
  * reported as "fallback"; that never fails the process. Every write is staged
@@ -20,8 +21,8 @@
  * History and snapshots alone never count as a change: a day with no commit had no new or
  * closed jobs, so readers fill the gap from the day before.
  */
-import { appendFile, readFile } from "node:fs/promises";
-import { join } from "node:path";
+import { appendFile, copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
+import { dirname, join, relative } from "node:path";
 import { z } from "zod";
 import {
   clearStaged,
@@ -47,6 +48,7 @@ import {
   type Run,
   RunSchema,
   type SourceRun,
+  SourceRunSchema,
 } from "../src/lib/schema.ts";
 import { salaryFromText } from "../src/lib/salary.ts";
 import { amazon } from "./fetchers/amazon.ts";
@@ -381,9 +383,102 @@ export function selectCompanies<T extends { key: string }>(companies: T[], args:
   return companies.filter((c) => (only.size === 0 || only.has(c.key)) && !skip.has(c.key));
 }
 
+/** What fetching some companies gave, apart from their job and archive files. */
+export const FetchedSchema = z.object({
+  startedAt: z.iso.datetime({ offset: true }),
+  changed: z.boolean(),
+  sources: z.array(SourceRunSchema),
+  changes: JobChangesSchema.omit({ startedAt: true }),
+});
+export type Fetched = z.infer<typeof FetchedSchema>;
+
+/** One board's result (`--part`), as scripts/collect.ts reads it; `removed` holds paths relative to data/ */
+export const PartSchema = FetchedSchema.extend({ removed: z.array(z.string()) });
+
+/**
+ * Commits the staged job files and copies them to `dir`/data, with the rest of
+ * the result in `dir`/parts/<company>.json. The files every company shares
+ * (data/runs, data/history) are left to scripts/collect.ts.
+ */
+export async function writePart(dir: string, dataDir: string, staged: StagedWrites, fetched: Fetched): Promise<void> {
+  const { written, removed } = staged.paths();
+  await staged.commit();
+  for (const path of written) {
+    const target = join(dir, "data", relative(dataDir, path));
+    await mkdir(dirname(target), { recursive: true });
+    await copyFile(path, target);
+  }
+  await mkdir(join(dir, "parts"), { recursive: true });
+  const part: z.infer<typeof PartSchema> = { ...fetched, removed: removed.map((path) => relative(dataDir, path)) };
+  await writeFile(join(dir, "parts", `${fetched.sources.map((s) => s.company).join("+")}.json`), json(part));
+}
+
+/** Writes the files all companies share, applies the staged writes, and sets the step output `changed`. */
+export async function finishRun(dataDir: string, staged: StagedWrites, { startedAt, changed, sources: ran, changes }: Fetched): Promise<void> {
+  const allCompanies = z.array(CompanyConfigSchema).parse(await readJson(join(dataDir, "companies.json"), []));
+  const runFile = join(dataDir, "runs", "latest.json");
+  const prevRun = RunSchema.safeParse(await readJson(runFile, null)).data;
+  const sources = [...ran];
+  const ranKeys = new Set(ran.map((s) => s.company));
+
+  // a partial run keeps the last known status of the companies it skipped
+  for (const prev of prevRun?.sources ?? []) {
+    if (allCompanies.some((c) => c.key === prev.company) && !ranKeys.has(prev.company)) sources.push(prev);
+  }
+  sources.sort((a, b) => a.company.localeCompare(b.company));
+  // companies finish in any order; sorted, the file doesn't change with timing
+  const sorted = { opened: changes.opened.toSorted(), closed: changes.closed.toSorted(), dropped: changes.dropped.toSorted() };
+
+  // companies that fell back or didn't run keep their time, like their files
+  const seen: Seen = { ...(await readSeen(dataDir)) };
+  for (const s of ran) if (s.status === "ok") seen[s.company] = startedAt;
+
+  const run: Run = { startedAt, finishedAt: new Date().toISOString(), sources };
+  await staged.write(runFile, json(run));
+  await staged.write(seenFile(dataDir), seenJson(seen));
+  // read by scripts/ping.ts once this run is deployed
+  await staged.write(join(dataDir, "runs", "changes.json"), json({ startedAt, ...sorted }));
+
+  const historyFile = join(dataDir, "runs", "history.json");
+  const history = z.array(HistoryDaySchema).parse(await readJson(historyFile, []));
+  await staged.write(historyFile, historyJson(recordHistory(history, startedAt.slice(0, 10), sources, ranKeys)));
+  await staged.commit();
+
+  // derived from the committed jobs; a crash here loses only today's snapshot, which a rerun writes
+  await writeSnapshot(await readAllJobs(dataDir), startedAt.slice(0, 10), dataDir);
+
+  const fallbacks = sources.filter((s) => s.status === "fallback");
+  if (fallbacks.length) console.error(`${fallbacks.length} source(s) fell back: ${fallbacks.map((s) => s.company).join(", ")}`);
+  console.log(`Data changed: ${changed ? "yes" : "no"}`);
+  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `changed=${changed}\n`);
+}
+
+/** The source line of a company that kept its previous files. */
+export function fallbackSource(
+  company: Pick<CompanyConfig, "key" | "source">,
+  prev: SourceRun | undefined,
+  reason: string | undefined,
+  counts: { fetched: number; invalid: number; open: number },
+): SourceRun {
+  const fallbackStreak = (prev?.fallbackStreak ?? 0) + 1;
+  return {
+    company: company.key,
+    source: company.source,
+    status: "fallback",
+    reason,
+    ...counts,
+    new: 0,
+    closed: 0,
+    fallbackStreak,
+    broken: fallbackStreak >= BROKEN_AFTER,
+  };
+}
+
 async function main() {
-  const startedAt = new Date().toISOString();
   const args = process.argv.slice(2);
+  // the jobs of one workflow run share a start time, so their results combine into one run
+  const [startedAt = new Date().toISOString()] = listArg(args, "started-at");
+  const [partDir] = listArg(args, "part");
   const all = args.includes("--all");
   const allCompanies = z.array(CompanyConfigSchema).parse(await readJson(join(DATA_DIR, "companies.json"), []));
   const companies = selectCompanies(allCompanies, args);
@@ -395,8 +490,6 @@ async function main() {
   const prevRun = RunSchema.safeParse(await readJson(runFile, null)).data;
   const prevSources = new Map(prevRun?.sources.map((s) => [s.company, s]));
   const seen = await readSeen(DATA_DIR);
-  // companies that fall back or don't run keep their time, like their files
-  const nextSeen: Seen = { ...seen };
   const staged = new StagedWrites();
 
   const sources: SourceRun[] = [];
@@ -421,21 +514,9 @@ async function main() {
     let source: SourceRun;
     if (reason || !result) {
       // keep yesterday's files untouched
-      const fallbackStreak = (prevSource?.fallbackStreak ?? 0) + 1;
-      source = {
-        company: company.key,
-        source: company.source,
-        status: "fallback",
-        reason,
-        fetched: result?.fetched ?? 0,
-        invalid: result?.invalid ?? 0,
-        open: previousOpen,
-        new: 0,
-        closed: 0,
-        fallbackStreak,
-        broken: fallbackStreak >= BROKEN_AFTER,
-      };
-      console.error(`[${company.key}] FALLBACK (${fallbackStreak} in a row): ${reason}`);
+      const counts = { fetched: result?.fetched ?? 0, invalid: result?.invalid ?? 0, open: previousOpen };
+      source = fallbackSource(company, prevSource, reason, counts);
+      console.error(`[${company.key}] FALLBACK (${source.fallbackStreak} in a row): ${reason}`);
     } else {
       const archived = new Map((await readCompanyArchive(DATA_DIR, company.key)).map((j) => [j.id, j]));
       const merge = mergeJobs(previous, result.jobs, startedAt, { capped: result.cap !== undefined, archived });
@@ -443,7 +524,6 @@ async function main() {
       await writeCompanyJobs(DATA_DIR, company, jobs, startedAt, staged);
       const toArchive = merge.archived.map((j) => toArchived(j, startedAt));
       await updateArchive(DATA_DIR, company.key, toArchive, merge.restored, staged);
-      nextSeen[company.key] = startedAt;
       for (const kind of ["opened", "closed", "dropped"] as const) changes[kind].push(...merge.changes[kind]);
       if (jobsChanged(previous, jobs)) changed = true;
       source = {
@@ -472,34 +552,12 @@ async function main() {
 
   await fetchAllWithProgress(fetchOrder(companies, prevSources), processCompany);
 
-  // a partial run keeps the last known status of the companies it skipped
-  for (const prev of prevRun?.sources ?? []) {
-    const skipped = allCompanies.some((c) => c.key === prev.company) && !sources.some((s) => s.company === prev.company);
-    if (skipped) sources.push(prev);
+  if (partDir) {
+    await writePart(partDir, DATA_DIR, staged, { startedAt, changed, sources, changes });
+    console.log(`Wrote ${sources.map((s) => s.company).join(", ")} to ${partDir}`);
+    return;
   }
-  sources.sort((a, b) => a.company.localeCompare(b.company));
-  // companies finish in any order; sorted, the file doesn't change with timing
-  for (const kind of ["opened", "closed", "dropped"] as const) changes[kind].sort();
-
-  const run: Run = { startedAt, finishedAt: new Date().toISOString(), sources };
-  await staged.write(runFile, json(run));
-  await staged.write(seenFile(DATA_DIR), seenJson(nextSeen));
-  // read by scripts/ping.ts once this run is deployed
-  await staged.write(join(DATA_DIR, "runs", "changes.json"), json({ startedAt, ...changes }));
-
-  const historyFile = join(DATA_DIR, "runs", "history.json");
-  const history = z.array(HistoryDaySchema).parse(await readJson(historyFile, []));
-  const ran = new Set(companies.map((c) => c.key));
-  await staged.write(historyFile, historyJson(recordHistory(history, startedAt.slice(0, 10), sources, ran)));
-  await staged.commit();
-
-  // derived from the committed jobs; a crash here loses only today's snapshot, which a rerun writes
-  await writeSnapshot(await readAllJobs(DATA_DIR), startedAt.slice(0, 10), DATA_DIR);
-
-  const fallbacks = sources.filter((s) => s.status === "fallback");
-  if (fallbacks.length) console.error(`${fallbacks.length} source(s) fell back: ${fallbacks.map((s) => s.company).join(", ")}`);
-  console.log(`Data changed: ${changed ? "yes" : "no"}`);
-  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `changed=${changed}\n`);
+  await finishRun(DATA_DIR, staged, { startedAt, changed, sources, changes });
 }
 
 if (import.meta.main) await main();
