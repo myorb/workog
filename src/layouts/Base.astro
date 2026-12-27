@@ -25,7 +25,7 @@ interface Props {
   lang?: Lang;
   /** the page's own share image (see src/lib/share-subjects.ts), in place of its section's */
   image?: { path: string; alt: string };
-  /** shows taskek.com banners below the header and above the footer in place of cvsha.com's; names the placement, e.g. "management" */
+  /** shows taskek.com below the header and cvsha.com above the footer, the other way round from other pages; names the placement, e.g. "management" */
   taskek?: string;
 }
 
@@ -65,11 +65,18 @@ const shareImage = image ?? shareImages[section];
 // the favicon takes the section's color, like the logo in the top bar
 const favicon = faviconPaths(section);
 const ogImage = new URL(shareImage.path, Astro.site);
-const banner = (slot: "header" | "footer") => ({
-  format: "leaderboard" as const,
-  lang,
-  ...(taskek ? { brand: "taskek" as const, placement: `${taskek}_${slot}`, campaign: taskek } : { brand: "cvsha" as const, placement: slot }),
-});
+// one brand below the header, the other above the footer
+const banner = (slot: "header" | "footer") => {
+  const brand = !!taskek === (slot === "header") ? "taskek" as const : "cvsha" as const;
+  return {
+    brand,
+    format: "leaderboard" as const,
+    placement: taskek ? `${taskek}_${slot}` : slot,
+    // cvsha.com has one campaign for every placement
+    campaign: brand === "taskek" ? (taskek ?? slot) : undefined,
+    lang,
+  };
+};
 ---
 
 <!doctype html>

@@ -2,7 +2,7 @@
 /**
  * Image banner for cvsha.com, the CV builder, or taskek.com, the project management workspace. The images
  * are in public/cvsha (copies of cvsha.com/ads/cvsha-{banner}-{size}.png) and public/taskek (rendered at
- * double size from the "Taskek Google ad banners" design), named by width: ad blockers stop files with an
+ * double size from the "Taskek Google ad banners" design, which has no 970px or 320px one: those are adapted from it), named by width: ad blockers stop files with an
  * ad size in their name. The whole image is the link. Every size of the format is in the page and container
  * queries show the one that fits the slot, so the size in utm_content is always the one that was clicked;
  * the images load lazily, so the browser skips the hidden ones. Without a `banner`, a script picks one at
@@ -19,6 +19,8 @@ interface Brand {
   /** widest first; the styles below decide from which slot width each one shows */
   formats: { leaderboard: readonly Size[]; sidebar?: readonly Size[] };
 }
+/** the same for both brands, so the header and footer banners match */
+const leaderboard: readonly Size[] = [[970, 90], [728, 90], [320, 100]];
 const brands: Record<"cvsha" | "taskek", Brand> = {
   cvsha: {
     site: "https://cvsha.com",
@@ -30,7 +32,7 @@ const brands: Record<"cvsha" | "taskek", Brand> = {
       "4-blank-page": { file: "blank-page", path: "/", alt: "cvsha: pick a template, add your story, download the PDF" },
       "5-same-words": { file: "same-words", path: "/templates", alt: "cvsha: switch resume templates without retyping" },
     },
-    formats: { leaderboard: [[970, 90], [728, 90], [320, 100]], sidebar: [[300, 600], [160, 600]] },
+    formats: { leaderboard, sidebar: [[300, 600], [160, 600]] },
   },
   taskek: {
     site: "https://taskek.com",
@@ -42,7 +44,7 @@ const brands: Record<"cvsha" | "taskek", Brand> = {
       "4-five-boards": { file: "five-boards", path: "/", alt: "Taskek: 5 boards, $0. Free for your team, no credit card" },
       "5-one-tab": { file: "one-tab", path: "/", alt: "Taskek: boards, docs and whiteboard. Three tools, one tab" },
     },
-    formats: { leaderboard: [[728, 90], [300, 250]] },
+    formats: { leaderboard },
   },
 };
 
@@ -130,18 +132,18 @@ const sizes = (formats[format] ?? []).map(([width, height]) => {
   a { position: relative; display: none; max-width: 100%; margin: 0 auto; text-decoration: none; }
   img { display: block; max-width: 100%; height: auto; }
   .badge { display: block; font-size: 11px; line-height: 16px; color: var(--muted); }
-  .s320x100, .s300x250, .s160x600 { display: block; }
+  .s320x100, .s160x600 { display: block; }
   /* from 200px the 300px image, scaled down to fill the column: wider and sharper than the 160px one */
   @container (min-width: 200px) {
     .s160x600 { display: none; }
     .s300x600 { display: block; }
   }
   @container (min-width: 728px) {
-    .s320x100, .s300x250 { display: none; }
+    .s320x100 { display: none; }
     .s728x90 { display: block; }
   }
   @container (min-width: 970px) {
-    .s970x90 ~ .s728x90 { display: none; }
+    .s728x90 { display: none; }
     .s970x90 { display: block; }
   }
 </style>
