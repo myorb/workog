@@ -72,6 +72,7 @@ import { lever } from "./fetchers/lever.ts";
 import { nhs } from "./fetchers/nhs.ts";
 import { oracle } from "./fetchers/oracle.ts";
 import { rexx } from "./fetchers/rexx.ts";
+import { servicenow } from "./fetchers/servicenow.ts";
 import { smartrecruiters } from "./fetchers/smartrecruiters.ts";
 import { weworkremotely } from "./fetchers/weworkremotely.ts";
 import { workday } from "./fetchers/workday.ts";
@@ -111,6 +112,7 @@ const fetchers: Record<string, Fetcher<any>> = {
   [ashby.name]: ashby,
   [lever.name]: lever,
   [smartrecruiters.name]: smartrecruiters,
+  [servicenow.name]: servicenow,
   [workday.name]: workday,
   [eightfold.name]: eightfold,
   [avature.name]: avature,
@@ -167,7 +169,10 @@ async function fetchCompany(company: CompanyConfig, previous: Job[]): Promise<Fe
   const fetcher = fetchers[company.source];
   if (!fetcher) throw new Error(`unknown source "${company.source}"`);
 
-  const raws = await fetcher.fetch(company, previous);
+  const raws = await fetcher.fetch(company, previous).catch((err: unknown) => {
+    if (company.emptyOk && err instanceof Error && err.message.startsWith("HTTP 404 ")) return [];
+    throw err;
+  });
   const jobs: NormalizedJob[] = [];
   let invalid = 0;
   for (const raw of raws) {
@@ -191,10 +196,11 @@ async function fetchCompany(company: CompanyConfig, previous: Job[]): Promise<Fe
 }
 
 /** Returns why a fetch result should not replace yesterday's data, or undefined if it is fine. */
-export function sanityCheck(result: FetchResult, previousOpen: number): string | undefined {
+export function sanityCheck(result: FetchResult, previousOpen: number, emptyOk = false): string | undefined {
   if (result.fetched > 0 && result.invalid / result.fetched > MAX_INVALID_RATIO) {
     return `${result.invalid} of ${result.fetched} jobs failed validation`;
   }
+  if (emptyOk && result.fetched === 0) return undefined;
   if (result.jobs.length === 0) return "source returned 0 valid jobs";
   if (result.jobs.length < previousOpen * MIN_KEEP_RATIO) {
     return `only ${result.jobs.length} valid jobs, down from ${previousOpen} open`;
@@ -506,7 +512,7 @@ async function main() {
     let reason: string | undefined;
     try {
       result = await fetchCompany(all ? { ...company, maxJobs: undefined } : company, previous);
-      reason = sanityCheck(result, Math.min(previousOpen, result.cap ?? Infinity));
+      reason = sanityCheck(result, Math.min(previousOpen, result.cap ?? Infinity), company.emptyOk);
     } catch (err) {
       reason = `fetch failed: ${err instanceof Error ? err.message : String(err)}`;
     }

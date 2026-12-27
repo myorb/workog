@@ -16,6 +16,7 @@ import { isSwissDoctor, markdownToHtml } from "./jobroom.ts";
 import { jobtechLocations } from "./jobtech.ts";
 import { innerHtmlById, nhsLocation, nhsSalary, parseFeed } from "./nhs.ts";
 import { mapLimit } from "./http.ts";
+import { parseSitemap as parseServicenowSitemap, servicenow } from "./servicenow.ts";
 import { lever } from "./lever.ts";
 import { oracle, oracleLocation, oracleSite } from "./oracle.ts";
 import { parseList, rexx } from "./rexx.ts";
@@ -497,6 +498,18 @@ describe("eures", () => {
     expect(calls).toEqual(["MOST_RECENT:1", "MOST_RECENT:2", "BEST_MATCH:1", "BEST_MATCH:2"]);
   });
 
+  test("searchCountry splits a country with over 10,000 vacancies by occupation", async () => {
+    const calls: string[] = [];
+    const search: Search = async (_country, page, _sort, occupation) => {
+      const kind = occupation.split("/").at(-1)!;
+      calls.push(`${kind}:${page}`);
+      return kind === "C221" ? { numberRecords: 11_017, jvs: [] } : { numberRecords: 1, jvs: [{ id: kind, title: kind }] };
+    };
+    expect((await searchCountry("fr", search)).map((j) => j.id)).toEqual(["C2211", "C2212"]);
+    expect(calls).toEqual(["C221:1", "C2211:1", "C2212:1"]);
+    expect(searchCountry("fr", async () => ({ numberRecords: 10_001, jvs: [] }))).rejects.toThrow("split the query");
+  });
+
   test("searchCountry stops after one sort order when it found every vacancy", async () => {
     const calls: string[] = [];
     const search: Search = async (_country, page, sort) => {
@@ -796,5 +809,29 @@ describe("avature", () => {
     expect(again).toMatchObject({ title: "Design Engineer II", locations: job.locations, remote: true, descriptionHtml: job.descriptionHtml, postedAt: job.postedAt });
     // listed, but its page failed: no text yet, and the place the results show
     expect(avature.normalize(listing, siemens)).toMatchObject({ descriptionHtml: "", locations: ["Gurugram, Haryana, India"], remote: false });
+  });
+});
+
+describe("servicenow", () => {
+  const company: CompanyConfig = { key: "servicenow", name: "ServiceNow", source: "servicenow" };
+  const url = "https://careers.servicenow.com/jobs/jbr0002803/consultant/";
+
+  test("takes only job pages from the sitemap", () => {
+    const xml = `<urlset><url><loc>https://careers.servicenow.com/jobs/</loc></url>
+      <url><loc>${url}</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url></urlset>`;
+    expect(parseServicenowSitemap(xml)).toEqual([{ id: "jbr0002803", url, lastmod: "2026-12-10T00:00:00Z" }]);
+  });
+
+  test("normalizes a page's markup, whose script type is HTML-escaped", () => {
+    const place = (addressLocality: string, addressRegion: string) => ({ address: { addressLocality, addressRegion, addressCountry: "United States of America" } });
+    const ld = {
+      "@type": "JobPosting", title: "Consultant", description: "<p>Hi</p>", datePosted: "2026-12-10", industry: "Sales",
+      jobLocationType: "TELECOMMUTE", jobLocation: [place("Atlanta", "Georgia"), place("Chicago", "Illinois")],
+    };
+    const posting = parsePosting(`<script id="x" type="application/ld&#x2B;json">${JSON.stringify(ld)}</script>`);
+    expect(servicenow.normalize({ id: "jbr0002803", url, posting }, company)).toMatchObject({
+      id: "servicenow:jbr0002803", title: "Consultant", department: "Sales", remote: true, applyUrl: url,
+      locations: ["Atlanta, Georgia, United States", "Chicago, Illinois, United States"],
+    });
   });
 });

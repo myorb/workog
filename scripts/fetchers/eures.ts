@@ -44,6 +44,8 @@ const API = "https://europa.eu/eures/api/jv-searchengine/public";
 const PORTAL = "https://europa.eu/eures/portal/jv-se/jv-details";
 /** ISCO 221, medical doctors: generalists and specialists */
 const DOCTORS = "http://data.europa.eu/esco/isco/C221";
+/** its two halves, generalists and specialists, for a country with more vacancies than one query returns */
+const DOCTORS_SPLIT = [`${DOCTORS}1`, `${DOCTORS}2`];
 /** the most the search returns per page */
 const PAGE_SIZE = 50;
 /** the search stops at 200 pages per query, so each country is queried on its own */
@@ -81,16 +83,16 @@ const countryName = (code: string) => COUNTRY_NAMES[code.toLowerCase()] ?? code.
  */
 const SORTS = ["MOST_RECENT", "BEST_MATCH"] as const;
 type Sort = (typeof SORTS)[number];
-export type Search = (country: string, page: number, sort: Sort) => Promise<SearchPage>;
+export type Search = (country: string, page: number, sort: Sort, occupation: string) => Promise<SearchPage>;
 
-const searchPage: Search = (country, page, sort) =>
+const searchPage: Search = (country, page, sort, occupation) =>
   postJson<SearchPage>(`${API}/jv-search/search`, {
     resultsPerPage: PAGE_SIZE,
     page,
     sortSearch: sort,
     keywords: [],
     publicationPeriod: null,
-    occupationUris: [DOCTORS],
+    occupationUris: [occupation],
     skillUris: [],
     requiredExperienceCodes: [],
     positionScheduleCodes: [],
@@ -105,22 +107,34 @@ const searchPage: Search = (country, page, sort) =>
     sessionId: "workog",
   });
 
-/** Every page of one sort order, and the number of vacancies the search reported. */
-async function allPages(country: string, sort: Sort, search: Search): Promise<{ listings: Listing[]; total: number }> {
+/** Every page of one sort order, and the number of vacancies the search reported; undefined when they are too many for one query. */
+async function allPages(country: string, sort: Sort, search: Search, occupation: string): Promise<{ listings: Listing[]; total: number } | undefined> {
   const listings: Listing[] = [];
   for (let page = 1; page <= MAX_PAGES; page++) {
-    const data = await search(country, page, sort);
+    const data = await search(country, page, sort, occupation);
+    if (data.numberRecords > MAX_PAGES * PAGE_SIZE) return undefined;
     listings.push(...data.jvs);
     if (!data.jvs.length || page * PAGE_SIZE >= data.numberRecords) return { listings, total: data.numberRecords };
   }
-  throw new Error(`eures: ${country} has more than ${MAX_PAGES * PAGE_SIZE} vacancies; split the query`);
+  return undefined;
 }
 
-/** A country's vacancies, each once, newest first; the second sort order runs only when the first missed some. */
-export async function searchCountry(country: string, search: Search = searchPage): Promise<RawJob[]> {
+/**
+ * A country's vacancies, each once, newest first; the second sort order runs
+ * only when the first missed some. A country with too many for one query
+ * (France) is searched by kind of doctor instead.
+ */
+export async function searchCountry(country: string, search: Search = searchPage, occupation = DOCTORS): Promise<RawJob[]> {
   const byId = new Map<string, RawJob>();
   for (const sort of SORTS) {
-    const { listings, total } = await allPages(country, sort, search);
+    const pages = await allPages(country, sort, search, occupation);
+    if (!pages) {
+      if (occupation !== DOCTORS) throw new Error(`eures: ${country} has more than ${MAX_PAGES * PAGE_SIZE} vacancies for ${occupation}; split the query`);
+      const halves: RawJob[] = [];
+      for (const half of DOCTORS_SPLIT) halves.push(...(await searchCountry(country, search, half)));
+      return [...new Map(halves.map((j) => [j.id, j])).values()];
+    }
+    const { listings, total } = pages;
     for (const j of listings) if (!byId.has(j.id)) byId.set(j.id, { ...j, country });
     if (byId.size >= total) break;
   }

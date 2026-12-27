@@ -133,6 +133,12 @@ describe("sanityCheck", () => {
     expect(sanityCheck(result(0), 0)).toMatch(/0 valid jobs/);
   });
 
+  test("accepts an empty board only with emptyOk, and still rejects one whose jobs are all invalid", () => {
+    expect(sanityCheck(result(0), 109, true)).toBeUndefined();
+    expect(sanityCheck(result(0, 5), 109, true)).toMatch(/failed validation/);
+    expect(sanityCheck(result(3), 109, true)).toMatch(/down from 109/);
+  });
+
   test("rejects a drop below 50% of the previous open count", () => {
     expect(sanityCheck(result(49), 100)).toMatch(/down from 100/);
     expect(sanityCheck(result(50), 100)).toBeUndefined();

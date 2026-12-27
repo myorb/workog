@@ -9,17 +9,20 @@ export interface Posting {
   jobBenefits?: string;
   /** "2026-11-04" */
   datePosted?: string;
+  /** "TELECOMMUTE" for a remote job */
+  jobLocationType?: string;
+  industry?: string;
   hiringOrganization?: { name?: string };
   jobLocation?: PostingPlace | PostingPlace[];
 }
 
 interface PostingPlace {
-  address?: { addressLocality?: string; addressRegion?: string; postalCode?: string };
+  address?: { addressLocality?: string; addressRegion?: string; addressCountry?: string; postalCode?: string };
 }
 
 /** The JobPosting from a page's JSON-LD blocks. */
 export function parsePosting(html: string): Posting | undefined {
-  for (const [, json] of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+  for (const [, json] of html.matchAll(/<script[^>]*type="application\/ld(?:\+|&#x2B;)json"[^>]*>([\s\S]*?)<\/script>/g)) {
     try {
       const data = JSON.parse(json!);
       for (const item of Array.isArray(data) ? data : [data]) if (item?.["@type"] === "JobPosting") return item as Posting;

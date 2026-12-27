@@ -29,8 +29,8 @@ const SITE = process.env.SITE_URL || "https://workog.com";
 export const INDEXNOW_KEY = "bf6f1d24d876292da4961a3ae984ea98";
 const GOOGLE_DAILY_QUOTA = 200;
 /** App Platform takes about 20 minutes to build and deploy the site */
-const DEPLOY_TIMEOUT_MS = 40 * 60 * 1000;
-const POLL_MS = 30 * 1000;
+const DEPLOY_TIMEOUT_MS = 60 * 60 * 1000;
+const POLL_MS = 10 * 60 * 1000;
 
 type Changes = ReturnType<typeof JobChangesSchema.parse>;
 
@@ -39,7 +39,7 @@ const jobUrl = (slug: string) => new URL(`/jobs/${slug}`, SITE).href;
 /** Resolves true once the live site was built from the run that started at `startedAt`, or a later one */
 async function waitForDeploy(startedAt: string): Promise<boolean> {
   const deadline = Date.now() + DEPLOY_TIMEOUT_MS;
-  while (Date.now() < deadline) {
+  while (true) {
     try {
       const res = await fetch(new URL("/version.json", SITE), { cache: "no-store" });
       if (res.ok) {
@@ -50,9 +50,11 @@ async function waitForDeploy(startedAt: string): Promise<boolean> {
     } catch {
       // not reachable yet, keep polling
     }
-    await new Promise((resolve) => setTimeout(resolve, POLL_MS));
+    // the last check is at the deadline itself
+    const left = deadline - Date.now();
+    if (left <= 0) return false;
+    await new Promise((resolve) => setTimeout(resolve, Math.min(POLL_MS, left)));
   }
-  return false;
 }
 
 /** Google's notifications in quota order: new jobs first, then closed, then dropped */

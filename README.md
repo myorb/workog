@@ -149,7 +149,7 @@ EURES_MAX_DETAILS=20000 bun run fetch eures  # one-off backfill of EURES job tex
 | Workflow | Trigger | Does |
 | --- | --- | --- |
 | `.github/workflows/daily.yml` | 05:00 UTC daily, or "Run workflow" | one fetch job per board → combine them → one commit of `data/` to `main` → start `indexing.yml` → alert |
-| `.github/workflows/indexing.yml` | started by the daily update when it pushes new data, or "Run workflow" | wait for the deploy → sitemap, Google Indexing API and IndexNow, one job each |
+| `.github/workflows/indexing.yml` | started by the daily update when it pushes new data, or "Run workflow" | wait for the deploy, checking every 10 minutes → sitemap, Google Indexing API and IndexNow, one job each |
 | DigitalOcean App Platform (`.do/app.yaml`) | push to `main` | test → build → deploy, via `Dockerfile` |
 
 App Platform watches `main` through its GitHub app, so the daily data commit deploys the same way a developer push does. A failing `bun test` fails the App Platform build, and the previous deployment keeps serving.
@@ -228,7 +228,7 @@ Search results have no description, so the fetcher reads each new job's details 
 - Crosslinks: hub pages list only the newest 50 jobs, so each job page links to the next 5 open jobs on its team (same company and category) and in its place (first city, else country, else remote), wrapping around (`src/lib/related.ts`). Every open job is then linked from at least one other page. Job pages also link to their technology, place and employment hubs; hub pages link to the companies hiring there, related technologies and the country's other cities.
 - Company filter pages: a company's jobs in one city, with one technology, or both, at `/companies/<key>/locations/<country>/<city>`, `/companies/<key>/technologies/<tech>` and `/companies/<key>/technologies/<tech>/<country>/<city>` (`src/lib/company-pages.ts`). Only combinations with open jobs get a page, about 7,500 per language, and the ones with fewer than 5 jobs are `noindex`. The company page links its cities and technologies to them, and a city or technology page links each company hiring there to that company's page for it.
 - Every build writes the sitemap anew. After a deploy, `bun run ping sitemap` checks that the live one lists the new jobs and submits it to Google again.
-- `scripts/ping.ts` polls `/version.json` until the site serves the new run (deploys take about 20 minutes; it gives up after 40 and the run fails), then sends the changed job URLs to IndexNow (key file `public/bf6f1d24d876292da4961a3ae984ea98.txt`) and to the Google Indexing API. Google's default quota is 200 URLs a day: new jobs go first, then closed ones (`URL_UPDATED`, since the page is now `noindex`), then ones dropped after the 14-day retention, whose pages are gone and whose records are in the archive (`URL_DELETED`). A failed ping is logged and doesn't fail the workflow.
+- `scripts/ping.ts` polls `/version.json` until the site serves the new run (deploys take about 20 minutes; it checks every 10 and gives up after 60, and the run fails), then sends the changed job URLs to IndexNow (key file `public/bf6f1d24d876292da4961a3ae984ea98.txt`) and to the Google Indexing API. Google's default quota is 200 URLs a day: new jobs go first, then closed ones (`URL_UPDATED`, since the page is now `noindex`), then ones dropped after the 14-day retention, whose pages are gone and whose records are in the archive (`URL_DELETED`). A failed ping is logged and doesn't fail the workflow.
 
 ### MCP server
 
@@ -266,6 +266,7 @@ Add an entry to `data/companies.json`, then run `bun run fetch <key>`. Each sour
 | `ashby` | `boardToken` | `jobs.ashbyhq.com/<token>` |
 | `lever` | `boardToken` | `jobs.lever.co/<token>` |
 | `smartrecruiters` | `boardToken` | `jobs.smartrecruiters.com/<CompanyIdentifier>`, case-sensitive |
+| `servicenow` | – | ServiceNow's own careers site: the sitemap, then the JobPosting markup of each new or changed job's page |
 | `workday` | `careersUrl` | the public site, e.g. `https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite` |
 | `eightfold` | `careersUrl` | the public site with its domain, e.g. `https://explore.jobs.netflix.net/careers?domain=netflix.com` |
 | `avature` | `careersUrl` | the portal up to its name, e.g. `https://jobs.siemens.com/en_US/externaljobs` |
@@ -287,6 +288,8 @@ Microsoft and Meta aren't covered: their careers APIs refuse anonymous requests.
 ### Big companies
 
 Amazon, Apple and Google are fetched in full every day, about 21k, 5k and 3k jobs, in under 3 minutes. Their fetchers page through results one request at a time. Companies are fetched 12 at a time, the ones with the most jobs last run first, so the slow ones aren't left waiting at the end.
+
+A company with no open jobs at all falls back every run, since an empty answer usually means a broken source, and its old jobs stay listed. Once its careers site confirms there are none, set `emptyOk`: an empty or missing (404) board then closes its jobs after two runs, and jobs it posts later come in as usual.
 
 A company can set `maxJobs` to fetch only its newest jobs, if a full fetch ever gets too slow. A capped run adds and updates jobs but never closes any: a job missing from the newest `maxJobs` may just be older (Amazon doesn't even sort strictly by posting date), so it is kept as it was. Run Actions → Daily update → Run workflow with **Fetch every job** ticked, or locally, to fetch capped companies in full and close their jobs:
 

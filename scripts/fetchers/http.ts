@@ -25,6 +25,7 @@ async function request<T>(
   read: (res: Response) => Promise<T>,
   body?: unknown,
   headers: Record<string, string> = {},
+  timeoutMs = TIMEOUT_MS,
 ): Promise<T> {
   let lastError: unknown;
   let rateLimited = false;
@@ -43,7 +44,7 @@ async function request<T>(
           ...headers,
         },
         body: body === undefined ? undefined : JSON.stringify(body),
-        signal: AbortSignal.timeout(TIMEOUT_MS),
+        signal: AbortSignal.timeout(timeoutMs),
       });
       if (res.ok) return await read(res);
       lastError = new Error(`HTTP ${res.status} for ${url}`);
@@ -66,9 +67,9 @@ export async function postJson<T>(url: string, body: unknown): Promise<T> {
   return request(url, "application/json", (res) => res.json() as Promise<T>, body);
 }
 
-/** GET an HTML page, for career sites that embed their data in the page instead of offering an API; `accept` for XML feeds. */
-export async function getText(url: string, accept = "text/html"): Promise<string> {
-  return request(url, accept, (res) => res.text());
+/** GET an HTML page, for career sites that embed their data in the page instead of offering an API; `accept` for XML feeds, `timeoutMs` for slow ones. */
+export async function getText(url: string, accept = "text/html", timeoutMs?: number): Promise<string> {
+  return request(url, accept, (res) => res.text(), undefined, undefined, timeoutMs);
 }
 
 /**

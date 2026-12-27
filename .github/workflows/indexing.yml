@@ -2,7 +2,7 @@ name: Search indexing
 
 # Tells search engines what changed, once the deploy is live:
 #
-#   deploy (wait for it) → sitemap, google, indexnow
+#   deploy (check every 10 minutes, for up to an hour) → sitemap, google, indexnow
 #
 # The daily update starts it after it pushes new data. It is a workflow of its
 # own so a slow deploy or a failed ping doesn't mark the update as failed.
@@ -21,7 +21,7 @@ jobs:
   deploy:
     name: Wait for the deploy
     if: github.ref == 'refs/heads/main'
-    timeout-minutes: 50 # longer than DEPLOY_TIMEOUT_MS in scripts/ping.ts
+    timeout-minutes: 75 # longer than DEPLOY_TIMEOUT_MS in scripts/ping.ts
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -44,7 +44,7 @@ jobs:
       - run: bun run ping wait
 
   sitemap:
-    name: Sitemap
+    name: Submit sitemap to Google
     needs: deploy
     timeout-minutes: 10
     runs-on: ubuntu-latest
@@ -71,7 +71,7 @@ jobs:
       - run: bun run ping sitemap
 
   google:
-    name: Google Indexing API
+    name: Send new jobs to Google
     needs: deploy
     timeout-minutes: 10
     runs-on: ubuntu-latest

@@ -91,6 +91,12 @@ export const CompanyConfigSchema = z.object({
    * full. Older jobs that fall out of the window are dropped, not closed.
    */
   maxJobs: z.number().int().positive().optional(),
+  /**
+   * The company has no open jobs, checked by hand on its careers site: an empty
+   * or missing (404) board then closes its jobs instead of keeping yesterday's.
+   * Jobs it posts later come in as usual.
+   */
+  emptyOk: z.boolean().optional(),
   /** A job board listing many employers rather than one company's careers site; its jobs set `employer` */
   board: z.boolean().optional(),
   /** "medicine" for medical-job sources, whose jobs live in the /medicine section instead of the tech pages */

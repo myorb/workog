@@ -17,6 +17,8 @@ type RawJob = Listing & { posting?: Posting; previous?: Job };
 
 /** rexx list pages hold at most this many pages of results; more means the pattern broke */
 const MAX_PAGES = 50;
+/** the Alexianer list every job on one page of 3.6 MB, which can take over 30 seconds */
+const LIST_TIMEOUT_MS = 120_000;
 
 /** Every job link on a list page, and the "?start=N" offsets of the other pages. */
 export function parseList(html: string, pageUrl: string): { jobs: Listing[]; starts: number[] } {
@@ -35,7 +37,7 @@ function listUrl(company: CompanyConfig): string {
 }
 
 async function listAll(url: string): Promise<Listing[]> {
-  const first = parseList(await getText(url), url);
+  const first = parseList(await getText(url, "text/html", LIST_TIMEOUT_MS), url);
   const jobs = new Map(first.jobs.map((j) => [j.id, j]));
   const pending = first.starts.filter((s) => s > 0);
   const done = new Set<number>([0]);
@@ -45,7 +47,7 @@ async function listAll(url: string): Promise<Listing[]> {
     done.add(start);
     const page = new URL(url);
     page.searchParams.set("start", String(start));
-    const { jobs: more, starts } = parseList(await getText(page.toString()), url);
+    const { jobs: more, starts } = parseList(await getText(page.toString(), "text/html", LIST_TIMEOUT_MS), url);
     for (const j of more) if (!jobs.has(j.id)) jobs.set(j.id, j);
     for (const s of starts) if (!done.has(s) && !pending.includes(s)) pending.push(s);
   }
