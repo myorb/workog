@@ -1,0 +1,67 @@
+name: LinkedIn draft
+
+# Drafts a LinkedIn post from the previous day's numbers and shows it on the
+# run's page, with its chart under Artifacts. With the BUFFER_API_KEY secret it
+# is also saved as a draft in Buffer, to approve there. It publishes and commits
+# nothing itself.
+
+on:
+  schedule:
+    - cron: "47 7 * * *" # 08:47 in Berlin in winter, 09:47 in summer; GitHub may start it late
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Day to write about, such as 2026-12-27 (default is yesterday)
+      story:
+        description: Story (auto takes the next of the 14)
+        type: choice
+        default: auto
+        options: [auto, juniors, giant, pay, remote, titles, movers, ai, cities, age, sales, skills, interns, fresh, countries]
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /package.json
+            /bun.lock
+            /tsconfig.json
+            /scripts/
+            /src/
+            /data/companies.json
+            /data/history/
+            /data/jobs/
+            /data/runs/
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+
+      - run: bun install --frozen-lockfile
+
+      - name: Draft the post
+        env:
+          DATE: ${{ inputs.date }}
+          STORY: ${{ inputs.story }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          args=(--buffer)
+          if [ -n "$DATE" ]; then args+=("$DATE"); fi
+          if [ -n "$STORY" ] && [ "$STORY" != auto ]; then args+=("--story=$STORY"); fi
+          bun run linkedin:daily "${args[@]}"
+
+      # also when Buffer refused the draft, so it can be posted by hand
+      - uses: actions/upload-artifact@v7
+        if: success() || failure()
+        with:
+          name: linkedin-draft
+          path: marketing/linkedin/daily/
+          if-no-files-found: error
+          retention-days: 30
