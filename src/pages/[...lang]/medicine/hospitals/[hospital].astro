@@ -5,7 +5,6 @@ import Breadcrumbs from "../../../../components/Breadcrumbs.astro";
 import AsOf from "../../../../components/AsOf.astro";
 import JobList from "../../../../components/JobList.astro";
 import TagLinks from "../../../../components/TagLinks.astro";
-import TaskekAd from "../../../../components/TaskekAd.astro";
 import Faq from "../../../../components/Faq.astro";
 import { hospitalFaq } from "../../../../lib/faq.ts";
 import { countMedicine, getHospitalIndex, getHospitalJobs, getLatestRun } from "../../../../lib/jobs.ts";
@@ -39,7 +38,7 @@ const byLevel = levelLinks(counts.levels, lang);
 const faq = hospitalFaq(lang, { name, total: jobs.length, date: (await getLatestRun())?.finishedAt, specialties: bySpecialty, levels: byLevel });
 ---
 
-<Base title={md.hospitalTitle(name)} description={md.hospitalDescription(jobs.length, name)} section="medicine" noindex={!jobs.length}>
+<Base title={md.hospitalTitle(name)} description={md.hospitalDescription(jobs.length, name)} section="medicine" noindex={!jobs.length} taskek="hospitals">
   <Breadcrumbs trail={[{ name: m.sections.medicine, href: "/medicine" }, { name: md.nav.hospitals, href: hospitalsUrl }, ...(parent ? [{ name: parent.name, href: hospitalUrl(parent.slug) }] : [])]} current={md.hospitalTitle(name)} />
   <h1>{md.hospitalTitle(name)}</h1>
   <AsOf title={md.hospitalTitle(name)} count={jobs.length} series={{ section: "medicine", dim: "hospitals", key: hospital }} limit={LIST_PAGE_LIMIT} />
@@ -50,7 +49,6 @@ const faq = hospitalFaq(lang, { name, total: jobs.length, date: (await getLatest
   {byState.length > 1 && <><h2>{md.byState}</h2><TagLinks links={byState} /></>}
   {byLevel.length > 1 && <><h2>{md.byLevel}</h2><TagLinks links={byLevel} /></>}
   <Faq items={faq} />
-  <TaskekAd placement="hospitals" />
   <h2>{m.latestJobs}</h2>
   {jobs.length ? <JobList jobs={jobs.slice(0, LIST_PAGE_LIMIT)} /> : <p>{md.none}</p>}
 </Base>

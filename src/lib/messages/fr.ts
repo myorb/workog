@@ -54,21 +54,8 @@ export const fr = {
   nav: { locations: "Lieux", technologies: "Technologies", companies: "Entreprises", analytics: "Statistiques", remote: "Télétravail", management: "Management" },
   language: "Langue",
   newTab: "(s’ouvre dans un nouvel onglet)",
-  // house ad for cvsha.com, the CV builder (src/components/CvshaAd.astro)
-  cvshaAd: {
-    label: "Publicité",
-    title: "Un CV qui se démarque",
-    text: "Créez un CV soigné en quelques minutes et adaptez-le à l’offre avec l’IA. Gratuit pour commencer.",
-    short: "Vous postulez ? Créez avec l’IA un CV adapté à l’offre.",
-    cta: "Créez votre CV sur cvsha.com",
-  },
-  // house ad for taskek.com, the project management workspace (src/components/TaskekAd.astro)
-  taskekAd: {
-    label: "Publicité",
-    title: "Le travail de votre équipe au même endroit",
-    text: "Tableaux Kanban, documents et tableaux blancs dans un même espace, avec un assistant IA qui transforme vos plans en tâches. Gratuit jusqu’à 5 tableaux.",
-    cta: "Essayer Taskek gratuitement",
-  },
+  // above the image banners (src/components/ImageBanner.astro)
+  adLabel: "Publicité",
   lastUpdated: "Dernière mise à jour",
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Dernière vérification ${time} : ${p(sources, { one: "source", other: "sources" })}, ${n(added)} nouvelles, ${n(closed)} fermées.`,

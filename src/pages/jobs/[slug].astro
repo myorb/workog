@@ -21,7 +21,7 @@ import { jobLanguage } from "../../lib/language.ts";
 import { shareAlt, shareImagePath } from "../../lib/share-image.ts";
 import { medicineJobShare, pageImage } from "../../lib/share-subjects.ts";
 import ShareButtons from "../../components/ShareButtons.astro";
-import CvshaAd from "../../components/CvshaAd.astro";
+import ImageBanner from "../../components/ImageBanner.astro";
 
 export const getStaticPaths = (async () => {
   const jobs = await getAllJobs();
@@ -211,7 +211,7 @@ const summary = closed
 
   {!closed && <p class="apply-row"><a class="apply" href={job.applyUrl} rel="nofollow noopener" target="_blank">{applyLabel} →<span class="sr-only"> {m.newTab}</span></a>{employerSearch && <a class="apply secondary" href={employerSearch} rel="nofollow noopener" target="_blank">{j.applyOn(job.employer!)} →<span class="sr-only"> {m.newTab}</span></a>}</p>}
   {!closed && <ShareButtons text={m.share.job(job.title, employer, job.locations[0] ?? "")} lang={lang} />}
-  {!closed && <CvshaAd variant="job" lang={lang} context={medicine ? "medicine" : "tech"} />}
+  {!closed && <div class="apply-slot"><ImageBanner brand="cvsha" format="leaderboard" placement="job_page" lang={lang} /></div>}
 
   {summary.length > 0 && <section class="summary"><h2>{j.glanceTitle}</h2><p>{summary.join(" ")}</p></section>}
 
@@ -244,6 +244,8 @@ const summary = closed
 </Base>
 
 <style>
+  /* the 728px banner, in line with the text; phones get the 320px one */
+  .apply-slot { max-width: 728px; margin: 20px 0; }
   .facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 16px 0 24px; }
   .facts dt { color: var(--muted); }
   .facts dd { margin: 0; }

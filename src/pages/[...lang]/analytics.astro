@@ -1,7 +1,6 @@
 ---
 import type { GetStaticPaths } from "astro";
 import Base from "../../layouts/Base.astro";
-import TaskekAd from "../../components/TaskekAd.astro";
 import AsOf from "../../components/AsOf.astro";
 import ShareButtons from "../../components/ShareButtons.astro";
 import BarList from "../../components/BarList.astro";
@@ -101,7 +100,7 @@ const percent = (v: number) => `${Math.round(v)}%`;
 const pct = (n: number) => `${Math.round((n / Math.max(1, jobs.length)) * 100)}%`;
 ---
 
-<Base title={a.title} description={a.description(jobs.length)} image={pageImage(await analyticsShare())}>
+<Base title={a.title} description={a.description(jobs.length)} image={pageImage(await analyticsShare())} taskek="analytics">
   <h1>{a.title}</h1>
   <AsOf title={m.sections.tech} count={jobs.length} series={{ section: "tech" }} />
   <ShareButtons title={m.sections.tech} count={jobs.length} series={{ section: "tech" }} />
@@ -114,7 +113,6 @@ const pct = (n: number) => `${Math.round((n / Math.max(1, jobs.length)) * 100)}%
     <div><dt>{a.latestRun}</dt><dd>+{newInRun} <span class="muted">/ −{closedInRun}</span></dd></div>
   </dl>
 
-  <TaskekAd placement="analytics" />
 
   <section>
     <h2>{a.trends}</h2>

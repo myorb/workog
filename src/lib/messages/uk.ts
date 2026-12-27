@@ -31,21 +31,8 @@ export const uk = {
   nav: { locations: "Локації", technologies: "Технології", companies: "Компанії", analytics: "Аналітика", remote: "Віддалено", management: "Менеджмент" },
   language: "Мова",
   newTab: "(відкривається в новій вкладці)",
-  // house ad for cvsha.com, the CV builder (src/components/CvshaAd.astro)
-  cvshaAd: {
-    label: "Реклама",
-    title: "Резюме, яке помітять",
-    text: "Створіть професійне резюме за кілька хвилин і адаптуйте його до вакансії за допомогою ШІ. Почніть безкоштовно.",
-    short: "Відгукуєтеся? Створіть резюме під вакансію за допомогою ШІ.",
-    cta: "Створити резюме на cvsha.com",
-  },
-  // house ad for taskek.com, the project management workspace (src/components/TaskekAd.astro)
-  taskekAd: {
-    label: "Реклама",
-    title: "Уся робота команди в одному місці",
-    text: "Канбан-дошки, документи й вайтборди в одному просторі, а ШІ-асистент перетворює плани на завдання. Безкоштовно до 5 дощок.",
-    cta: "Спробувати Taskek безкоштовно",
-  },
+  // above the image banners (src/components/ImageBanner.astro)
+  adLabel: "Реклама",
   lastUpdated: "Оновлено",
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Остання перевірка ${time}: джерел — ${n(sources)}, нових — ${n(added)}, закритих — ${n(closed)}.`,

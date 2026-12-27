@@ -1,7 +1,6 @@
 ---
 import type { GetStaticPaths } from "astro";
 import Base from "../../../../layouts/Base.astro";
-import TaskekAd from "../../../../components/TaskekAd.astro";
 import ReportTable from "../../../../components/ReportTable.astro";
 import ShareButtons from "../../../../components/ShareButtons.astro";
 import { getHospitalIndex, getMedicineSnapshots } from "../../../../lib/jobs.ts";
@@ -89,7 +88,7 @@ const jsonLd = [
 ];
 ---
 
-<Base title={title} description={description} section="medicine" jsonLd={jsonLd} image={image}>
+<Base title={title} description={description} section="medicine" jsonLd={jsonLd} image={image} taskek="reports">
   <p class="muted">
     <a href={localizePath(reportsUrl, lang)}>{rp.title}</a> /
   </p>
@@ -107,7 +106,6 @@ const jsonLd = [
     </ul>
   </section>
 
-  <TaskekAd placement="reports" />
 
   <div class="grid">
     <ReportTable heading={md.bySpecialty} rows={specialties} since={since} />

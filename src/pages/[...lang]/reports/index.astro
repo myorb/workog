@@ -1,7 +1,6 @@
 ---
 import type { GetStaticPaths } from "astro";
 import Base from "../../../layouts/Base.astro";
-import TaskekAd from "../../../components/TaskekAd.astro";
 import { getMedicineSnapshots, getSnapshots } from "../../../lib/jobs.ts";
 import { reportMonths, type ReportSection, reportUrl } from "../../../lib/reports.ts";
 import { formatMonth } from "../../../lib/format.ts";
@@ -19,10 +18,9 @@ const sections: { section: ReportSection; heading: string; title: (month: string
 ];
 ---
 
-<Base title={rp.title} description={rp.description} section="start">
+<Base title={rp.title} description={rp.description} section="start" taskek="reports">
   <h1>{rp.title}</h1>
   <p class="muted">{rp.intro}</p>
-  <TaskekAd placement="reports" />
   {
     sections
       .filter((s) => s.months.length)

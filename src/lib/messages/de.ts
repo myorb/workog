@@ -33,21 +33,8 @@ export const de = {
   nav: { locations: "Standorte", technologies: "Technologien", companies: "Unternehmen", analytics: "Analysen", remote: "Remote", management: "Management" },
   language: "Sprache",
   newTab: "(öffnet in neuem Tab)",
-  // house ad for cvsha.com, the CV builder (src/components/CvshaAd.astro)
-  cvshaAd: {
-    label: "Anzeige",
-    title: "Ein Lebenslauf, der überzeugt",
-    text: "Erstelle in wenigen Minuten einen professionellen Lebenslauf und passe ihn mit KI an die Stelle an. Kostenlos starten.",
-    short: "Du bewirbst dich? Lebenslauf mit KI passend zur Stelle erstellen.",
-    cta: "Lebenslauf auf cvsha.com erstellen",
-  },
-  // house ad for taskek.com, the project management workspace (src/components/TaskekAd.astro)
-  taskekAd: {
-    label: "Anzeige",
-    title: "Die Arbeit deines Teams an einem Ort",
-    text: "Kanban-Boards, Dokumente und Whiteboards in einem Workspace, mit einem KI-Assistenten, der Pläne in Aufgaben verwandelt. Kostenlos für bis zu 5 Boards.",
-    cta: "Taskek kostenlos testen",
-  },
+  // above the image banners (src/components/ImageBanner.astro)
+  adLabel: "Anzeige",
   lastUpdated: "Zuletzt aktualisiert",
   lastCheck: (time: string, sources: number, added: number, closed: number) =>
     `Letzte Prüfung ${time}: ${p(sources, { one: "Quelle", other: "Quellen" })}, ${n(added)} neu, ${n(closed)} geschlossen.`,

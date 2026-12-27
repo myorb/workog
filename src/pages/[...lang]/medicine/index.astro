@@ -4,6 +4,7 @@ import Base from "../../../layouts/Base.astro";
 import AsOf from "../../../components/AsOf.astro";
 import JobList from "../../../components/JobList.astro";
 import TagLinks from "../../../components/TagLinks.astro";
+import ImageBanner from "../../../components/ImageBanner.astro";
 import JobFilters from "../../../components/JobFilters.astro";
 import { getHospitalIndex, getMedicineCounts, getOpenMedicineJobs } from "../../../lib/jobs.ts";
 import { hospitalsUrl, hospitalUrl } from "../../../lib/hospitals.ts";
@@ -52,6 +53,7 @@ const popular = [...bySpecialty.slice(0, 4), ...cities.slice(0, 2)];
           </>
         )
       }
+      <div class="sidebar-slot"><ImageBanner brand="cvsha" format="sidebar" placement="medicine_sidebar" /></div>
     </aside>
     <section>
       <h2 class="latest">{m.latestJobs}</h2>
@@ -71,9 +73,10 @@ const popular = [...bySpecialty.slice(0, 4), ...cities.slice(0, 2)];
 <style>
   .home-grid { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 24px; }
   /* sticky only when the whole sidebar fits on screen, so no filter ends up out of reach */
-  @media (min-height: 760px) {
+  @media (min-height: 1500px) {
     .sidebar { position: sticky; top: 16px; }
   }
+  .sidebar-slot { margin-top: 24px; }
   .latest { margin-top: 0; }
   .popular-title { margin: 20px 0 4px; font-size: 13px; }
   .popular { list-style: none; padding: 0; margin: 0; font-size: 15px; }
@@ -82,6 +85,6 @@ const popular = [...bySpecialty.slice(0, 4), ...cities.slice(0, 2)];
   @media (max-width: 640px) {
     .home-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 16px; }
     .sidebar { position: static; }
-    .popular-title, .popular { display: none; }
+    .popular-title, .popular, .sidebar-slot { display: none; }
   }
 </style>

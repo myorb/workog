@@ -4,6 +4,7 @@ import { reportsUrl, reportUrl } from "../lib/reports.ts";
 import { formatDateTime } from "../lib/format.ts";
 import { getLang, isTranslated, languageNames, localizePath, locales, stripLang, t, type Lang } from "../lib/i18n.ts";
 import { intlLocale } from "../lib/locale.ts";
+import ImageBanner from "../components/ImageBanner.astro";
 import Logo from "../components/Logo.astro";
 import { faviconPaths } from "../lib/logo.ts";
 import { ldJson } from "../lib/structured-data.ts";
@@ -24,9 +25,11 @@ interface Props {
   lang?: Lang;
   /** the page's own share image (see src/lib/share-subjects.ts), in place of its section's */
   image?: { path: string; alt: string };
+  /** shows a taskek.com banner below the header in place of cvsha.com's; names the placement, e.g. "management" */
+  taskek?: string;
 }
 
-const { title, description, noindex = false, jsonLd = [], section = "tech", image } = Astro.props;
+const { title, description, noindex = false, jsonLd = [], section = "tech", image, taskek } = Astro.props;
 // build.format "file" renders pathnames as "/index.html" or "/uk.html"; links use the extensionless URL
 const pathname = Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "") || "/";
 const basePath = stripLang(pathname);
@@ -204,6 +207,11 @@ const ogImage = new URL(shareImage.path, Astro.site);
         </header>
       )
     }
+    <div class="header-slot">
+      {taskek
+        ? <ImageBanner brand="taskek" format="leaderboard" placement={`${taskek}_header`} campaign={taskek} lang={lang} />
+        : <ImageBanner brand="cvsha" format="leaderboard" placement="header" lang={lang} />}
+    </div>
     <main class={`wrap ${section === "start" ? "start" : ""}`}>
       <slot />
     </main>
@@ -363,6 +371,8 @@ const ogImage = new URL(shareImage.path, Astro.site);
     .site-header nav a { padding: 7px 14px; border-radius: 999px; background: rgb(255 255 255 / 0.1); }
     .lang-menu a { padding: 10px 12px; }
   }
+  /* no side padding, so the 320px banner fits a 320px phone */
+  .header-slot { padding: 8px 0 12px; }
   main { padding-top: 24px; padding-bottom: 48px; }
   /* the start page's two panels run edge to edge */
   main.start { max-width: none; padding: 0; }
