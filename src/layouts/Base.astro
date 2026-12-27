@@ -25,7 +25,7 @@ interface Props {
   lang?: Lang;
   /** the page's own share image (see src/lib/share-subjects.ts), in place of its section's */
   image?: { path: string; alt: string };
-  /** shows a taskek.com banner below the header in place of cvsha.com's; names the placement, e.g. "management" */
+  /** shows taskek.com banners below the header and above the footer in place of cvsha.com's; names the placement, e.g. "management" */
   taskek?: string;
 }
 
@@ -65,6 +65,11 @@ const shareImage = image ?? shareImages[section];
 // the favicon takes the section's color, like the logo in the top bar
 const favicon = faviconPaths(section);
 const ogImage = new URL(shareImage.path, Astro.site);
+const banner = (slot: "header" | "footer") => ({
+  format: "leaderboard" as const,
+  lang,
+  ...(taskek ? { brand: "taskek" as const, placement: `${taskek}_${slot}`, campaign: taskek } : { brand: "cvsha" as const, placement: slot }),
+});
 ---
 
 <!doctype html>
@@ -207,14 +212,11 @@ const ogImage = new URL(shareImage.path, Astro.site);
         </header>
       )
     }
-    <div class="header-slot">
-      {taskek
-        ? <ImageBanner brand="taskek" format="leaderboard" placement={`${taskek}_header`} campaign={taskek} lang={lang} />
-        : <ImageBanner brand="cvsha" format="leaderboard" placement="header" lang={lang} />}
-    </div>
+    <div class="wide-slot"><ImageBanner {...banner("header")} /></div>
     <main class={`wrap ${section === "start" ? "start" : ""}`}>
       <slot />
     </main>
+    <div class="wide-slot"><ImageBanner {...banner("footer")} /></div>
     <footer class="wrap site-footer">
       {lastCheck && <p>{lastCheck}</p>}
       <p>{m.footerNote}</p>
@@ -372,7 +374,7 @@ const ogImage = new URL(shareImage.path, Astro.site);
     .lang-menu a { padding: 10px 12px; }
   }
   /* no side padding, so the 320px banner fits a 320px phone */
-  .header-slot { padding: 8px 0 12px; }
+  .wide-slot { padding: 8px 0 12px; }
   main { padding-top: 24px; padding-bottom: 48px; }
   /* the start page's two panels run edge to edge */
   main.start { max-width: none; padding: 0; }
