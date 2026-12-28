@@ -18,6 +18,7 @@
     "linkedin:report": "bun scripts/linkedin-report.ts",
     "linkedin:daily": "bun scripts/linkedin-daily.ts",
     "linkedin:token": "bun scripts/linkedin-token.ts",
+    "facebook:token": "bun scripts/facebook-token.ts",
     "chatgpt:zip": "rm -f workog-chatgpt.zip && cd plugins/chatgpt && zip -qrX ../../workog-chatgpt.zip . -x '.*'",
     "mcp:build": "bun build plugins/workog/server/main.ts --target=node --format=esm --minify --outfile plugins/workog/server/dist/workog-mcp.mjs"
   },

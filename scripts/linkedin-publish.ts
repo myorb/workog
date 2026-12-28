@@ -21,7 +21,7 @@ type Fetch = (url: string, init: RequestInit) => Promise<Response>;
 export const receiptName = (date: string) => `linkedin-published-${date}`;
 
 /** The artifacts with a name, newest first */
-async function artifacts(name: string, repo: string, githubToken: string, request: Fetch): Promise<{ created_at: string }[]> {
+export async function artifacts(name: string, repo: string, githubToken: string, request: Fetch = fetch): Promise<{ created_at: string }[]> {
   const res = await request(`https://api.github.com/repos/${repo}/actions/artifacts?name=${name}`, {
     headers: { Authorization: `Bearer ${githubToken}`, Accept: "application/vnd.github+json" },
     signal: AbortSignal.timeout(30_000),
@@ -56,7 +56,7 @@ export async function readDraft(folder: string) {
   return { ...draft, png: new Uint8Array(await readFile(join(folder, files[0]!.replace(/\.json$/, ".png")))) };
 }
 
-const env = (name: string) => {
+export const env = (name: string) => {
   const value = process.env[name];
   if (!value) throw new Error(`${name} is not set`);
   return value;

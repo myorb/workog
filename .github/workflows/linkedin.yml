@@ -5,6 +5,9 @@ name: LinkedIn post
 # reviewer of the "linkedin" environment approves it, and posts that draft on
 # the profile LINKEDIN_ACCESS_TOKEN belongs to. The token is a secret of that
 # environment, so nothing can post without an approval. It lasts 60 days.
+#
+# The same approval posts the draft on the Facebook Page too, once the repository
+# variable FACEBOOK_PAGE_ID is set, with the environment's FACEBOOK_PAGE_TOKEN.
 
 on:
   schedule:
@@ -36,6 +39,7 @@ jobs:
       date: ${{ steps.draft.outputs.date }}
       template: ${{ steps.draft.outputs.story }}-${{ steps.draft.outputs.template }}
       publish: ${{ steps.check.outputs.publish }}
+      facebook: ${{ steps.check-facebook.outputs.publish }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -83,6 +87,14 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: bun scripts/linkedin-publish.ts --check "$DATE"
 
+      - name: See if that day is already on Facebook
+        id: check-facebook
+        if: vars.FACEBOOK_PAGE_ID != ''
+        env:
+          DATE: ${{ steps.draft.outputs.date }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: bun scripts/facebook-publish.ts --check "$DATE"
+
   publish:
     needs: draft
     if: needs.draft.outputs.publish == 'true'
@@ -124,3 +136,40 @@ jobs:
           path: published.txt
           if-no-files-found: error
           retention-days: 90
+
+  # a job of its own, so that neither network's failure stops the other
+  publish-facebook:
+    needs: draft
+    if: needs.draft.outputs.facebook == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: linkedin # one approval covers both jobs
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /package.json
+            /scripts/
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: linkedin-draft
+          path: draft
+
+      - name: Publish the approved post on Facebook
+        env:
+          FACEBOOK_PAGE_ID: ${{ vars.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: bun scripts/facebook-publish.ts draft
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: facebook-published-${{ needs.draft.outputs.date }}
+          path: published.txt
+          if-no-files-found: error
