@@ -1049,7 +1049,7 @@ async function main() {
   await writeFile(out, md);
   const png = renderPng(chartSvg(draft.chart));
   await writeFile(`${out.replace(/\.md$/, "")}.png`, png);
-  // what scripts/linkedin-publish.ts posts once the draft is approved
+  // what scripts/linkedin-publish.ts and scripts/facebook-publish.ts post
   await writeFile(`${out.replace(/\.md$/, "")}.json`, JSON.stringify({ date, story: draft.story, template: draft.template, text: draft.text, url: draft.url, alt: altText(draft) }, null, 2));
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, md);
   if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `date=${date}\nstory=${draft.story}\ntemplate=${draft.template}\n`);

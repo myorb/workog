@@ -24,7 +24,7 @@ async function main() {
   if (first === "--check") {
     if (!second) throw new Error("--check needs a day");
     const done = await isPublished(second);
-    console.log(done ? `${second} is already on Facebook.` : `${second} waits for approval.`);
+    console.log(done ? `${second} is already on Facebook.` : `${second} is still to be published on Facebook.`);
     if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `publish=${!done}\n`);
     return;
   }

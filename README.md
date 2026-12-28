@@ -153,7 +153,7 @@ EURES_MAX_DETAILS=20000 bun run fetch eures  # one-off backfill of EURES job tex
 | --- | --- | --- |
 | `.github/workflows/daily.yml` | 05:00 UTC daily, or "Run workflow" | one fetch job per board → combine them → one commit of `data/` to `main` → start `indexing.yml` → alert |
 | `.github/workflows/indexing.yml` | started by the daily update when it pushes new data, or "Run workflow" | wait for the deploy, checking every 10 minutes → sitemap, Google Indexing API and IndexNow, one job each |
-| `.github/workflows/linkedin.yml` | 07:47 UTC daily, or "Run workflow" | draft a LinkedIn post from the previous day's snapshot, shown on the run's page with its chart under Artifacts; once approved there, publish it on the LinkedIn profile and, if set up, the Facebook Page |
+| `.github/workflows/linkedin.yml` | 07:47 UTC daily, or "Run workflow" | draft a LinkedIn post from the previous day's snapshot, shown on the run's page with its chart under Artifacts; publish it on the LinkedIn profile and, if set up, the Facebook Page |
 | DigitalOcean App Platform (`.do/app.yaml`) | push to `main` | test → build → deploy, via `Dockerfile` |
 
 App Platform watches `main` through its GitHub app, so the daily data commit deploys the same way a developer push does. A failing `bun test` fails the App Platform build, and the previous deployment keeps serving.
@@ -183,7 +183,7 @@ App Platform watches `main` through its GitHub app, so the daily data commit dep
    ```
 3. Point `workog.com` at the app as shown under the app's Settings → Domains.
 4. Add the repository secret:
-   - `LINKEDIN_ACCESS_TOKEN` (optional): from `bun run linkedin:token`, for the daily LinkedIn post. Put it in an environment named `linkedin` with yourself as required reviewer, not among the repository secrets, so nothing is posted without your approval. It lasts 60 days.
+   - `LINKEDIN_ACCESS_TOKEN` (optional): from `bun run linkedin:token`, for the daily LinkedIn post. Put it in an environment named `linkedin` that only `main` can use, not among the repository secrets. Posts go out by themselves; to approve each one first, add yourself there as required reviewer. It lasts 60 days.
    - `FACEBOOK_PAGE_TOKEN` (optional): from `bun run facebook:token`, in the same `linkedin` environment, to post on the Facebook Page too. Also set the repository variable `FACEBOOK_PAGE_ID`; without it, Facebook is skipped. The token has no end date. Facebook lets no app post on a personal profile, and posts of a Meta app in Development mode are seen only by people with a role in it, so switch the app to Live.
    - `ALERT_WEBHOOK_URL`: a Slack or Discord incoming webhook, or `https://api.telegram.org/bot<token>/sendMessage?chat_id=<id>`
    - `GOOGLE_INDEXING_KEY` (optional): the JSON key of a Google Cloud service account with the Indexing API and the Search Console API enabled (the second one submits the sitemap). Add the service account's email as an **Owner** of the site in Search Console. Without it, only IndexNow is pinged.

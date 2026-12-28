@@ -1,6 +1,6 @@
 /**
  * Publishes a draft made by scripts/linkedin-daily.ts on your own LinkedIn
- * profile, exactly as it was approved. For .github/workflows/linkedin.yml.
+ * profile, exactly as it was drafted. For .github/workflows/linkedin.yml.
  *
  *   bun scripts/linkedin-publish.ts --check 2026-12-27   # is that day still to be published?
  *   bun scripts/linkedin-publish.ts <folder>             # publish the draft in the folder
@@ -68,7 +68,7 @@ async function main() {
   if (first === "--check") {
     if (!date) throw new Error("--check needs a day");
     const done = await isPublished(date, env("GITHUB_REPOSITORY"), env("GITHUB_TOKEN"));
-    console.log(done ? `${date} is already published.` : `${date} waits for approval.`);
+    console.log(done ? `${date} is already published.` : `${date} is still to be published.`);
     if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `publish=${!done}\n`);
     return;
   }

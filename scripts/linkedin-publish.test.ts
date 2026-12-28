@@ -18,7 +18,7 @@ test("when GitHub can't say, nothing is taken for unpublished", async () => {
   expect(isPublished("2026-12-28", "a/b", "t", async () => new Response("", { status: 500 }))).rejects.toThrow("HTTP 500");
 });
 
-test("reads the approved draft, and refuses an incomplete one", async () => {
+test("reads the draft, and refuses an incomplete one", async () => {
   const folder = await mkdtemp(join(tmpdir(), "linkedin-"));
   expect(readDraft(folder)).rejects.toThrow("found 0");
   const draft = { date: "2026-12-28", text: "Hi", url: "https://workog.com", alt: "A chart" };
