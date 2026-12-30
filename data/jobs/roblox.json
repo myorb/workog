@@ -1255,6 +1255,29 @@
     "source": "greenhouse"
   },
   {
+    "id": "greenhouse:8042572",
+    "slug": "roblox-senior-software-engineer-data-infrastructure-8042572",
+    "company": "roblox",
+    "title": "Senior Software Engineer, Data Infrastructure",
+    "locations": [
+      "San Mateo, CA, United States"
+    ],
+    "remote": false,
+    "department": "Software Engineering",
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 243290,
+      "max": 295250,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. </p>\n<p>At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. </p>\n<p>A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</p><p>Roblox's data infrastructure processes petabytes of data daily, powering analytics, ML, and product decisions. As a <strong>Senior Software Engineer</strong> in our <strong>Data Infra</strong> org, you will design, build, and scale the distributed data infrastructure platforms that power Roblox. You will own and drive the next-generation architecture of our core platforms, which span Kafka, Flink, Spark, Trino, Druid, Airflow and Data Catalog. This role combines high ambiguity and ownership to push the boundaries of what our infrastructure can handle at massive scale, giving you the unique opportunity to steer the evolution of the data landscape.</p>\n<h2><strong>You Will:</strong></h2>\n<ul>\n<li><strong>Build and own core compute platform services:</strong> Design, build, and operate the software behind Spark job submission, including APIs, scheduling integration, and the libraries users depend on.</li>\n<li><strong>Launch interactive Spark at scale:</strong> Deliver Spark Connect to support notebook workflows, including provisioning and managing the EKS compute that backs them, with sensible isolation, resource limits, and cost controls.</li>\n<li><strong>Run a safe, automated cluster fleet:</strong> Build fleet management automation for EKS, such as blue-green rollouts that validate new AMIs and Kubernetes versions before they reach production workloads, with minimal disruption to running jobs.</li>\n<li><strong>Make jobs run better without user effort:</strong> Develop our auto-tuner, which analyzes Spark history and event logs to recommend or apply job configuration changes that improve performance and reduce cost.</li>\n<li><strong>Own batch scheduling on Kubernetes:</strong> Operate and upgrade our YuniKorn-based scheduling, including queue design, quotas, fairness across tenants, and version upgrades.</li>\n<li><strong>Shape what we adopt next:</strong> Evaluate emerging technology such as native Spark acceleration (e.g., Apache Comet). Run rigorous benchmarks on real Roblox workloads and make a clear recommendation backed by data.</li>\n<li><strong>Be an owner of reliability and cost:</strong> Define SLOs and metrics, build observability, and drive down toil, incidents, and compute spend across a multi-tenant platform.</li>\n<li><strong>Partner across the company:</strong> Work with data engineering, ML, analytics, and infrastructure teams to understand their needs, communicate changes, and migrate users to better paths.</li>\n</ul>\n<h2><strong>You Have:</strong></h2>\n<ul>\n<li>5+ years of experience building and operating production-grade distributed systems or infrastructure platforms.</li>\n<li><strong>Spark on Kubernetes:</strong> Hands-on experience running Apache Spark on Kubernetes (EKS, GKE, or self-managed) as a platform, including executor and driver behavior, resource tuning, and troubleshooting failed or slow jobs. We are looking for platform builders, not just Spark users.</li>\n<li><strong>Kubernetes depth:</strong> Strong experience operating production Kubernetes clusters at scale, such as upgrades, node lifecycle, autoscaling, and operators or controllers.</li>\n<li><strong>Engineering foundations:</strong> Strong proficiency in at least one of <strong>Go, Java, Scala, or Clojure</strong>, with a track record of writing clean, well-tested, maintainable backend code. Python is a plus, since much of our tuning and analysis tooling uses it.</li>\n<li><strong>Cloud fluency:</strong> Experience with AWS (EKS, EC2, IAM, S3) or GCP equivalents, and infrastructure-as-code.</li>\n<li><strong>Operational ownership:</strong> Experience taking a system from design through production operation, including on-call, incident response, and observability.</li>\n<li><strong>Technical leadership:</strong> Ability to influence design decisions across teams, mentor engineers, and drive alignment on cross-cutting changes.</li>\n<li>B.S. in Computer Science or equivalent practical experience.</li>\n</ul>\n<h2><strong>Nice to Have:</strong></h2>\n<ul>\n<li>Experience with YuniKorn, Volcano, Kueue, or other batch schedulers on Kubernetes.</li>\n<li>Experience with Spark Connect, Livy, Kyuubi, or other interactive and gateway layers for Spark.</li>\n<li>Experience with the Spark Operator, Karpenter, Helm, Terraform, or Argo.</li>\n<li>Experience building tooling that uses Spark event logs or metrics for tuning, cost attribution, or anomaly detection.</li>\n<li>Experience maintaining internal Spark builds or driving Spark version upgrades.</li>\n<li>Familiarity with native execution engines (Comet, Gluten, Velox) or JVM performance tuning.</li>\n<li>Experience migrating workloads from YARN/Hadoop to Kubernetes.</li>\n<li>Contributions to open-source projects in the data or Kubernetes ecosystem.</li>\n<li>Experience operating at consumer-internet scale (100M+ users).</li>\n</ul><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=\"https://careers.roblox.com/total-rewards\">this page</a></strong>.</p>Annual Salary Range$243,290—$295,250 USD<p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>\n<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>\n<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p>",
+    "applyUrl": "https://careers.roblox.com/jobs/8042572?gh_jid=8042572",
+    "postedAt": "2026-12-29T17:43:53.000Z",
+    "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "source": "greenhouse"
+  },
+  {
     "id": "greenhouse:8042578",
     "slug": "roblox-senior-software-engineer-data-infrastructure-compute-8042578",
     "company": "roblox",
@@ -4410,7 +4433,7 @@
     "postedAt": "2026-11-05T01:30:04.000Z",
     "firstSeenAt": "2026-11-05T05:03:16.544Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "greenhouse"
   },
   {
@@ -4655,7 +4678,7 @@
     "postedAt": "2026-11-09T19:37:58.000Z",
     "firstSeenAt": "2026-11-10T05:03:14.257Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "greenhouse"
   },
   {
@@ -5203,7 +5226,7 @@
     "postedAt": "2026-12-07T18:58:35.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "greenhouse"
   },
   {
@@ -6315,7 +6338,7 @@
     "postedAt": "2026-12-07T14:24:23.000Z",
     "firstSeenAt": "2026-12-08T05:03:15.413Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "greenhouse"
   },
   {

@@ -1500,7 +1500,7 @@
     "postedAt": "2026-10-07T00:00:00.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -1670,8 +1670,8 @@
     "employer": "Landkreis Havelland",
     "title": "Arzt (m/w/d)",
     "locations": [
-      "Nauen, Havelland, Brandenburg, Germany",
-      "Rathenow, Brandenburg, Germany"
+      "Rathenow, Brandenburg, Germany",
+      "Nauen, Havelland, Brandenburg, Germany"
     ],
     "remote": false,
     "department": "Arzt/Ärztin",
@@ -1899,6 +1899,8 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208727387-S",
     "postedAt": "2026-11-19T00:00:00.000Z",
     "firstSeenAt": "2026-11-20T05:03:19.201Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -2222,6 +2224,45 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209140646-S",
     "postedAt": "2026-12-23T00:00:00.000Z",
     "firstSeenAt": "2026-12-24T05:03:19.673Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:10000-1209147823-S",
+    "slug": "praxis-dr-jan-sturm-arztin-oder-arzt-m-w-d-in-weiterbildung-allgemeinmedizin-m-w-d-mit-spaterer-prax-10000-1209147823-s",
+    "company": "arbeitsagentur",
+    "employer": "Praxis Dr. Jan Sturm",
+    "title": "Ärztin oder Arzt m/w/d in Weiterbildung Allgemeinmedizin (m/w/d) mit späterer Praxisübernahme",
+    "locations": [
+      "Seesen, Harz, Niedersachsen, Germany"
+    ],
+    "remote": false,
+    "department": "Facharzt/-ärztin - Allgemeinmedizin (Hausarzt/-ärztin)",
+    "category": "medicine",
+    "specialty": "general-practice",
+    "level": "resident",
+    "descriptionHtml": "<p>Angaben zum Stellenangebot</p><p>Stellenbezeichnung: Ärztin oder Arzt in Weiterbildung Allgemeinmedizin (m/w/d) mit späterer Praxisübernahme<br />Arbeitgeber: Praxis Dr. med. Jan Sturm, Kampstraße 32, 38723 Seesen (Betriebsnummer 96690940)<br />Arbeitsort: Seesen<br />Anzahl der Stellen: 1<br />Beginn: ab sofort<br />Arbeitszeit: Vollzeit oder Teilzeit<br />Dauer: Weiterbildungsabschnitt bis zu 15 Monate (Ermächtigung der Ärztekammer Niedersachsen)<br />Vergütung: nach Vereinbarung<br />Voraussetzung: Approbation als Ärztin oder Arzt<br />Bewerbung: per E-Mail an [jan.sturm@sturm.team](mailto:jan.sturm@sturm.team), ein kurzer Lebenslauf genügt<br />Ansprechpartner: Dr. med. Jan Sturm, Telefon 05381 9839898</p><p>Beschreibung:</p><p>Hausärztliche Einzelpraxis bietet eine Weiterbildungsstelle Allgemeinmedizin für bis zu 15 Monate. Die Stelle richtet sich an Ärztinnen und Ärzte im letzten Abschnitt der Weiterbildung, die danach eine eigene Praxis übernehmen möchten.</p><p>Die Praxis besteht seit 2015 und hat einen vollen Kassensitz. Im Quartal kommen rund 700 Kassenpatienten, viele davon im Hausarztvertrag. Zwei Medizinische Fachangestellte und eine Krankenschwester, fünf Sprechzimmer, Technik 2025 erneuert. Dazu kommen Arbeitsmedizin und Verkehrsmedizin, in die Sie auf Wunsch Einblick bekommen.</p><p>Sie arbeiten vom ersten Tag an mit eigenen Patienten und fester Anleitung. Nach der Facharztprüfung können Sie die Praxis ganz oder zur Hälfte übernehmen. Der Inhaber wechselt ganz in die Arbeitsmedizin und begleitet den Übergang. Seesen liegt direkt an der A 7. Auf dem Praxisgelände stehen drei Ladesäulen, was bei längerer Anfahrt mit dem Elektroauto praktisch ist. Die Abläufe sind sehr effektiv gestaltet, die Praxis arbeitet komplett digital und papierlos.</p><p>Willkommen sind auch Fachärztinnen und Fachärzte aus der Klinik, die in die Allgemeinmedizin wechseln möchten.</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209147823-S",
+    "postedAt": "2026-12-29T00:00:00.000Z",
+    "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:10000-1209164464-S",
+    "slug": "praxis-claudia-lumper-werkstudentenstelle-in-praxis-fur-allgemeinmedizin-m-w-d-10000-1209164464-s",
+    "company": "arbeitsagentur",
+    "employer": "Praxis Claudia Lumper",
+    "title": "Werkstudentenstelle in Praxis für Allgemeinmedizin (m/w/d)",
+    "locations": [
+      "Gießen, Lahn, Hessen, Germany"
+    ],
+    "remote": false,
+    "department": "Arzt/Ärztin",
+    "category": "medicine",
+    "specialty": "general-practice",
+    "descriptionHtml": "<p>Zur Unterstützung unseres Teams suchen wir eine/n engagierte/n und freundliche/n Medizinstudentin/en (m/w/d) für unsere Hausarztpraxis in Gießen Stadtmitte.</p><p>Freude an einer Tätigkeit in einer Arztpraxis neben dem Studium, Teamfähigkeit und Freundlichkeit zählen zu Ihren Stärken?<br />Dann sind Sie die optimale Ergänzung für unser Praxisteam!</p><p>Die Stelle ist geeignet für Medizinstudent(inn)en ab dem 5. Semester oder auch Student(inn)en ab dem 1. Semester, die eine Ausbildung zur MFA, MTA oder in der Krankenpflege abgeschlossen haben.</p><p>Wir arbeiten Sie in alle Tätigkeitsbereiche einer allgemeinmedizinischen Praxis ein. Durch Ihre Tätigkeit vertiefen Sie Ihr medizinisches Wissen, Erlernen das Ausstellen von Rezepten, Überweisungen, Krankenhauseinweisungen, Transportscheinen, Terminplanung, Blutabnahme, impfen, EKGs schreiben, LZ-EKG und LZBlutdruckmessungen an- und ablegen, Lungenfunktion durchführen, Wundversorgung, Verbände anlegen, diabetischen Fußstatus erheben und vieles mehr.</p><p>Während des Semesters können Sie zwischen 10 und 20 Stunden in unserer Praxis arbeiten, während der Semesterferien nach Absprache auch gerne mehr Stunden.</p><p>Auf Ihre individuellen Prüfungsphasen wird von Praxisseite Rücksicht genommen. Wir freuen uns auf Ihre Bewerbung.</p><p>Bitte senden Sie Ihre Bewerbungsunterlagen an claudialumper@gmx.de.<br />Gerne können Sie auch telefonisch Kontakt mit Frau Lumper aufnehmen unter 0151-15254035</p>",
+    "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209164464-S",
+    "postedAt": "2026-12-29T00:00:00.000Z",
+    "firstSeenAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -3851,7 +3892,7 @@
     "postedAt": "2026-10-08T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -4667,7 +4708,7 @@
     "postedAt": "2026-12-02T00:00:00.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -5226,7 +5267,7 @@
     "postedAt": "2026-12-04T00:00:00.000Z",
     "firstSeenAt": "2026-12-05T05:03:28.934Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -7614,6 +7655,8 @@
     "applyUrl": "https://www.finest-jobs.com/stellenanzeige/Assistenzarzt-D-Fuer-Neurologie-362509?cp=BA",
     "postedAt": "2026-01-01T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -8537,7 +8580,7 @@
     "postedAt": "2026-11-08T00:00:00.000Z",
     "firstSeenAt": "2026-11-09T05:03:23.512Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -9546,7 +9589,7 @@
     "postedAt": "2026-11-30T00:00:00.000Z",
     "firstSeenAt": "2026-12-01T05:04:14.045Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -9567,7 +9610,7 @@
     "postedAt": "2026-12-14T00:00:00.000Z",
     "firstSeenAt": "2026-12-15T05:04:05.133Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -10051,7 +10094,7 @@
     "postedAt": "2026-11-28T00:00:00.000Z",
     "firstSeenAt": "2026-11-29T05:03:29.282Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -10538,6 +10581,8 @@
     "applyUrl": "https://www.jobexport.de/job/5309665.html?exp=81&cid=4640018b-bb2c-4c14-84ef-7aad8a99bd70",
     "postedAt": "2026-12-08T00:00:00.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {
@@ -10885,6 +10930,26 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14177-44609522-122-S",
     "postedAt": "2026-12-03T00:00:00.000Z",
     "firstSeenAt": "2026-12-03T05:02:37.869Z",
+    "source": "arbeitsagentur"
+  },
+  {
+    "id": "arbeitsagentur:14225-7c19196dd02a7590-S",
+    "slug": "arztekammer-westfalen-lippe-akwl-facharzt-fur-radiologie-leiter-m-w-d-14225-7c19196dd02a7590-s",
+    "company": "arbeitsagentur",
+    "employer": "Ärztekammer Westfalen-Lippe (ÄKWL)",
+    "title": "Facharzt für Radiologie - Leiter (m/w/d)",
+    "locations": [
+      "Münster, Westfalen, Nordrhein-Westfalen, Germany"
+    ],
+    "remote": true,
+    "department": "Facharzt/-ärztin - Arbeitsmedizin",
+    "category": "medicine",
+    "specialty": "radiology",
+    "level": "specialist",
+    "descriptionHtml": "<p>Die Ärztekammer Westfalen-Lippe ist als Körperschaft des öffentlichen Rechts die berufliche Interessenvertretung der 53.000 Ärztinnen und Ärzte in Westfalen-Lippe. Als berufsständische Selbstverwaltung in Münster nimmt die ÄKWL mit ihren rund 340 Beschäftigten vielfältige Aufgaben wahr.</p><p>Die Ärztliche Stelle ist eine Einrichtung nach Strahlenschutzverordnung zur Prüfung der Einhaltung von Strahlenschutz- und Qualitätsstandards in der radiologischen Diagnostik, Strahlentherapie und Nuklearmedizin. Sie ist Teil des Ressorts Qualitätssicherung, in dem gesetzlich geregelte, vertragliche und eigene qualitätssichernde Aufgaben gebündelt sind.</p><p>Um diese vielfältigen Aufgaben weiterhin kompetent zu bearbeiten, suchen wir zum nächstmöglichen Termin einen/eine</p><p>Arzt/Ärztin (w/m/d) als Leitung der Ärztlichen Stelle nach Strahlenschutzverordnung</p><p>Die Position ist im Rahmen einer Nachfolgeplanung neu zu besetzen. Eine strukturierte Einarbeitung und eine persönliche Übergabe durch die aktuelle Stelleninhaberin sind vorgesehen.</p><p>Die Stelle ist grundsätzlich in Vollzeit zu besetzen; eine Beschäftigung in Teilzeit ist möglich. Bitte geben Sie bei einem Teilzeitwunsch den von Ihnen gewünschten Stundenumfang in Ihrer Bewerbung an.</p><p>Steuerung und Durchführung der Prüfverfahren: Sie steuern und organisieren die Prüfverfahren der Ärztlichen Stelle für radiologische Diagnostik, Strahlentherapie und Nuklearmedizin auf Grundlage des Strahlenschutzgesetzes und der Strahlenschutzverordnung. Sie prüfen und bewerten Unterlagen, erstellen Prüfberichte und leiten Vor-Ort-Überprüfungen. Dabei arbeiten Sie eng mit der physikalisch-technischen Leitung (MPE) und der Ressortleitung zusammen.<br />Personalführung und Teamentwicklung: Sie leiten und entwickeln das interdisziplinäre Team aus MTR und Mitarbeitenden der Sachbearbeitung und übernehmen die fachliche Führung ehrenamtlicher Sachverständiger.<br />Beratung zu Strahlenschutz und Qualität: Sie beraten Betreibende und Anwendende zu strahlenschutzrechtlichen Vorgaben, relevanten Richtlinien und Normen sowie zu Möglichkeiten der Qualitätsverbesserung.<br />Bundesweite Zusammenarbeit und Erfahrungsaustausch: Sie arbeiten mit dem zuständigen Aufsichtsministerium und den Bezirksregierungen zusammen und wirken am Zentralen Erfahrungsaustausch der Ärztlichen Stellen auf Bundesebene mit. Die gewonnenen Erkenntnisse bringen Sie in die Arbeit der Ärztlichen Stelle ein.<br />Qualitätssicherung und Prozessentwicklung: Sie sichern die Umsetzung der Vorgaben des Qualitätsmanagementsystems nach ISO 9001, entwickeln die Arbeits- und Prüfprozesse weiter und gestalten die Digitalisierung der Prüf- und Verwaltungsprozesse mit.</p><p>Ärztliche Qualifikation und Berufserfahrung: Sie verfügen über eine ärztliche Approbation, eine Facharztanerkennung für Radiologie und mehrjährige einschlägige Berufserfahrung.<br />Fachkunde im Strahlenschutz: Sie besitzen die für Ihre Tätigkeit erforderliche, aktuell gehaltene Fachkunde im Strahlenschutz. Zusätzliche Fachkunde in Nuklearmedizin und/oder Strahlentherapie ist wünschenswert.<br />Führung und Zusammenarbeit: Sie übernehmen gerne fachliche Führungsverantwortung, kommunizieren klar und wertschätzend und treffen nachvollziehbare Entscheidungen. Sie arbeiten kooperativ mit Mitarbeitenden verschiedener Berufsgruppen, ehrenamtlichen Sachverständigen und Behörden zusammen und gehen konstruktiv mit unterschiedlichen fachlichen Standpunkten um.<br />IT-Kompetenz und Digitalisierung: Sie nutzen gängige IT-Anwendungen sicher, arbeiten sich in neue Fachanwendungen ein und gestalten digitale Veränderungen aktiv mit.</p><p>Ein motiviertes Team: Eine angenehme Arbeitsatmosphäre, die durch regelmäßige Teamveranstaltungen und betriebliche Gesundheitsförderung (z. B. Epassi, ehem. Hansefit) unterstützt wird.<br />Sicherheit und Vielfalt: Ein krisensicherer Arbeitsplatz mit abwechslungsreichen Aufgaben.<br />Attraktive Vergütung: Leistungsgerechte Bezahlung nach TV-Ä/VKA sowie betriebliche Altersvorsorge. Wir bitten um Angabe Ihrer Ge...</p>",
+    "applyUrl": "https://www.jobvector.de/job/facharzt-fuer-radiologie-7c19196dd02a7590/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid280824&utm_content=b2c&utm_term=tmf8eca_uicf8c585d",
+    "postedAt": "2026-12-29T00:00:00.000Z",
+    "firstSeenAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -13115,7 +13180,7 @@
     "postedAt": "2026-09-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-04T16:46:50.666Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "arbeitsagentur"
   },
   {
@@ -14729,6 +14794,8 @@
     "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20263-2385492-S",
     "postedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "arbeitsagentur"
   },
   {

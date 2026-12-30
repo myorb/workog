@@ -131,7 +131,7 @@
     "postedAt": "2026-01-15T18:26:52.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "greenhouse"
   },
   {
@@ -646,6 +646,8 @@
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8078994",
     "postedAt": "2026-10-09T07:47:58.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1207,12 +1209,13 @@
     "id": "greenhouse:8155895",
     "slug": "purestorage-sap-plan-to-forecast-lead-scm-8155895",
     "company": "purestorage",
-    "title": "SAP Plan to Forecast Lead, SCM",
+    "title": "Senior SAP Plan to Forecast Analyst, SCM",
     "locations": [
       "Santa Clara, California"
     ],
     "remote": false,
     "department": "IT",
+    "category": "data",
     "salary": {
       "currency": "USD",
       "min": 171900,
@@ -1548,7 +1551,7 @@
     "postedAt": "2026-09-17T05:51:44.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "greenhouse"
   },
   {
@@ -1694,6 +1697,8 @@
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8180695",
     "postedAt": "2026-09-21T16:33:55.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1753,6 +1758,8 @@
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8186404",
     "postedAt": "2026-09-15T12:50:02.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2416,7 +2423,7 @@
     "postedAt": "2026-10-07T05:50:30.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-28T05:01:46.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-30T05:01:44.000Z",
     "source": "greenhouse"
   },
   {
@@ -3952,7 +3959,7 @@
       "max": 247500,
       "unit": "YEAR"
     },
-    "descriptionHtml": "<p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p>\n<p>This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p>\n<p><strong>The Role</strong></p>\n<p>You will join Everpure’s Datastore team to design, develop, and validate embedded firmware for our DirectFlash™ modules. In this role, you will work across firmware and hardware boundaries to build reliable, high-performance storage solutions, while also developing virtual platforms and tooling that accelerate development, debugging, and validation. You will collaborate closely with cross-functional engineering teams to solve complex system-level problems and help deliver innovative products to market. Comment end  </p>\n<p><strong>What You Will Be Doing</strong></p>\n<p>Everpure is seeking a full-time Senior Embedded Firmware Engineer to join our device firmware team. You will be responsible for developing high-fidelity virtual platforms that abstract complex hardware behaviors to accelerate SSD firmware development. In this role, you will be responsible for:</p>\n<ul>\n<li>Developing and maintaining comprehensive firmware simulation environments (e.g., QEMU) to enable shift-left testing, reducing dependency on physical hardware and accelerating time-to-market.</li>\n<li>Creating accurate, high-fidelity hardware models to abstract controller logic, communication interfaces (PCIe, NVMe), and NAND media behaviors within Pure Storage’s DirectFlash™ SSD Modules.</li>\n<li>Designing and implementing instrumentation tools to profile performance and analyze failures within the simulated environment.</li>\n<li>Automating CI/CD pipelines to seamlessly integrate simulation and virtual platforms into our firmware release and validation processes.</li>\n<li>Partnering closely with ASIC vendors to validate firmware behaviors against RTL and digital logic designs before physical silicon is available.</li>\n</ul>\n<p><strong>What You Bring to the Team</strong></p>\n<ul>\n<li>5+ years of experience building and scaling complex embedded, firmware, or hardware-software systems.</li>\n<li>Expert-level proficiency in C/C++ (object oriented design and C++ 11 and onwards) and strong Python skills for both firmware and modeling development.</li>\n<li>Deep understanding of firmware-hardware interaction, including the ability to translate complex schematics and data sheets into abstract software models.</li>\n<li>Solid Linux (kernel, bootloaders) understanding and ability to root‑cause across HW/FW boundaries.</li>\n<li>Strong knowledge of high-performance storage protocols such as PCIe and NVMe.</li>\n<li>Experience with embedded software development, RTOS and SoC and hardware bring-up.</li>\n<li>Good verbal communication &amp; collaboration skills.</li>\n<li>Must be willing and able to work onsite in an open office and team environment.</li>\n</ul>\n<p> #LI-ONSITE</p>\n\n<p><em>This range is our good faith estimate of the base pay we reasonably expect to pay for this position upon hire, as of the date of this posting. Actual base pay within this range will depend on job-related factors such as skills, experience, qualifications, and work location. </em><em>For positions open to candidates in multiple geographical locations, the base salary range is reflective of the labor market across the applicable locations. </em></p>\n<p><em>This role may be eligible for incentive pay and/or equity. </em></p>\n<p><em>There is no application deadline and we accept applications on an ongoing basis until the job is filled.</em></p>The annual base salary hiring range is:$202,500—$247,500 USD<p><strong>WHAT YOU CAN EXPECT FROM US:</strong></p>\n<ul>\n<li><strong>Innovation</strong>: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.</li>\n<li><strong>Growth</strong>: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!</li>\n<li><strong>Team</strong>: We build each other up and set aside ego for the greater good.</li>\n</ul>\n<p>And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out <a href=\"http://benefits.everpuredata.com/\">http://benefits.everpuredata.com/ </a>for more information.</p>\n<p><strong>ACCOMMODATIONS AND ACCESSIBILITY:</strong></p>\n<p>Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at <a href=\"mailto:TA-Ops@purestorage.com\">TA-Ops@purestorage.com</a> if you’re invited to an interview.</p>\n<p><strong>OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM:</strong></p>\n<p>We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership.</p>\n<p>Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire.</p>\n<p><strong>Join us and bring your best.</strong></p>\n<p><strong>Bring your bold.</strong></p>\n<p><strong>Pure and simple.</strong></p>",
+    "descriptionHtml": "<p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p>\n<p>This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p><p><strong>The Role</strong></p>\n<p>You will join Everpure’s Datastore team to design, develop, and validate embedded firmware for our DirectFlash™ modules. In this role, you will work across firmware and hardware boundaries to build reliable, high-performance storage solutions, while also developing virtual platforms and tooling that accelerate development, debugging, and validation. You will collaborate closely with cross-functional engineering teams to solve complex system-level problems and help deliver innovative products to market. Comment end  </p>\n<p><strong>What You Will Be Doing</strong></p>\n<p>Everpure is seeking a full-time Senior Embedded Firmware Engineer to join our device firmware team. You will be responsible for developing high-fidelity virtual platforms that abstract complex hardware behaviors to accelerate SSD firmware development. In this role, you will be responsible for:</p>\n<ul>\n<li>Developing and maintaining comprehensive firmware simulation environments (e.g., QEMU) to enable shift-left testing, reducing dependency on physical hardware and accelerating time-to-market.</li>\n<li>Creating accurate, high-fidelity hardware models to abstract controller logic, communication interfaces (PCIe, NVMe), and NAND media behaviors within Pure Storage’s DirectFlash™ SSD Modules.</li>\n<li>Designing and implementing instrumentation tools to profile performance and analyze failures within the simulated environment.</li>\n<li>Automating CI/CD pipelines to seamlessly integrate simulation and virtual platforms into our firmware release and validation processes.</li>\n<li>Partnering closely with ASIC vendors to validate firmware behaviors against RTL and digital logic designs before physical silicon is available.</li>\n</ul>\n<p><strong>What You Bring to the Team</strong></p>\n<ul>\n<li>5+ years of experience building and scaling complex embedded, firmware, or hardware-software systems.</li>\n<li>Expert-level proficiency in C/C++ (object oriented design and C++ 11 and onwards) and strong Python skills for both firmware and modeling development.</li>\n<li>Deep understanding of firmware-hardware interaction, including the ability to translate complex schematics and data sheets into abstract software models.</li>\n<li>Solid Linux (kernel, bootloaders) understanding and ability to root‑cause across HW/FW boundaries.</li>\n<li>Strong knowledge of high-performance storage protocols such as PCIe and NVMe.</li>\n<li>Experience with embedded software development, RTOS and SoC and hardware bring-up.</li>\n<li>Good verbal communication &amp; collaboration skills.</li>\n<li>Must be willing and able to work onsite in an open office and team environment.</li>\n</ul>\n<p> #LI-ONSITE</p>\n\n<p><em>This range is our good faith estimate of the base pay we reasonably expect to pay for this position upon hire, as of the date of this posting. Actual base pay within this range will depend on job-related factors such as skills, experience, qualifications, and work location. </em><em>For positions open to candidates in multiple geographical locations, the base salary range is reflective of the labor market across the applicable locations. </em></p>\n<p><em>This role may be eligible for incentive pay and/or equity. </em></p>\n<p><em>There is no application deadline and we accept applications on an ongoing basis until the job is filled.</em></p>The annual base salary hiring range is:$202,500—$247,500 USD<p><strong>WHAT YOU CAN EXPECT FROM US:</strong></p>\n<ul>\n<li><strong>Innovation</strong>: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.</li>\n<li><strong>Growth</strong>: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!</li>\n<li><strong>Team</strong>: We build each other up and set aside ego for the greater good.</li>\n</ul>\n<p>And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out <a href=\"http://benefits.everpuredata.com/\">http://benefits.everpuredata.com/ </a>for more information.</p>\n<p><strong>ACCOMMODATIONS AND ACCESSIBILITY:</strong></p>\n<p>Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at <a href=\"mailto:TA-Ops@purestorage.com\">TA-Ops@purestorage.com</a> if you’re invited to an interview.</p>\n<p><strong>OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM:</strong></p>\n<p>We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership.</p>\n<p>Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire.</p>\n<p><strong>Join us and bring your best.</strong></p>\n<p><strong>Bring your bold.</strong></p>\n<p><strong>Pure and simple.</strong></p>",
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8310688",
     "postedAt": "2026-10-26T20:37:33.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
@@ -4871,6 +4878,8 @@
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8337663",
     "postedAt": "2026-11-10T16:55:53.000Z",
     "firstSeenAt": "2026-11-11T05:03:15.561Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -5196,6 +5205,8 @@
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8350625",
     "postedAt": "2026-11-11T16:13:21.000Z",
     "firstSeenAt": "2026-11-12T05:03:02.950Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -10140,6 +10151,8 @@
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8462372",
     "postedAt": "2026-12-15T13:37:34.000Z",
     "firstSeenAt": "2026-12-16T05:02:14.758Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -11051,6 +11064,8 @@
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8485649",
     "postedAt": "2026-12-17T01:36:26.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
+    "lastSeenAt": "2026-12-29T05:02:58.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -11343,6 +11358,23 @@
     "source": "greenhouse"
   },
   {
+    "id": "greenhouse:8496259",
+    "slug": "purestorage-lifecycle-value-manager-uki-2-8496259",
+    "company": "purestorage",
+    "title": "Lifecycle Value Manager, UKI (2)",
+    "locations": [
+      "London, United Kingdom"
+    ],
+    "remote": false,
+    "department": "Sales",
+    "category": "sales",
+    "descriptionHtml": "<p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p>\n<p>This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p><p><strong>THE ROLE</strong></p>\n<p>As one of the first Lifecycle Value Managers in EMEA, you’ll help build Everpure™’s new post-sale value management function in the UK. You’ll own a focused portfolio of 12–20 enterprise accounts, turning adoption, feature enablement, and capacity activation into measurable retention and expansion. Working with UK theatre leaders, AEs, SEs, and customer executives, you’ll connect Everpure™ Platform capabilities to business priorities and establish a scalable model for the region.</p>\n<p><strong>WHAT YOU’LL DO</strong></p>\n<ul>\n<li>Own proactive value strategies for 12–20 enterprise accounts, prioritising adoption, utilisation, capacity activation, and customer outcomes.</li>\n<li>Partner with AEs and SEs to align customer stakeholders around business priorities and convert realised value into retention and expansion.</li>\n<li>Lead early intervention when adoption or utilisation falls behind, coordinating specialist teams to remove blockers and sustain momentum.</li>\n<li>Identify expansion, Portworx® by Everpure™, and Evergreen//One migration opportunities, equipping AEs with qualified opportunities while owning the value conversation.</li>\n</ul>\n<p><strong>WHAT YOU BRING</strong></p>\n<ul>\n<li>Builds trusted relationships by listening first, communicating clearly, and influencing senior customer stakeholders through complex, ambiguous situations.</li>\n<li>Owns an enterprise book of business and applies customer ecosystem insight, data, and technical acumen to connect adoption decisions to measurable business value.</li>\n<li>Demonstrates post-sale commercial judgment by identifying expansion paths, leading value conversations, and taking ownership of customer outcomes.</li>\n<li>Orchestrates AEs, SEs, Professional Services, and other specialist teams to remove blockers and deliver customer value.</li>\n</ul>\n<p>#LI-REMOTE</p><p><strong>WHAT YOU CAN EXPECT FROM US:</strong></p>\n<ul>\n<li><strong>Innovation</strong>: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.</li>\n<li><strong>Growth</strong>: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!</li>\n<li><strong>Team</strong>: We build each other up and set aside ego for the greater good.</li>\n</ul>\n<p>And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out <a href=\"http://benefits.everpuredata.com/\">http://benefits.everpuredata.com/ </a>for more information.</p>\n<p><strong>ACCOMMODATIONS AND ACCESSIBILITY:</strong></p>\n<p>Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at <a href=\"mailto:TA-Ops@purestorage.com\">TA-Ops@purestorage.com</a> if you’re invited to an interview.</p>\n<p><strong>OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM:</strong></p>\n<p>We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership.</p>\n<p>Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire.</p>\n<p><strong>Join us and bring your best.</strong></p>\n<p><strong>Bring your bold.</strong></p>\n<p><strong>Pure and simple.</strong></p>",
+    "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8496259",
+    "postedAt": "2026-12-29T21:37:35.000Z",
+    "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "source": "greenhouse"
+  },
+  {
     "id": "greenhouse:8496502",
     "slug": "purestorage-account-director-gsi-kyndryl-8496502",
     "company": "purestorage",
@@ -11419,6 +11451,23 @@
     "source": "greenhouse"
   },
   {
+    "id": "greenhouse:8500392",
+    "slug": "purestorage-account-executive-defense-primes-uk-8500392",
+    "company": "purestorage",
+    "title": "Account Executive Defense Primes UK",
+    "locations": [
+      "Staines, United Kingdom"
+    ],
+    "remote": false,
+    "department": "Sales",
+    "category": "sales",
+    "descriptionHtml": "<p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p>\n<p>This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p><p><strong>THE ROLE</strong></p>\n<p>As a senior Account Executive serving defense primes, you will shape and win complex, high-visibility opportunities that strengthen Everpure's public sector business. You will own a strategic account portfolio, build trusted relationships across mission, technical, acquisition, and executive stakeholders, and connect their priorities to secure data-storage outcomes. Your expertise will influence account strategy, expand existing partnerships, and open new paths for Everpure solutions in a demanding mission environment.</p>\n<p><strong>WHAT YOU'LL DO</strong></p>\n<ul>\n<li>Own and execute account strategies for complex national security customers, turning mission priorities and acquisition dynamics into qualified pipeline, durable relationships, and revenue growth.</li>\n<li>Lead consultative engagements with senior government, industry, and partner stakeholders to position Everpure™ solutions against critical requirements and differentiate value throughout the buying process.</li>\n<li>Develop new business and expand existing accounts by coordinating resources across solution engineering, public sector, legal, security, and executive teams to remove barriers and advance strategic opportunities.</li>\n<li>Serve as a trusted subject-matter expert for internal and external audiences, shaping pursuit strategy and influencing decisions that affect public sector growth across the broader business.</li>\n</ul>\n<p><strong>WHAT YOU BRING</strong></p>\n<ul>\n<li>Demonstrated success leading complex enterprise or public sector sales pursuits involving multiple decision-makers, extended buying cycles, and high business or mission impact.</li>\n<li>Strong understanding of national security customer environments, procurement dynamics, and the ability to translate mission needs into compelling technology outcomes.</li>\n<li>Executive presence and advanced negotiation skills, with the judgment to build credibility, persuade diverse stakeholders, and navigate sensitive situations while preserving long-term relationships.</li>\n</ul>\n<p>#LI-REMOTE</p><p><strong>WHAT YOU CAN EXPECT FROM US:</strong></p>\n<ul>\n<li><strong>Innovation</strong>: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.</li>\n<li><strong>Growth</strong>: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!</li>\n<li><strong>Team</strong>: We build each other up and set aside ego for the greater good.</li>\n</ul>\n<p>And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out <a href=\"http://benefits.everpuredata.com/\">http://benefits.everpuredata.com/ </a>for more information.</p>\n<p><strong>ACCOMMODATIONS AND ACCESSIBILITY:</strong></p>\n<p>Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at <a href=\"mailto:TA-Ops@purestorage.com\">TA-Ops@purestorage.com</a> if you’re invited to an interview.</p>\n<p><strong>OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM:</strong></p>\n<p>We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership.</p>\n<p>Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire.</p>\n<p><strong>Join us and bring your best.</strong></p>\n<p><strong>Bring your bold.</strong></p>\n<p><strong>Pure and simple.</strong></p>",
+    "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8500392",
+    "postedAt": "2026-12-29T19:00:14.000Z",
+    "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "source": "greenhouse"
+  },
+  {
     "id": "greenhouse:8500415",
     "slug": "purestorage-territory-account-executive-public-sector-uk-8500415",
     "company": "purestorage",
@@ -11484,6 +11533,46 @@
     "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8505830",
     "postedAt": "2026-12-22T05:39:55.000Z",
     "firstSeenAt": "2026-12-23T05:03:35.629Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8508624",
+    "slug": "purestorage-account-executive-commercial-new-york-city-8508624",
+    "company": "purestorage",
+    "title": "Account Executive, Commercial (New York City)",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": false,
+    "department": "Sales",
+    "category": "sales",
+    "salary": {
+      "currency": "USD",
+      "min": 125550,
+      "max": 168300,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p>\n<p>This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p><p><strong>THE ROLE</strong></p>\n<p>Everpure is seeking an Account Executive with experience selling to commercial customers in the Financial Services industry in New York City.  This Account Executive will coordinate the overall strategy and relationship between the assigned accounts and Everpure. They will be responsible for team-selling efforts with other teammates and strategic partners around the globe to close business on a quarterly and annual basis. The ideal candidate will currently be selling and living in New York City.</p>\n<p><strong>WHAT YOU'LL DO</strong></p>\n<ul>\n<li>Evangelize our radically simple, all-flash enterprise storage technology and data solutions, ensuring customers fully grasp Everpure's total value proposition</li>\n<li>Build and invest in relationships with customers to establish Everpure's value, continually driving the highest customer satisfaction ratings in the industry</li>\n<li>Lead pursuit teams and develop account plans to make sure all internal resources are engaged to execute and win new Everpure Customers </li>\n<li>Drive and manage a healthy and robust pipeline of sales activity to assure quarterly and annual quotas are met or exceeded</li>\n</ul>\n<p><strong>WHAT YOU BRING</strong></p>\n<ul>\n<li>Authenticity and a genuine desire to engage customers and understand their business challenges </li>\n<li>Thought leadership, creativity and a Challenger Mindset; the ability to apply your customer insights and expertise in technology solutions to position Everpure's portfolio to solve persistent problems</li>\n<li>Avid hunter with proven prospecting skills, consistently opening doors to new customers and navigating seamlessly between the boardroom and the data center while passionately positioning the advantages of an Everpure solution</li>\n<li>Excellent interpersonal skills including written and oral communication, able to build relationships easily and deepen them over time</li>\n<li>Ability to assess, plan, and actively manage a territory to achieve maximum revenue and efficiency</li>\n<li>Expertise leading a complex sales process with multiple stakeholders, while fostering teamwork and shared ownership internally and with Partners</li>\n<li>Consistent track record of exceeding quota and driving referenceable business.</li>\n<li>Passionate about post-sales customer success</li>\n<li>5 + years of outside sales with a focus on new logo acquisition or business development; consistently delivering $5-$10M per year in revenues</li>\n</ul>\n<p><em>This range is our good faith estimate of the base pay we reasonably expect to pay for this position upon hire, as of the date of this posting. Actual base pay within this range will depend on job-related factors such as skills, experience, qualifications, and work location. </em><em>For positions open to candidates in multiple geographical locations, the base salary range is reflective of the labor market across the applicable locations. </em></p>\n<p><em>This role may be eligible for incentive pay and/or equity. </em></p>\n<p><em>There is no application deadline and we accept applications on an ongoing basis until the job is filled.</em></p>The annual base salary hiring range is:$125,550—$168,300 USD<p><strong>WHAT YOU CAN EXPECT FROM US:</strong></p>\n<ul>\n<li><strong>Innovation</strong>: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.</li>\n<li><strong>Growth</strong>: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!</li>\n<li><strong>Team</strong>: We build each other up and set aside ego for the greater good.</li>\n</ul>\n<p>And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out <a href=\"http://benefits.everpuredata.com/\">http://benefits.everpuredata.com/ </a>for more information.</p>\n<p><strong>ACCOMMODATIONS AND ACCESSIBILITY:</strong></p>\n<p>Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at <a href=\"mailto:TA-Ops@purestorage.com\">TA-Ops@purestorage.com</a> if you’re invited to an interview.</p>\n<p><strong>OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM:</strong></p>\n<p>We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership.</p>\n<p>Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire.</p>\n<p><strong>Join us and bring your best.</strong></p>\n<p><strong>Bring your bold.</strong></p>\n<p><strong>Pure and simple.</strong></p>",
+    "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8508624",
+    "postedAt": "2026-12-29T20:09:59.000Z",
+    "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "source": "greenhouse"
+  },
+  {
+    "id": "greenhouse:8508934",
+    "slug": "purestorage-systems-engineering-manager-uk-government-and-public-sector-8508934",
+    "company": "purestorage",
+    "title": "Systems Engineering Manager, UK Government and Public Sector.",
+    "locations": [
+      "Remote, United Kingdom"
+    ],
+    "remote": true,
+    "department": "Sales",
+    "category": "management",
+    "descriptionHtml": "<p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p>\n<p>This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p><p><strong>THE ROLE</strong></p>\n<p>Lead the Systems Engineering team that shapes how UK Government, national security and public sector organisations modernise their data environments. You’ll combine technical judgement with people leadership to improve customer outcomes, strengthen technical sales execution and develop a team of trusted advisors. Working across sales, customers and partners, you’ll help translate critical missions and business priorities into secure, scalable data solutions.</p>\n<p><strong>WHAT YOU’LL DO</strong></p>\n<ul>\n<li>Lead, coach and develop a high-performing Systems Engineering team, creating the clarity, support and accountability that enable strong customer outcomes and individual progression.</li>\n<li>Set and execute the technical sales strategy for UK Government and public sector customers, partnering with sales leaders, account teams and partners to develop opportunities and convert prospects into customers.</li>\n<li>Guide the team in translating customer missions, services and business priorities into innovative solutions across all-flash storage, distributed architectures, file systems, cloud and AI-ready data environments.</li>\n<li>Own technical quality across RFIs, RFPs, interoperability and performance validation, and roadmap discussions so customers can make confident technology decisions.</li>\n<li>Build operational excellence and share market, procurement and competitive insight across Everpure to improve prioritisation, execution and customer impact.</li>\n</ul>\n<p><strong>WHAT YOU BRING</strong></p>\n<ul>\n<li>Demonstrated success leading and developing pre-sales Systems Engineering or Sales Engineering teams, with the coaching, communication and judgement to build trust and improve performance.</li>\n<li>Strong technical understanding of complex IT architectures and storage environments, including Fibre Channel, iSCSI, NAS, object storage, SAN, Ethernet, TCP/IP, VMware, containers and provisioning automation.</li>\n<li>Experience supporting technology decisions and sales engagements with UK Government, national security, defence or wider public sector organisations, including their procurement and operating environments.</li>\n<li>Ability to communicate complex technical and business concepts clearly with customers, partners and internal stakeholders, while meeting any security-clearance requirements applicable to the role.</li>\n</ul>\n<p>#LI-REMOTE</p><p><strong>WHAT YOU CAN EXPECT FROM US:</strong></p>\n<ul>\n<li><strong>Innovation</strong>: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.</li>\n<li><strong>Growth</strong>: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!</li>\n<li><strong>Team</strong>: We build each other up and set aside ego for the greater good.</li>\n</ul>\n<p>And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out <a href=\"http://benefits.everpuredata.com/\">http://benefits.everpuredata.com/ </a>for more information.</p>\n<p><strong>ACCOMMODATIONS AND ACCESSIBILITY:</strong></p>\n<p>Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at <a href=\"mailto:TA-Ops@purestorage.com\">TA-Ops@purestorage.com</a> if you’re invited to an interview.</p>\n<p><strong>OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM:</strong></p>\n<p>We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership.</p>\n<p>Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire.</p>\n<p><strong>Join us and bring your best.</strong></p>\n<p><strong>Bring your bold.</strong></p>\n<p><strong>Pure and simple.</strong></p>",
+    "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8508934",
+    "postedAt": "2026-12-29T14:41:35.000Z",
+    "firstSeenAt": "2026-12-30T05:01:44.000Z",
     "source": "greenhouse"
   },
   {
