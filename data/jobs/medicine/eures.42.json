@@ -355,7 +355,7 @@
     "postedAt": "2026-12-27T17:06:34.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -374,7 +374,7 @@
     "postedAt": "2026-12-27T17:06:51.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -464,6 +464,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0023702",
     "postedAt": "2026-12-23T10:24:09.000Z",
     "firstSeenAt": "2026-12-29T05:02:58.000Z",
+    "lastSeenAt": "2026-12-30T05:01:44.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -660,7 +662,7 @@
     "postedAt": "2026-12-24T01:26:38.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -838,6 +840,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0146259",
     "postedAt": "2026-12-29T17:06:09.000Z",
     "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "lastSeenAt": "2026-12-30T05:01:44.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -855,6 +859,8 @@
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MDE0NjM1MyA5?lang=en",
     "postedAt": "2026-12-29T17:06:46.000Z",
     "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "lastSeenAt": "2026-12-30T05:01:44.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -925,6 +931,8 @@
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MDE0NjQyOSA5?lang=en",
     "postedAt": "2026-12-29T17:06:49.000Z",
     "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "lastSeenAt": "2026-12-30T05:01:44.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -964,6 +972,24 @@
     "source": "eures"
   },
   {
+    "id": "eures:MDE1MTE4NCA5",
+    "slug": "jobergroup-medecin-generaliste-h-f-mde1mte4nca5",
+    "company": "eures",
+    "employer": "JoberGroup",
+    "title": "Médecin généraliste (H/F)",
+    "locations": [
+      "Paris, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "general-practice",
+    "descriptionHtml": "<p>Description du poste :Vous cherchez à vous installer en tant que médecin généraliste en France, mais vous ne savez pas comment faire ? Vous êtes au bon endroit !Notre partenaire accompagne les médecins de A à Z dans leur installation libérale. Il s'occupe à votre place des missions suivantes La recherche et l'achat du local- Les démarches administratives- L'aménagement du cabinet- L'accompagnement jusqu'à l'ouverture du centreToutes les modalités sont envisageables : en solitaire, au sein d'un établissement regroupant plusieurs autres médecins et dans toutes les régions de France. Ce service se calibre sur votre projet.Le profil recherchéMédecin généraliste diplômé(e) en France ou en Union européenne, inscrit(e) ou inscriptible à l'Ordre.Contactez-nous au ou par mail via***Référence de l'annonce : 13139Candidats provenant de l'Union européenne : Jober Group, leader de l'intégration des professionnels de santé en France, vous accompagne gratuitement jusqu'au démarrage de votre activité Mise en relation avec nos professeurs partenaires- Suivi pour l'Inscription à l'ordre des médecins- Consultant(e) dédié(e) à votre accompagnementRetrouvez plus de 4000 offres d'emploi santé sur notre site et application mobile Jober Group. Profitez d'un réseau de 1000 partenaires sur toute la France, d'une équipe d'experts du recrutement à votre écoute et d'un service totalement gratuit dont 99% de nos candidats sont satisfaits.Description du profil :Le profil recherchéMédecin généraliste diplômé(e) en France ou en Union européenne, inscrit(e) ou inscriptible à l'Ordre.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0151184",
+    "postedAt": "2026-12-30T01:24:37.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
     "id": "eures:MDE1MzAyOCA5",
     "slug": "lhh-recruitment-solutions-psychiatre-h-f-mde1mzayoca5",
     "company": "eures",
@@ -975,10 +1001,185 @@
     "remote": false,
     "category": "medicine",
     "specialty": "psychiatry",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MDE1MzAyOCA5?lang=en",
+    "descriptionHtml": "<p>Description du poste :Médecin Psychiatre H/F - CMP &amp;amp; Psychiatrie GénéraleTemps plein ou temps partiel / Seine-et-MarneVous souhaitez exercer dans un environnement dynamique, au sein d'une équipe pluridisciplinaire investie et d'un établissement engagé dans le développement de son offre en santé mentale ?Nous recrutons un Médecin Psychiatre H/F pour rejoindre les CMP d'un centre hospitalier de référence en Seine-et-Marne Un pôle de psychiatrie complet et structuré3 secteurs de psychiatrie adulte38 lits d'hospitalisation complète (unité ouverte et unité fermée)Hôpital de Jour de 15 placesÉquipe mobile d'évaluation de la personne âgéeService d'accueil familial thérapeutique3 CMP (Nemours, Montereau, Fontainebleau)CATTP avec antenne sur chaque CMP3 équipes de liaison réparties sur les sites hospitaliersVos missions* Assurer le suivi et la prise en charge des patients en psychiatrie générale.* Intervenir au sein des CMP et des structures ambulatoires, avec une activité également menée dans les unités d'hospitalisation.* Réaliser les évaluations cliniques et élaborer des projets de soins personnalisés.* Participer aux réunions de concertation et à la coordination des parcours de soins.* Travailler en étroite collaboration avec une équipe pluridisciplinaire composée de professionnels engagés dans une approche globale du patient.Pourquoi rejoindre ce projet ?Activité variée entre hospitalisation et ambulatoire Travail en équipe reconnu et collaboratifCadre d'exercice attractif à proximité de ParisPoste disponible en temps plein ou temps partielEnvie d'en savoir plus ? Contactez-nous en toute confidentialité.Description du profil Médecin H/F spécialiste en Psychiatrie.-Vous souhaitez intégrer une structure, ou la direction saura vous proposer un projet professionnel adapté à votre projet.-Vous êtes inscrit à l'Ordre en France ou en mesure de vous inscrire</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0153028",
     "postedAt": "2026-12-30T01:26:39.000Z",
     "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE2Njg5OCA5",
+    "slug": "non-renseigne-infirmier-d-e-h-f-en-medecine-cardiologique-h-f-mde2njg5oca5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Infirmier D.e H/f En Medecine Cardiologique (H/F)",
+    "locations": [
+      "Seine-et-Marne, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "cardiology",
+    "descriptionHtml": "<p>Vous avez une expérience solide dans le domaine médical et souhaitez contribuer à un environnement de soins exigeant et innovant ?Taga Médical , recrute un(e) Infirmier(ère) Diplômé(e) d'État (H/F/D) pour rejoindre le service de médecine et cardiologie au sein du pôle oncochirurgie pulmonaire et cardiométabolique dans le secteur du 77.Le poste :Intégré(e) au service de médecine et cardiologieLes missions :Prendre en charge les patients nécessitant des soins en chirurgie générale, médecine polyvalente, cardiologie/vasculaire, réanimation/soins continus et soins intensifsCollaborer avec une équipe pluridisciplinaire pour assurer une prise en charge optimaleSurveiller l'évolution des patients et adapter les soins en conséquenceGarantir la sécurité et le bien-être des patients tout au long de leur hospitalisationProfil recherchéProfil du candidat :Diplôme d'État d'Infirmier(ère)Expérience dans les domaines de la chirurgie générale, médecine polyvalente, cardiologie/vasculaire, réanimation/soins continus et soins intensifsCompétences attendues :Maîtrise des techniques de soins intensifs et continusCapacité à gérer des situations urgentes et complexesExcellente communication et sens de l'organisationEmpathie et capacité à travailler en équipeSalaire :</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0166898",
+    "postedAt": "2026-12-30T10:42:34.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE3MjI2NiA5",
+    "slug": "non-renseigne-ophtalmologue-liberal-f-h-angouleme-16000-mde3mji2nia5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Ophtalmologue Libéral F/H - Angoulême 16000",
+    "locations": [
+      "Charente, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Emploi ophtalmologue Angoulême / La Solution MédicaleCentre Ophtalmologique à Angoulême , recherche activement un Ophtalmologue Libéral (F/H).Avantages du poste :- Équipe paramédicale et d'orthoptistes à disposition- Assurance professionnelle, formations régulières.- Rémunération attractive- Aucun frais d'intermédiation pour le praticien- Horaires flexibles à convenance- Planning rempli garantieAvantages du centre :- Patientèle très nombreuse- Équipe dynamique, compétente et dévouée- Secrétaire pour toutes les tâches administratives- Environnement d'excellence avec matériel haute technologie- Emplacement à proximité des transports en commun et parkingCe poste est à pourvoir immédiatement.Contactez-nous directement pour de plus amples informations par téléphone ou mail.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0172266",
+    "postedAt": "2026-12-30T11:15:39.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE3NDA5NyA5",
+    "slug": "domino-rh-medicare-paris-medecin-prescripteur-h-f-mde3nda5nya5",
+    "company": "eures",
+    "employer": "Domino RH - Médicare Paris",
+    "title": "Médecin Prescripteur -H/F",
+    "locations": [
+      "Orne, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Le descriptif de poste :Nous recrutons pour l'un de nos clients , un EHPAD de référence situé dans le département de l'Orne (61), recherche un Médecin prescripteur à temps partiel (20%).Présentation de l'Établissement : L'EHPAD dispose d'une capacité d'accueil d'environs 80&amp;nbsp;&amp;nbsp;lits et places.Résidents accueillis : *Dépendant / Alzheimer ;*Désorienté/Parkinson ; *Autonome.-Présentation des caractéristiques du poste :*Poste de Médecin Prescripteur à temps partiel : 0.2 ETP.-Présentation des missions principales :Rattaché au Directeur(trice) de l'Etablissement, vos missions principales sont :- Prescrire et ajuster les traitements médicamenteux des résidents.- Collaborer avec les médecins traitants et les équipes de soins pour assurer la continuité des soins.- Participer à l'élaboration et au suivi des projets de soins personnalisés.- Assurer le respect des protocoles et des bonnes pratiques médicales.- Garantir la qualité et la sécurité des soins, y compris en fin de vie.- Participer à l'évaluation gérontologique pluridisciplinaire d'entrée des résidents.- Effectuer un suivi médical régulier et les visites trimestrielles des résidents référents ou sans médecin traitant.- Participer aux projets institutionnels et aux instances pluridisciplinaires.Rattachement hiérarchique : la Direction.&amp;nbsp;&amp;nbsp; La qualification et l'expérience requises : *Médecin Généraliste ou Gériatre inscrit à l'Ordre des Médecins.Expérience souhaitée en EHPAD et connaissance du schéma gérontologique.Les qualités professionnelles requises : Capacité à animer une équipe et à porter les valeurs de l'établissement.Rigueur, autonomie et sens de l'organisation.Qualités relationnelles pour l'accompagnement des résidents et de leurs familles.Nous attendons votre candidature.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0174097",
+    "postedAt": "2026-12-30T12:33:26.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE3NDU3NCA5",
+    "slug": "la-solution-medicale-endocrinologue-liberal-h-marseille-13007-h-f-mde3ndu3nca5",
+    "company": "eures",
+    "employer": "La Solution Médicale",
+    "title": "Endocrinologue Libéral /H - Marseille 13007 (H/F)",
+    "locations": [
+      "Bouches-du-Rhône, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "internal-medicine",
+    "descriptionHtml": "<p>Emploi Endocrinologue Libéral Marseille 13007 / La Solution MédicaleCabinet médical situé à Marseille 13007, recherche un Endocrinologue Libéral (F/H) pour compléter son équipe médicale.Les avantages du poste :- Statut libéral avec rétrocession de 75 % (70 % selon l'utilisation de certains équipements spécialisés)- Accompagnement administratif complet- 7 secrétaires dédiées à la gestion des rendez-vous et du parcours patient, 7j/7- Activité soutenue et patientèle fidèle- Structure moderne favorisant le développement de l'activité- Cadre de travail confortable et collaboratif- Liberté d'organisation de l'agendaCe poste est à pourvoir immédiatement.Contactez-nous directement pour de plus amples informations par téléphone ou mail.&amp;nbsp;&amp;nbsp; Endocrinologue diplômé(e) en France ou en Union EuropéenneInscrit(e) ou inscriptible au Conseil National de l'Ordre des Médecins en FranceSens du relationnel et qualité de prise en charge des patientsContactez-nous directement pour de plus amples informations par téléphone ou mail.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0174574",
+    "postedAt": "2026-12-30T12:33:55.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE3NjIwNyA5",
+    "slug": "non-renseigne-oncologue-h-f-mde3njiwnya5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Oncologue (H/F)",
+    "locations": [
+      "Aude, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "oncology",
+    "descriptionHtml": "",
+    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MDE3NjIwNyA5?lang=en",
+    "postedAt": "2026-12-30T17:06:52.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE3NjM0MCA5",
+    "slug": "non-renseigne-dermatologue-h-f-mde3njm0mca5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Dermatologue (H/F)",
+    "locations": [
+      "Oise, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "dermatology",
+    "descriptionHtml": "<p>Emploi Dermatologue H/F - Beauvais 60  Nous recrutons un dermatologue H/F pour intégrer un établissement pluridisciplinaire situé à Beauvais, dans les Hauts-de-France, dans le cadre d'un contrat salarié à temps plein ou temps partiel  Description et missions Vous exercerez au sein d'un centre accueillant plusieurs spécialités médicales et bénéficierez de cabinets spacieux et bien équipés. Vous assurerez une prise en charge complète des patients en consultation de dermatologie, avec la possibilité de développer des expertises spécifiques si vous disposez de diplômes complémentaires (DU). - La prise en charge des consultations de dermatologie générale - La réalisation d'actes techniques selon vos compétences (dermatologie esthétique, lasers, petite chirurgie, etc.) - L'établissement de diagnostics précis et la prescription de traitements adaptés - La coordination de votre activité avec l'équipe médicale sur place  ADN de la structure Cet établissement récent et fonctionnel s'étend sur 150 m² et met à disposition six cabinets médicaux, favorisant une activité pluridisciplinaire. Situé à Beauvais, dans un quartier offrant une bonne accessibilité, il accueille chaque jour un nombre important de patients, permettant une activité soutenue. Vous exercerez dans un environnement moderne, lumineux et organisé, pensé pour optimiser la pratique médicale. L'ambiance y est professionnelle, dynamique et axée sur la coopération entre praticiens de différentes spécialités.  Rémunération De 40 à 42% brut selon le temps de travail, avec possibilité de révision en fonction de compétences ou diplômes complémentaires.  Avantages - CDI temps plein ou temps partiel (selon vos disponbilités) - Rémunération attractive - Cabinets modernes et bien équipés - Locaux spacieux (150 m²) avec 6 cabinets disponibles - Équipe pluridisciplinaire dynamique - Activité régulière et organisation efficace - Bonne accessibilité, parking et commodités à proximité  Profil recherché Dermatologue H/F diplômé(e) en France ou en Union européenne, inscrit(e) ou inscriptible à l'Ordre des Médecins.  Contactez-nous au O7 44 71 65 O8 Ou par mail via :  Référence de l'annonce : 10686  Retrouvez plus de 4000 offres d'emploi santé sur notre site et application mobile Jober Group. Profitez d'un réseau de 1000 partenaires sur toute la France, d'une équipe d'experts du recrutement à votre écoute et d'un service totalement gratuit dont 99% de nos candidats sont satisfaits.  Candidats provenant de l'Union européenne : JoberGroup, leader de l'intégration des professionnels de santé en France, vous accompagne gratuitement jusqu'au démarrage de votre activité : - Apprentissage de la langue (Niveau B2) - Mise en relation avec nos professeurs partenaires - Suivi pour l'Inscription à l'ordre des médecins - Consultant(e) dédié(e) à votre accompagnementProfil recherché Dermatologue H/F diplômé(e) en France ou en Union européenne, inscrit(e) ou inscriptible à l'Ordre des Médecins.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0176340",
+    "postedAt": "2026-12-30T17:07:14.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE3NjMzOSA5",
+    "slug": "non-renseigne-medecin-coordonnateur-h-f-mde3njmzosa5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Médecin coordonnateur (H/F)",
+    "locations": [
+      "Loire-Atlantique, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Nous recrutons un médecin coordonnateur H/F pour intégrer une structure médico-sociale située à Saint-Sébastien-sur-Loire, en Loire-Atlantique, dans le cadre d'un CDI à temps partiel.  ADN de la structure Vous rejoindrez un EHPAD mutualiste à but non lucratif implanté à Saint-Sébastien-sur-Loire et dédié à l'accompagnement des personnes âgées en perte d'autonomie. Ce dernier accueille 86 résidents et met l'accent sur la qualité des prises en charge et la bienveillance de l'équipe. En outre, il est idéalement situé à Saint-Sébastien-sur-Loire, une ville moderne, agréable et qui dispose de l'ensemble des commerces et des services utiles, offrant un cadre de vie pratique et accessible pour les professionnels et les familles.  Description et missions Vous serez rattaché(e) à la directrice de l'EHPAD et travaillerez en lien avec la direction médicale et la qualité des soins. Vos missions principales seront :  Organisation et coordination des soins - Assurer la qualité et la permanence des soins - Coordonner les équipes internes et les intervenants libéraux - Organiser les commissions gériatriques - Veiller aux bonnes pratiques gériatriques et à la pertinence des prescriptions  Admission et suivi des résidents - Évaluer l'adéquation entre l'état de santé et les capacités de prise en charge - Réaliser les évaluations AGGIR et PATHOS - Participer à l'élaboration et au suivi des projets de soins individualisés  Dynamique institutionnelle - Participer aux projets en cours - Réorganisation des temps de repas - Développement des compétences en prévention et repérage des fragilités - Mise en place des EGS  Renforcement de la place des familles - Contribuer à la cohésion d'équipe et à l'amélioration des conditions de travail - Participer à la réflexion stratégique sur l'évolution de l'établissement  Rémunération Pour ce poste, vous bénéficierez d'une rémunération comprise entre 70 000 et 100 000€ brut pour un équivalent temps plein, selon la grille FEHAP.  Avantages : - Plateau de coordination médicale et collaboration avec des intervenants libéraux - Locaux accueillants avec chambres individuelles et cadre de vie centré sur le bien-être des résidents - Équipe soignante disponible et bienveillante - CDI à temps partiel 40% (2 jours par semaine) - Rémunération alignée sur la grille FEHAP pour un ETP - Proximité des commerces et des services à Nantes  Profil recherché Médecin coordonnateur diplômé(e) en France ou en Union européenne, inscrit(e) ou inscriptible à l'Ordre des Médecins. Spécialisation en gériatrie souhaitée : capacité nationale de gérontologie, DESC de gériatrie ou DU Médecin coordonnateur d'EHPAD.  Contactez-nous au : 06 ** ** ** ** ou par mail via   Référence de l'annonce : 11960  Candidats provenant de l'Union européenne : Jober Group, leader de l'intégration des professionnels de santé en France, vous accompagne gratuitement jusqu'au démarrage de votre activité : - Mise en relation avec nos professeurs partenaires - Suivi pour l'Inscription à l'ordre des médecins - Consultant(e) dédié(e) à votre accompagnement  Retrouvez plus de 4000 offres d'emploi santé sur notre site et application mobile Jober Group. Profitez d'un réseau de 1000 partenaires sur toute la France, d'une équipe d'experts du recrutement à votre écoute et d'un service totalement gratuit dont 99% de nos candidats sont satisfaits.Profil recherché Médecin coordonnateur diplômé(e) en France ou en Union européenne, inscrit(e) ou inscriptible à l'Ordre des Médecins. Spécialisation en gériatrie souhaitée : capacité nationale de gérontologie, DESC de gériatrie ou DU Médecin coordonnateur d'EHPAD.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0176339",
+    "postedAt": "2026-12-30T17:07:14.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE3OTg5OSA5",
+    "slug": "jobergroup-medecin-coordonnateur-h-f-mde3otg5osa5",
+    "company": "eures",
+    "employer": "JoberGroup",
+    "title": "Médecin coordonnateur (H/F)",
+    "locations": [
+      "Moselle, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Description du poste :Un EHPAD de Phalsbourg, en Moselle, recherche son nouveau médecin coordonnateur H/F dans le cadre d'un CDI à temps partiel.Les conditions- CDI- Temps partiel, 0,6 ETP- Jours et horaires à définirLa structureIl s'agit d'un EHPAD ouvert il y a une vingtaine d'années, situé au cœur de Phalsbourg, à proximité des commerces et des services. L'établissement accueille 56 résidents, accompagnés au quotidien par une équipe pluridisciplinaire de 30 salariés. Il dispose notamment d'une unité Alzheimer de 12 chambres, ainsi que d'un secteur médical dédié comprenant une infirmerie, une salle de soins et un bureau médical. Les locaux, répartis sur deux niveaux, sont entièrement adaptés aux personnes à mobilité réduite. Par ailleurs, vous jouerez un rôle central dans la coordination des soins, en lien étroit avec les équipes et les médecins traitants.La rémunérationPour ce poste, vous bénéficierez d'une rémunération à définir à l'entretien, en fonction de votre profil et de votre expérience.Les missions- Élaboration et suivi du projet général de soins de l'établissement- Évaluation de l'état de santé des résidents et validation des admissions- Coordination de l'équipe soignante- Lien avec les médecins traitants et les partenaires extérieurs- Garantie de la qualité, de la sécurité et de la continuité des prises en charge gériatriques- Participation à la vie institutionnelle et à la démarche d'amélioration continueLes avantages- Bureau médical dédié- Établissement à taille humaine- Parking- Équipe pluridisciplinaireLe petit truc en plusPhalsbourg se trouve aux portes du parc naturel régional des Vosges du Nord, terrain idéal pour la randonnée et le VTT. À quelques minutes, le plan incliné de Saint-Louis-Arzviller hisse les bateaux de plus de 44 mètres dans un étonnant ascenseur à bateaux. Strasbourg est quant à elle accessible en trois quarts d'heure environ.Le profil recherchéMédecin diplômé(e) en France ou en Union européenne, inscrit(e) ou inscriptible à l'Ordre.Contactez-nous au***ou par mail via***Référence de l'annonce : 13970Candidats provenant de l'Union européenne : Jober Group, leader de l'intégration des professionnels de santé en France, vous accompagne gratuitement jusqu'au démarrage de votre activité Mise en relation avec nos professeurs partenaires- Suivi pour l'inscription à l'ordre des médecins- Consultant(e) dédié(e) à votre accompagnementRetrouvez plus de 4000 offres d'emploi santé sur notre site et application mobile Jober Group. Profitez d'un réseau de 1000 partenaires sur toute la France, d'une équipe d'experts du recrutement à votre écoute et d'un service totalement gratuit dont 99% de nos candidats sont satisfaits.Description du profil :Le profil recherchéMédecin diplômé(e) en France ou en Union européenne, inscrit(e) ou inscriptible à l'Ordre.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0179899",
+    "postedAt": "2026-12-31T01:27:19.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE3OTQ4NCA5",
+    "slug": "hello-medical-medecin-anesthesiste-reanimateur-mar-h-f-mde3otq4nca5",
+    "company": "eures",
+    "employer": "Hello Médical",
+    "title": "Médecin Anesthésiste Réanimateur -MAR- (H/F)",
+    "locations": [
+      "Loire-Atlantique, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "anaesthesiology",
+    "descriptionHtml": "<p>Description du poste :HELLO MEDICA L est à la recherche d'un(e) Anesthésiste (H/F) pour assurer un poste fixe au sein d'un établissement,situé dans le département 44 - Loire Atlantique région Pays-de-la-Loire , situé à 30 mn à l'Est de Saint-Herblain :Amplitude horaire de 8h30 à 18h30* astreintes à définirPériode Offre à pourvoir des maintenant* Poste pérenneMissions Bloc opératoire* Services (soins continus et services de chirurgies)* Consultations* Le dépoy de sang est situé au sein des locauxIls disposent D'une U.S.C pour gérer nos patients nécessitant un suivi médical renforcé ainsi que pour les complications de la maternité* D'uneanesthésiste d'astreinte pour la chirurgie et l'USCRémunération à définirInscription à l'ordre des médecins en France obligatoireSi vous avez d' autres disponibilités, n'hésitez pas à nous les communiquer.Nous travaillons avec de nombreux établissements partenaires sur l' ensemble du territoire National .Nous sommes joignables au 05*56*00*60*96* n'hésitez pas à nous contacter, ou sur le mail suivant pole.medical@hello-medical.fDescription du profil Titulaire du DES d'Anesthésie* Inscription à l'Ordre National des médecins</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0179484",
+    "postedAt": "2026-12-31T01:26:10.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDE4MDE2OCA5",
+    "slug": "jobergroup-ophtalmologue-h-f-mde4mde2oca5",
+    "company": "eures",
+    "employer": "JoberGroup",
+    "title": "Ophtalmologue (H/F)",
+    "locations": [
+      "Gironde, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Description du poste :Emploi Ophtalmologue H/F - Langon 33Nous recrutons un ophtalmologue H/F afin d'intégrer une structure familiale située à Langon (Gironde), dans le cadre d'un contrat de collaborateur salarié .DescriptionEn tant qu' ophtalmologue , vous intégrerez une équipe multidisciplinaire pour assurer des consultations médicales et ophtalmologiques . Vous aurez la possibilité de développer une spécialité chirurgicale ou non chirurgicale. Une formation en chirurgie réfractive et cataracte peut être proposée. Dans un souci constant de respect déontologique, vous aurez l'assurance d'un flux de patients maîtrisé, ainsi qu'un total contrôle sur la cotation de vos actes .ADN de la structureStructure familiale et sociale fondée en 2015, le centre de Langon a ouvert en 2019. Ce cadre de travail convivial et professionnel est idéal pour les praticiens souhaitant allier efficacité et bien-être. Quelques éléments notables à propos du poste Équipe : ophtalmologues et orthoptistes sur place- Activité journalière : consultations variées avec une patientèle importante- Localisation : proximité des centres de Mérignac et Le Bouscat pour des collaborations possiblesRémunérationPour ce poste, vous bénéficierez d'une rémunération basée sur 30% du chiffre d'affaires brut, avec un minimum garanti de 8 000 € brut par mois pour un ETP, congés payés inclus.Avantages- Statut de collaborateur salarié- Possibilité de spécialisation chirurgicale- Formation en chirurgie réfractive et cataracte- Cadre de travail social et convivial- Flexibilité de localisation avec des opportunités à Mérignac et Le BouscatProfils recherchés : DES d'ophtalmologie obtenu en France ou au sein de l'Union européenne, inscrit(e) ou inscriptible au Conseil national de l'ordre des médecins en France.Candidats provenant de l'Union Européenne : Jober Group, vous accompagne gratuitement jusqu'au démarrage de votre activité. Un consultant vous aidera pour l'apprentissage de la langue, la mise en relation avec nos professeurs partenaires, le suivi pour l'Inscription à l'ordre des médecins.Contactez-nous au Référence de l'annonce : 9260Retrouvez plus de 4000 offres d'emploi santé sur notre site et application mobile Jober Group. Profitez d'un réseau de 1000 partenaires sur toute la France, d'une équipe d'experts du recrutement à votre écoute et d'un service totalement gratuit dont 99% de nos candidats sont satisfaits.Description du profil :Profils recherchés : DES d'ophtalmologie obtenu en France ou au sein de l'Union européenne, inscrit(e) ou inscriptible au Conseil national de l'ordre des médecins en France.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0180168",
+    "postedAt": "2026-12-31T01:27:49.000Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -1032,6 +1233,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0112911",
     "postedAt": "2026-12-28T13:53:38.000Z",
     "firstSeenAt": "2026-12-29T05:02:58.000Z",
+    "lastSeenAt": "2026-12-30T05:01:44.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -1069,7 +1272,7 @@
     "postedAt": "2026-12-28T13:54:21.000Z",
     "firstSeenAt": "2026-12-29T05:02:58.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -1231,7 +1434,7 @@
     "postedAt": "2026-12-28T17:07:30.000Z",
     "firstSeenAt": "2026-12-29T05:02:58.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -1249,6 +1452,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0115384",
     "postedAt": "2026-12-28T17:06:51.000Z",
     "firstSeenAt": "2026-12-29T05:02:58.000Z",
+    "lastSeenAt": "2026-12-30T05:01:44.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -3088,6 +3293,8 @@
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjJlMTkxZTgtY2UzZi1lMmE1LWUwNjMtNjg5M2IyMGEyYjM3IDQy?lang=en",
     "postedAt": "2026-12-18T03:14:39.928Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
+    "lastSeenAt": "2026-12-30T05:01:44.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -3254,6 +3461,22 @@
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjNiZWRhMjgtOGYxNi00OTIyLWUwNjMtNjg5M2IyMGE3Y2M3IDQy?lang=en",
     "postedAt": "2026-12-29T03:14:34.993Z",
     "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:NjNkMmY3ZmUtY2Y2OS0zNGZlLWUwNjMtNjg5M2IyMGFhNWUxIDQy",
+    "slug": "eures-arts-assistenten-njnkmmy3zmuty2y2os0zngzllwuwnjmtnjg5m2iymgfhnwuxidqy",
+    "company": "eures",
+    "title": "Arts-assistenten",
+    "locations": [
+      "Netherlands"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "",
+    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjNkMmY3ZmUtY2Y2OS0zNGZlLWUwNjMtNjg5M2IyMGFhNWUxIDQy?lang=en",
+    "postedAt": "2026-12-30T03:13:22.352Z",
+    "firstSeenAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -6497,8 +6720,8 @@
     "remote": false,
     "category": "medicine",
     "specialty": "internal-medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTc2MzI2MyA5?lang=en",
+    "descriptionHtml": "<p>Le Centre MCO Côte d'Opale est implanté à Saint-Martin-Boulogne depuis septembre 1981 et est certifié* par la Haute Autorité de Santé et par l'AFNOR (ISO 9001) pour répondre le mieux possible aux besoins et aux exigences de la population du boulonnais élargie à la Côte d'Opale. Il a également le label RSE (Responsabilité Sociétale des Entreprises) niveau confirmé .Pôle de cancerologie : Chimiothérapie , Radiothérapie Autorisation Cancer : Digestif, Urologie, Sein, Thyroïde, GynécologieLe poste : Dans le cadre du développement de ses activités, le Centre MCO Côte d'Opale, établissement privé situé à Saint-Martin-Boulogne (Pas-de-Calais), recherche un(e) Endocrinologue H/F en statut salarié ou libéral afin de renforcer son équipe médicale.Vos missionsVous assurerez la prise en charge des patients dans le domaine de l'endocrinologie et participerez au développement de l'activité de la spécialité au sein de l'établissement. À ce titre, vos principales missions seront :Diagnostiquer et assurer le suivi des pathologies endocriniennes.Prendre en charge les troubles métaboliques, notamment le diabète, l'obésité et les dyslipidémies.Mettre en oeuvre et assurer le suivi des thérapies ciblées lorsque celles-ci sont indiquées.Collaborer avec les équipes médicales et paramédicales dans le cadre d'une prise en charge pluridisciplinaire.Votre environnement de travailLe Centre MCO Côte d'Opale offre un environnement de travail dynamique, doté d'un plateau technique moderne et favorisant la collaboration entre les différentes spécialités médicales et chirurgicales, pour une prise en charge globale et coordonnée des patients.Profil recherché : Médecin Endocrinologue H/F polyvalent.Inscription au tableau de l'Ordre National des Médecins en France (ou éligibilité à l'inscription).Les atouts du posteExercice au choix en salariat ou en libéral.Activité diversifiée mêlant consultations spécialisées et suivi de patients.Travail en étroite collaboration avec une équipe pluridisciplinaire.Plateau technique moderne et environnement médical de qualité.Accompagnement personnalisé lors de votre intégration ou de votre installation selon votre projet professionnel.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9763263",
     "postedAt": "2026-12-14T09:21:41.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -6535,8 +6758,8 @@
     "remote": false,
     "category": "medicine",
     "specialty": "psychiatry",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTc3NTI4MyA5?lang=en",
+    "descriptionHtml": "<p>Description du poste :Clinique spécialisée dans le traitement des maladies psychiatriques située dans la ville de Marseille, recherche un Médecin Psychiatre H/F pour renforcer ses équipes.L'établissementLa Clinique dispose d'une capacité d'accueil de 112 lits dans le traitement psychiatrique et psychothérapique des troubles psychiques de l'adulte.Équipe en placeAfin d'offrir des soins de qualité, le fonctionnement de l'unité de soins s'articule autour de professionnels de santé spécialement formés pour assurer la prise en charge des patients, par une équipe médicale composée par 7 médecins psychiatres libéraux, 1 médecin généraliste, 1 médecin cardiologue et 1 pharmacien* une équipe paramédicale : psychologues, infirmiers, aides-soignants, diététicien, assistante sociale, art-thérapeutes, ergothérapeutes, éducateurs spécialisés, éducateurs sportif, kinésithérapeutes ect .Contexte du recrutementSpécialité recherchée : Médecin Psychiatre H/FType contrat : CDI en salariat (temps plein ou partiel) ou libéral ou mixteTemps de travail : Temps complet (possibilité d'avoir un temps partiel au 80%)Organisation des gardes/astreintes : astreintes réparties sur l'équipe médicaleMissions principales vous participez au projet de soins en lien avec l'encadrement infirmier* vous assurez les soins psychiatriques (évaluation clinique, prise en charge, suivi vous êtes le garant d'une prise en charge adaptée pour chaque patient dans le cadre juridique d'hospitalisation spécifique à chaque situation, de la définition du projet de soins individuels, contact avec les familles, coordination des parcours et des soins, etc vous participez aux démarches qualité et gestion des risques et au développement des bonnes pratiques professionnellesRémunération : selon le profil et expériencesDescription du profil :Titulaire du Diplôme d'Etat Docteur en médecine dans la discipline de psychiatrie, vous possédez une expérience significative sur un poste similaire.Vous disposez d'un sens des responsabilités et de l'organisation.Inscription au tableau de l'Ordre des Médecins et au Répertoire Partagé des Professionnels de Santé (RPPS) obligatoire.Conditions : Pour postuler à cette offre vous devez être titulaire d'un diplôme de médecine.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9775283",
     "postedAt": "2026-12-15T01:27:34.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -6557,7 +6780,7 @@
     "postedAt": "2026-12-15T01:31:53.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -6572,8 +6795,8 @@
     "remote": false,
     "category": "medicine",
     "specialty": "cardiology",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTc4MTI3NiA5?lang=en",
+    "descriptionHtml": "<p>RESPONSABILITÉS : Connect Médicale recherche, pour son partenaire spécialisé en cardiologie et pneumologie, un médecin cardiologue pour un remplacement de congé maternité.Le poste - CDD à mi-temps : 2 jours par semaine - De mi-janvier à août - Idéal pour compléter une activité libérale ou hospitalièreVos missions - Assurer le suivi médical des patients en réadaptation cardiaque - Adapter les projets thérapeutiques et participer aux réunions pluridisciplinaires - Garantir la continuité et la qualité de la prise en chargeConditions - Rémunération : selon profil et rémunération - Lieu : Vence, Côte d'AzurPROFIL RECHERCHÉ :  - Docteur en médecine, spécialisé en cardiologie - Inscrit au Conseil de l'Ordre des médecins - Adaptabilité et goût du travail en équipeVous souhaitez retrouver du rythme, du sens et un cadre serein ?Envoyez-nous votre CV !</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9781276",
     "postedAt": "2026-12-15T01:33:09.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -6608,8 +6831,8 @@
     "remote": false,
     "category": "medicine",
     "specialty": "emergency-medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTcwMTc4NSA5?lang=en",
+    "descriptionHtml": "<p>Notre client est un établissement médical situé à LE CHESNAY, offrant une gamme complète de services de santé de qualité aux patients.Comment venir sur votre lieu de travail ?- En voiture, vous profitez d'un parking gratuit mis à disposition.- Accessible facilement avec les transports en commun à proximité du site.Pourquoi rejoindre cet établissement ?Découvrez l'opportunité d'évoluer au sein d'une organisation médicale à taille humaine, offrant des perspectives d'évolution passionnantes et un environnement propice à l'innovation pour le bien-être des patient(e)s.Vos missions principalesIntégré(e) à une équipe pluridisciplinaire dynamique (médecins urgentistes, aides-soignants, brancardiers), vous assurez la prise en charge globale des patients :- Accueil, évaluation clinique et tri des patients à l'arrivée (rôle d'IOA selon votre profil et votre expérience).- Réalisation des soins techniques d'urgence (prélèvements, pose de voies veineuses périphériques, sondages, pansements complexes, préparation à l'intubation).- Surveillance des constantes vitales et de l'évolution clinique, notamment en salle d'accueil des urgences vitales (SAUV) ou en unité d'hospitalisation de courte durée (UHCD).- Administration des thérapeutiques sur prescription médicale ou selon les protocoles du service.- Accompagnement et information des patients et de leurs proches.- Diplôme : Diplôme d'État d'Infirmier (DEI) obligatoire et inscription à l'Ordre National des Infirmiers.- Expérience : Une première expérience significative en service d'urgences, réanimation ou soins intensifs est fortement appréciée pour être rapidement autonome.- Savoir-être : Réactivité, sang-froid, capacité à prioriser les situations d'urgence, esprit d'équipe et sens de l'écoute.Processus de recrutementPostulez en un clic et notre consultant(e) vous contactera très vite afin de valider votre candidature. Bienvenue dans votre nouvelle aventure professionnelle.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9701785",
     "postedAt": "2026-12-11T10:14:37.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -6625,8 +6848,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTczMjg1NiA5?lang=en",
+    "descriptionHtml": "<p>TAGA MEDICAL recherche pour le compte de l'un de ses clients situé dans les Hauts-de-Seine (92), un(e) Infirmier(ère) Diplômé(e) d'État pour intervenir au sein du service d'Hépato-Gastro-Entérologie.Vous intégrerez une équipe spécialisée dans la prise en charge des patients présentant des pathologies digestives, hépatiques et gastro-entérologiques, au sein d'un environnement médical dynamique.VOS MISSIONS PRINCIPALES :Prise en charge des patients : assurer l'accueil, l'installation et la prise en charge globale des patients hospitalisés.Surveillance clinique : surveiller l'état général des patients et identifier toute évolution ou complication liée à leur pathologie.Administration des traitements : préparer et administrer les traitements prescrits et assurer la surveillance de leurs effets.Surveillance digestive : surveiller les douleurs abdominales, troubles digestifs, transit, vomissements et autres symptômes liés aux pathologies digestives.Surveillance hépatique : participer à la surveillance des patients présentant des pathologies hépatiques et repérer les signes d'aggravation.Prise en charge pré et post-examens : préparer et accompagner les patients avant et après les examens et actes endoscopiques.Gestion des dispositifs médicaux : assurer la surveillance des perfusions, sondes, drains et autres dispositifs nécessaires aux soins.Surveillance nutritionnelle : participer au suivi de l'alimentation et de l'état nutritionnel des patients selon leur pathologie et leur prise en charge. Éducation et accompagnement : informer et accompagner les patients dans la compréhension de leur traitement et de leur parcours de soins.Traçabilité et transmissions : assurer la tenue du dossier patient et transmettre les informations nécessaires à l'équipe.Travail en équipe pluridisciplinaire : collaborer avec les médecins gastro-entérologues, aides-soignants, diététiciens et autres professionnels de santé.Ce que TAGA vous offre :Missions régulières ou ponctuelles selon votre disponibilitéPrise en charge des frais de transportStructure équipée, bénéficiant d'un matériel moderneSuivi personnalisé par votre chargé(e) de recrutementProfil du candidat :Expérience en hépato-gastro-entérologie appréciéeDiplôme d'État d'Infirmier(ère) exigéExpérience en établissement hospitalier souhaitéeInscription à l'Ordre National des InfirmiersAFGSU niveau 2 souhaitée selon les exigences de l'établissementNuméro RPPS obligatoireRigueur, organisation et sens des prioritésBon relationnel et aptitude au travail en équipeSalaire :22 euros brut +10% de congés payés +10% de prime de précarité = euros brut + 3.38 prime de transport</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9732856",
     "postedAt": "2026-12-12T10:00:02.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -6679,8 +6902,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTE4MTM0OSA5?lang=en",
+    "descriptionHtml": "<p>Emploi ophtalmologue Rennes / La Solution MédicaleCentre Ophtalmologique à&amp;nbsp;&amp;nbsp;Rennes , recherche activement un Médecin Ophtalmologue Référent (F/H) pour rejoindre son équipe.Avantages du poste :- Équipe paramédicale et orthoptistes qualifiés à disposition- Rémunération attractive- Aucun frais d'intermédiation pour le praticien- Contrat en CDI ou CDD, à temps plein ou temps partiel- Horaires flexibles, adaptés à votre rythme- Implication dans le développement médical du centre et participation à l'ouverture de nouveaux établissementsAvantages du centre :- Équipe dynamique, compétente et dévouée- Secrétariat complet pour la gestion administrative- Plateau technique de dernière génération- Centre idéalement situé, proche des transports en commun et disposant d'un parkingCe poste est à pourvoir immédiatement.Contactez-nous directement pour de plus amples informations par téléphone ou mail.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9181349",
     "postedAt": "2026-11-25T11:07:37.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "eures"
@@ -6696,8 +6919,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTE4MTQ5NyA5?lang=en",
+    "descriptionHtml": "<p>Emploi ophtalmologue Libéral ou Salarié Cavaillon I La Solution MédicaleCentre médical polyvalent à Cavaillon , recherche un ophtalmologue Libéral ou Salarié (F/H).Statut :- Salarié ou Libéral (Secteur 2)Types contrats Avantages du poste :- Équipe paramédicale et d'orthoptistes à disposition- Assurance professionnelle, formations régulières...- Rémunération motivante- Aucun frais d'intermédiation pour le praticien- Si statut salarié en CDI de 2 à 5 jours- Horaires flexibles à convenance- Planning rempli garantiAvantages du centre :- Patientèle très nombreuse- Équipe dynamique, compétente et dévouée- Secrétaire pour toutes les tâches administratives- Environnement d'excellence avec matériel haute technologie- Emplacement à proximité des transports en commun et parkingCe poste est à pourvoir immédiatement.Contactez-nous directement pour de plus amples informations par téléphone ou mail.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9181497",
     "postedAt": "2026-11-25T11:07:45.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "eures"
@@ -6848,8 +7071,8 @@
     "remote": false,
     "category": "medicine",
     "level": "specialist",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTg0ODM5NiA5?lang=en",
+    "descriptionHtml": "<p>RESPONSABILITÉS : À l'interface entre biologie médicale et recherche clinique, contribuer au développement d'une oncopharmacologie de précision, fondée sur le suivi thérapeutique pharmacologique et l'intégration de nouveaux biomarqueurs, afin d'adapter les traitements aux caractéristiques individuelles du patient et de sa maladie.PROFIL RECHERCHÉ : Compétences requises - Rigueur et sens des responsabilités dans la validation biologique et l'interprétation des résultats.  - Capacité d'analyse et de synthèse pour intégrer données biologiques, cliniques et thérapeutiques.  - Esprit critique scientifique pour évaluer la pertinence des résultats et des protocoles.  - Aptitude au travail en équipe pluridisciplinaire et à la communication avec les cliniciens.  - Solides connaissances en pharmacologie clinique, pharmacocinétique et suivi thérapeutique pharmacologique. - Connaissance des méthodes analytiques LCMS/MS et des exigences de la démarche qualité en biologie médicale (ISO 15189 et ICH M10). - Autonomie, curiosité intellectuelle et esprit d'initiative. - Connaissances en méthodologie de la recherche clinique, biostatistiques et analyse de données, ou volonté de les acquérir.Diplômes et qualifications requises - Diplôme d'État de docteur en médecine ou en pharmacie. - Diplôme d'études spécialisées (DES) de biologie médicale ou qualification équivalente reconnue en France. - Autorisation d'exercer la profession de biologiste médical en France, permettant d'assurer la validation biologique en autonomie. - Être inscrit au tableau de l'Ordre compétent (Ordre des médecins ou Ordre des pharmaciens) avec la qualification de biologiste médical. - Formation complémentaire en pharmacologie, pharmacocinétique ou recherche clinique appréciée.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9848396",
     "postedAt": "2026-12-17T01:31:38.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -6889,7 +7112,7 @@
     "postedAt": "2026-12-17T17:08:04.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -7435,7 +7658,7 @@
     "postedAt": "2026-12-20T01:27:27.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -7484,8 +7707,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTk1NjU0OCA5?lang=en",
+    "descriptionHtml": "<p>Description du poste :Nous recrutons pour l'un de nos partenaires un médecin coordonnateur régional H/F pour le secteur de l'Occitanie sur l'activité SMR, en CDI temps plein .Vos missions Déployer la stratégie médicale du groupe sur les établissements SMR de la région et garantit la cohérence du projet médical* Harmoniser les pratiques médicales et structure les parcours patients* Veiller à la qualité et à la sécurité des soins dans le respect des référentiels de la Haute Autorité de Santé* Animer la communauté médicale régionale et accompagne les CME et équipes pluridisciplinaires* Participer au recrutement et à l'intégration des médecins* Intervenir sur les situations médicales complexes ou sensibles* Contribuer au pilotage de la performance et à l'optimisation de l'activité SMR* Développer les filières et partenariats territoriaux* Représenter le groupe auprès des tutelles, notamment l'Agence Régionale de SantéDescription du profil Doctorat en médecine* Spécialisation en gériatrie et/ou diplôme de coordination* Inscrit à l'ordre des médecins + RPPS* Sens du leadership</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9956548",
     "postedAt": "2026-12-21T01:23:46.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -7581,7 +7804,7 @@
     "postedAt": "2026-12-22T01:24:39.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -7595,8 +7818,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTk3Mjc5MiA5?lang=en",
+    "descriptionHtml": "<p>Description du poste :Offre d'emploi : Médecin Coordonnateur H/F à 0,5 ETPÉtablissement :EHPAD disposant d'une capacité d'accueil de 85 lits, dont 15 au sein d'une unité protégée Alzheimer et 14 places en Pôle d'Activités et de Soins Adaptés (PASA).L'établissement offre un environnement sécurisé, convivial et verdoyant, avec une équipe pluridisciplinaire engagée, garantissant un accompagnement personnalisé et adapté aux besoins de chaque résident.Poste et missions :Dans le cadre du renforcement de ses équipes, l'établissement recherche un Médecin Coordonnateur H/F en CDI à temps partiel (0,5 ETP)Missions principales Élaborer et mettre en œuvre le projet de soins en cohérence avec le projet d'établissement.* Garantir la qualité, la continuité et la coordination des soins en collaboration avec les équipes soignantes et les professionnels de santé extérieurs.* Assurer une prise en charge médicale adaptée à chaque résident (évaluation des besoins, avis sur les admissions, élaboration et suivi des projets de soins individualisés Participer aux démarches qualité, à la gestion des risques et à l'amélioration continue des pratiques professionnelles.* Accompagner les équipes soignantes et favoriser la coordination entre les différents intervenants.* Développer les partenariats avec les acteurs sanitaires et médico-sociaux du territoire.Conditions du poste Type de contrat : CDI à temps partiel (0,6 ETP)* Statut : Salarié* Rémunération : Attractive, selon profil et expérience* Organisation : Souple, avec un environnement de travail collaboratif* Avantages : Équipe stable et investie, accompagnement à la prise de posteDescription du profil :Titulaire du Diplôme d'Etat de docteur en Médecine et titulaire du diplôme, certificat ou qualification requis par la réglementation en vigueur suivant la spécialité exercée.Formation complémentaire appréciée (DESC de gériatrie, DU de médecin coordonnateur en EHPAD ou à défaut attestation de formation)Inscription au tableau de l'Ordre des Médecins et au Répertoire Partagé des Professionnels de Santé (RPPS) obligatoire.Conditions: Pour postuler à cette offre vous devez être titulaire d'un diplôme de médecine.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9972792",
     "postedAt": "2026-12-22T01:26:44.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -7720,8 +7943,8 @@
     "remote": false,
     "category": "medicine",
     "specialty": "gynaecology",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTkwNjQwNyA5?lang=en",
+    "descriptionHtml": "<p>Rattaché à la Direction de l'établissement, votre quotidien est d'accompagner et de contrôler la grossesse des patientes de l'établissement. Pour cela, vous menez des actions de prévention contre les maladies sexuellement transmissibles et les grossesses non désirées, tout en prescrivant des moyens de contraception.Vous dépistez les MST et proposer des traitements. Vous assurez un suivi régulier pour prévenir les cancers féminins, notamment ceux du sein, de l'ovaire et de l'utérus.Vous apportez des solutions en cas de problème d'infertilité en proposant des méthodes de procréation assistée. Mais aussi dans le cadre d'une grossesse non désirée.Vous supervisez également les accouchements et intervenez s'il y a des complications (utilisation des forceps, pratique d'une césarienne...).Enfin, vous traitez les suites de couches.&amp;nbsp;&amp;nbsp; Nous recherchons un profil disposant d'un DES de gynécologie-obstétrique. Vous devez être inscrit à l'ordre des médecins Français. Vous êtes rigoureux, rassurant et réactif. Votre sens de l'écoute, de la diplomatie et votre empathie sont reconnues par votre entourage professionnel. Vous appréciez également le travail en équipe.Si vous souhaitez rejoindre un bel établissement avec une bonne qualité de vie au travail et participer à différents projets, ce poste est fait pour vous !</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9906407",
     "postedAt": "2026-12-18T12:33:24.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -7737,8 +7960,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTkwODkzNCA5?lang=en",
+    "descriptionHtml": "<p>L'Association Groupe SOS Seniors recrute pour son EHPAD Le Hêtre Pourpre de HOMBOURG-HAUT (57), un MEDECIN COORDONNATEUR HF en temps partiel à 0.5 etp.&amp;nbsp;&amp;nbsp;L'EHPAD a une capacité de 64 hébergements permanents.L'ambiance y est chaleureuse et familiale, car nous personnalisons les accompagnements des résidents dans une philosophie domiciliaire.Votre futur posteVous exercez un rôle central dans le pilotage médical et la qualité des accompagnements.Sous la responsabilité du Directeur d'établissement et membre du comité de direction, vous travaillez en étroite collaboration avec l'Encadrant.e d'Unité de Soins, les équipes soignantes et les partenaires médicaux du territoire.Votre mission consiste à garantir la cohérence et la qualité du projet de soins, tout en contribuant activement à la dynamique institutionnelle et à l'accompagnement des équipes.Vous participez pleinement aux réflexions stratégiques de l'établissement et contribuez à inscrire la résidence dans les filières gériatriques et les réseaux de santé du territoire.Vos missionsVous élaborez, coordonnez et faites vivre le projet général de soins en lien avec les équipes soignantes et les professionnels intervenant auprès des résidents.Vous veillez à la qualité, à la sécurité et à la continuité des accompagnements, dans le respect des bonnes pratiques gériatriques et des besoins spécifiques des résidents.Vous participez à l'évaluation des admissions et à l'analyse des situations médicales complexes, en lien avec l'Encadrant.e d'Unité de Soins et le psychologue.Vous contribuez à la coordination des professionnels libéraux intervenant au sein de l'établissement et développez les coopérations avec les établissements sanitaires et médico-sociaux du territoire.Vous accompagnez la montée en compétences des équipes à travers des actions de sensibilisation, de formation et d'appui médical.Vous participez enfin aux évaluations GIR et PATHOS ainsi qu'aux démarches qualité et aux projets d'amélioration continue de l'établissement.&amp;nbsp;&amp;nbsp; Votre profil Docteur en médecine, vous êtes titulaire d'une capacité en gériatrie, d'un DU de Médecin Coordonnateur ou d'une qualification équivalente vous permettant d'exercer les fonctions de médecin coordonnateur en EHPAD.Vous appréciez le travail en équipe et souhaitez exercer dans une logique de coopération étroite avec la direction, l'encadrement soignant et les équipes de terrain.Reconnu(e) pour vos qualités relationnelles, votre capacité d'écoute et votre pédagogie, vous savez accompagner les équipes dans des environnements parfois complexes tout en conservant une approche pragmatique et constructive.Votre intérêt pour les problématiques liées au vieillissement, à l'éthique du soin et à la qualité des accompagnements constitue un atout essentiel pour réussir dans ce poste.Inscription au Conseil National de l'Ordre des Médecins obligatoire.Pourquoi nous rejoindre ?Parce qu'aujourd'hui, un médecin coordonnateur choisit aussi un environnement de travail, une qualité de coopération et une organisation qui lui permettent d'exercer pleinement son rôle.Rejoindre le Groupe SOS Seniors, c'est bénéficier :D'une place reconnue au sein du comité de direction,D'un travail étroit avec les équipes soignantes et la direction,D'une autonomie réelle dans l'exercice de vos missions,D'un groupe structuré et engagé dans les enjeux du vieillissement,De projets médicaux et organisationnels à construire,D'un accompagnement à la prise de poste et dans la durée.Nous sommes particulièrement attentifs à favoriser une coopération de qualité entre les équipes médicales, soignantes et de direction afin de garantir un accompagnement cohérent, humain et durable des résidents.Au sein du Groupe SOS Seniors, nous valorisons la place des personnes âgées et préservons leur autonomie grâce à des services adaptés à leurs besoins et à leurs envies.Le rapprochement avec ARPAVIE renforce cette ambition : un réseau élargi, c'est plus de liens, de compétences et d'énergie pour porter nos projets associatifs et garantir à chacun.e un accompagnement digne, humain et accessible.Alors, si vous souhaitez donner une signification profonde à votre travail et être impliqué(e) dans un projet qui transforme positivement la vie des seniors, ne ratez pas cette opportunité.Adressez-nous votre candidature et rencontrons-nous !</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9908934",
     "postedAt": "2026-12-18T12:36:47.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -7754,8 +7977,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTkwOTAwOCA5?lang=en",
+    "descriptionHtml": "<p>GASTRO-ENTÉROLOGUES (H/F) - INSTALLATION LIBÉRALELa Rochelle (17) / Dax (40) / Bayonne (64) / Biarritz (64)Dans le cadre du développement de son activité médicale, un groupe privé de santé de premier plan recherche des médecins gastro-entérologues souhaitant s'installer en exercice libéral au sein de ses établissements situés en Nouvelle-Aquitaine.Plusieurs opportunités d'installation sont à saisir sur différents secteurs géographiques.Les opportunitésDes possibilités d'installation sont proposées sur les secteurs suivants :- La Rochelle (Charente-Maritime)- Dax (Landes)- Bayonne (Pyrénées-Atlantiques)- Biarritz (Pyrénées-Atlantiques)Vous intégrerez un environnement médical structuré, au sein d'établissements disposant de plateaux techniques adaptés à la prise en charge des pathologies digestives.Les avantages- Plusieurs secteurs d'installation possibles.- Intégration au sein d'établissements privés reconnus.- Environnement médical pluridisciplinaire.- Accompagnement dans votre projet d'installation.- Opportunité de développer votre activité libérale.Intéressé(e) par un projet d'installation ?Contactez Santé Staffing pour échanger en toute confidentialité sur ces opportunités.Santé Staffing - Spécialiste du recrutement des professionnels de santé.&amp;nbsp;&amp;nbsp; - Médecin gastro-entérologue titulaire du DES de gastro-entérologie et hépatologie.- Inscription à l'Ordre des médecins obligatoire.- Projet d'installation en exercice libéral.- Sens du travail en équipe et volonté de développer une activité médicale pérenne.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9909008",
     "postedAt": "2026-12-18T12:36:50.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -7826,8 +8049,8 @@
     "remote": false,
     "category": "medicine",
     "specialty": "cardiology",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTkxNzM3MCA5?lang=en",
+    "descriptionHtml": "<p>Description du poste :Offre Cardiologue SMR en libéral (F/H) Venez rejoindre une équipe dynamique et bienveillante !Qui sommes-nous ?Bienvenue à l'Hôpital Privé Nancy-Lorraine !Notre établissement regroupe plus de 900 professionnels de santé et offre près de 500 lits et places. Nous assurons la prise en charge de plusieurs activités chirurgicales et médicales : services de médecine polyvalente, de réanimation, de chimiothérapie ambulatoire, d'un pôle cancérologie, d'un parcours de soins spécifique en pathologie cardio-vasculaires, d'un SMR Cardiologique, d'un centre de dialyse et d'un service premiers soins 'MEDICA'.Découvrez les spécificités de notre établissement sur notre site : &lt;a href=\"https://www.elsan.care/fr/hopital-prive-nancy-lorraine\" target=\"_blank\" rel=\"nofollow\"&gt;https://www.elsan.care/fr/hopital-prive-nancy-lorraine&lt;/a&gt;Notre santé autrementNos valeurs fondamentales façonnent chaque aspect de notre travail, plaçant l'humanité, l'innovation et la collaboration au cœur de tout ce que nous faisons L'attention à l'autre : nous valorisons l'acte de soin comme une relation à l'autre Le lien social : nous offrons, à tous et partout, des soins de qualité innovants et humains L'esprit d'équipe : nous encourageons et entretenons la coopération des collaborateurs.Un poste pour quel service ?Vous intégrez l'équipe dynamique de notre SMR, constituée, d'un IDE coordinateur, une ASD, un éducateur sportif, un kiné, un sophrologue et une secrétaire.Et vos missions ?Rattaché(e) à la Direction, vous assurez le suivi des patients dans leur parcours de rééducation cardiaque.À ce titre, vous serez notamment chargé(e) de Réaliser les consultations avec les patients- Compléter les dossiers patients- Rédiger les comptes-rendusVotre profil Docteur en cardiologie* Expérience en SMR serait un plus* Rigueur, sens de l'analyse et de l'organisation* Capacité à travailler en équipe et à interagir avec des interlocuteurs variésEt si on parlait des petits plus du poste Poste à temps plein, en libéral- Un très bon accueil au sein d'une équipe- Une équipe de Direction à votre service pour vous permettre d'exercer vos missions en toute quiétude- Parking gratuitDescription du profil DES de cardiologie médicale* Un DU de réadaptation cardio-vasculaire serait un plus* Inscription au tableau de l'Ordre des Médecins Français</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9917370",
     "postedAt": "2026-12-19T01:31:32.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -8223,8 +8446,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTMwMTM1MSA5?lang=en",
+    "descriptionHtml": "<p>Offre d'emploi - Médecin Coordonnateur H/F - Orléans (45)Établissement :Situé à proximité du centre-ville d'Orléans, cet EHPAD dispose d'une capacité d'accueil de 84 lits, dont 28 lits dans une unité protégée dédiée à la prise en charge des personnes désorientées et atteintes de la maladie d'Alzheimer ou de pathologies apparentées. L'établissement offre un accompagnement médicalisé de qualité, dans un cadre adapté aux besoins spécifiques des résidents.Poste et Missions :Dans le cadre du renforcement des équipes médicales, l'établissement recrute un Médecin Coordonnateur H/F.Missions principales :Élaboration et mise en œuvre du projet de soins : Définir et déployer le projet de soins en cohérence avec le projet global de l'établissement.Coordination des soins : Garantir la continuité et la coordination des soins en collaboration avec les équipes soignantes et les professionnels de santé externes (médecins libéraux, kinésithérapeutes, etc.).Prise en charge individualisée : Assurer une prise en charge médicale adaptée à chaque résident, notamment en évaluant les besoins, en émettant des avis sur les admissions, et en définissant les projets de soins personnalisés.Participation aux démarches qualité et gestion des risques : Contribuer aux démarches qualité, à la gestion des risques et à l'amélioration des pratiques professionnelles au sein de l'établissement.Représentation de l'établissement : Assurer la représentation de l'établissement auprès des réseaux gériatriques et participer à son intégration dans les filières sanitaires et médico-sociales.Conditions du poste :Type de contrat : CDI à temps partiel.Localisation : Loiret (45), à proximité d'Orléans.Prise de poste : Dès que possible.Rémunération : Selon le profil et l'expérience du candidat.Pourquoi rejoindre cet établissement ?Rejoindre cet EHPAD, c'est participer activement à la mise en œuvre d'un projet de soins de qualité, au sein d'une équipe pluridisciplinaire dynamique. Ce poste vous permettra de travailler dans un environnement professionnel où le bien-être des résidents et la qualité des soins sont au cœur des préoccupations.Postulez dès maintenant pour contribuer à un projet de soins structuré et enrichissant, au sein d'une structure en pleine évolution.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9301351",
     "postedAt": "2026-11-28T06:05:20.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "eures"
@@ -8262,7 +8485,7 @@
     "postedAt": "2026-11-29T01:25:14.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "lastSeenAt": "2026-12-29T05:02:58.000Z",
-    "missedRuns": 1,
+    "closedAt": "2026-12-31T05:01:57.000Z",
     "source": "eures"
   },
   {
@@ -8658,8 +8881,8 @@
     "remote": false,
     "category": "medicine",
     "specialty": "psychiatry",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTY3NDM1NSA5?lang=en",
+    "descriptionHtml": "<p>Poste à pourvoir en CDI à temps plein ou à temps partiel sur les antennes extrahospitalières de la Fondation (22). Le Centre Hospitalier Spécialisé de Bégard, dans les Côtes d'Armor, recherche un psychiatre (H/F) pour ses antennes extra hospitalières de Guingamp, Lannion ou Paimpol   Les services :  CMP : Les Centres Médico-Psychologiques sont des pivots où s'organisent toutes les actions extrahospitalières (accueil, évaluation, orientation, action de prévention, de diagnostics, de soins ambulatoires, d'interventions à domicile) en articulation avec ou pas une hospitalisation. CATTG : Le Centre d'Activités Thérapeutiques et de Temps de Groupe permet de favoriser et de maintenir une existence autonome pour les personnes soignées, par des actions de soutien et des thérapies de groupe. L'accueil et l'organisation d'activités adaptées ont pour but d'éviter l'isolement et la perte des capacités relationnelles, affectives, ou cognitives. Les CATTG fonctionnent en complémentarité des Centres Médico-Psychologiques. HDJ : Les Hôpitaux de Jour de Lannion, Guingamp, Paimpol accueillent des personnes souffrant de troubles psychiatriques (psychose chronique, dépression.). L'objectif est d'assurer des soins polyvalents, individualisés, adaptés et intensifs prodigués, en journée, le cas échéant, à temps partiel. AMP : L'Antenne Médico-Psychologique (AMP) est un \"pivot\" de la Psychiatrie dans le Centre Hospitalier Général (C.H.G.) intervenant 24H/24H (Centres Hospitaliers de Lannion et Guingamp). Toute intervention de l'infirmier à l'AMP se fait à la demande du médecin urgentiste. C'est une interface jouant un rôle de transition et de médiateur permettant dans un cadre institutionnel, la prise en soins de l'usager.   Vous prendrez en soin un éventail de pathologies en psychiatrie générale : troubles de l'humeur et de la personnalité, psychoses, addictions, préventions du suicide.... Dans le cadre du travail pluridisciplinaire, en présence d'une équipe de paramédicaux, vous contribuerez à l'élaboration, à la mise en œuvre et à la coordination du projet de soins. Vous travaillerez en réseau et vous serez accompagné par de nombreux professionnels : cadre de santé, infirmiers, psychologues, assistants sociaux, secrétaires médicales Vous participerez également à la dynamique institutionnelle et aux relations avec des partenaires extérieurs et effectuerez des gardes de psychiatrie générale au CHS.   Une maison est disponible durant les 6 premiers mois pour vous accompagner dans votre installation sur le territoire   Pourquoi nous rejoindre ?- Pour un fonctionnement aux valeurs fortes : «Résolument proche, humain et innovant». - Pour la qualité de vie au travail associée à une rémunération attractive (CCN51 ou détachement praticien hospitalier): équilibre vie professionnelle / personnelle: 6 semaines de congés + 11 jours fériés. - Pour l'accès à la formation continue (financement DU ou capacité d'addictologie) et aux congrès. - Pour l'accès aux œuvres sociales de la Fondation et du CSE (chèques vacances, billetterie cinéma et évènementiel, subventions cultures et sport etc.). - Restaurant d'entreprise. - Pour la Mutuelle et la Prévoyance.Vous êtes un Médecin spécialisé en psychiatrie Vous savez travailler en équipe, coordonner vos activités avec celles de vos collègues et identifier les besoins en informations des autres personnes concernées.   Vous souhaitez postuler ou avez encore des questions suite à la lecture de cette annonce ?  Adressez-nous un mail à l'adresse suivante :&amp;nbsp;&amp;nbsp;ou au 06 ** ** ** ** Nous pourrons ainsi vous mettre en relation avec Madame LECOUSTRE, Directrice Générale de la Fondation Bon Sauveur.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9674355",
     "postedAt": "2026-12-10T17:07:00.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -8675,8 +8898,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTY4MDczOCA5?lang=en",
+    "descriptionHtml": "<p>Description du poste :Missions :Élaborer, coordonner et évaluer le projet général de soins de l'établissement.Veiller à la qualité, à la continuité et à la sécurité des soins dispensés aux résidents.Donner un avis sur les admissions et participer à l'évaluation des besoins des résidents.Coordonner les interventions des professionnels de santé salariés et libéraux.Participer aux démarches qualité et à la mise en œuvre des bonnes pratiques gériatriques.Assurer une activité de médecine prescriptrice auprès des résidents selon la quotité définie.Développer les liens avec les partenaires sanitaires et médico-sociaux du territoire.Description du profil :Diplôme d'État de docteur en médecine complété idéalement par un Diplôme d'Études Spécialisées (DES) de gériatrie, un DESC de gériatrie, une capacité de gérontologie, un diplôme universitaire de médecin coordonnateur ou une attestation de formation continue. À défaut, le praticien devra s'engager à satisfaire à l'obligation de formation requise dans les trois ans suivant sa prise de fonction.Ce poste vous intéresse ?Alors, n'hésitez pas à nous contacter par mail ou par téléphone au***!</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9680738",
     "postedAt": "2026-12-11T01:30:23.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -8693,8 +8916,8 @@
     "remote": false,
     "category": "medicine",
     "specialty": "emergency-medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/OTY4NTgwOSA5?lang=en",
+    "descriptionHtml": "<p>Période : Les : 02, 05, 11, 16, 30/01/2027Les : 01, 07, 19, 27, 28/02/2027Les : 06, 13, 19, 27, 28/03/2027Les : 03, 23, 25/04/2027Intervention en garde de 24h00Service : SAU30 à 35 Passages par jourLe Médecin est seul avec une équipe paramédicale composée d'IDE et d'ASConnaissance logiciel Hôpital Manager appréciéeRémunération proposée par l'établissement :Frais de déplacement et logement pris en charge1'500€ nets / garde de 24h00</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9685809",
     "postedAt": "2026-12-11T06:04:40.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
