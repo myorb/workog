@@ -310,7 +310,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -1551,7 +1551,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -2288,7 +2288,7 @@
     "postedAt": "2026-07-17T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -2421,7 +2421,7 @@
     "postedAt": "2026-04-20T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -2698,7 +2698,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -3276,7 +3276,7 @@
     "postedAt": "2026-08-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -3478,30 +3478,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Power-and-Performance-Engineer_JR2019066",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2019079",
-    "slug": "nvidia-l11-system-product-development-engineer-jr2019079",
-    "company": "nvidia",
-    "title": "L11 System Product Development Engineer",
-    "locations": [
-      "US, CA, Santa Clara"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "salary": {
-      "currency": "USD",
-      "min": 168000,
-      "max": 258750,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>NVIDIA’s NPI Operations Team is looking for a highly motivated System Product Development Engineer to lead the development and productization of DGX and MGX products through mass production ramp. This role focuses on DGX systems and L11 rack-scale AI supercomputer reference platforms—some of the most advanced computing systems in the world for Artificial Intelligence. These products form the foundation for training and deploying industry-leading LLMs and represent NVIDIA’s fastest-growing business segment and largest market opportunity.</p><p><b>What you'll be doing:</b></p><ul><li><p>Drive development and productization of NVIDIA’s DGX and MGX datacenter products and L11 systems.</p></li><li><p>Lead debug efforts for L11 rack-level integration, creating and applying tools/scripts for failure identification and root cause analysis.</p></li><li><p>Provide clear, actionable guidance to factories to resolve issues quickly and implement corrective actions that improve manufacturing quality and efficiency.</p></li><li><p>Develop and document robust, stable recipes—including diagnostics, firmware, and software—for mass production ramp.</p></li><li><p>Review and provide feedback on test plans and factory acceptance criteria, focusing on yield, quality, and efficiency.</p></li><li><p>Collaborate with development, validation, and manufacturing test engineering teams to understand diagnostic and firmware release plans and their impact on system stability and quality.</p></li><li><p>Influence test engineering and diagnostic teams to enhance test methodology, telemetry, and debug capabilities for precise FRU identification and isolation of firmware/test issues and to improve test coverage with the goal of preventing downstream escapes.</p></li><li><p>Partner with product development teams to ensure designs are optimized for manufacturing.</p></li><li><p>Present NPI status updates and critical issues to executive management.</p></li></ul><p><b>What we need to see:</b></p><ul><li><p>Expertise in server platform architecture, CPU/GPU baseboards, and high-speed interfaces with proven system-level debug skills and exceptional diagnostic instincts.</p></li><li><p>Strong knowledge of BMC, firmware architecture, and manufacturing diagnostics.</p></li><li><p>Familiarity with L11 integration processes.</p></li><li><p>Excellent communication skills to articulate problems and deliver clear recommendations.</p></li><li><p>Strong analytical skills to synthesize complex information and provide actionable guidance.</p></li><li><p>Leadership skills to manage factory operations and drive issue resolution.</p></li><li><p>Collaborative mindset to work seamlessly with cross-functional teams and external partners.</p></li><li><p>Results-driven approach to achieving optimal outcomes across all aspects of NPI operations.</p></li><li><p>8+ years in system engineering, debug, or equivalent relevant experience</p></li><li><p>BS or higher in Electrical Engineering, Computer Engineering or equivalent experience</p></li></ul><p>With competitive salaries and a generous benefits package, we are widely considered to be one of the technology world’s most desirable employers; we have some of the most forward-thinking and hardworking people in the world working for us and, due to unparalleled growth, best-in-class teams are rapidly growing. If you’re creative and autonomous with a real passion for your work, we want to hear from you!​</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 168,000 USD – 258,750 USD.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until November 3, 2026.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/L11-System-Product-Development-Engineer_JR2019079",
-    "postedAt": "2026-10-30T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-15T05:04:05.133Z",
-    "closedAt": "2026-12-17T05:02:24.007Z",
     "source": "workday"
   },
   {
@@ -4227,8 +4203,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-DFT-Engineer_JR2020790",
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "closedAt": "2026-12-18T05:03:14.892Z",
     "source": "workday"
   },
   {
@@ -5063,7 +5037,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -5610,6 +5584,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Manager--Solutions-Architecture---Data-Processing_JR2022811-1",
     "postedAt": "2026-08-24T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-31T05:01:57.000Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -6469,6 +6445,28 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2023908",
+    "slug": "nvidia-senior-software-development-engineer-in-test-datacenter-server-os-jr2023908",
+    "company": "nvidia",
+    "title": "Senior Software Development Engineer in Test - Datacenter Server OS",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": false,
+    "category": "data",
+    "salary": {
+      "currency": "USD",
+      "min": 138750,
+      "max": 266500,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>NVIDIA is the world leader in GPU Computing. We are passionate about markets include gaming, automotive, vision, HPC, datacenters and networking in addition to our traditional OEM business. NVIDIA is also well positioned as the ‘AI Computing Company’, and NVIDIA GPUs are the brains powering Deep Learning software frameworks, analytics, data centers, and driving autonomous vehicles. We have some of the most experienced and dedicated people in the world working for us. If you are dedicated, forward-thinking, and hard-working technical people across countries sounds exciting, this job is for you. NVIDIA is looking for an outstanding individual who thrives in a diverse work environment, has outstanding interpersonal skills and possesses a strong sense of engagement and continuous process improvement. This candidate must have enterprise server integration, strong Linux experience, reliability testing with various telemetries, scale out cluster, test plan development, track record in developing AI tools and NLP, DevOps, CI/CD experience to join our platform SWQA team.</p><br /><p>This role requires 5 days at our Santa Clara HQ office. </p><br /><p><b>What you’ll be doing:</b></p><ul><li>Responsible for the development and execution of NVIDIA HGX/DGX/MGX platform test plan on servers, OS, FW and CUDA SW stack from design doc.</li><li>Installing and testing various systems OS, server firmware and SW stack.</li><li>Drive support for root cause analysis on reliability and validation test failures to identify root cause(s) and achieve mitigation.</li><li>Build, develop/debug server and OS level automation front-end and back-end framework and tests</li><li>Review partner and supplier test results and prescribe additional reliability testing on components, servers, and packaging as needed.</li><li>Work in an agile software development team with very high production quality standards.</li><li>Manage bug lifecycle and collaborate with inter-groups to drive for solutions.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>Bachelor’s Degree (or equivalent experience) in a STEM (Science, Technology, Engineering, Math or Physics) field</li><li>5+ years proven experience; or master’s degree.</li><li>Proven years of OS and server level automation, CI/CD process and DevOps experience using Python, SHELL, Ansible, Jenkins, C/C++, Java, JavaScript</li><li>Strong server and Linux(Ubuntu, RedHat, CentOS, SuSE, Fedora and etc…) troubleshooting and debugging experience in a bare-metal and KVM/VMWare/Hyper-V environment.</li><li>Good knowledge and hands-on experience in model testing, AI tools/frameworks (TensorFlow, Pytorch, Cursor and etc…), NLP and LLM benchmarking</li><li>Experience in using AI development tools for test plans creation, test cases development and test cases automation</li><li>Strong experience in FW, BMC/OpenBMC, Network protocol, internal/external enterprise storage devices, PCIe buses and devices, IO sub-devices, CPU and memory, ACPI, UEFI spec, Redfish - huge plus</li><li>Proven years of experience in GitHub/Gitlab/Gerrit, PXE, SLURM, Stack/Kubernetes/Docker) – huge plus</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>AI related tools, LLM and NLP.</li><li>Experience working with NVIDIA GPU hardware is a strong plus.</li><li>Good to have solid understanding of virtualization in Linux (KVM, Docker orchestrated with Kubernetes)</li><li>Background in parallel programming ideally CUDA/OpenCL is a plus</li></ul>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />138,750 USD – 266,500 USD for Level 3; and 172,500 USD – 338,000 USD for Level 4.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until January 4, 2027.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Development-Engineer-in-Test---Datacenter-Server-OS_JR2023908",
+    "postedAt": "2026-12-31T00:00:00.000Z",
+    "firstSeenAt": "2027-01-01T05:01:39.000Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2023962",
     "slug": "nvidia-senior-infrastructure-automation-engineer-compute-platform-eda-infrastructure-jr2023962",
     "company": "nvidia",
@@ -6690,7 +6688,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -6739,24 +6737,6 @@
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
     "lastSeenAt": "2026-12-24T05:03:19.673Z",
     "closedAt": "2026-12-26T05:03:08.593Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2024259",
-    "slug": "nvidia-senior-network-engineer-deployments-jr2024259",
-    "company": "nvidia",
-    "title": "Senior Network Engineer - Deployments",
-    "locations": [
-      "Israel, Yokneam"
-    ],
-    "remote": false,
-    "category": "engineering",
-    "descriptionHtml": "<p>NVIDIA’s Network Deployment team is looking for a <b>Senior Network Engineer</b> to join our dynamic, results-driven organization. In this role, you will take ownership of complex network deployment projects while also providing technical expertise for escalated operational challenges.</p><p>The ideal candidate brings strong expertise in <b>routing, switching, and network automation</b>, along with the ability to design, plan, and lead large-scale Enterprise Networking initiatives from concept through deployment. If you enjoy solving complex technical challenges, driving projects end-to-end, and collaborating across multiple engineering teams, this opportunity might be for you. </p><p><b>What you'll be doing:</b> </p><ul><li><p>Designs, plans and coordinates the implementation of network technologies in support of defined requirements generated by business and growth demands </p></li></ul><ul><li><p>Validate project requirements, define project scope, develop project schedules and produce detailed designs for assigned projects </p></li></ul><ul><li><p>Produce work breakdown structures that demonstrate understanding of proposed changes and how the change will be implemented with minimal service impact </p></li></ul><ul><li><p>Performs analysis and diagnosis of highly sophisticated networking problems </p></li></ul><ul><li><p>You'll build simulated networks in test labs to resolve highly significant problems and compatibility issues </p></li></ul><ul><li><p>Prepare and maintain up to date documentation detailing configuration of deployed solutions. Generates network configurations and run books.  </p></li></ul><ul><li><p>Plans and drives highly complex network upgrade and migration activity including highly automated environments. This can include quarterly maintenance events involving multiple coordinated changes with diverse stakeholders. </p></li></ul><ul><li><p>Provides mentorship and technical leadership for existing network team members &amp; partner teams during outages, downtimes where both technical and business communication skills are vital.   </p></li></ul><p><b>What we need to see:</b> </p><ul><li><p>BS.c or equivalent experience </p></li></ul><ul><li><p>10+ years of experience in network engineering support environment </p></li></ul><ul><li><p>Experience and expertise in network operations and service optimization in highly available, network infrastructure solutions in a multi-vendor large-scale, multi-site, international environment. Some design experience is also a requirement. </p></li></ul><ul><li><p>WAN circuits and protocols (SR-TE, MPLS, DWDM, DMVPN) </p></li></ul><ul><li><p>Dynamic IP Routing protocols (OSPF, ISIS, EIGRP, eBGP/BGP, PIM Multicast) </p></li></ul><ul><li><p>Diverse skills in client and network operating systems such as  Cumulus, Cisco IOS, Arista EOS, etc.  </p></li></ul><ul><li><p>Virtualization &amp; Overlay technologies, both networking (VxLAN, BGP-MP, VRFs) and compute (VMware, Kubernetes, Docker) and their various methods for integration. </p></li></ul><ul><li><p>High level internetworking problem solving in an enterprise and web scale network environments </p></li></ul><ul><li><p>Expertise in collaborating with vendors to run circuit delivery, problem solving and migrations </p></li></ul><ul><li><p>CCIE or equivalent certifications are a plus </p></li></ul><p><b>Ways to stand out from the crowd:</b> </p><ul><li><p>Take initiative and be resourceful to achieve goals independently as well as work effectively in groups. </p></li></ul><ul><li><p>Flexibility to adjust to changing requirements, schedules and priorities .</p></li></ul><ul><li><p>AI-Driven Network Engineering: Demonstrated ability to build, integrate, and leverage AI agents within network engineering workflows, using agentic AI to automate configuration, deployment, validation, troubleshooting, and operational tasks. Experience connecting AI agents with network APIs, automation frameworks, telemetry, and orchestration tools to improve scalability, reduce manual effort, and accelerate network delivery.</p></li></ul><ul><li><p>Be able to effectively communicate both orally and in writing to technical and non-technical audiences at all levels in the organization; develop procedural documentation; develop and conduct effective presentations; and optimally demonstrate products and solutions </p></li></ul><ul><li><p>Ability to connect new technology initiatives to cost savings and return on investment calculations. </p></li></ul><p>NVIDIA is leading the way in groundbreaking developments in Artificial Intelligence, High-Performance Computing and Visualization. The GPU, our invention, serves as the visual cortex of modern computers and is at the heart of our products and services. Our work opens up new universes to explore, enables outstanding creativity and discovery, and powers what were once science fiction inventions from artificial intelligence to autonomous cars. NVIDIA is looking for exceptional people like you to help us accelerate the next wave of artificial intelligence. </p>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Network-Engineer---Deployments_JR2024259",
-    "postedAt": "2026-09-01T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-15T05:04:05.133Z",
-    "closedAt": "2026-12-17T05:02:24.007Z",
     "source": "workday"
   },
   {
@@ -7209,7 +7189,7 @@
     "postedAt": "2026-12-08T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -7420,24 +7400,6 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Engineering-Manager--Network-System-Validation_JR2025289",
     "postedAt": "2026-09-10T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "source": "workday"
-  },
-  {
-    "id": "workday:nvidia:JR2025304",
-    "slug": "nvidia-regional-sales-manager-consumer-northern-europe-jr2025304",
-    "company": "nvidia",
-    "title": "Regional Sales Manager, Consumer - Northern Europe",
-    "locations": [
-      "UK, Reading"
-    ],
-    "remote": false,
-    "category": "sales",
-    "descriptionHtml": "<p>NVIDIA has been redefining computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s an outstanding legacy of innovation that’s fueled by phenomenal technology—and outstanding people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent.</p><p>We are seeking a Consumer Sales Manager Northern Europe to join our consumer team. This role is pivotal in our growing consumer business and sales organization. The successful candidate will be a beacon of knowledge and experience, owning the Norther Europe consumer vertical.</p><p><b>What You’ll Be Doing:</b></p><ul><li><p>Manage and develop NVIDIA’s  Northern Europe Consumer sales team, setting strategic direction and achieving ambitious revenue and market share goals.</p></li><li><p>Build and manage relationships with key retail, etail, system integrator, AIC and OEM partners to expand NVIDIA’s consumer footprint.</p></li><li><p>Identify new business opportunities, optimize investments, and deliver strong ROI through smart, data informed decision making.</p></li><li><p>Encourage, mentor, and grow a high-performing team through effective leadership and clear communication.</p></li><li><p>Collaborate cross-functionally to align sales goals with company objectives and ensure efficient execution.</p></li><li><p>Analyze market trends, supervise competitors, and adjust regional strategies to stay ahead of the curve.</p></li><li><p>Plan and implement impactful product launches, events, and partner initiatives across Norther Europe.</p></li><li><p>Communicate NVIDIA’s product roadmaps, technology vision, and strategic priorities to partners and customers.</p></li><li><p>Travel regionally and internationally as required.</p></li></ul><p><b>What We Need to See:</b></p><ul><li><p>3+ years of experience managing a team in consumer technology, ideally across retail, e-etail, and system integrator channels.</p></li><li><p>Bachelor's Degree in a related field or equivalent experience.</p></li><li><p>8+ years of demonstrated ability within a consumer sales environment.</p></li><li><p>Strong understanding of the Northern European laptop and desktop markets.</p></li><li><p>Demonstrated success in leading and motivating sales and marketing teams in a matrixed environment.</p></li><li><p>Expertise in managing sophisticated partnerships and driving business growth.</p></li><li><p>Deep knowledge of consumer sales trends and market dynamics in Northern Europe.</p></li><li><p>Experience working with OEMs, AICs or channel is an advantage.</p></li></ul><p><b>Ways to Stand Out from the Crowd:</b></p><ul><li><p>Strategic individual who excels at solving problems and possesses strong analytical, communication, and presentation skills.</p></li><li><p>Incredibly structured, adaptable, and skilled at excelling in a fast-paced environment.</p></li><li><p>Willingness to travel 60% of the time regionally and internationally as needed.</p></li><li><p>AI expertise and knowledge. </p></li></ul><p>NVIDIA is widely considered to be one of the technology world's most desirable employers. We have some of the most forward-thinking and productive people in the world working for us. If you're creative and autonomous, we want to hear from you! We are an AA/EEO/Veterans/Disabled employer. We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation.</p>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Reading/Regional-Sales-Manager--Consumer---Northern-Europe_JR2025304",
-    "postedAt": "2026-09-15T00:00:00.000Z",
-    "firstSeenAt": "2026-11-03T15:22:33.099Z",
-    "lastSeenAt": "2026-12-15T05:04:05.133Z",
-    "closedAt": "2026-12-17T05:02:24.007Z",
     "source": "workday"
   },
   {
@@ -8631,7 +8593,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -9769,7 +9731,7 @@
     "postedAt": "2026-10-30T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -10276,6 +10238,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/SAP-SD-Business-Systems-Analyst_JR2028457",
     "postedAt": "2026-10-29T00:00:00.000Z",
     "firstSeenAt": "2026-11-03T15:22:33.099Z",
+    "lastSeenAt": "2026-12-31T05:01:57.000Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -12139,6 +12103,23 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2029865",
+    "slug": "nvidia-physical-design-backend-sta-engineer-jr2029865",
+    "company": "nvidia",
+    "title": "Physical Design Backend STA Engineer",
+    "locations": [
+      "Israel, Yokneam",
+      "Israel, Tel Aviv"
+    ],
+    "remote": false,
+    "category": "design",
+    "descriptionHtml": "<p>NVIDIA is looking for outstanding STA (Static Timing Analysis) Physical Design Engineers to join our remarkable Networking team in Israel. Our team focuses on building the industry's top high-speed communication devices, providing the highest efficiency and minimal latency. As part of NVIDIA, you'll be working in a meaningful, growing, and highly professional environment where your contributions make a significant impact. If you are ambitious, innovative, and ready to compete on the cutting edge of technology, this is the perfect opportunity for you!</p><br /><p><b>What you'll be doing:</b></p><ul><li>Perform advanced Static Timing Analysis (STA) at a chiplet and FC level.</li><li>Running Prime Time, review and debug timing paths, understand constraints, sdc generation, timing ecos generation.</li><li>Identify convergence risks and work closely with physical design, RTL and DFT teams, ensuring convergence throughout various project stages.</li><li>Responsible for a full timing closer and quality approval from pre-layout STA model through signoff.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>B.Sc. in Electrical Engineering or Computer Engineering.</li><li>2+ years of experience as an STA engineer.</li><li>Strong ability to quickly adapt to new technology and delve deeply into new areas.</li><li>Excellent communication skills and a proven ability to work effectively in a team environment.</li><li>Demonstrated drive to develop and implement new solutions.</li></ul><br /><p><b>Ways to Stand Out From the Crowd:</b></p><ul><li>Knowledge in physical build flows and methodologies (PNR, STA, physical verification).</li><li>Familiarity with Prime Time tool</li></ul><br /><p>NVIDIA has some of the most forward-thinking people in the world working for us. Are you a creative and autonomous engineer who loves a challenge? Are you ready to become the engineer you always wanted to be? Come and be part of the best physical design team in the industry!</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Physical-Design-Backend-STA-Engineer_JR2029865",
+    "postedAt": "2026-12-31T00:00:00.000Z",
+    "firstSeenAt": "2027-01-01T05:01:39.000Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2029869",
     "slug": "nvidia-senior-chip-design-verification-engineer-jr2029869",
     "company": "nvidia",
@@ -12833,25 +12814,6 @@
     "source": "workday"
   },
   {
-    "id": "workday:nvidia:JR2030485",
-    "slug": "nvidia-physical-design-engineer-jr2030485",
-    "company": "nvidia",
-    "title": "Physical Design Engineer",
-    "locations": [
-      "India, Bengaluru",
-      "India, Hyderabad"
-    ],
-    "remote": false,
-    "category": "design",
-    "descriptionHtml": "<p>NVIDIA has continuously reinvented itself. Our invention of the GPU sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. Today, research in artificial intelligence is booming worldwide, which calls for highly scalable and massively parallel computation horsepower that NVIDIA GPUs excel. NVIDIA is a “learning machine” that constantly evolves by adapting to new opportunities that are hard to solve, that only we can address, and that matter to the world. This is our life’s work , to amplify human creativity and intelligence. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join our diverse team and see how you can make a lasting impact on the world!</p><p>NVIDIA is seeking passionate, highly motivated, and creative design engineers to be part of a team working on industry-leading GPUs and SOCs. This position offers the opportunity to have real impact in a dynamic, technology-focused company impacting product lines ranging from consumer graphics to self-driving cars and the growing field of artificial intelligence. We have crafted a team of exceptional people stretching around the globe, whose mission is to push the frontiers of what is possible today and define the platform for the future of computing.</p><p><b>What you'll be doing:</b></p><ul><li>In this position, you will expected to lead all block/chip level PD activities.</li><li>PD activities includes floor plans, abstract view generation, RC extraction, PNR, STA, EM,IR DROP, DRCs &amp; schematic to layout verification. Work in collaboration with design team for addressing design challenges.</li><li>Help team members in debugging tool/design related issues.</li><li>Constantly look for improvement in RTL2GDS flow to improve PPA. Troubleshoots a wide variety up to and including difficult design issues and applied proactive intervention.</li><li>Responsible for all aspects of physical design and implementation of GPU and other ASICs targeted at the desktop, laptop, workstation, and mobile markets.</li></ul><p><b>What we need to see:</b></p><ul><li>BE/BTECH/MTECH, or equivalent experience.</li><li>3+ years of experience in Physical Design.</li><li>Strong understanding in the RTL2GDSII flow or design implementation in leading process technologies. Good understanding of the RTL2GDSII concepts related to synthesis, place &amp; route, CTS, timing convergence, layout closure.</li><li>Expertise on high frequency design methodologies. Good knowledge and experience in Block-level and Full-chip Floor-planning and Physical verification. Working experience with tools like ICC2/Innovus, Primetime/Tempus etc used in the RTL2GDSII implementation.</li><li>Strong knowledge and experience in standard place and route flows ICC2/Synopsys and Innovus/Cadence flows preferred. Well versed with timing constraints, STA and timing closure.</li><li>Good automation skills in PERL, TCL, tool specific scripting on one of the industry leading Place &amp; Route tools.</li><li>Ability to multi-task and flexibility to work in global environment.</li></ul><p>Good communication skills and strong motivation, Strong analytical &amp; Problem solving skills. Proficiency using Perl, Tcl, Make scripting is preferred.</p>",
-    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Physical-Design-Engineer_JR2030485-1",
-    "postedAt": "2026-11-25T00:00:00.000Z",
-    "firstSeenAt": "2026-11-25T05:03:13.456Z",
-    "lastSeenAt": "2026-12-15T05:04:05.133Z",
-    "closedAt": "2026-12-17T05:02:24.007Z",
-    "source": "workday"
-  },
-  {
     "id": "workday:nvidia:JR2030492",
     "slug": "nvidia-senior-cuda-test-development-software-engineer-sdet-jr2030492",
     "company": "nvidia",
@@ -13076,6 +13038,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Development-Engineer-in-Test--Confidential-Computing---SDET_JR2030632",
     "postedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-26T05:03:42.870Z",
+    "lastSeenAt": "2026-12-31T05:01:57.000Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -13164,7 +13128,7 @@
     "postedAt": "2026-12-15T00:00:00.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -13483,6 +13447,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Remote/PR-Specialist--EMEA_JR2030980-1",
     "postedAt": "2026-12-08T00:00:00.000Z",
     "firstSeenAt": "2026-12-09T05:03:27.941Z",
+    "lastSeenAt": "2026-12-31T05:01:57.000Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -14290,6 +14256,8 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware_JR2031565",
     "postedAt": "2026-12-16T00:00:00.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
+    "lastSeenAt": "2026-12-31T05:01:57.000Z",
+    "missedRuns": 1,
     "source": "workday"
   },
   {
@@ -14704,7 +14672,7 @@
     "postedAt": "2026-12-16T00:00:00.000Z",
     "firstSeenAt": "2026-12-17T05:02:24.007Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -15143,6 +15111,23 @@
     "source": "workday"
   },
   {
+    "id": "workday:nvidia:JR2032362",
+    "slug": "nvidia-principal-sonic-sai-networking-architect-jr2032362",
+    "company": "nvidia",
+    "title": "Principal SONiC-SAI Networking Architect",
+    "locations": [
+      "Ukraine, Kyiv",
+      "Ukraine, Remote"
+    ],
+    "remote": true,
+    "category": "engineering",
+    "descriptionHtml": "<p>NVIDIA is building state-of-the-art accelerated computing platforms that know no boundaries. Our technology is crucial for global innovators, scientists, researchers, and engineers, empowering them to transform their boldest concepts into tangible outcomes. Our next-generation Infiniband, NVLink, and Ethernet systems will continue to be at the forefront of connecting and powering the world's most advanced AI clusters. </p><br /><p>We seek a highly motivated and experienced System Architect specializing in Software for Open Networking in the Cloud (SONiC) and Switch Abstraction Interface (SAI), to join our team of experts and help shape the future of high-performance ML/AI computing. You will have the opportunity to work on some of the most pioneering technologies and help drive the innovation of our next-generation networks. You will play a key role in defining end-to-end solutions, networking protocols and features, interworking with orchestration systems, and help address new business opportunities in exciting areas. Our Architects also represent NVIDIA in open-source projects, technical conferences, and standard development organizations.  </p><br /><p><b>What you'll be doing:</b></p><ul><li>Explore new technologies and end-to-end solutions for our Ethernet Networking Platforms.</li><li>Define robust architectures and technical requirements for SONiC and other Network Operating Systems (NOS) that use SAI, for both hardware platforms and simulation environments.</li><li>Actively participate in SONiC and SAI open-source communities as well as other industry technical discussion groups and drive the technology roadmap and NVIDIA's initiatives. </li><li>Lead the work with R&amp;D and Validation teams, providing technical guidelines and close support and thorough reviews for detailed designs and test plans.</li><li>Collaboration with architects across various fields, including Chip Design, Firmware, Hardware Platforms, and System teams.</li><li>Close work with product marketing, program managers, and account managers to ensure the successful execution of projects.</li><li>Support engagements with key customers, issue patents, publish white papers and blogs, and be proactive in technical forums and industry working groups.</li><li>Promote innovation through the design and implementation of Proof-of-Concept (PoC).</li></ul><br /><p><b>What we need to see:</b></p><ul><li>B.Sc., M.Sc. or Ph.D. in Computer Science, Computer Engineering, or Electrical Engineering.</li><li>15+ years of experience in embedded software development for networking products, including 5+ years as a technical representative in open-source communities and standard organizations. </li><li>Expert-level knowledge in Ethernet/IP technologies, networking features and protocols, system software designs, SAI, and SONiC detailed architecture, including end-to-end testing.</li><li>Excellent understanding of large-scale network behavior, network simulation, and the effect of distributed computing workloads on the network.</li><li>Demonstrated ability to maintain technical foresight, build technical roadmaps, conduct deep research and development into new technologies to generate innovative ideas and functional applications.</li><li>Leadership skills and accountability, including of past projects.</li><li>Clear verbal and written communication with the ability to build consensus within a large organization.</li><li>Possess problem-solving and critical thinking skills.</li><li>Ability to operate in a highly dynamic environment.</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>Deep involvement in SONiC and SAI open-source communities alongside other relevant technical forums.</li><li>Extensive knowledge in various Switch ASIC hardware and software abstraction.</li><li>Demonstrated ability to prototype ideas and demonstrate their value.</li><li>Applying ML/AI methods to solve networking problems.</li></ul><br /><p>NVIDIA has some of the most forward-thinking and hardworking people in the world working for us, and due to unprecedented growth, our world-class engineering teams are growing fast. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you. We are committed to fostering a diverse work environment and are proud to be an equal-opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) based on race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status, or any other characteristic protected by law.</p><br /><p>We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation.</p>",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Ukraine-Kyiv/Principal-SONiC-SAI-Networking-Architect_JR2032362",
+    "postedAt": "2026-12-31T00:00:00.000Z",
+    "firstSeenAt": "2027-01-01T05:01:39.000Z",
+    "source": "workday"
+  },
+  {
     "id": "workday:nvidia:JR2032388",
     "slug": "nvidia-system-software-engineer-jr2032388",
     "company": "nvidia",
@@ -15162,6 +15147,28 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388",
     "postedAt": "2026-12-28T00:00:00.000Z",
     "firstSeenAt": "2026-12-29T05:02:58.000Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2032461",
+    "slug": "nvidia-senior-software-development-engineer-in-test-confidential-computing-sdet-jr2032461",
+    "company": "nvidia",
+    "title": "Senior Software Development Engineer in Test, Confidential Computing - SDET",
+    "locations": [
+      "US, CA, Santa Clara"
+    ],
+    "remote": false,
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 138750,
+      "max": 266500,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>We are looking for Senior Software Development Engineer in Test to join our Confidential Computing team for NVIDIA's Enterprise SWQA team. Are you passionate about new feature development, automation development, test and validation infrastructure? Do you excel using AI tools to aid in solving complex issues? We'd love to have your skills on the team!</p><br /><p>As an engineer on this Confidential Computing QA team, you will do many feature development that include test plan development, automate testbench independent test specification and execution workflows for worldwide chip validation teams running tests on silicon along with automation framework/infrastructure development. You will develop a system operating at large scale, running hundreds of tests per day in distributed heterogeneous servers with NVIDIA's GPUs connect to verify multiple designs/POR in many configurations those are sitting in automation farm or in cloud. You will continuously innovate and develop scalable, reliable, high performance systems and tools to enable the next generation of chips.</p><br /><p><b>What you’ll be doing:</b></p><ul><li>Develop test plan and orchestrate testing for Compute software releases on all new compute architecture platforms including Tesla GPUs, NVIDIA turnkey systems and OEM systems.</li><li>Develop a robust test infrastructure incorporating advanced AI tools to significantly enhance our testing capabilities and streamlining operations for more efficient and accurate results.</li><li>Improve code coverage, elevating the overall quality of our codebase and reliability of our testing processes and develop roadmaps prioritizing software development schedule for full life-cycle of tool development, test, and deployment</li><li>Collaborate across teams to identify new features and lead developers in definition, automation implementation, and productization of those features in timely manner</li><li>Build and operate key pieces of a complete infrastructure for automation framework development, as well as, lead and develop automation support and participate in automation of manual test cases, working closely with automation infrastructure</li><li>Focus on an efficient customer experience by improving both usability and ease to attain optimal performance</li><li>Test both software functionality and internal code/structure and run regression tests for existing CUDA/Driver features.</li><li>Work in a dynamic agile software development team with very high production quality standards.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>BS or MS in Engineering (or equivalent experience) with 5+ years testing SW development cycle.</li><li>Solid understanding of embedded systems, Linux, Python, C and C++.</li><li>Experience with Hypervisors is a big plus along with focus on cloud infrastructure, platform security, or highly regulated deployment environments.</li><li>Proven experience with AI tools for automation and test plan development directly applied to daily tasks. This expertise is crucial for enhancing performance, developing robust frameworks, and increasing test coverage.</li><li>Strong technical skills, with deep understanding of orchestration &amp; automation systems, data centers and cloud architecture combined.</li><li>Solid understanding in QA methodology and pay attention to details.</li><li>Knowledge in Cluster and cluster management.</li><li>Experience in developing test strategies, high quality test plans and test execution</li><li>Proficient in building test setups and fine tuning in HW and SW</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>Expertise in developing embedded system features, combined with solid knowledge of both software and hardware stacks.</li><li>Apply AI-powered tools to improve efficiency and quality, including test case/plan/script generation, defect detection, CBTP, bug fixing and day to day assistance</li><li>Experience with Configuration and deployment management (Ansible), Containers (Docker) and Virtualization infrastructure software (Xen, KVM,Hyper-V)</li><li>Good understanding of C/C++ toolchain in Linux including cross-compilation (C, C++, automake/autoconf, cmake, meson).</li><li>Background with parallel programming, ideally CUDA C/C++ and OpenACC</li></ul><br /><p>#SDETSChiring</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 138,750 USD – 266,500 USD.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until January 4, 2027.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Development-Engineer-in-Test--Confidential-Computing---SDET_JR2032461",
+    "postedAt": "2026-12-31T00:00:00.000Z",
+    "firstSeenAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   },
   {
@@ -15216,6 +15223,28 @@
     "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2032599",
     "postedAt": "2026-12-31T00:00:00.000Z",
     "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "source": "workday"
+  },
+  {
+    "id": "workday:nvidia:JR2032634",
+    "slug": "nvidia-senior-technical-marketing-engineer-quantum-computing-jr2032634",
+    "company": "nvidia",
+    "title": "Senior Technical Marketing Engineer, Quantum Computing",
+    "locations": [
+      "US, CA, Remote"
+    ],
+    "remote": true,
+    "category": "engineering",
+    "salary": {
+      "currency": "USD",
+      "min": 138750,
+      "max": 266500,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.</p><br /><p>At NVIDIA, we're working to make useful, fault-tolerant quantum computing a reality by pairing quantum processors with accelerated computing and AI. We work with the quantum ecosystem in many ways, and we want every developer and partner, and the AI agents they work with, to succeed quickly with our tools. In this role, you'll help developers get the most out of cuQuantum's GPU-accelerated libraries for state-vector, tensor-network, and dynamics simulation, and out of CUDA-Q, our platform for hybrid quantum-classical programming. Your audience includes simulator and framework developers who build on the cuQuantum C/C++ APIs, hardware teams modeling and calibrating their devices, and researchers scaling simulations from one GPU to many. You'll reach them through code examples, published benchmarks, workshops, and agent-ready content such as Agent Skills.</p><br /><p><b>What you'll be doing:</b></p><ul><li>As part of a team that builds developer content across NVIDIA's quantum platform, develop and maintain code examples, reference implementations, technical blogs, tutorials, videos, and workshop labs for cuQuantum, CUDA-Q, and NVIDIA Ising open models.</li><li>Lead enablement for cuQuantum, with a focus on tensor-network methods as well as state-vector, density-matrix, and dynamics simulation. Help developers and AI agents apply them to use cases from device simulation and calibration to scientific computing.</li><li>Build, run, and, publish fair, reproducible benchmarks across GPU generations and single-GPU, multi-GPU, and multi-node systems.</li><li>Deliver workshops, webinars, and conference sessions for developers, hardware partners, national labs, and HPC centers; collaborate with partners on practical demos and hands-on labs.</li></ul><br /><p><b>What we need to see: </b></p><ul><li>Bachelor's degree in a technical field or equivalent experience, with 5+ years of hands-on experience in quantum computing, computational physics, or HPC, and a record of translating complex technical work into clear code, content, or presentations for developers or researchers.</li><li>Strong C++ and CUDA skills, including native C/C++ APIs, GPU memory management, and multi-GPU execution, plus Python proficiency.</li><li>Practical experience with quantum simulation methods, such as tensor networks, contraction-path optimization, or approximate simulation, and/or qubit calibration and pulse-level control on hardware or high-fidelity simulators.</li><li>Experience benchmarking and profiling GPU or HPC workloads using reproducible methods.</li><li>Regular use of AI coding tools such as Claude Code, Codex, or Cursor, and an understanding of how agents consume developer content.</li></ul><br /><p><b>Ways to stand out from the crowd:</b></p><ul><li>An MS or PhD in Physics, Electrical Engineering, Computer Science, or a related field.</li><li>Experience with cuQuantum C APIs, CUDA-Q, NVIDIA Ising, or quantum control and calibration frameworks, including AI models for calibration or error-correction decoding.</li><li>Experience tuning and scaling GPU simulation workloads with NVIDIA Nsight, MPI, or NCCL, or integrating GPU libraries into quantum frameworks, cloud services, or scientific computing code.</li><li>Experience writing developer documentation or building Agent Skills, MCP servers, or llms.txt files.</li><li>Open-source contributions, publications, or conference talks in quantum simulation, tensor networks, scientific computing, or related area.</li></ul><br /><p>Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/</p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />138,750 USD – 266,500 USD for Level 3; and 165,000 USD – 312,000 USD for Level 4.<p>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</p>Applications for this job will be accepted at least until January 4, 2027.<p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+    "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Technical-Marketing-Engineer--Quantum-Computing_JR2032634",
+    "postedAt": "2026-12-31T00:00:00.000Z",
+    "firstSeenAt": "2027-01-01T05:01:39.000Z",
     "source": "workday"
   }
 ]

@@ -161,7 +161,7 @@
     "postedAt": "2025-12-18T19:29:24.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "greenhouse"
   },
   {
@@ -1885,7 +1885,7 @@
     "postedAt": "2026-09-09T17:18:23.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "greenhouse"
   },
   {
@@ -2344,31 +2344,6 @@
     "applyUrl": "https://careers.roblox.com/jobs/8187491?gh_jid=8187491",
     "postedAt": "2026-09-22T18:31:46.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8193712",
-    "slug": "roblox-senior-data-scientist-engine-infra-8193712",
-    "company": "roblox",
-    "title": "Senior Data Scientist, Engine Infra",
-    "locations": [
-      "San Mateo, CA, United States"
-    ],
-    "remote": false,
-    "department": "Data Science",
-    "category": "data",
-    "salary": {
-      "currency": "USD",
-      "min": 225810,
-      "max": 268940,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. </p>\n<p>At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. </p>\n<p>A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</p><p><strong>WHY DATA SCIENCE &amp; ANALYTICS?</strong></p>\n<p>The Data Science &amp; Analytics organization's mission is to increase our speed, frequency and acumen of making decisions at scale by instilling a data-influenced approach to building products. We cover a wide area of the data spectrum including analytical data engineering, product analytics, experimentation, causal inference, statistical modeling and machine learning. Aligned and partnering with product verticals, we use this extensive tool belt to discover new opportunities and unmet use cases, influence and shape the product roadmap and prioritization, build data products and measure impact on our community of players and developers.</p>\n<p><strong>WHY ENGINE INFRA?</strong></p>\n<p>Engine Infra  team is responsible for the game-server fleet that simulates live experiences — making it efficient, observable, and reliable on Roblox edge infrastructure and regional cloud capacity, from multiplexing and ARM bursting through telemetry, resource allocation, and edge latency.</p>\n<p><strong>You Will:</strong></p>\n<ul>\n<li><strong>Define Metrics</strong> — Own Engine Infra metrics, telemetry logging, and validation for the RCC fleet and edge compute. Establish KPIs for game-server efficiency, reliability, and player experience — including CPU and memory, heartbeat, occupancy and multiplexing efficiency, crash and OOM rates, runtime error codes, and latency quality (e.g. DataPing vs RakPing) that directly affect creators and players.</li>\n<li><strong>Transform &amp; Visualize Data for Actionable Insights</strong> — Access and process raw RCC and engine telemetry, build analytics pipelines, and deliver clear operating views of the fleet. Turn per-instance, per-game, datacenter, and channel signals into dashboards and decision systems that help Engine Infra pack more players onto fewer cores, allocate CPU and memory correctly, and keep multiplexed and large-server processes healthy.</li>\n<li><strong>Design Experiments &amp; Apply Causal Inference</strong> — Lead channel tests, hardware A/Bs, and causal analyses for multiplexing, ARM64 bursting, regional capacity, and edge latency. Measure trade-offs among efficiency, stability, and quality; separate host, container, engine, content, and release effects; and estimate player-experience impact (including latency-sensitive cohorts, not only global averages) so launches ship on evidence.</li>\n<li><strong>Drive Cross-Functional Collaboration</strong> — Partner with Engine Infra, Game Engine, Networking, Matchmaking, Infrastructure, Product, and TPMs, and with teams such as Creator Analytics and Growth, to debug ambiguous production issues and open new capacity and quality opportunities.</li>\n<li><strong>Shape the Future of Roblox’s Foundation</strong> — Influence how Roblox runs live experiences on owned edge and cloud hardware — a more efficient RCC fleet, better regional capacity, lower edge latency, and a platform that stays interactive as we scale toward larger, denser servers.</li>\n</ul>\n<p><strong>You Have:</strong></p>\n<ul>\n<li>Advanced degree in Computer Science, Statistics, Engineering, or a related field with a focus on large-scale system analysis.</li>\n<li>4+ years as a Data Scientist, with a proven track record of working on high-volume telemetry, product quality optimization.</li>\n<li>Expertise in processing massive, noisy datasets (like crash logs or telemetry pings) and building scalable pipelines for reporting.</li>\n<li>Experience using first-principles reasoning to debug complex, ambiguous system failures that don't always have a clear cause.</li>\n<li>Experience presenting deep technical results to Engineering leaders and using data storytelling to prioritize work and future investment.</li>\n</ul>\n<p><strong>Nice to Have:</strong></p>\n<ul>\n<li>Direct experience with game engines or systems performance </li>\n<li>Experience in game development or working on real-time interactive systems</li>\n<li>A background or interest in memory management, OS-level interactions, or network stack optimization.</li>\n</ul><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=\"https://careers.roblox.com/total-rewards\">this page</a></strong>.</p>Annual Salary Range$225,810—$268,940 USD<p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>\n<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>\n<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p>",
-    "applyUrl": "https://careers.roblox.com/jobs/8193712?gh_jid=8193712",
-    "postedAt": "2026-09-24T18:58:27.000Z",
-    "firstSeenAt": "2026-11-03T14:59:32.992Z",
-    "lastSeenAt": "2026-12-15T05:04:05.133Z",
-    "closedAt": "2026-12-17T05:02:24.007Z",
     "source": "greenhouse"
   },
   {
@@ -3563,30 +3538,6 @@
     "applyUrl": "https://careers.roblox.com/jobs/8282502?gh_jid=8282502",
     "postedAt": "2026-10-26T19:51:45.000Z",
     "firstSeenAt": "2026-11-03T14:59:32.992Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8282505",
-    "slug": "roblox-senior-compensation-business-partner-8282505",
-    "company": "roblox",
-    "title": "Senior Compensation Business Partner",
-    "locations": [
-      "San Mateo, CA, United States"
-    ],
-    "remote": false,
-    "department": "Total Rewards",
-    "salary": {
-      "currency": "USD",
-      "min": 209130,
-      "max": 244500,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<p>Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. </p>\n<p>At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. </p>\n<p>A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</p><p>Roblox is seeking a Senior Compensation Business Partner supporting G&amp;A, Design and Data Science functions who will be the subject matter expert and drive the broad-based and international compensation while ensuring Roblox's compensation is competitive, meaningful, performance-oriented, clearly communicated, and aligned with business priorities. This position is critical to delivering an exceptional portfolio of programs and services that inspire our employees.</p>\n<p>This role is hybrid - San Mateo, CA (HQ). </p>\n<p><strong>You Will:</strong></p>\n<ul>\n<li>Be the primary compensation partner for the functions they support to recruiting teams, HRBPs and business unit leaders by combining in-depth knowledge of compensation principles, understanding of the business and market landscape</li>\n<li>Lead and develop innovative compensation strategies to support the attraction and retention of top talent while reflecting market conditions, internal equity, a strong pay for performance philosophy and the company's priorities</li>\n<li>Support and advice on comp related activities: new hire offers, analysis of recruiting data trends, promotions, transfers, international employees/contractors, performance calibrations &amp; compensation, etc</li>\n<li>Work in a culture of continuous analytics and monitoring of current programs to find areas to improve and align with strategic priorities so that compensation is part of the proposition that can attract, engage, and retain top talent.</li>\n<li>Review and conduct annual benchmarking of US and international jobs to ensure a great compensation package ranges</li>\n<li>Help implement all ongoing compensation programs and tools; provide leaders with deep insights to guide sound compensation decisions.</li>\n<li>Continuously review the current job architecture and systematic job leveling approach for the business that enables us to better support hiring, career growth, job evaluation ultimately leading to great compensation packages</li>\n</ul>\n<p><strong>You Have:</strong></p>\n<ul>\n<li>Bachelor's degree or equivalent experience with at least 8 years of corporate and/or consulting compensation-related experience ideally with some exposure to tech industry, showing progression and leadership</li>\n<li>Substantial knowledge of compensation fundamentals: job matching, market pricing, Leveling and Job Architecture, equity mechanics at private and public companies, cyclical programs, etc.</li>\n<li>Experience with Sales Compensation Design, familiarity with designing and rolling out commission plans and knowledge on how these plans work in the technology industry.</li>\n<li>Prior experience working with large amounts of data, utilizing strong analytical skills to interpret compensation trends and build intelligence through reporting, with high attention to data validity.</li>\n<li>Knowledge of industry trends and developments in compensation, including relevant legal issues</li>\n<li>Ability to influence cross functional stakeholders effectively. Collaborate with diverse teams, communicate complex information clearly and concisely to a variety of audiences, build strong relationships with stakeholders, and influence decision-making through data-driven insights and persuasive communication.</li>\n<li>Excellent communication and presentations skills, with the ability to effectively translate complex compensation concepts/models into digestible plans to the executives.</li>\n</ul><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=\"https://careers.roblox.com/total-rewards\">this page</a></strong>.</p>Annual Salary Range$209,130—$244,500 USD<p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>\n<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>\n<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p>",
-    "applyUrl": "https://careers.roblox.com/jobs/8282505?gh_jid=8282505",
-    "postedAt": "2026-10-29T16:20:19.000Z",
-    "firstSeenAt": "2026-11-03T14:59:32.992Z",
-    "lastSeenAt": "2026-12-15T05:04:05.133Z",
-    "closedAt": "2026-12-17T05:02:24.007Z",
     "source": "greenhouse"
   },
   {
@@ -5040,7 +4991,7 @@
     "postedAt": "2026-11-16T20:59:50.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
     "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "greenhouse"
   },
   {
