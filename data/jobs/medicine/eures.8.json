@@ -123,6 +123,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0053946",
     "postedAt": "2026-12-24T17:06:58.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -177,7 +179,7 @@
     "postedAt": "2026-12-25T10:06:50.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -602,7 +604,7 @@
     "postedAt": "2026-12-23T17:07:01.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -765,7 +767,7 @@
     "postedAt": "2026-12-24T01:25:24.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -784,6 +786,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0037193",
     "postedAt": "2026-12-24T01:27:15.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -837,6 +841,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0037592",
     "postedAt": "2026-12-24T01:27:38.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -961,7 +967,7 @@
     "postedAt": "2026-12-29T17:06:52.000Z",
     "firstSeenAt": "2026-12-30T05:01:44.000Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -1015,6 +1021,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0152208",
     "postedAt": "2026-12-30T01:25:54.000Z",
     "firstSeenAt": "2026-12-30T05:01:44.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -1157,6 +1165,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0176326",
     "postedAt": "2026-12-30T17:07:14.000Z",
     "firstSeenAt": "2026-12-31T05:01:57.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -1246,6 +1256,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0198865",
     "postedAt": "2026-12-31T12:35:27.000Z",
     "firstSeenAt": "2027-01-01T05:01:39.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -1282,6 +1294,8 @@
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MDE5OTMyMSA5?lang=en",
     "postedAt": "2026-12-31T17:06:55.000Z",
     "firstSeenAt": "2027-01-01T05:01:39.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -1300,6 +1314,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0105263",
     "postedAt": "2026-12-28T12:32:50.000Z",
     "firstSeenAt": "2026-12-29T05:02:58.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -1336,8 +1352,6 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0112896",
     "postedAt": "2026-12-28T13:53:35.000Z",
     "firstSeenAt": "2026-12-29T05:02:58.000Z",
-    "lastSeenAt": "2026-12-30T05:01:44.000Z",
-    "closedAt": "2027-01-01T05:01:39.000Z",
     "source": "eures"
   },
   {
@@ -1599,10 +1613,139 @@
     "remote": false,
     "category": "medicine",
     "specialty": "general-practice",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MDFhMDIxMjItMjFkNi00N2ZhLTg0NDAtNTE1N2E5YzI1OWRkIDI2MQ?lang=en",
+    "descriptionHtml": "<p>Bydel Sagene har til sammen 38 fastlegehjemler fordelt på åtte legesentre.</p><p>Sagene allmennklinikk har i dag to fastlegehjemler. Fastlegehjemmelen som lyses ut har et listetak på 1225 pasienter. Gjenværende lege er spesialist i allmennmedisin. Legesenteret er nylig oppgradert og har kapasitet og lokaler til å kunne etablere en tredje fastlegehjemmel på sikt. Sagene allmennklinikk har WebMed EPJ og godt utstyrte legekontorer med blant annet 24-timers blodtrykksmåling, EKG og spirometri (alt er integrert med SpirareWeb i WebMed), cryokirurgi og utstyr til småkirurgi. Det er eget skiftestue og eget rom til gynekologisk undersøkelse. Det er gjennomført omfattende oppgraderinger av klinikken, og mye av utstyret er nytt fra 2026. Legekontorene ble også pusset opp i 2026. Klinikken har én helsesekretær.<strong>Drift og administrasjon</strong></p><p>Helsekontor Forvaltning AS står for den daglige driften av klinikken og ivaretar administrasjon, personalforvaltning, økonomi, IT og kvalitetsarbeid.Som lege hos oss får du dermed mer tid til pasientene og det medisinske arbeidet, i et godt organisert arbeidsmiljø med ryddige rammer og god administrativ støtte i hverdagen.Betingelser for overdragelse må avtales med nåværende hjemmelshaver i tråd med sentrale avtaler. Det forutsettes at fastlegehjemmelen videreføres ved Sagene Allmennklinikk. Legene arbeider som selvstendige næringsdrivende. Sagene Allmennklinikk er organisert som et AS.</p><p>Tiltredelse Sagene Allmennklinikk: 28.05.2027 eller tidligere etter avtale med hjemmelsfratreder.</p>\nArbeidsoppgaver<ul><li>Allmennlegeoppgaver som fastlege med listeansvar for opptil 1225 innbyggere. </li><li>Fastlege kan tilpliktes inntil 7,5 timer pr uke offentlige allmennmedisinske legeoppgaver ved helsestasjon, skolehelsetjeneste, eller pålegges legeoppgaver for prioriterte pasientgrupper. For tiden er det ikke knyttet offentlig legearbeid til hjemmelen.</li><li>Samarbeidet med bydelen vil være styrt av Rammeavtalen mellom Oslo kommune og Legeforeningen. Det ønskes et tett samarbeid med bydelens øvrige helse - og omsorgstjeneste.</li><li>Det er pliktig deltagelse i kommunal legevakt organisert gjennom Helseetaten.</li></ul>Kvalifikasjoner<ul><li>Bestått profesjonsstudium i medisin.</li><li>Norsk autorisasjon som lege og godkjent turnus, eller LIS1 tjeneste med læringsmål.</li><li>Spesialist i allmennmedisin eller påbegynt videreutdanning i allmennmedisin.</li><li>Søkere som ikke er spesialist i allmennmedisin, må forplikte seg til å gjennomføre spesialiseringen etter avtale med bydelen.</li><li>Meget gode kommunikasjonsferdigheter i norsk muntlig og skriftlig.</li><li>God kjennskap til Norsk helsevesen og erfaring fra kommunehelsetjenesten i Norge som lege</li><li>God kjennskap til kommunehelsetjenesten i Oslo generelt vil bli tillagt vekt.</li><li>Interesse og erfaring fra sosialmedisinsk arbeid eller erfaring med brukere med store og sammensatte behov</li><li>Allmennmedisinsk praksis, erfaring fra drift av fastlegepraksis, og IT kompetanse vil bli vektlagt.</li><li>Krav om politiattest</li></ul>Personlige egenskaper<ul><li>Personlig egnethet vektlegges</li><li>Det kreves stor læringsvilje og evne til å tilegne seg kliniske ferdigheter.</li><li>Stor grad av fleksibilitet, ansvarsbevissthet og engasjement.</li><li>Gode samarbeids- og kommunikasjonsevner.</li><li>Evne til å jobbe strukturert og målrettet, både selvstendig og i fellesskap.</li><li>Sterk interesse for samhandling og organisering av fastlegepraksis i tråd med lov, forskrift, avtaleverk, faglig utvikling og andre krav til tjenestene.</li></ul>Vi tilbyr<p>Individuell fastlegeavtale etter fastlegeforskrift og rammeavtalen mellom Oslo kommune og Den norske legeforening om privat allmennpraksis i fastlegeordningen i kommunen, samt fastlegeforskrift.Vi legger til rette for ALIS avtale for leger som er i spesialisering i allmennmedisin.I søknaden må det fremgå tydelig hvor langt du er kommet i spesialiseringsløpet i allmennmedisin. Vi ber om følgende informasjon som bes opplistet i søknadstekst som vist nedenfor:</p><ul><li>HPR-nummer</li><li>Er du godkjent allmennlege? (ja/ nei)</li><li>Har du gjennomført norsk turnustjeneste/LIS1? (Ja/nei)</li><li>Hvor mye tjeneste i åpen uselektert allmennpraksis har du gjennomført (antall mnd. tellende)?</li><li>Hvor mye annen allmennmedisinsk tjeneste har du gjennomført (antall mnd. tellende)?</li><li>Hvor mye sykehustjeneste har du gjennomført (antall mnd. tellende)?</li><li>Har du gjennomført veiledningsgruppe? (Ja/nei, hvis nei: hvor mye tid gjenstår)?</li></ul>KontaktinformasjonMichael Tehua Xu, 452 87 906\nBarbro Monefeldt, 468 24 896\nArbeidsstedBergensgata 12B\n0406 Oslo\nNøkkelinformasjon:Arbeidsgiver: Oslo kommune\n\nReferansenr.: 5222299828\nStillingsprosent: 100%\nFast\nSøknadsfrist: 10.01.2027\n\n<p><b>Om arbeidsgiveren:</b></p> \n<p>I Bydel Sagene satser vi på helhetlige og gode tjenester, og er opptatt av brukermedvirkning og samhandling med innbyggerne. I bydelen ligger Iladalen, Sagene, Bjølsen, Sandaker og Torshov, og det bor rundt 44 000 innbyggere her. Vi ønsker å skape et trygt og godt lokalsamfunn med gode levekår for alle. Du finner et rikt kulturliv, en rekke parker og mange fine bomiljøer. </p>\n \n<p>Arbeidsplassene i Oslo kommune skal preges av mangfold, og våre ansatte skal gjenspeile byens befolkning. Vi oppfordrer alle som er kvalifisert, til å søke jobb hos oss, uansett alder, funksjonsevne, kjønn, kjønnsidentitet, seksuell orientering, religion eller etnisk bakgrunn. Oslo kommune legger vekt på å tilrettelegge arbeidsforholdene dersom du har behov for det.</p>",
+    "applyUrl": "https://arbeidsplassen.nav.no/stillinger/stilling/01a02122-21d6-47fa-8440-5157a9c259dd",
     "postedAt": "2026-12-10T07:27:12.706Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDIxNTgyMSA5",
+    "slug": "adecco-medical-medecin-coordonnateur-h-f-h-f-mdixntgymsa5",
+    "company": "eures",
+    "employer": "Adecco Medical",
+    "title": "Médecin Coordonnateur (h/f) (H/F)",
+    "locations": [
+      "Seine-Saint-Denis, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Ehpad située à Tremblay en France, recherche un Médecin coordonnateur H/F pour renfoncer ses équipes. EtablissementL'établissement dispose : une unité de soins adaptés spécialisée dans la prise en charge des personnes atteintes de la maladie d'Alzheimer ou troubles apparentésun Pôle d'Activités et de Soins Adaptés (PASA)une unité de vie dédiée à l'accompagnement des personnes âgées les plus fragilesEquipe pluridisciplinaireL'équipe soignante est composée de professionnels attentifs au bien-être des personnes qui leurs sont confiées : des Infirmiers Diplômés d'État, un Psychologue, des Aides-soignants, des Aides Médico-psychologiques ect ..Des professionnels extérieurs libéraux (médecins traitants, kinésithérapeutes.) interviennent régulièrement au sein de notre maison de retraite, en fonction des besoins de chacun. Contexte du recrutementSpécialité recherchée : Médecin Coordonnateur h/fType de structure : EhpadType d'exercice : SalariatType de contrat : CDI (temps partiel)Date de début du contrat (et/ou durée) : dès que possibleMissionsRattaché au Directeur de l'établissement, vous êtes responsable du projet de soins de l'établissement et participez à l'élaboration du projet de l'établissementGarant de la continuité des soins, vous organisez leur permanence et la coordination des professionnels de santé salariés ou libérauxEn cohérence avec le projet de soins, vous assurez une prise en charge adaptée à chaque résident de l'établissement (évaluation formalisée, avis sur les admissions des résidents, définition du projet de soins individuel.)Responsable de la qualité de prise en charge, vous participez aux démarches qualité, gestion des risques, et au développement des bonnes pratiques professionnellesAmbassadeur de votre établissement, vous participez activement à son intégration dans les filières gériatriques, qu'elles soient sanitaires ou médico-sociales Rémunération : selon le profil et expériences</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0215821",
+    "postedAt": "2027-01-01T06:06:44.000Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDIxNTY4NyA5",
+    "slug": "adecco-medical-medecin-coordonnateur-h-f-mdixnty4nya5",
+    "company": "eures",
+    "employer": "Adecco Medical",
+    "title": "Médecin Coordonnateur (H/F)",
+    "locations": [
+      "Hautes-Pyrénées, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Ehpad en proximité de la ville de Lourdes recherche un Médecin coordonnateur H/F pour renfoncer ses équipes.&amp;nbsp;&amp;nbsp;EtablissementL'établissement dispose :une unité de soins adaptés spécialisée dans la prise en charge des personnes atteintes de la maladie d'Alzheimer ou troubles apparentés un Pôle d'Activités et de Soins Adaptés (PASA) une unité de vie dédiée à l'accompagnement des personnes âgées les plus fragilesEquipe pluridisciplinaireL'équipe soignante est composée de professionnels attentifs au bien-être des personnes qui leurs sont confiées : des Infirmiers Diplômés d'État, un Psychologue, des Aides-soignants, des Aides Médico-psychologiques ect ..Des professionnels extérieurs libéraux (médecins traitants, kinésithérapeutes.) interviennent régulièrement au sein de notre maison de retraite, en fonction des besoins de chacun. Contexte du recrutementSpécialité recherchée : Médecin Coordonnateur h/fType de structure : Ehpad Type d'exercice : SalariatType de contrat : CDI (temps partiel) Date de début du contrat (et/ou durée) : dès que possibleMissions Rattaché au Directeur de l'établissement, vous êtes responsable du projet de soins de l'établissement et participez à l'élaboration du projet de l'établissementGarant de la continuité des soins, vous organisez leur permanence et la coordination des professionnels de santé salariés ou libérauxEn cohérence avec le projet de soins, vous assurez une prise en charge adaptée à chaque résident de l'établissement (évaluation formalisée, avis sur les admissions des résidents, définition du projet de soins individuel.)Responsable de la qualité de prise en charge, vous participez aux démarches qualité, gestion des risques, et au développement des bonnes pratiques professionnellesAmbassadeur de votre établissement, vous participez activement à son intégration dans les filières gériatriques, qu'elles soient sanitaires ou médico-sociales Rémunération : selon le profil et expériences</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0215687",
+    "postedAt": "2027-01-01T06:05:50.000Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDIxNzc2NCA5",
+    "slug": "non-renseigne-infirmier-d-e-h-f-pediatrie-h-f-mdixnzc2nca5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Infirmier D.e (h/f) Pediatrie (H/F)",
+    "locations": [
+      "Yvelines, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "paediatrics",
+    "descriptionHtml": "<p>TAGA MEDICAL recherche pour le compte de l'un de ses clients situé dans les Yvelines, un(e) Infirmier(ère) Diplômé(e) d'État pour intervenir au sein d'un service de pédiatrie.Vous intégrerez une équipe spécialisée dans la prise en charge des enfants et adolescents, dans un environnement nécessitant écoute, vigilance et adaptation.VOS MISSIONS PRINCIPALES :Surveillance des enfants : assurer la surveillance clinique et des paramètres vitaux selon le profil.Administration des traitements : administrer les traitements prescrits en respectant les posologies adaptées.Soins infirmiers : réaliser les soins techniques et de confort.Surveillance de l'évolution : identifier les signes d'aggravation et alerter l'équipe médicale.Gestion de la douleur : évaluer et prendre en charge la douleur de l'enfant.Accompagnement des familles : informer, rassurer et accompagner les parents.Prévention des infections : respecter les protocoles d'hygiène et d'isolement.Travail en équipe : collaborer avec pédiatres, auxiliaires de puériculture, aides-soignants et autres professionnels.Ce que TAGA vous offre :Missions régulières ou ponctuelles selon votre disponibilitéPrise en charge des frais de transportStructure équipéeSuivi personnalisé par votre chargé(e) de recrutementProfil du candidat :Expérience impérative en pédiatrieDiplôme d'État d'Infirmier(ère) exigéInscription à l'Ordre National des InfirmiersAFGSU niveau 2 obligatoireNuméro RPPS obligatoireSalaire :22 euros brut +10% de congés payés +10% de prime de précarité = euros brut + 3.38 prime de transport</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0217764",
+    "postedAt": "2027-01-01T09:40:18.000Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDIxODg4OCA5",
+    "slug": "non-renseigne-medecin-generaliste-geriatre-h-f-mdixodg4oca5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Médecin généraliste / gériatre (H/F)",
+    "locations": [
+      "Bouches-du-Rhône, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "general-practice",
+    "descriptionHtml": "<p>Je suis Laura, consultante en recrutement spécialisée dans le secteur de la santé au sein du cabinet Harry Hope à Aix-en-Provence. Ancienne aide-soignant(e) pendant plus de 9 ans, j'ai choisi de mettre mon expérience du terrain au service du recrutement. Depuis plus de 5 ans, j'accompagne les professionnels médicaux, paramédicaux et sociaux dans leurs projets de carrière en leur proposant des opportunités adaptées à leurs aspirations. Je recherche actuellement pour l'un de mes partenaires, un établissement de santé privé situé du côté de Marseille Sud.L'établissement développe plusieurs activités complémentaires :Soins de Suite et de Réadaptation (SSR) spécialisés en affections cardio-vasculaires (90 lits en hospitalisation complète et 10 places en hospitalisation de jour) ;Médecine cardiaque, polyvalente et gériatrique (30 lits) ;Unité de Soins de Longue Durée (USLD) (30 lits) ;Hôpital de jour de NutritionMissions principalesRattaché(e) au Médecin Coordinateur, vous aurez notamment pour missions de :Assurer la prise en charge globale, le suivi médical et l'évaluation gériatrique des patients âgés, tout en garantissant la bonne tenue du dossier médical informatisé ;S'inscrire dans le projet général de soins avec l'équipe soignante, et en coordonner / évaluer la mise en oeuvre ;Veiller à la coordination des professionnels de santé internes et travailler en lien avec le réseau de partenaires extérieurs ;Suivre et renseigner les indicateurs statistiques et outils médico-économiques relevant de votre périmètre ;Participer à l'élaboration des procédures et protocoles (suivi, prise en charge des urgences) ;Assurer la permanence des soins en collaboration avec l'équipe médicale ;Contribuer à la démarche qualité, à la certification, aux évaluations et audits, ainsi qu'aux instances médicales de l'établissement.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0218888",
+    "postedAt": "2027-01-01T09:58:49.000Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDIyMTE0NyA5",
+    "slug": "non-renseigne-medecin-coordonnateur-h-f-h-f-mdiymte0nya5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Médecin Coordonnateur (h/f) (H/F)",
+    "locations": [
+      "Seine-Saint-Denis, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Description du posteEn tant que médecin coordonnateur(trice), directement rattaché(e) au Directeur(trice) d'établissement, vous mettez en œuvre le projet général de soins en collaboration avec le cadre infirmier et en accord avec le projet d'établissement.&amp;nbsp;&amp;nbsp; Vous participez au processus d'admission des résidents : visites de préadmission, évaluation gérontologique à l'entrée, construction du projet personnalisé et suivi tout au long du séjour.&amp;nbsp;&amp;nbsp; Vous êtes garant de la prévention, la surveillance et la prise en charge des risques éventuels pour la santé publique au sein de l'établissement.&amp;nbsp;&amp;nbsp;Vous coordonnez les interventions médicales et paramédicales, participez aux actions de formation de l'équipe soignante et assurez le lien avec les réseaux et les partenaires institutionnels.&amp;nbsp;&amp;nbsp; Chez Domusvi, vous serez autonome dans votre pratique, tout en bénéficiant de la présence d'une direction médicale au siège pour vous apporter soutien et expertise.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0221147",
+    "postedAt": "2027-01-01T10:40:32.000Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDIyNTI2MCA5",
+    "slug": "non-renseigne-medecin-generaliste-h-f-mdiynti2mca5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Médecin généraliste (H/F)",
+    "locations": [
+      "Essonne, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "general-practice",
+    "descriptionHtml": "<p>DescriptionNous recrutons pour l'un de nos partenaires, un médecin généraliste H/F en CDI à 0.4 ETP. L'établissement traite les troubles psychiatriques de l'adulte et possède 76 lits d'hospitalisation complète.Vos missions :- Contribuer au développement de l'activité de la clinique en s'inscrivant dans le projet d'établissement et les pôles d'excellence du Groupe- Participer aux collaborations avec les partenaires institutionnels, publics et privés, ainsi qu'avec les autorités de tutelle- Travailler en coordination étroite avec les équipes soignantes et thérapeutiques autour du projet individualisé du patient- S'impliquer dans la Commission Médicale d'Établissement, le projet médical, les évaluations professionnelles et les instances associées- Garantir une prise en charge de qualité, centrée sur le bien-être du patient et conforme aux valeurs du Groupe- Participer activement à la démarche qualité et à l'amélioration continue des pratiquesAvantages- Rémunération attractive- 13e mois, intéressement, titres-restaurant- Accès à des formations- Doctorat de médecine générale- Inscription à l'ordre des médecins- Attrait pour la psychiatrie</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0225260",
+    "postedAt": "2027-01-01T17:06:46.000Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:MDIyNTM4OCA5",
+    "slug": "non-renseigne-medecin-generaliste-h-f-mdiyntm4oca5",
+    "company": "eures",
+    "employer": "Non renseigné",
+    "title": "Médecin généraliste (H/F)",
+    "locations": [
+      "Côte-d’Or, France"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "specialty": "general-practice",
+    "salary": {
+      "currency": "EUR",
+      "min": 95000,
+      "max": 100000,
+      "unit": "YEAR"
+    },
+    "descriptionHtml": "<p>Emploi Médecin du travail H/F - Beaune 21  Nous recrutons un médecin du travail H/F afin d'intégrer un institut de santé renommé situé à Beaune (Côte d'Or), dans le cadre d'un CDI à temps plein ou partiel.  Description En tant que médecin du travail, vous interviendrez sur quatre axes principaux : - Action en milieu de travail, - Suivi individuel de la santé des salariés, - Conseil aux employeurs, salariés et à leurs représentants, - Traçabilité et veille sanitaire  Vous serez responsable du suivi de 4500 salariés en moyenne, travaillerez en binôme avec au minimum une infirmière et une assistante, et aurez la possibilité de réaliser des consultations à distance sous forme de télétravail. Vous devrez cependant travailler sur site au minimum une semaine par mois. Vos interventions se dérouleront dans des entreprises de différents secteurs : médical, commerce, administratif, et tourisme.  ADN de la structure Située à Beaune, cette structure fait partie d'un institut de santé comptant 10 établissements médicaux en Côte-d'Or et employant au total 140 ETP (équivalent temps plein), dont environ 35 médecins. À Beaune, vous rejoindrez une équipe de 4 médecins et bénéficierez d'une grande autonomie dans vos missions. La répartition de votre temps de travail sera de deux tiers en visite de suivi individuel et un tiers pour des consultations et actions en milieu de travail (AMT).  Rémunération Pour ce poste, vous bénéficierez d'une rémunération forfaitaire cadre, avec une fourchette de 95 000 à 100 000 € par an.  Avantages - Indemnité kilométrique prise en charge pour les déplacements en ETP - Reprise de l'ancienneté possible - Formation prise en charge pour les médecins souhaitant une reconversion professionnelle - Autonomie quasi totale sur le poste - Consultation à distance possible  Profils recherchés : Médecin généraliste H/F titulaire d'un Doctorat de médecine générale en France ou d'un DES en gériatrie, inscrit(e) ou inscriptible au Conseil national de l'ordre des médecins en France.  Candidats provenant de l'Union européenne : Jober Group, vous accompagne gratuitement jusqu'au démarrage de votre activité. Un consultant vous aidera pour l'apprentissage de la langue, la mise en relation avec nos professeurs partenaires, le suivi pour l'Inscription à l'ordre des médecins.  Contactez-nous au : 06 ** ** ** **  Référence de l'annonce : 8600  Retrouvez plus de 4000 offres d'emploi santé sur notre site et application mobile Jober Group. Profitez d'un réseau de 1000 partenaires sur toute la France, d'une équipe d'experts du recrutement à votre écoute et d'un service totalement gratuit dont 99% de nos candidats sont satisfaits.Profils recherchés : Médecin généraliste H/F titulaire d'un Doctorat de médecine générale en France ou d'un DES en gériatrie, inscrit(e) ou inscriptible au Conseil national de l'ordre des médecins en France.</p>",
+    "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/0225388",
+    "postedAt": "2027-01-01T17:07:02.000Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -1900,7 +2043,7 @@
     "postedAt": "2026-06-16T02:41:29.000Z",
     "firstSeenAt": "2026-11-04T21:58:24.246Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -2228,12 +2371,12 @@
     "employer": "New Life Medical Spółka Z Ograniczoną Odpowiedzialnością",
     "title": "Psychiatra (k/m)",
     "locations": [
-      "Pomorskie, Poland"
+      "Gdańsk, Poland"
     ],
     "remote": false,
     "category": "medicine",
     "specialty": "psychiatry",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Zakres obowiązków: Diagnozowanie i leczenie zaburzeń psychicznych i emocjonalnych u pacjentów. Stawianie diagnozy opartej na obserwacji zachowania, objawów i wynikach testów. Koordynowane leczenie, które może obejmować terapię farmakologiczną, psychoterapię lub inne metody terapeutyczne. Udzielanie wsparcia emocjonalnego pacjentom. Ścisła współpraca z innymi specjalistami, takimi jak psychologowie i psychoterapeuci w celu zapewnienia kompleksowej opieki pacjentom. Zachowanie poufności w odniesieniu do informacji o pacjentach i przestrzeganie etycznych zasad zawodu lekarza. Praca od poniedziałku do soboty, zgodnie z grafikiem ustalonym z pracodawcą.Wymagania:- wykształcenie: wyższe (w tym licencjat) - konieczne- pozostałe: wykształcenie wyższe medyczne, ukończona specjalizacja z psychiatrii (lub w trakcie specjalizacji), doświadczenie w pracy jako lekarz psychiatra w różnorodnych placówkach służby zdrowia, umiejętność prowadzenia indywidualnych konsultacji i terapii pacjentów z różnymi zaburzeniami psychicznymi oraz posiadanie PWZ.Sposób aplikowania:- bezpośrednio do pracodawcy- języki aplikowania: polskiPrzeznaczone wyłącznie dla osób zarejestrowanych w urzędzie pracy: NIE</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5NTI5MjcgMTI?lang=en",
     "postedAt": "2026-12-07T14:30:00.596Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -2407,7 +2550,7 @@
     "remote": false,
     "category": "medicine",
     "level": "specialist",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Loc de munca: MEDIC SPECIALIST. Locuri disponibile: 2. Judetul: Municipiul București. Norma intreaga. Contract pe durata nedeterminata. Studii: licenta. Experienta: Incepator (1-3 ani).</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MzQ2Nzg4OSAxMw?lang=en",
     "postedAt": "2026-12-14T08:28:39.207Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -2467,8 +2610,6 @@
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/MzQ4ODE0NC0yMDI2NDcgMTQ?lang=en",
     "postedAt": "2026-11-09T22:00:00.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -2750,7 +2891,7 @@
     "postedAt": "2026-11-23T03:13:40.296Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -2914,11 +3055,11 @@
     "company": "eures",
     "title": "Klinisch Geriater",
     "locations": [
-      "Alkmaar en omgeving, Netherlands"
+      "Alkmaar, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<ul><li>|  Klinisch geriater - HIC Ouderen en PMU - Hoorn Psychiatrische én lichamelijke zorg komen samen op onze HIC Ouderen en PMU in Hoorn. Als klinisch geriater speel je een belangrijke rol in de behandeling van kwetsbare ouderen met complexe psychiatrische en somatische problematiek. Je kijkt verder dan de psychiatrische klachten en hebt oog voor de samenhang met cognitieve en lichamelijke aandoeningen. Een veelzijdige functie waarin jouw geriatrische expertise van grote waarde is! Deze vacature is voor 28-36 uur in de week. Waar ga je werken? De afdeling HIC Ouderen en PMU in Hoorn is een rookvrije, gesloten afdeling met maximaal 16 cliënten. De afdeling richt zich op crisisinterventie, diagnostiek en behandeling van kwetsbare en ouder wordende cliënten met psychiatrische problematiek. Daarnaast bieden we zorg aan cliënten die naast psychiatrische behandeling ook medisch-somatische zorg nodig hebben. Bij onze oudere doelgroep kijken we nadrukkelijk naar de samenhang tussen psychiatrische klachten, cognitieve achteruitgang en somatische aandoeningen. Juist deze combinatie maakt de zorg uitdagend en vraagt om een brede, integrale blik. Je komt te werken in een multidisciplinair team met onder andere GGZ-artsen, verpleegkundigen, verzorgenden, agogen, leerlingen en stagiaires. Je werkt nauw samen met de andere behandelaren en levert vanuit jouw geriatrische expertise een belangrijke bijdrage aan het behandelbeleid. Daarnaast zijn er intensieve samenwerkingen met de ambulante frailty- en GGZ-teams, de ziekenhuispsychiatrie en andere ketenpartners. Binnen onze afdeling werken we volgens de High &amp;amp; Intensive Care (HIC)-methodiek. Herstelgerichte zorg, het voorkomen van dwang en drang en het versterken van de eigen regie van de cliënt staan hierbij centraal. We streven naar een zo kort mogelijke opname en werken samen met de cliënt en diens netwerk aan herstel. Kijk het onderstaande filmpje voor een indruk van de afdeling! Wat ga je...</li></ul>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjI0MGEzMmItNzdiNi1lYjljLWUwNjMtNjg5M2IyMGExNjc1IDQy?lang=en",
     "postedAt": "2026-12-10T03:14:37.223Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -2930,11 +3071,11 @@
     "company": "eures",
     "title": "Bedrijfsarts",
     "locations": [
-      "Netherlands"
+      "Rotterdam, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Bouw mee aan digitale oplossingen die er écht toe doen - van concept tot productie, in domeinen waar kwaliteit geen optie is maar een vereiste. Type: Fulltime | Locatie: Rotterdam (15e etage) | Niveau: Medior (3-5 jaar) WeAreReasonablePeople is een Rotterdams digital agency dat pioniert op het snijvlak van strategie, design en technologie. Ze bedenken én bouwen digitale oplossingen voor een brede waaier aan klanten - van maritiem en automotive tot healthcare en logistiek. Van concept tot productie, altijd in lijn met de strategie van de organisatie. Kantoor: het Adriaan Volkerhuis op de 15e etage - met uitzicht over de mooiste skyline van Rotterdam. Als Medior Software Engineer bij WeAreReasonablePeople ben je betrokken bij het volledige ontwikkelproces - van eerste schets tot live systeem. Je werkt aan uitdagende projecten voor sterk uiteenlopende klanten en krijgt de ruimte om verder te groeien in een team van innovators die over de randen van hun vakgebied kijken. - AWS (Lambda, EC2, S3, RDS) - infra opzetten en beheren - Unit tests (Jest/Mocha) en end-to-end tests (Cypress/Puppeteer) - Git: branches, pull requests en code reviews - Interesse in generative AI - je ziet kansen om product én productiviteit te verbeteren - Open voor nieuwe technieken en frameworks; bijdragen aan innovatiecultuur zit in je DNA - Informele werksfeer met gedreven collega's in een mooi kantoor in Rotterdam Aria Recruitment begeleidt je door het volledige proces en zorgt voor een warme introductie bij WeAreReasonablePeople. Stuur je cv én iets waar je écht trots op bent - code, project, architectuur, wat dan ook - naar: &lt;a href=\"mailto:dawar@ariarecruitment.nl\" rel=\"nofollow\"&gt;dawar@ariarecruitment.nl&lt;/a&gt; Bouw mee aan digitale oplossingen die er écht toe doen - van concept tot productie, in domeinen waar kwaliteit geen optie is maar een vereiste. Voor systemen die het écht moeten doen - geen demo's, geen slides. Type: Fulltime | Locatie: Rotterdam (15e etage) | Niveau: Senior WeAreReasonablePeople is een ...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjI0MGEzMmItODg0Yy1lYjljLWUwNjMtNjg5M2IyMGExNjc1IDQy?lang=en",
     "postedAt": "2026-12-10T03:14:56.507Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -2946,12 +3087,12 @@
     "company": "eures",
     "title": "Basisarts Detoxkliniek",
     "locations": [
-      "Zuid-Limburg, Netherlands"
+      "Margraten, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
     "level": "resident",
-    "descriptionHtml": "",
+    "descriptionHtml": "<ul><li>Basisarts Detoxkliniek | Flex  - Medi Interim • Margraten • Parttime - €5.294 - €6.918  - Opleiding - Salarisindicatie - Locatie - Dienstverband - WO - €5.294 - €6.918 - Margraten - Parttime  Over de functie Als Basisarts heb je de verantwoordelijkheid om de kwaliteit van de inhoudelijke medische behandelingen binnen Fundamentum te borgen. Je werkt samen in een multidisciplinair team. De behandeling van cliënten heeft drie doelen: het streven naar abstinentie; het bijwonen van zelfhulpgroepen en behandeling van co-morbiditeit. In meer detail: - Uitvoeren van medische behandelingen; - Zorg dragen voor de medische behandeling- en medicamentkeuze; - Mede verantwoordelijk voor de kwaliteit van het behandelaanbod; - Gevraagd en ongevraagd adviseren van het management over het te voeren medisch beleid binnen de organisatie; - Deelname aan vakinhoudelijke overleggen en intervisie; - Deelnemen aan relevante schriftelijke en mondelinge overleg met o.a. zorgverzekeraars.  Wat we je bieden Bij Fundamentum geloven we in het ondersteunen van jouw professionele groei en persoonlijke balans. We bieden een werkomgeving waarin jouw ontwikkeling centraal staat, met aantrekkelijke arbeidsvoorwaarden en ruimte voor flexibiliteit. - Een salaris (afhankelijk van ervaring) van maximaal €6918,- bruto per maand (conform CAO GGZ, functiegroep 65), op basis van 36 uur per week; - Een flexibel dienstverband; - Deels werken vanuit huis behoort tot de mogelijkheden; - Vakantiegeld van 8,33%; - Een vaste eindejaarsuitkering (13e maand) van 8,33%; - Een goede pensioenregeling; - Een goede balans tussen in- en ontspanning; - Dat de persoonlijke ontwikkeling van onze medewerkers hoog in onze prioriteitenlijst staat.  Functie-eisen Wij zoeken een gedreven Basisarts met affiniteit voor verslavingszorg en een flexibele instelling. Verder neem je het volgende mee - Je hebt een BIG-registratie als basisarts. - Je hebt kennis van, of affiniteit met verslavingsbee...</li></ul>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjI0MGEzMmItOTE0YS1lYjljLWUwNjMtNjg5M2IyMGExNjc1IDQy?lang=en",
     "postedAt": "2026-12-10T03:15:05.916Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -2963,12 +3104,12 @@
     "company": "eures",
     "title": "Word Basisarts - Klinisch Herstel in Oegstgeest",
     "locations": [
-      "Netherlands"
+      "Oegstgeest, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
     "level": "resident",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Zet je medische expertise in binnen de psychiatrie en groei mee in een dynamische klinische én acute setting. Op de kliniek voer je de gesprekken, stel je diagnoses en behandelplannen op, en tijdens de crisisdienst leer je snel schakelen, want daar draait het om snelle diagnostiek, risicotaxatie en acute besluitvorming. Je draait mee met de volle breedte van de psychiatrie en werkt in een multidisciplinair team waar herstelgerichte zorg en acute psychiatrie samenkomen. Functie-eisen- Een afgeronde opleiding Geneeskunde en BIG-registratie- Affiniteit met psychiatrie, crisiszorg en herstelgerichte behandeling- Stressbestendigheid en goede klinische oordeelsvorming- Goede communicatieve vaardigheden en teamgerichtheid- Flexibiliteit om te werken in zowel dagdiensten als crisisdiensten Arbeidsvoorwaarden- Een contract voor een jaar van 24 tot 36 uur per week, met uitzicht op een vast dienstverband- Een bruto maandsalaris tussen €5.294 en €6.918 op basis van 36 uur per week (FWG 65, CAO GGZ)- Een eindejaarsuitkering van 8,33% van het bruto jaarsalaris en 8,33% vakantietoeslag- 166 vakantie-uren en 35 LFB-uren per jaar bij een fulltime dienstverband- Reis- en onkostenvergoeding en een pensioenregeling bij pensioenfonds Zorg en Welzijn- Ruimte voor doorontwikkeling richting vervolgopleiding, met goede supervisie van ervaren psychiaters Interesse?Solliciteer direct via Will Werk en laat zien wat jij in de psychiatrie kunt betekenen!- Een afgeronde opleiding Geneeskunde en BIG-registratie- Affiniteit met psychiatrie, crisiszorg en herstelgerichte behandeling- Stressbestendigheid en goede klinische oordeelsvorming- Goede communicatieve vaardigheden en teamgerichtheid- Flexibiliteit om te werken in zowel dagdiensten als crisisdiensten</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjI2OGRlZWUtNTFhOC0zNmUyLWUwNjMtNjg5M2IyMGEzMmRiIDQy?lang=en",
     "postedAt": "2026-12-12T03:14:00.141Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -2980,11 +3121,11 @@
     "company": "eures",
     "title": "Lid Raad van Toezicht",
     "locations": [
-      "Zuidoost-Noord-Brabant, Netherlands"
+      "Eindhoven, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Lid Raad van Toezicht logo Catharina ziekenhuis  Lid Raad van Toezicht Catharina Ziekenhuis Het Catharina Ziekenhuis is een ambitieus, topklinisch opleidingsziekenhuis. Onze zorgprofessionals zijn gedreven om patiënten elke dag de beste zorg te geven. Onze speerpunten Hartvaatzorg en Oncologie zijn sterk gevestigd en tegelijkertijd leveren we als stadziekenhuis de zorg die onze populatie nodig heeft. In het Catharina Ziekenhuis worden complexe behandelingen met de nieuwste technieken gecombineerd. Innovatie speelt een belangrijke rol. Op tal van terreinen wordt met geavanceerde techniek en apparatuur diagnostiek en behandeling bedreven. Onze professionals zijn ambitieus en altijd op zoek naar nieuwe wegen om zorg nog beter en veiliger te maken. Het Catharina Ziekenhuis is een STZ-ziekenhuis (Samenwerkende Topklinische Opleidings Ziekenhuizen) en biedt tal van opleidingsmogelijkheden voor artsen (vrijwel alle specialisten verzorgen opleiding), verpleegkundigen en paramedische beroepen en werkt daarin nauw samen met opleidingscentra en ziekenhuizen in de regio, waaronder het Maastricht UMC+. Het ziekenhuis is lid van Santeon, een samenwerkingsverband van zeven topklinische ziekenhuizen gericht op kwaliteitsverbetering en innovatie. In wetenschappelijk onderzoek werkt het Catharina Ziekenhuis binnen e/MTIC (Eindhoven Medical Technical Innovation Center) samen met de TU/e Eindhoven en technologie partners. Daarnaast wordt wat betreft onderzoek samengewerkt met het Maastricht UMC. Dit resulteert in baanbrekende wetenschappelijke output die internationaal hoog scoort, nieuwe (gecombineerde) behandelmethodes en technieken en procesverbeteringen die het ziekenhuis steeds veiliger maken.</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjI2OGRlZWUtNTkxZS0zNmUyLWUwNjMtNjg5M2IyMGEzMmRiIDQy?lang=en",
     "postedAt": "2026-12-12T03:14:08.481Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3014,12 +3155,12 @@
     "company": "eures",
     "title": "Specialist Ouderengeneeskunde",
     "locations": [
-      "Netherlands"
+      "Nieuwegein, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
     "level": "specialist",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>ANW Nederland  Functieomschrijving Specialist Ouderengeneeskunde Als Specialist Ouderengeneeskunde (SO) vervul je zelfstandig bereikbaarheidsdiensten (avond-, nacht- en weekenddiensten) voor diverse zorgcentra gericht op ouderenzorg. Als SO vervul je deze ANW-diensten in een superviserende rol. Je functioneert als achterwacht en ondersteunt een of meerdere voorwachten in de ANW-dienst. Dit zijn (basis)artsen (ANIOS/AIOS/HAIO/PhD'ers). Wij werken landelijk. In bepaalde gevallen hebben de voorwachten over een aantal vastgestelde punten verplicht overleg met jou als achterwacht, maar de voorwacht kan ook bellen voor advies, tips &amp;amp; trucs of ondersteuning. In uitzonderlijke gevallen (uitval/drukte/lastige casuïstiek) kan er een beroep op je gedaan worden om een visite te rijden. Wat verwachten we van jou?  - ^ Je bent zowel beschikbaar voor voor- en achterwachtdiensten - ^ Je hebt een afgeronde opleiding tot specialist ouderengeneeskunde - ^ Je hebt een geldige BIG-registratie - ^ Je hebt een passie voor ouderenzorg - ^ Je bent flexibel, innovatief, collegiaal en hebt een klantvriendelijke en dienstverlenende houding - ^ Je hebt een goed inlevingsvermogen - ^ Je beheerst de Nederlandse taal goed, zowel in woord als geschrift (communicatie skills) - ^ Je beschikt over eigen vervoer (auto) - ^ Je hebt een Verklaring Omtrent Gedrag die niet ouder is dan 3 maanden  Wat bieden wij jou?  - ^ Flexibel rooster, je wordt ingepland op dagen waarop jij aangeeft diensten te kunnen doen - ^ Ondersteuning van ANW-team bij het inwerken - ^ Laagdrempelig onderling contact met je collega's Ben je enthousiast na het lezen van deze functieomschrijving? Neem bij vragen of voor meer informatie gerust contact met ons op. We vertellen je graag meer over deze uitdagende en afwisselende functie!  Collegaverhalen  'Een leuke manier van werken die goed te combineren is met mijn gezin en baan' 'Een leuke manier van werken die goed te combineren is met mijn...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjJiOTU2M2EtZDRlYi1mNzQ2LWUwNjMtNjg5M2IyMGE4NDE0IDQy?lang=en",
     "postedAt": "2026-12-16T03:14:15.206Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3031,12 +3172,12 @@
     "company": "eures",
     "title": "Huisarts",
     "locations": [
-      "Netherlands"
+      "Rotterdam, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
     "specialty": "general-practice",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Huisarts op de Kop van Zuid - 18 uur per week  - Huisarts op de Kop van Zuid Huisarts zijn, met een praktijkmanager naast je. Je koos dit vak om voor mensen te zorgen. Bij Zovida ondersteunen de praktijkmanager en het servicecentrum je bij de organisatie van de praktijk.  Uren 18 uur per week Je bent huisarts en BIG-geregistreerd.  - Reactie binnen 5 werkdagen - Motivatiebrief niet verplicht - Dagje meelopen is mogelijk Veel van onze nieuwe collega's zochten niet actief.  - Je wilt je patiënten echt leren kennen. - Je werkt graag met dezelfde collega's. - Een vaste locatie met je eigen vertrouwde patiëntenpopulatie. -  Flexibiliteit en afwisseling Combineer patiëntenzorg met opleiden, ANW-diensten en ruimte voor je privéleven. - Nascholingen onder werktijd en betaald uit je persoonlijk opleidingsbudget. - Herken je hier drie of meer? Dan is dit waarschijnlijk jouw plek. Eén harde voorwaarde vooraf: je bent huisarts en staat ingeschreven in het BIG-register.  Zo ziet jouw werk eruit Huisarts betekent overal iets anders.  - Spreekuur en patiëntcontact  - Consulten en visites, ook bij patiënten thuis - Continuïteit van zorg voor de patiënten van de praktijk - Samenwerken met praktijkondersteuners en assistenten -  - Chronische zorg samen met de praktijkondersteuner - Kleine verrichtingen op het eigen spreekuur - Overleg met specialisten in het ziekenhuis - Samenwerking in en om het centrum  - Overleg met fysiotherapie, apotheek en wijkteam - Meedenken over verbeteringen in de praktijk  Wat niet op jouw bord ligt  - Roosters en personeel regelt de praktijkmanager. - Declaraties, ICT en huisvesting regelt het servicecentrum. - Vakantie- en ziektewaarneming organiseert de praktijkmanager.  Zo organiseren we het bij Zovida Bijna elke zorgwerkgever noemt zich collegiaal. Dat is geen verschil. Het verschil zit in hoe het werk is ingericht, dus staat bij elke belofte hoe het geregeld is.  - Een praktijkmanager op elk...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjJiOTU2M2EtZGJiMC1mNzQ2LWUwNjMtNjg5M2IyMGE4NDE0IDQy?lang=en",
     "postedAt": "2026-12-16T03:14:23.114Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3048,11 +3189,11 @@
     "company": "eures",
     "title": "Algemeen Kinderarts",
     "locations": [
-      "Veluwe, Netherlands"
+      "Apeldoorn, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<ul><li>Prijzen voor onderzoekers  Algemeen kinderarts  - Algemeen kinder...  Algemeen kinderarts Sluitingsdatum: 17/01/2027 Publicatiedatum 15-12-2026 Kinderarts (0,7-0,8 fte) Op zoek naar een afwisselende baan in een uitdagende werkomgeving met korte lijnen en veel direct patiëntencontact? Ben jij de nieuwe enthousiaste collega kinderarts die de vakgroep Kindergeneeskunde van Gelre ziekenhuizen komt versterken? Reageer dan op deze mooie vacature! De vakgroep kindergeneeskunde van Gelre Ziekenhuizen zoekt per 1 januari 2027 een algemeen kinderarts, bij voorkeur met sociale geneeskunde, kinderlongziekten of kinderallergologie als subspecialisme of aandachtsgebied, om ons team te komen versterken. Dit voor de duur van een 1 jaar, mogelijk met uitzicht op een vaste aanstelling. Als je enthousiast bent over het uitvoeren van ons mooie vak in de volle breedte in een opleidingsziekenhuis, in een gemêleerde vakgroep en in een prachtig gesitueerd ziekenhuis op de Veluwe (Apeldoorn) en aan de rand van Achterhoek (Zutphen) komen we graag met je in contact! Onze vakgroep bestaat uit 14 kinderartsen (10 fte) en 1 kinderneuroloog. Elke kinderarts heeft één of meerdere aandachtsgebieden, daarnaast is er 1 kinder-MDL arts,1 neonatoloog en 1 kinderarts-cardex. Alle kinderartsen werken op beide locaties van Gelre (Apeldoorn en Zutphen). Beide locaties leveren zowel spoedzorg als poliklinische- en dagbehandelingzorg. Locatie Apeldoorn bevat de klinische zorg en geboortezorg. Avond- en nachtdiensten worden alleen op locatie Apeldoorn gedaan. In samenwerking met het UMC Utrecht verzorgt de vakgroep het algemene deel van de opleiding tot kinderarts. Naast de AIOS kindergeneeskunde zijn er 4-6 ANOIS werkzaam, 1 arts in opleiding tot AIG, 1 arts in opleiding tot huisarts, 1 verpleegkundig specialist en 1 physician assistant. Daarnaast volgen 4 coassistenten hun coschap kindergeneeskunde bij ons in het kader van de SUMMA opleiding vanuit Utrecht. Binn...</li></ul>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjJjZDc0MGYtYmMzYy1lZDY5LWUwNjMtNjg5M2IyMGEzMDJhIDQy?lang=en",
     "postedAt": "2026-12-17T03:14:08.068Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3064,11 +3205,11 @@
     "company": "eures",
     "title": "Anios Verzekeringsgeneeskunde",
     "locations": [
-      "Netherlands"
+      "Tilburg, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>ANIOS Verzekeringsgeneeskunde - 16-12-2026 - Tilburg - fulltime - NLQF 7 - vast ANIOS verzekeringsgeneeskunde Verdiep je als arts in de verzekeringsgeneeskunde, met persoonlijke aandacht voor iedere cliënt, regelmatige werktijden en ruimte voor professionele ontwikkeling. Jouw nieuwe baan Mensen die door ziekte of andere omstandigheden tijdelijk of langdurig niet volledig kunnen werken, komen bij jou voor een sociaal-medische beoordeling. Als ANIOS arbeid en gezondheid onderzoek je welke invloed medische klachten hebben op iemands mogelijkheden om te werken. Daarbij neem je ook de persoonlijke omstandigheden en de belasting vanuit het werk mee. Tijdens gesprekken met cliënten stel je gerichte vragen, bestudeer je medische informatie en stem je af met collega's uit verschillende disciplines. Jouw bevindingen vertaal je naar een zorgvuldig onderbouwd advies over belastbaarheid, arbeidsvermogen en eventuele re-integratie. De uiteenlopende ziektebeelden bieden je de mogelijkheid om je medische kennis breed toe te passen. Je neemt de tijd om te luisteren, verbanden te leggen en je medische bevindingen helder te rapporteren. Een arts die via deze organisatie startte, vertelt over haar ervaringen: \"Een vraag die ik vaak uit mijn omgeving krijg is hoe mijn werkdag eruitziet. Mensen hebben daar weinig beeld van. Ook vragen ze vaak of ik me nog wel dokter voel, nu zonder witte jas. Mijn antwoord daarop is dat ik juist een belangrijke rol speel als vaak een van de laatste artsen die mensen zien in de zoektocht rond hun ziekteproces. Ik zie patiënten met allerlei ziektebeelden en voer lichamelijk en psychisch onderzoek uit. Alles wat ik observeer en bespreek met de patiënt, kan ik gebruiken als argument in mijn rapport. Jouw nieuwe werkplek Je werkt bij een uitvoeringsorganisatie binnen arbeid en gezondheid. De sfeer is collegiaal en nuchter. Er zijn geen strakke hiërarchische lijnen en je werkt samen met verzekeringsartsen, arbeidsdeskun...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjJjZDc0MGYtYzg5MS1lZDY5LWUwNjMtNjg5M2IyMGEzMDJhIDQy?lang=en",
     "postedAt": "2026-12-17T03:14:20.779Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3080,11 +3221,11 @@
     "company": "eures",
     "title": "(ZZP Arboarts",
     "locations": [
-      "Arnhem/Nijmegen, Netherlands"
+      "Nijmegen, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Deze vacature wordt aangeboden door Prorences , een intermediair. De uiteindelijke werkgever kan een andere organisatie zijn. Functieomschrijving Over de functie Wij zijn op zoek naar een Arboarts (ZZP) voor 16 uur per week in de regio Arnhem/Nijmegen . Je gaat aan de slag binnen een professionele arbodienstverlening en werkt voor verschillende MKB-opdrachtgevers uit uiteenlopende sectoren. In deze rol houd je voornamelijk spreekuren met medewerkers en begeleid je hen bij verzuim, re-integratie en werkgerelateerde gezondheidsvraagstukken. Door de diversiteit aan opdrachtgevers en medewerkers is geen werkdag hetzelfde. Je werkt zelfstandig en volgens de geldende richtlijnen, onder supervisie van een bedrijfsarts. Wat ga je doen - Het uitvoeren van spreekuren met medewerkers van verschillende MKB-organisaties. - Begeleiden van medewerkers tijdens verzuim- en re-integratietrajecten. - Beoordelen van de belastbaarheid en mogelijkheden van medewerkers in relatie tot hun werkzaamheden. - Adviseren over werkhervatting, duurzame inzetbaarheid en eventuele aanpassingen op de werkvloer. - Opstellen van heldere medische terugkoppelingen en adviezen. - Samenwerken met bedrijfsartsen, casemanagers, HR-professionals en andere betrokken specialisten. - Werken volgens de geldende wet- en regelgeving en professionele richtlijnen binnen de bedrijfsgeneeskunde. Jouw profiel Jij bent: - Een BIG-geregistreerde arts met ervaring of aantoonbare interesse binnen de bedrijfsgeneeskunde. - Beschikbaar voor 16 uur per week op ZZP-basis . - Ervaren met het uitvoeren van spreekuren en het begeleiden van verzuimtrajecten. - Communicatief sterk en prettig in het contact met medewerkers en opdrachtgevers. - Zelfstandig, professioneel en in staat om snel tot een zorgvuldige beoordeling en passend advies te komen. - Flexibel en comfortabel met het werken voor verschillende MKB-opdrachtgevers. - Bereid om onder supervisie van een bedrijfsarts te werken. Wat wi...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjJjZDc0MGYtZGNlOC1lZDY5LWUwNjMtNjg5M2IyMGEzMDJhIDQy?lang=en",
     "postedAt": "2026-12-17T03:14:46.280Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3114,12 +3255,12 @@
     "company": "eures",
     "title": "Huisarts",
     "locations": [
-      "Netherlands"
+      "Utrecht, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
     "specialty": "general-practice",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Associëren Huisartsenpraktijk de Weide -  Aanvang in overleg -  Duopraktijk (&amp;gt; 4000) -  3-4 dagen -  Gezondheidscentrum  Je bent niet ingelogd Over onze praktijk De Weide heeft een moderne, goed toegeruste praktijkruimte en is gevestigd in Gezondheidscentrum Culemborg. Dit biedt een multidisciplinaire zorgomgeving waarin we samenwerken met verschillende zorgverleners. In onze groepspraktijk bieden we kwalitatief goede huisartsenzorg. We zijn NHG geaccrediteerd en continu bezig met verbeterprocessen waarbij we samenwerken in kleine groepjes binnen ons team, bijvoorbeeld op het gebied van leefstijl en ICT. Ons team Ons team bestaat uit vier vaste huisartsen, een praktijkmanager, vijf assistenten, twee verpleegkundigen/POH-S en een praktijkondersteuner GGZ. We zijn een betrokken en enthousiast team en werken prettig met elkaar samen. We vinden open communicatie en een goede sfeer belangrijk. De functie Als huisarts werk je zelfstandig en nauw samen met je collega's binnen het team. Er is ruimte om mee te denken over de verdere ontwikkeling van de praktijk en om vanuit je eigen interesse en expertise bij te dragen aan de zorg en organisatie. Wij zoeken een huisarts - Met interesse voor praktijkhouderschap - Met een proactieve houding en interesse om met je collega's als team te groeien - Die openstaat voor nieuwe ontwikkelingen binnen de huisartsenzorg - Die waarde hecht aan kwaliteit, samenwerking, werkplezier en een open feedback cultuur - Die bij voorkeur op maximaal 30 minuten van de praktijk woont Wat bieden wij? Een fijne werkplek binnen een betrokken en professioneel team, met ruimte voor eigen initiatief, ontwikkeling en samenwerking. Je komt terecht in een moderne praktijk waarin kwaliteit van zorg, positieve gezondheid en werkplezier hand in hand gaan. Spreekt deze manier van werken je aan? Dan maken we graag kennis. De vacature staat open totdat we een geschikte kandidaat hebben gevonden. Stuur je cv en motivat...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjJmNWFmYmQtNjEzZS0wYTZmLWUwNjMtNjg5M2IyMGE5MDJjIDQy?lang=en",
     "postedAt": "2026-12-19T03:13:39.363Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3131,11 +3272,11 @@
     "company": "eures",
     "title": "Anios Ouderengeneeskunde",
     "locations": [
-      "Het Gooi en Vechtstreek, Netherlands"
+      "Laren Nh, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>ANIOS Ouderengeneeskunde, 32 uur per 1 feb 2027 Amaris Zorggroep , Laren  Vakgebied Artsen Functie ANIOS Branche Gehandicaptenzorg Aanstelling Tijdelijk dienstverband Plaatsingsdatum 16 december 2026 Niveau WO Ervaring In opleiding Dienstverband Parttime Wat ga je doen Ben jij basisarts en wil je ontdekken hoe veelzijdig de ouderengeneeskunde is? Als ANIOS bij Amaris krijg je de kans om ervaring op te doen met complexe zorgvragen, medische besluitvorming en de begeleiding van kwetsbare ouderen. Je werkt zelfstandig binnen een multidisciplinair team, met een specialist ouderengeneeskunde die je begeleidt en ondersteunt. Je krijgt verantwoordelijkheid voor je eigen patiëntengroep en bent betrokken bij het volledige behandelproces. Daarbij werk je nauw samen met verpleegkundigen, behandelaren en andere zorgprofessionals. Je leert niet alleen veel over ouderengeneeskunde, maar ontwikkelt ook vaardigheden die goed van pas komen in een vervolgopleiding tot specialist ouderengeneeskunde of huisarts. Je: - behandelt en begeleidt patiënten met somatische en psychogeriatrische zorgvragen; - stelt behandelplannen op en bewaakt de voortgang van de medische behandeling; - doet ervaring op met advance care planning, palliatieve zorg, polyfarmacie en de Wet zorg en dwang; - neemt deel aan multidisciplinaire overleggen en stemt af met collega's en naasten; - krijgt de mogelijkheid om mee te lopen bij onder andere RM-beoordelingen en consulten; - draait mee in avond-, nacht- en weekenddiensten (ANW) en ontwikkelt jouw kennis van acute ouderenzorg. Jouw werkplek bij Amaris Je wordt onderdeel van een betrokken artsenteam met specialisten ouderengeneeskunde, basisartsen, praktijkverpleegkundigen en verpleegkundig specialisten. Je kunt rekenen op goede begeleiding, korte lijnen en collega's die graag hun kennis met je delen. Vanaf 1 maart zoeken we een ANIOS voor een van de volgende combinaties van zorglocaties: - Parkgebouw in Baarn en Theodotio...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjM1YTQ0ZjMtN2I3MS00YjlmLWUwNjMtNjg5M2IyMGE2NDIwIDQy?lang=en",
     "postedAt": "2026-12-24T03:14:42.142Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3147,11 +3288,11 @@
     "company": "eures",
     "title": "Psychiater Team Persoonlijkheid",
     "locations": [
-      "Netherlands"
+      "'S-Hertogenbosch, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Psychiater Team Persoonlijkheid  Reinier van Arkel , 's-Hertogenbosch  Vakgebied Artsen Functie Psychiater Branche Instelling/tehuis Aanstelling Vaste aanstelling Plaatsingsdatum 23 December 2026 Niveau WO Ervaring Ervaren Dienstverband Fulltime Wil jij als psychiater het verschil maken voor mensen met complexe persoonlijkheidsproblematiek? Werk jij graag met cliënten bij wie klachten, patronen en levensgebieden sterk met elkaar verweven zijn? En wil je vanuit jouw psychiatrische expertise bijdragen aan specialistische, persoonsgerichte en herstelondersteunende zorg? Dan maken we graag kennis met jou. Binnen het Team Persoonlijkheid van Reinier van Arkel werk je samen met bevlogen en deskundige collega's aan diagnostiek en behandeling voor volwassenen met complexe persoonlijkheidsproblematiek. Je krijgt de ruimte om jouw vakmanschap in te zetten, inhoudelijk mee te denken en bij te dragen aan de verdere ontwikkeling van het behandelaanbod. Reinier van Arkel Bij Reinier van Arkel zetten we ons iedere dag in voor mensen met een ernstige psychische kwetsbaarheid. We willen bijdragen aan een mentaal gezonde regio waarin mensen kunnen herstellen en op een betekenisvolle manier kunnen meedoen. Dat doen we niet alleen. We werken nauw samen met cliënten, hun naasten, verwijzers en netwerkpartners. Daarbij kijken we verder dan de diagnose en sluiten we aan bij wat iemand nodig heeft om weer perspectief, regie en vertrouwen te ervaren. Als werkgever vinden we professionele ruimte, ontwikkeling en werkplezier belangrijk. Je krijgt vertrouwen in je vakmanschap en de mogelijkheid om mee te bouwen aan goede en toekomstgerichte geestelijke gezondheidszorg. Werken binnen Team Persoonlijkheid Binnen het Team Persoonlijkheid bieden we specialistische diagnostiek en behandeling aan volwassenen met complexe persoonlijkheidsproblematiek. Vaak is sprake van langdurige patronen die invloed hebben op relaties, zelfbeeld, emotieregulatie en maatsc...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjM1YTQ0ZjMtNGY3NS00YjlmLWUwNjMtNjg5M2IyMGE2NDIwIDQy?lang=en",
     "postedAt": "2026-12-24T03:13:53.833Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3163,12 +3304,12 @@
     "company": "eures",
     "title": "Basisarts Verstandelijk Gehandicaptenzorg",
     "locations": [
-      "Netherlands"
+      "Amersfoort, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
     "level": "resident",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>&lt;a href=\"http://Medischcontactbanen.nl\" target=\"_blank\" rel=\"nofollow\"&gt;Medischcontactbanen.nl&lt;/a&gt;  Basisarts verstandelijk gehandicaptenzorg  Verwijder als favoriet Opslaan Solliciteer  Basisarts verstandelijk gehandicaptenzorg Ontdek als basisarts de veelzijdigheid van de gehandicaptenzorg, met een eigen caseload, deskundige supervisie en zonder bereikbaarheidsdiensten. Jouw nieuwe baan De medische zorg voor mensen met een verstandelijke beperking vraagt om een brede blik. In jouw functie als ANIOS verleen je medisch-generalistische zorg, waarbij je zowel werkzaamheden binnen de huisartsenzorg als binnen de zorg van de arts VG uitvoert. Je krijgt hierbij supervisie van beide specialisten. Met een eigen caseload bouw je ervaring op in het behandelen en begeleiden van cliënten met uiteenlopende medische zorgvragen. Je houdt consulten, legt visites af op verschillende zorglocaties en levert vanuit jouw medische expertise een bijdrage aan individuele zorgplannen. Tijdens multidisciplinaire overleggen stem je de behandeling af met andere zorgprofessionals. Deze functie biedt je bovendien de gelegenheid om te onderzoeken of het specialisme arts VG bij jou past. Er bestaat de mogelijkheid om op termijn door te stromen naar de opleiding tot arts VG. Jouw nieuwe werkplek Midden in een bosrijke omgeving bevindt zich de medische dienst waar jij als basisarts aan de slag gaat. Vanuit deze standplaats verricht je ook werkzaamheden op andere locaties van de gehandicaptenzorgorganisatie. De cliëntpopulatie is divers. Je ontmoet mensen met een ernstige verstandelijke beperking en complexe medische aandoeningen, maar ook cliënten met een lichte verstandelijke beperking in combinatie met psychische of psychiatrische problematiek. Binnen de medische dienst werk je samen met artsen, verpleegkundig specialisten, praktijkverpleegkundigen en doktersassistenten. Daarnaast stem je regelmatig af met gedragsdeskundigen en paramedici. Bij het bepalen van passende zorg wordt rekening gehouden met de individuele behoeften, mo...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjM1YTQ0ZjMtNjNlMy00YjlmLWUwNjMtNjg5M2IyMGE2NDIwIDQy?lang=en",
     "postedAt": "2026-12-24T03:14:15.106Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3180,13 +3321,13 @@
     "company": "eures",
     "title": "Verpleegkundig Specialist Psychiatrie",
     "locations": [
-      "Netherlands"
+      "Schiedam, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
     "specialty": "psychiatry",
     "level": "specialist",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>Wil je bijdragen aan het verder opzetten van de psychiatrische zorg in een steeds complexer wordende ziekenhuisomgeving? Samenwerken in een heel nieuw team met 2 psychiaters en een basisarts? En dat allemaal onder de vlag van GGZ Delfland? Dan is de vacature Verpleegkundig Specialist Psychiatrie iets voor jou!  Wat je gaat doen Om maar meteen met de deur in huis te vallen: in Franciscus staan we voor de uitdaging om de psychiatrische zorg verder te organiseren. Om dat voor elkaar te krijgen, werken we heel nauw samen met onze collega's van GGZ Delfland om een nieuw team te vormen met jou, 2 psychiaters en een basisarts. Samen gaan jullie aan de slag om deze structuur verder op te tuigen in de complexe omgeving van ons ziekenhuis. Een unieke kans! Als verpleegkundig specialist ben jij samen met jouw collega hét aanspreekpunt en sparringpartner voor onze medisch specialisten. Je krijgt consultaanvragen binnen, beoordeelt deze, neemt deel in mdo's en sluit aan bij visites. Samen met de psychiaters ben je daarnaast druk met het opzetten van onze nieuwe afdeling Psychiatrie. Dat betekent dat we naast psychiatrische consultaties in de kliniek en spoedconsultaties op de SEH, in de toekomst mogelijk ook een poli met spreekuren opzetten. Jij denkt en bouwt mee aan onze psychiatrische zorg van de toekomst! Pilot Zoals we hierboven al vertellen is dit project helemaal nieuw en werken we nauw samen met GGZ Delfland. Die samenwerking ziet er zo uit dat je in dienst treedt bij GGZ Delfland, en onder de vlag van GGZ Delfland aan de slag gaat in Franciscus. Zo houd je het contact met collega verpleegkundig specialisten, terwijl jij je focust op je opdracht bij ons: het opzetten van onze afdeling Psychiatrie. Na een tijdje evalueren we hoe deze constructie werkt, het kan dus zijn dat daar in de toekomst wat in verandert. Natuurlijk betrekken we jou in dit proces. Over Franciscus Groot genoeg om topklinisch te zijn, maar klein genoeg om persoon...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjM2ZTYyY2ItNGQ1Zi01YjlmLWUwNjMtNjg5M2IyMGE5NjA5IDQy?lang=en",
     "postedAt": "2026-12-25T03:13:41.834Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3214,11 +3355,11 @@
     "company": "eures",
     "title": "Anios Longziekten",
     "locations": [
-      "Netherlands"
+      "Leiden, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>&lt;a href=\"http://Zorgjob.nlZorgjob.nl\" target=\"_blank\" rel=\"nofollow\"&gt;Zorgjob.nlZorgjob.nl&lt;/a&gt; Werk dat bij jou past. Voor kandidaten en werkgevers. &lt;a href=\"http://Zorgjob.nlZorgjob.nlZorgjob.nlZorgjob.nl\" target=\"_blank\" rel=\"nofollow\"&gt;Zorgjob.nlZorgjob.nlZorgjob.nlZorgjob.nl&lt;/a&gt; ANIOS longziekten - 17-12-2026 - Leiden - fulltime - NLQF 7 Wat ga je doen? Als anios op de afdeling longziekten ben je primair verantwoordelijk voor de dagelijkse zorg van patiënten op de verpleegafdeling en polikliniek. Je werkt nauw samen met een multidisciplinair team bestaande uit andere anios, aios, verpleegkundig specialisten, physician assistants en longartsen. Daarnaast ben je werkzaam als consulent op de Spoedeisende Hulp (SEH) en Intensive Care (IC), en kun je zelfstandige spreekuren verzorgen. Jouw top-3 taken zijn: - Behandelen van patiënten met diverse longaandoeningen, waaronder met name thoracale oncologie, interstitiële longziekten en ernstig longemfyseem. - Uitvoeren van specifieke handelingen zoals interventies onder transthoracale echografische ondersteuning, (assisteren bij) EBUS en thoracoscopieën. - Deelnemen aan onderwijsmomenten, waaronder de landelijke bronchoscopiecursus voor AIOS en de landelijke echografie cursus voor AIOS. Binnen je aanstelling krijg je de kans om je te verdiepen in verschillende aandachtsgebieden van de Longziekten. Door de academische setting van deze organisatie kom je in aanraking met een interessante en diverse patiëntengroep, inclusief bijzondere ziektebeelden zoals hematologische maligniteiten en pulmonale problematiek rondom transplantaties. Waar ga je werken? Deze organisatie is een toonaangevend academisch ziekenhuis waar de afdeling Longziekten zich specialiseert in thoracale oncologie, interstitiële longziekten en de behandeling van ernstig emfyseem. De afdeling streeft ernaar topreferente zorg te combineren met een servicegerichte samenwerking, zowel intern als met regionale partners. Het wetenschappelijk onderzoek van de afdeling is gericht op internationale impact door de integratie van humaan-klinisch en basaal-wetenschappelijk onderzoek. Als anios werk...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjMxZGViNmMtYjMzZi1mMDhiLWUwNjMtNjg5M2IyMGFmY2Q5IDQy?lang=en",
     "postedAt": "2026-12-21T03:12:54.466Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3230,11 +3371,11 @@
     "company": "eures",
     "title": "Waarnemend Neuroloog",
     "locations": [
-      "West-Noord-Brabant, Netherlands"
+      "Breda, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>&lt;a href=\"http://Medischcontactbanen.nl\" target=\"_blank\" rel=\"nofollow\"&gt;Medischcontactbanen.nl&lt;/a&gt;  Waarnemend neuroloog | zzp  Verwijder als favoriet Opslaan Solliciteer  Waarnemend neuroloog | zzp Brede neurologische zorg, alleen achterwachtdiensten en een vakgroep in ontwikkeling: als interim neuroloog bouw je mee aan de toekomst van een kleinschalig ziekenhuis. Jouw nieuwe baan Binnen een kleinschalig ziekenhuis werk je als neuroloog met een breed aanbod aan neurologische zorg. Je ziet zowel acute als poliklinische patiënten en houdt je bezig met uiteenlopende neurologische aandoeningen. Daarnaast krijg je de mogelijkheid om een eigen aandachtsgebied verder te ontwikkelen. De vakgroep wordt opnieuw opgebouwd en jouw kennis en ervaring zijn daarbij waardevol. Je denkt actief mee over de toekomst van de neurologische zorg en hoe deze toegankelijk kan blijven. Denk aan taakherschikking, zorg op afstand, samenwerking met de eerste lijn en afstemming met omliggende ziekenhuizen. Je werkt nauw samen met collega-specialisten uit andere vakgebieden. Doordat zij dichtbij werken, kan aanvullend onderzoek of beeldvorming vaak nog dezelfde dag plaatsvinden. Hierdoor kun je snel verder met de diagnostiek en het bepalen van het behandelbeleid. Deze zzp-opdracht biedt de mogelijkheid om jouw brede neurologische expertise in te zetten binnen een rustigere werkomgeving. Je draait uitsluitend achterwachtdiensten. Daarmee is de functie ook interessant voor ervaren specialisten die hun kennis willen blijven benutten en tegelijkertijd willen bijdragen aan de verdere ontwikkeling van de vakgroep. Jouw nieuwe werkplek Korte lijnen, een klein team en een rustige manier van werken bepalen hier de sfeer. Je werkt in een modern streekziekenhuis waar basiszorg, specialistische zorg en samenwerking dichtbij elkaar komen. De vakgroep neurologie is in ontwikkeling. Daardoor is er ruimte voor jouw blik op het vak, je ervaring en je ideeën over slimmer organiseren. Als interim neuroloog hoef je niet in een groot systeem te bew...</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjMxZGViNmMtZDQzYS1mMDhiLWUwNjMtNjg5M2IyMGFmY2Q5IDQy?lang=en",
     "postedAt": "2026-12-21T03:13:29.723Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3298,12 +3439,12 @@
     "company": "eures",
     "title": "Huisarts",
     "locations": [
-      "Zeeuwsch-Vlaanderen, Netherlands"
+      "Breskens, Netherlands"
     ],
     "remote": false,
     "category": "medicine",
     "specialty": "general-practice",
-    "descriptionHtml": "",
+    "descriptionHtml": "<p>VACATURE Huisarts, Verpleegkundig Specialist of Physician Assistant Huisartsenpraktijk Pallion te Hulst, Breskens, Kloosterzande en Clinge. Wij leveren eerstelijnszorg van hoge kwaliteit in een gemoedelijke en hechte werkomgeving. Onze teams bestaan uit huisartsen, praktijkondersteuners, assistentes en verpleegkundig specialisten die samenwerken om de zorg voor onze patiënten te optimaliseren. Wij zijn op zoek naar een enthousiaste VS/PA/ huisarts voor minimaal 2 dagen per week in één van de bovengenoemde praktijken die, samen met ons, de huisartsenzorg verder wil versterken. Over de functie Je komt als VS/PA/HA te werken in een innovatieve huisartsenpraktijk. Patiëntgerichtheid staat voorop. Binnen de huisartsenpraktijken zijn we ambitieus en gericht op verdere groei en ontwikkeling van de praktijk. Er heerst een prettig werkklimaat. Als VS/PA/HA beoefen je het vak in zijn volle omvang. Jouw profiel: • Je hebt de opleiding tot VS/PA/HA succesvol afgerond. • Je bent inzetbaar voor minimaal 16 uur per week; • Je beschikt over uitstekende sociale- en communicatieve vaardigheden en bent patiëntgericht; • Je werkt nauwkeurig, bent proactief en hebt een flexibele instelling; • Je staat stevig in je schoenen en kunt zowel zelfstandig als in teamverband werken; • Ervaring met Medicom is een pré. Wij bieden jou: • Een dienstverband voor minimaal 16 uur per week, beginnend met tijdelijk dienstverband en uitzicht op een vast dienstverband. • Een leuke en innovatieve werkplek binnen een goed georganiseerd team en prettig werkklimaat. • Arbeidsvoorwaarden zijn vastgesteld in de CAO huisartsenzorg. Hebben wij je interesse gewekt? Email: &lt;a href=\"mailto:communicatie@pallion.nl\" rel=\"nofollow\"&gt;communicatie@pallion.nl&lt;/a&gt; Voor vragen kun je contact opnemen met Claudia Baetsleer (0114- 31 31 31) Acquisitie naar aanleiding van deze advertentie wordt niet op prijs gesteld</p>",
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjMzMjA5NDQtMTNiNC1lOGJkLWUwNjMtNjg5M2IyMGExM2IyIDQy?lang=en",
     "postedAt": "2026-12-22T03:14:21.115Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
@@ -3473,6 +3614,39 @@
     "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjNlNzE1ZDgtMjI0Ni03MDc4LWUwNjMtNjg5M2IyMGEzODg0IDQy?lang=en",
     "postedAt": "2026-12-31T03:14:02.439Z",
     "firstSeenAt": "2027-01-01T05:01:39.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:NjNmYjMzYjAtOGViMC02MTE3LWUwNjMtNjg5M2IyMGE0OGJhIDQy",
+    "slug": "eures-basisarts-njnmyjmzyjatogvimc02mte3lwuwnjmtnjg5m2iymge0ogjhidqy",
+    "company": "eures",
+    "title": "Basisarts",
+    "locations": [
+      "Haarlem, Netherlands"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "level": "resident",
+    "descriptionHtml": "<p>Zorgbalans  ANIOS/basisarts - 32 - 36 uur - Geriatrische Revalidatie - Zuiderhout - Haarlem  Haarlem, Noord-Holland, Nederland 32-36 uur MBO  Taken en verantwoordelijkheden  ANIOS / basisarts - Haarlem parttime/fulltime Zuiderhout - geriatrische revalidatie ANIOS bij Zorgbalans: een brede start in de ouderengeneeskunde Als basisarts bij Zorgbalans doe je brede medische ervaring op binnen de ouderengeneeskunde. Je werkt met verschillende en soms complexe zorgvragen, krijgt goede begeleiding en volop ruimte om te leren en jezelf verder te ontwikkelen. Zo ontdek je of het vak van specialist ouderengeneeskunde bij je past. Ook als je bijvoorbeeld huisarts wilt worden, is ervaring met kwetsbare ouderen een waardevolle basis voor je verdere loopbaan. Zorgbalans biedt intra- en extramurale ouderenzorg in de regio Kennemerland en Zuid-Holland Noord. Als basisarts maak je deel uit van een collegiaal en enthousiast artsenteam met specialisten ouderengeneeskunde, AIOS en ANIOS. De lijnen zijn kort en de samenwerking is informeel en laagdrempelig. Als basisarts stel je het medisch behandelplan voor cliënten op en evalueer en bijstel je dit waar nodig. Je diagnosticeert en beoordeelt welke medische behandeling nodig is bij psychogeriatrische, somatische en/of sociale problematiek. Daarbij werk je onder supervisie van een specialist ouderengeneeskunde. Je werkt in principe op één vaste locatie. Onze locaties bevinden zich in IJmuiden, Driehuis, Haarlem, Heemstede en Hillegom. Daarnaast draai je gemiddeld twee keer per maand een bereikbaarheidsdienst . Tijdens deze diensten kan jouw expertise ook op een andere locatie nodig zijn. Je kunt hiervoor gebruikmaken van een dienstauto en, indien nodig, een hotelovernachting. Scholing en ontwikkeling bij Zorgbalans Bij Zorgbalans geloven we in voortdurende ontwikkeling en scholing. Als basisarts kun je rekenen op een stimulerend leerklimaat met onder andere: - Maandelijkse intervisiebijeenkomsten...</p>",
+    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjNmYjMzYjAtOGViMC02MTE3LWUwNjMtNjg5M2IyMGE0OGJhIDQy?lang=en",
+    "postedAt": "2027-01-01T03:13:45.200Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
+    "source": "eures"
+  },
+  {
+    "id": "eures:NjNmYjMzYjAtOWY5NC02MTE3LWUwNjMtNjg5M2IyMGE0OGJhIDQy",
+    "slug": "eures-doktersassistent-e-njnmyjmzyjatowy5nc02mte3lwuwnjmtnjg5m2iymge0ogjhidqy",
+    "company": "eures",
+    "title": "Doktersassistent(e)",
+    "locations": [
+      "Etten-Leur, Netherlands"
+    ],
+    "remote": false,
+    "category": "medicine",
+    "descriptionHtml": "<p>Meest gezocht:  Huisarts | Huisartsenpraktijk De Wiek te Etten-Leur - Huisartsenpraktijk De Wiek - 34 uur - WO - €6.787,98 - €9.115,51 - Achter de Molen 15, 4873 GW Etten-Leur - Startdatum: per direct  Huisarts | Huisartsenpraktijk De Wiek te Etten-Leur - Huisartsenpraktijk De Wiek - 34 uur - WO - €6.787,98 - €9.115,51 - Achter de Molen 15, 4873 GW Etten-Leur - Startdatum: per direct Huisartsenpraktijk De Wiek is gevestigd in Etten-Leur en biedt huisartsenzorg aan ongeveer 7.900 patiënten. Samen met een betrokken team zetten we ons dagelijks in voor goede, toegankelijke en persoonlijke huisartsenzorg. Binnen onze praktijk werken verschillende disciplines nauw met elkaar samen. We geloven in de kracht van samenwerking en vinden het belangrijk om samen te bouwen aan de zorg van vandaag én morgen.  Wat wordt jouw rol? Als huisarts bij De Wiek ben je verantwoordelijk voor het bieden van goede huisartsenzorg aan onze patiënten. Je werkt samen met verschillende disciplines binnen de praktijk en draagt bij aan de kwaliteit en toegankelijkheid van onze zorg. We vinden het belangrijk dat je niet alleen je vak kunt uitoefenen, maar ook de ruimte krijgt om mee te denken over de verdere ontwikkeling van de praktijk. We starten met een dienstverband in loondienst, zodat je de praktijk, het team en onze manier van werken goed leert kennen. Zie je jezelf op termijn meer verbinden aan de praktijk? Dan zijn er mogelijkheden om door te groeien naar associatie of praktijkhouderschap. We staan open voor zowel ervaren huisartsen als huisartsen die aan het begin van hun loopbaan staan.  Wat breng je mee? - Je hebt een afgeronde opleiding Geneeskunde en bent geregistreerd als huisarts. - Je bent betrokken en hebt oog voor de patiënt. - Je werkt graag samen met collega's en andere disciplines. - Je denkt graag mee over de ontwikkeling van de praktijk en de huisartsenzorg. - Je hebt een enthousiaste en proactieve werkhouding. Hoe ziet Huisartsenprak...</p>",
+    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NjNmYjMzYjAtOWY5NC02MTE3LWUwNjMtNjg5M2IyMGE0OGJhIDQy?lang=en",
+    "postedAt": "2027-01-01T03:14:07.767Z",
+    "firstSeenAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -3656,7 +3830,7 @@
     "postedAt": "2026-07-19T01:01:14.000Z",
     "firstSeenAt": "2026-11-04T21:58:24.246Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -3684,13 +3858,13 @@
     "employer": "Ahus Nordbyhagen Somatikk",
     "title": "Vi søker nå etter en ny kollega innen gynekologi og obstetrikk",
     "locations": [
-      "Norway"
+      "Lørenskog, Norway"
     ],
     "remote": false,
     "category": "medicine",
     "specialty": "gynaecology",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NTU5ZmJlMmQtZDVmNi00NzMyLWJjYjYtNmJkODJmMTVhMzliIDI2MQ?lang=en",
+    "descriptionHtml": "<p>Vi har ledig:  </p><p>1 fast overlegestilling 100 % ved Kvinneklinikken</p><p>Kvinneklinikken ved Akershus universitetssykehus HF består av: 🌸Avdeling for føde/barsel🌸Avdeling for LIS-leger🌸Avdeling for gynekologi 🌸Avdeling for polikliniske tjenester🌸Avdeling for forskning🌸Avdeling for kontortjenesterKlinikken har over 5000 fødsler per år og dekker mesteparten av patologien innen fødselshjelp og gynekologi bortsett fra enkelte former for avansert cancerbehandling,  fosterdiagnostikk og assistert befruktning. Vi er kjent for et veldig fint arbeidsmiljø og et godt sosialt miljø. Vi har fokus på kompetanse, faglig utvikling og samarbeid. Vi har et robust vaktsystem som sikrer bred faglig kompetanse på vakt. Vi holder til på Nordbyhagen, Ski og Gardermoen.</p>\nArbeidsoppgaver<p>Stillingen forutsetter vaktarbeid på Kvinneklinikken Ahus. Dette innbefatter arbeid på både gynekologisk avdeling og fødeavdelingen. Kvinneklinikkens leger går i 4 vaktsjikt, med tilstedevakt i 3 nederste vaktsjikt og både gynekologisk og obstetrisk kvartærvakt i hjemmevakt. Innplassering i vaktsjikt skjer etter kompetanse, behov og ansiennitet. </p><ul><li>Klinisk arbeid på avdelingens poliklinikk (Nordbyhagen, Ski sykehus og Gardemoen), sengeposter og operasjonsstuer.</li><li>Deltagelse i klinikkens internundervisning.</li><li>Søkeren må være villig til å påta seg å være ansvarlig for spesielle fagfelt som seksjonen har behov for.</li><li>Eventuell deltagelse i kliniske forsknings- og kvalitetsprosjekter.</li></ul>Kvalifikasjoner<ul><li>For stillingen kreves det norsk spesialistgodkjenning i fødselshjelp og kvinnesykdommer.</li><li>Søkeren må ha bred klinisk erfaring innen gynekolog og obstetrikk. Søkere med obstetrisk interesse vil bli foretrukket. </li><li>Eventuell annen spesialkompetanse innen gynekologi og obstetrikk bes spesifisert i søknaden og vil vektlegges etter avdelingens behov.</li><li>Gode ferdigheter i norsk muntlig og skriftlig.</li></ul>Personlige egenskaper<ul><li>Faglig engasjement for klinisk arbeid og utvikling.</li><li>Gode evner til kommunikasjon med pasienter, pårørende og samarbeidspartnere.</li><li>Gode samarbeidsevner både med egne og andre faggrupper samt evne til å jobbe effektivt i team.</li></ul><p>Personlig egnethet vektlegges</p>Vi tilbyr<p>🏥Nytt og moderne sykehus – flotte tekniske fasiliteter på fødeavdeling og operasjon</p><p>🎭Gode velferdstilbud for ansatte, f.eks. hytteutleie, teaterbilletter og med mer </p><p>🏅Bedriftsidrettslag med et stort og variert tilbud </p><p>🚌Sentral beliggenhet og kort reisevei fra Oslo </p><p>👶Mulighet for barnehageplass Akershus universitetssykehus HF er en arbeidsplass med stort mangfold. Det er en klar styrke, og avgjørende for å løse våre mange oppgaver innen pasientbehandling, pasient oppfølging, forskning og undervisning. Vi ønsker oss derfor også et mangfold av søkere til ledige stillinger, og oppfordrer alle kvalifiserte til å søke, uavhengig av identitet og bakgrunn. Arbeidsgiver tar forbehold om endring av arbeidssted, arbeidsoppgaver og ansvarsområde ved behov.</p>KontaktinformasjonIda Årving, Avdelingsleder, +4741185288\nArbeidsstedSykehusveien 25\n1478 Nordbyhagen\nNøkkelinformasjon:Arbeidsgiver: Akershus universitetssykehus HF\n\nReferansenr.: 5219369764\nStillingsprosent: 100%\nFast\nStartdato: 21.06.2027\nSøknadsfrist: 01.02.2027\n\n<p><b>Om arbeidsgiveren:</b></p> \n<p><strong>Akershus universitetssykehus</strong> (Ahus) er et lokal- og områdesykehus for ca. 618 000 innbyggere, og vi har flere lokasjoner noe som gjør at man kan jobbe på tvers i foretaket. Hovedoppgavene er pasientbehandling, forskning, undervisning og pasientopplæring. Vi har pasienttilbud innen somatikk, psykisk helsevern og rusbehandling. Tjenestestedet er imidlertid Akershus universitetssykehus HF og innbefatter alle sykehusets lokasjoner. Arbeidsgiver tar forbehold om endring av arbeidssted, arbeidsoppgaver og ansvarsområde ved behov.</p>\n\n \n\n<p>«Menneskelig nær – faglig sterk» er vår visjon</p>\n\n \n\n<p><strong>Kvinneklinikken</strong> har ca. 5000 fødsler årlig og gir et fullverdig føde- og barseltilbud. Avdeling for gynekologi er ledende innen dagkirurgi og har stor poliklinisk virksomhet både ved Nordbyhagen og Ski sykehus. Et trygt og godt faglig tilbud og effektiv pasientbehandling står i sentrum. </p>\n\n \n\n<p>Avdeling for forskning har stor aktivitet og leverer årlig flere vitenskapelige publikasjoner og doktorgradsarbeid. Kvinneklinikken jobber for å være ledende innen kvinnehelse og et naturlig førstevalg.  </p>\n<p>Divisjonen har drift på Nordbyhagen, Ski, Kongsvinger og Gardermoen.</p>",
+    "applyUrl": "https://arbeidsplassen.nav.no/stillinger/stilling/559fbe2d-d5f6-4732-bcb6-6bd82f15a39b",
     "postedAt": "2026-12-07T10:26:06.921Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -4407,6 +4581,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/7971481",
     "postedAt": "2026-10-15T09:52:45.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -4444,7 +4620,7 @@
     "postedAt": "2026-09-24T23:19:18.000Z",
     "firstSeenAt": "2026-11-04T21:58:24.246Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -4510,13 +4686,13 @@
     "employer": "Kletor As",
     "title": "Fastlegestilling på Vestlandet med etablert pasientliste og godt fagmiljø",
     "locations": [
-      "Vestland, Norway"
+      "Bergen, Norway"
     ],
     "remote": false,
     "category": "medicine",
     "specialty": "general-practice",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/NzQ4OWY1NTYtZjY4Mi00NzVkLThmOTktNDQ0NjJmYThiNDc4IDI2MQ?lang=en",
+    "descriptionHtml": "Vi søker en allmennlege med gjennomført LIS1, gjerne allmennspesialist, til en kommune på Vestlandet<p>Her får du erfarne kollegaer, moderne legekontor og mulighet til å jobbe enten på fastlønn eller som privatpraktiserende fastlege.</p><p><strong>Oppstart </strong>etter avtale.</p><p><strong>Om stillingen og fastlegetjenesten</strong></p><p>Kommunen har en veldrevet fastlegetjeneste med totalt 15 leger fordelt på flere moderne legekontor. Du kan overta en etablert liste og arbeide enten som privatpraktiserende fastlege eller som ansatt på fastlønn, avhengig av hva som passer dine ønsker og karriereplaner best.</p><p>Legekontorene er godt utstyrt og har stabile støttefunksjoner med erfarne sykepleiere, bioingeniører og helsesekretærer som bidrar til en smidig arbeidsdag.</p><p>Stillingen innebærer deltakelse i vakttjeneste ved en interkommunal legevakt lokalisert ved et nærliggende sykehus. Legevakten har døgnbemanning med sykepleier, og tilstedevakt for lege fra kl. 15–08 på hverdager, samt hele døgnet i helger og på helligdager.</p><p><strong>Kvalifikasjoner</strong></p><ul><li>Norsk autorisasjon som lege og gjennomført LIS 1</li><li>Ønskelig med allmennspesialist, alternativt allmennlege i spesialisering (kommunen tilbyr ALIS)</li><li>Gode kommunikasjonsevner på et av de skandinaviske språkene, både skriftlig og muntlig</li><li>Førerkort klasse B</li></ul><p><strong>Personlige egenskaper</strong></p><ul><li>Du møter pasienter og kollegaer med positivitet og profesjonalitet</li><li>Du samarbeider godt og trives i et rolig, oversiktlig miljø</li><li>Du har et sterkt pasientfokus og engasjement for allmennmedisin</li><li>Du trives i et lite og rolig miljø</li></ul><p><strong>Vi tilbyr</strong></p><ul><li>Gode inntektsmuligheter og fleksible arbeidsvilkår</li><li>Et godt kollegialt miljø med erfarne leger</li><li>Moderne fasiliteter og stabil tilgang på hjelpepersonell</li><li>Fokus på faglig utvikling</li><li>Gunstige pensjons- og velferdsordninger</li></ul><p><strong>En perle på Vestlandet</strong></p><p>Kommunen ligger på Vestlandet med kort vei til både sjø, natur og byliv. Her bor du i et oversiktlig og familievennlig lokalsamfunn, samtidig som større byer i regionen er innenfor pendlingsavstand. Området har et godt tilbud innen idrett, kultur og friluftsliv, og mange setter pris på kombinasjonen av et roligere tempo i hverdagen og nærhet til det man trenger.</p><p><strong>Ønsker du en fastlegestilling med fleksible rammer, et godt fagmiljø og nærhet til fantastisk vestlandsnatur? Ta kontakt for å høre mer om mulighetene.</strong></p><p>Du kan også <a href=\"https://dignusmedical.recman.no/register.php\">registrere din CV</a> eller <a href=\"https://www.dignusmedical.no/nyhetsbrev/\">melde deg på vårt nyhetsbrev</a> for å holde deg oppdatert om fremtidige muligheter.</p><p><b>Om arbeidsgiveren:</b></p><p><i>Dignus Medical er spesialister på rekruttering og utleie av leger, spesialister og sykepleiere til helsesektoren i Europa. Vi bidrar til å løse bemanningsutfordringene ved å koble rett personell med rett oppdragsgiver – til rett tid. </i></p>",
+    "applyUrl": "https://arbeidsplassen.nav.no/stillinger/stilling/7489f556-f682-475d-8f99-44462fa8b478",
     "postedAt": "2026-12-09T08:05:48.087Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"
@@ -4766,6 +4942,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/8709029",
     "postedAt": "2026-11-10T06:04:46.000Z",
     "firstSeenAt": "2026-11-13T05:02:55.337Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -5358,6 +5536,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/8950686",
     "postedAt": "2026-11-18T06:05:01.000Z",
     "firstSeenAt": "2026-11-19T05:03:26.756Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -6480,7 +6660,7 @@
     "postedAt": "2026-12-11T10:13:49.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -6785,6 +6965,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9844247",
     "postedAt": "2026-12-17T01:20:44.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -6821,6 +7003,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9845235",
     "postedAt": "2026-12-17T01:26:31.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -7580,7 +7764,7 @@
     "postedAt": "2026-12-18T12:33:08.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -7938,7 +8122,7 @@
     "postedAt": "2026-12-01T15:31:17.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -7998,7 +8182,7 @@
     "postedAt": "2026-12-01T15:31:39.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -8037,7 +8221,7 @@
     "postedAt": "2026-12-01T15:33:22.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -8055,6 +8239,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9381960",
     "postedAt": "2026-12-01T15:33:30.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -8345,7 +8531,7 @@
     "postedAt": "2026-12-03T10:17:25.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -8437,6 +8623,8 @@
     "applyUrl": "https://candidat.pole-emploi.fr/offres/recherche/detail/9414637",
     "postedAt": "2026-12-02T06:55:34.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "eures"
   },
   {
@@ -8456,7 +8644,7 @@
     "postedAt": "2026-12-02T07:02:07.000Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "eures"
   },
   {
@@ -8802,12 +8990,12 @@
     "employer": "St Olavs Hospital Hf Universitetssykehuset I Trondheim",
     "title": "Sykepleiere / medisinstudenter/ sykepleierstudenter",
     "locations": [
-      "Trøndelag, Norway"
+      "Trondheim, Norway"
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/YjVhMTg2YzktNDk4YS00MGQ1LTg2NDYtNTU2OTNmYzY3MzM2IDI2MQ?lang=en",
+    "descriptionHtml": "<p>Blir du nyutdannet sykepleier til sommeren eller har du erfaring, men ønsker å prøve noe nytt? Da håper vi at Medisinsk klinikk kan være noe for deg! Du kan også være av interesse for oss om du til sommeren har fullført fjerde år på medisinstudiet har du muligheter til å få utvidede arbeidsoppgaver. I tillegg har vi noen ledige stillinger som pleieassistent fortrinnsvis for sykepleierstudenter på 2. studieår eller med.studenter på 3. studieår. </p><p>Vi søker kollegaer som har lyst til å bli en del av et inkluderende og faglig dyktig team. I vår klinikk kommer majoriteten av pasientene inn som øyeblikkelig hjelp, og det betyr høyt tempo gjennom hele døgnet, hele uka, ferie som hverdag! Vi har en fin variasjon av pasienter i alle aldre med mange ulike og ofte komplekse pasientcaser. </p><p>Hos oss vil du få en variert og lærerik arbeidsdag. Du vil få mengdetrening og mulighet til å bli god mange prosedyrer, du får tatt i mot og fulgt mange pasienter og pårørende i krise, du får ta ta del i komplekse utredninger og behandlinger, samt utvikle det kliniske blikket. Læringskurven blir garantert bratt, men du vil aldri stå alene! Her jobber vi i team, og det vil alltid være erfarne sykepleiere, leger og annet helsepersonell og støtte seg til!</p><p>Medisinsk klinikk er den største somatiske klinikken ved St. Olavs Hospital. Totalt har klinikken mer enn 6000 innleggelser per år.  Avdelingene i medisinsk klinikk utreder og behandler pasienter med generelle indremedisinske problemstillinger i tillegg til sine spesialiteter.</p><p>Du vil få tilhørighet ved en av våre avdelinger; under medisinsk klinikk ligger: </p><p>- Avdeling for fordøyelse og leversykdommer</p><p>- Avdeling for nyresykdommer</p><p>- Avdeling for endokrinologi</p><p>- Avdeling  for infeksjon</p><p>- Avdeling for geriatri</p><p>- Avdeling for hematologi</p><p>- Avdeling for hjerneslag </p><p>Vi håper du ønsker å bli vår kollega og vi vil gjøre alt for at du skal trives!</p><p>I rekrutteringen av ferievikarer vil St. Olavs Hospital starte behandlingen av søknader fortløpende. </p>\nArbeidsoppgaver<ul><li>Sykepleie til pasienter med medisinske problemstillinger </li><li>Ta del i utredning og behandling av den medisinske pasienten </li><li>Mottak av pasienter som kommer inn som øyeblikkelig hjelp og elektive pasienter</li><li>Planlegging av utreiser</li><li>Andre oppgaver kan tilkomme</li><li>Aktivt bidrag til positivt arbeidsmiljø  </li></ul>Kvalifikasjoner<ul><li>Beherske norsk skriftlig og muntlig</li><li>Autorisasjon som sykepleier</li><li>Medisinstudent fullført fjerde studieår</li><li>Studenter innen sykepleie (fortrinnsvis 2. studieår) og medisin (fortrinnsvis 3. studieår)</li><li>Solid pleieerfaring </li></ul>Personlige egenskaper<ul><li>Lærevillig </li><li>Stor arbeidskapasitet</li><li>Fleksibilitet</li><li>Engasjement</li><li>Godt humør</li><li>Personlig egnethet </li></ul>Vi tilbyr<ul><li>Felles og individuell opplæring</li><li>En arbeidsplass med høyt faglig nivå og trivelig arbeidsmiljø</li><li>Variert arbeidsdag</li><li>Komplekse pasientkasus som gir grunnlag for stor faglig utvikling</li><li>Lønn i henhold til gjeldene overenskomst </li></ul><p>Vi prioriterer søkere som kan arbeide hele ferieperioden (uke 24-32). Uke 24 er dedikert til opplæring med sertifiseringer, og praktisk og teoretisk opplæring. Det er avgjørende at du deltar denne uka, og absolutt for med.studenter som fullfører 4. studieår. Det er lettere for oss å tilpasse stilling med lavere stillingsprosent og noe fri under veis, enn at vikariatet ikke går ut hele perioden. For de som ønsker,  tenker vi langsiktig, noe som innebærer arbeidsforhold som strekker seg lengre enn ferievikariat. For de hvor det er praktisk mulig og av ønske, vil det være mulig å starte med tilkallingsvakter og eventuelt helgestilling i forkant av sommeren. </p><p>Anmerk søknaden om du ikke har mulighet til å jobbe hele perioden. </p>KontaktinformasjonMari Lien Omstad, Avdelingssjef sykepleie, +47 72828680\nArbeidsstedPrinsesse Kristinas gate 1\n7030 Trondheim\nNøkkelinformasjon:Arbeidsgiver: St. Olavs hospital\n\nReferansenr.: 5216000404\nStillingsprosent: 100%\nFerievikar\nSøknadsfrist: 07.01.2027\n\n<p><b>Om arbeidsgiveren:</b></p>\n\n<p><strong>St. Olavs hospital - Universitetssykehuset i Trondheim</strong> - er ett av tre sykehusforetak i Helse Midt-Norge. Hovedtyngden av virksomheten er lokalisert i Trondheim der vi har et av Europas mest moderne sykehusanlegg. Sykehuset er bygd integrert med Fakultet for medisin og helsevitenskap ved NTNU, og her arbeider klinikere, forskere og studenter side om side. St. Olavs hospital har ca. 11 500 ansatte og et brutto budsjett på 14,6 milliarder kroner. Mer informasjon finnes på <a href=\"http://www.stolav.no/\">www.stolav.no</a></p>\n<p><strong>Mangfoldserklæring \n</strong>Vi ønsker at ansatte skal gjenspeile befolkningens mangfold og vi oppfordrer derfor alle som er kvalifiserte til å søke hos oss, uansett kjønn, alder og nasjonal eller etnisk bakgrunn.Det samme gjelder dersom du har en funksjonsnedsettelse eller har hatt et lengre opphold utenfor arbeidslivet.</p>\n<p><strong>St. Olavs hospital – Universitetssykehuset i Trondheim</strong> – lea akte golme skïemtjegåetiegïehtelimmijste Helse Midt-Norgesne. Stööremes bielie gïehtelimmeste lea Tråantesne gusnie mijjen lea akte Europan jeenjemes daajbaaletje skïemtjegåetijste. Skïemtjegåetie lea tseegkesovveme Medisijnen jïh healsoevitenskapten fakulteetine ektine NTNU:sne, jïh daesnie klinihkerh, dotkijh jïh studeenth loevtsæjresne berkieh. St.Olavs hospital medtie 11 500 barkijh åtna jïh brutto budsjedte lea 14,6 millijardh kråvnine. Vielie bïevnesh sijjesne <a href=\"http://www.stolav.no/\">www.stolav.no</a>\n</p>\n<p><strong>Gellievoetebæjhkoehtimmie</strong></p>\n<p>Mijjieh sïjhtebe barkijh edtjieh guvvine årrodh årroji gellievoeteste, jïh dan åvteste haestebe gaajhkesidie gïeh maehteles, barkoem mijjen luvnie ohtsedh, saaht mij tjoelide, aaltere, funksjovneheaptoe, nasjonaale jallh etnihkeles maadtoe. Seammalaakan jis datne guhkebe gaatoem barkoejieleden ålkolen åtneme. </p>",
+    "applyUrl": "https://arbeidsplassen.nav.no/stillinger/stilling/b5a186c9-498a-40d5-8646-55693fc67336",
     "postedAt": "2026-11-27T06:00:57.622Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
     "source": "eures"
@@ -8840,8 +9028,8 @@
     ],
     "remote": false,
     "category": "medicine",
-    "descriptionHtml": "",
-    "applyUrl": "https://europa.eu/eures/portal/jv-se/jv-details/YThjMWQxZWItNzVjZi00NDY0LThlMjctMTUwOTI3NzZmYTMwIDI2MQ?lang=en",
+    "descriptionHtml": "<p><em><strong>Sunnhordland interkommunal legevakt IKS dekker legevaktfunksjon for kommunane Fitjar, Bømlo og Stord med samla om lag 35.000 innbyggjarar. Legevakta og døgnavdelinga har eit triveleg fagmiljø med personale som held høg fagleg kompetanse.</strong></em></p>\n<p>Søkjer du ein interessant sommarjobb med spanande utfordringar der du får nytta din erfaring og kompetanse? Då kan du vera rette person for oss.</p>\n<p><strong>Me har behov for lege, sjukepleiarar, helsefagarbeidarar, medisin- og sjukepleiarstudentar i perioden 28.06.27 - 22.08.27 ved legevakta og Døgnavdeling IDA.</strong></p>\n<p>På legevakta treng me sjukepleiarar (gjerne med legevaktserfaring), samt medisinstudentar som har bestått 3.året.</p>\n<p>Ved døgnavdelinga treng me sjukepleiarar og helsefagarbeidarar, samt sjukepleiarstudentar.</p>\n<p>Vi søker lege i den perioden ( gjerne spesialist allmenmedisin/geriatri) på Døgnavdeling IDA ( arbeidstiden frå 10.00 til 15.15 med bakvaktstelefon frå 08.00 til 10.00) Døgnavdelling har 9 senger ( 5 korttidsplasser og 4 øyeblikkelig hjelp senger )</p>\n<p>Me kan tilby varierte og utfordrande arbeidsoppgåver i ein spanande og travel kvardag. Det er eit triveleg arbeidsmiljø på ein strukturert arbeidsplass som held høgt fagleg nivå. Sommarjobb ved SIL inneber turnusarbeid dag, kveld, natt og i snitt arbeid anna kvar helg.</p>\n<p>Høyres dette interessant ut? Søk då vel!!!</p>\n<p>Ved spørsmål kan du ringja dagleg leiar Agata Kapuscinska 40729263 eller avdelingsleiar Ingvild Boga 91727837</p>\n<p><strong>NB. Husk å fylle ut kva tid du ynskjer å jobbe . Søkjarar som kan jobbe heile perioden eller i 6 veker eller meir vil bli prioritert.</strong></p>\n<p>Det blir ikkje sendt ut førebels melding ettersom det kjem søknader inn heile tida.</p>\n<p>Alle ferievikarar må leggja fram politiattest av ny dato.</p>\n<p><b>Om arbeidsgiveren:</b></p><p>Sunnhordland interkommunale legevakt IKS dekker legevaktfunksjon for kommunane Fitjar, Bømlo og Stord med samla om lag 34.000 innbyggjarar. Legevakta flytta inn i nye, moderne lokale i 2017 og er lokalisert i tilslutnad til Stord sjukehus. Legevakta og døgnavdelinga har eit triveleg fagmiljø med personale som held høg fagleg kompetanse.</p>",
+    "applyUrl": "https://arbeidsplassen.nav.no/stillinger/stilling/a8c1d1eb-75cf-4464-8e27-15092776fa30",
     "postedAt": "2026-12-16T11:41:46.928Z",
     "firstSeenAt": "2026-12-27T20:28:38.000Z",
     "source": "eures"

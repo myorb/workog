@@ -113,31 +113,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:7729014",
-    "slug": "robinhood-senior-staff-software-engineer-data-platform-7729014",
-    "company": "robinhood",
-    "title": "Senior Staff Software Engineer, Data Platform",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "remote": false,
-    "department": "ENG Infrastructure",
-    "category": "data",
-    "salary": {
-      "currency": "USD",
-      "min": 264000,
-      "max": 310000,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<h2>Join us in building the future of finance.</h2>\n<p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048\">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p><h2><strong>About the team + role</strong></h2>\n<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>\n<p>The <strong>Data Platform</strong> organization builds and operates the systems that power how data is stored, moved, and consumed across Robinhood. This organization spans three core pillars: Storage (Postgres, DynamoDB, and caching systems), Streaming (real-time event infrastructure), and Data Lake (ingestion and compute systems built on Delta Lake). Together, these platforms support transactional workloads, real-time data processing, and large-scale analytics that are critical to Robinhood’s products and operations. The team owns the full lifecycle of data—from low-latency order path systems to near real-time and batch analytics—serving millions of users and internal teams across the company.</p>\n<p>As a <strong>Senior Staff Software Engineer</strong>, you will serve as the technical lead across the Data Platform organization, shaping architecture and guiding execution across multiple teams. You’ll work on complex distributed systems challenges such as database sharding and proxy architectures, real-time streaming and CDC systems, and large-scale data ingestion and compute platforms. You’ll define and drive key technical bets, partner with engineering leaders to align platform capabilities with business needs, and lead 0→1 initiatives that introduce new capabilities across storage, streaming, and data systems. This is a rare opportunity to influence multiple critical systems at once while raising the technical bar across an entire organization!</p>\n<p>Here are a few talks + blog posts from the team!</p>\n<ul>\n<li><a href=\"https://youtu.be/MBvyZENChk0?si=1cNuPCHvMvrZAZww&amp;t=2022\">Listen</a> to our director speak to the work we are building!</li>\n<li><a href=\"https://www.linkedin.com/pulse/bridging-infrastructure-ai-robinhoods-mcp-powered-ecosystem-vinodh-tzxzc/\">Read</a> a blog post or <a href=\"https://www.youtube.com/watch?v=fiCkcvXyxUo\">listen</a> to this chat from members of the team!</li>\n<li><a href=\"https://current.confluent.io/post-conference-videos-25/robinhoods-use-of-warpstream-for-logging-e-nola25\">Robinhood’s Use of WarpStream for Logging</a> </li>\n<li><a href=\"https://current.confluent.io/2024-sessions/robinhoods-kafka-journey-from-ec2-to-kubernetes\">Robinhood’s Kafka Journey from EC2 to Kubernetes</a></li>\n<li><a href=\"https://www.confluent.io/events/current/2023/robinhoods-kafkaproxy-decoupling-kafka-consumer-logic-from-application/\">Robinhood’s Kafka Proxy</a></li>\n</ul>\n<p>This role is based in our Bellevue, WA office, with in-person attendance expected at least 3 days per week.</p>\n<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>\n<h2><strong>What you’ll do</strong></h2>\n<ul>\n<li>Lead architectural direction across storage, streaming, and data lake platforms, connecting systems that handle transactional, real-time, and analytical workloads</li>\n<li>Design and guide implementation of distributed systems, including database sharding, proxy-based query routing, and real-time event processing pipelines</li>\n<li>Improve data freshness and latency by evolving streaming and ingestion systems toward near real-time processing goals</li>\n<li>Partner with engineering leaders and teams across Robinhood to define platform strategy, align roadmaps, and ensure systems meet reliability, scalability, and performance requirements</li>\n<li>Drive 0→1 initiatives that introduce new platform capabilities, including next-generation streaming, CDC, and data processing systems</li>\n</ul>\n<h2><strong>What you bring</strong></h2>\n<ul>\n<li>Extensive experience building and scaling distributed systems, with deep expertise in at least two of the following areas: storage systems, streaming platforms, or data lake / large-scale data processing</li>\n<li>Strong understanding of database systems such as PostgreSQL and/or DynamoDB, including replication, sharding, and performance optimization</li>\n<li>Experience with streaming and event-driven architectures using technologies such as Kafka, Flink, or similar systems</li>\n<li>Familiarity with modern data platforms and compute engines such as Spark, Delta Lake, or equivalent large-scale data processing systems</li>\n<li>Proven ability to lead complex technical initiatives, define long-term architecture, and collaborate across multiple teams</li>\n</ul>\n<h2><strong>What we offer</strong></h2>\n<ul>\n<li>Challenging, high-impact work to grow your career</li>\n<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>\n<li>Best in class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>\n<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more</li>\n<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>\n<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>\n<li>Exceptional office experience with catered meals, events, and comfortable workspaces.</li>\n</ul>\n<p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>\n<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>\n<p>Base Pay Range:</p>Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)$264,000—$310,000 USDZone 2 (Denver, CO; Westlake, TX; Chicago, IL)$264,000—$310,000 USDZone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)$264,000—$310,000 USD<p>Click <a href=\"https://careers.robinhood.com/benefits\">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>\n<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>\n<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>\n<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>\n<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the <a href=\"https://careers.robinhood.com/applicantprivacypolicy\">Privacy Policy</a> for your country of application.</p>",
-    "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/7729014?t=gh_src=&gh_jid=7729014",
-    "postedAt": "2026-03-18T21:17:17.000Z",
-    "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "closedAt": "2026-12-18T05:03:14.892Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:7729019",
     "slug": "robinhood-senior-software-engineer-storage-platform-7729019",
     "company": "robinhood",
@@ -717,8 +692,6 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8162450?t=gh_src=&gh_jid=8162450",
     "postedAt": "2026-10-27T17:40:29.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1141,6 +1114,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
     "postedAt": "2026-09-16T14:59:41.000Z",
     "firstSeenAt": "2026-12-23T05:03:35.629Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -1631,7 +1606,7 @@
     "postedAt": "2026-10-08T17:24:59.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "greenhouse"
   },
   {
@@ -1965,59 +1940,6 @@
     "source": "greenhouse"
   },
   {
-    "id": "greenhouse:8313806",
-    "slug": "robinhood-platforms-risk-and-control-specialist-8313806",
-    "company": "robinhood",
-    "title": "Platforms Risk and Control Specialist",
-    "locations": [
-      "Chicago, IL",
-      "Denver, CO",
-      "Westlake, TX"
-    ],
-    "remote": false,
-    "department": "Platforms Governance Division",
-    "category": "engineering",
-    "salary": {
-      "currency": "USD",
-      "min": 115000,
-      "max": 135000,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<h2>Join us in building the future of finance.</h2>\n<p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048\">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p><h2><strong>About the team + role</strong></h2>\n<p>We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>\n<p>Robinhood's Platforms Governance team works to keep our platforms secure and trustworthy. We partner with business teams to design the structures, policies, and processes that put safety first, guide decisions, manage risk, and support compliance. Our work also covers fraud prevention, detection, investigation, and recovery. Together, these efforts protect the firm and our customers from the impact of fraud and protect the integrity of our operations. We take pride in the trust our customers place in us, and we work every day to earn it!</p>\n<p>In your role as a Platform Risk &amp; Control Specialist, you will partner with Governance pillar leaders to define, scope, and project manage critical cross-Governance initiatives, support international expansion across key functions, and facilitate departmental planning and organizational strategy to drive scalability and operational maturity.</p>\n<p><strong>This role is based in our Chicago, IL, Denver, CO and Westlake, TX offices, with in-person attendance expected 3 days per week.</strong></p>\n<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.<br /><br /></p>\n<h2><strong>What you’ll do</strong></h2>\n<ul>\n<li>Partner with Governance pillar leaders to define, scope, and project manage the most important cross-Governance strategic initiatives.</li>\n<li>Oversee international expansion for Governance workstreams, ensuring proper coverage for all key functions across geographies and entities (including SVI, Complaints, Control Testing, Entity Syncs, and Policy support).</li>\n<li>Deliver support for various workstreams (brokerage, call center, fraud) across areas supported by Governance (Risk, QA, Controls, etc.).</li>\n<li>Develop reports &amp; trend analysis that monitor compliance and risk exposures at the agent, team &amp; business level. Communicate trends to key stakeholders on a regular basis.</li>\n<li>Ensure adherance to predetermined risk standards, complete required deliverables and comply with business standard operating procedures.</li>\n<li>Collaborate with designated principals and team managers to share control issues and provide regular reports on overall performance and trends</li>\n</ul>\n<h2><strong>What you bring</strong></h2>\n<ul>\n<li>Bachelor’s Degree from an accredited institution and/or 3+ years experience in Operations in a customer obsessive organization, either at a start up, fintech or financial services company </li>\n<li>4+ years experience in risk programs and/or customer-facing teams</li>\n<li>Uncompromising integrity and strong dedication to professionalism</li>\n<li>Ability to think critically and apply logical problem-solving skills to resolve issues</li>\n<li>The ability to concisely and accurately communicate complex topics</li>\n<li>Familiarity with GRC tooling (e.g. Diligent, Auditboard) </li>\n<li>FINRA Licenses 7, 63 and 24 strongly preferred</li>\n</ul>\n<h2><strong>What we offer</strong></h2>\n<ul>\n<li>Challenging, high-impact work to grow your career</li>\n<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>\n<li>Top Tier benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>\n<li>Access to the Robinhood Employee Fund that gives eligible US employees the opportunity to invest in a private employee fund that provides exposure to Robinhood Ventures funds.</li>\n<li>Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not. </li>\n<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more</li>\n<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>\n<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>\n<li>Exceptional office experience with catered meals, events, and comfortable workspaces. </li>\n</ul>\n<p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>\n<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>\n<p>Base Pay Range:</p>Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)$115,000—$135,000 USDZone 2 (Denver, CO; Westlake, TX; Chicago, IL)$101,000—$119,000 USDZone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)$89,000—$105,000 USD<p>Click <a href=\"https://careers.robinhood.com/benefits\">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>\n<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>\n<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>\n<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>\n<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the <a href=\"https://careers.robinhood.com/applicantprivacypolicy\">Privacy Policy</a> for your country of application.</p>",
-    "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8313806?t=gh_src=&gh_jid=8313806",
-    "postedAt": "2026-11-17T18:29:44.000Z",
-    "firstSeenAt": "2026-11-19T05:03:26.756Z",
-    "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "closedAt": "2026-12-18T05:03:14.892Z",
-    "source": "greenhouse"
-  },
-  {
-    "id": "greenhouse:8318663",
-    "slug": "robinhood-asset-movement-operations-senior-specialist-8318663",
-    "company": "robinhood",
-    "title": "Asset Movement Operations Senior Specialist",
-    "locations": [
-      "Denver, CO",
-      "Westlake, TX"
-    ],
-    "remote": false,
-    "department": "Customer Care",
-    "category": "operations",
-    "salary": {
-      "currency": "USD",
-      "min": 81000,
-      "max": 95000,
-      "unit": "YEAR"
-    },
-    "descriptionHtml": "<h2>Join us in building the future of finance.</h2>\n<p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048\">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p><h2><strong>About the team + role</strong></h2>\n<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. </p>\n<p>The Asset Movements Operations team at Robinhood is dedicated to offering fast, safe, and secure execution of customer requests such as wires, checks, and internal account transfers. As a critical pillar of Robinhood's brokerage business model, our team focuses on risk management and operational accuracy to support the firm's growth. We collaborate with Customer Experience, Clearing, Fraud, and Financial Crimes teams to troubleshoot complex issues and ensure seamless processing. Our culture thrives on teamwork, continuous improvement, and a shared dedication to protecting our customers' assets. Together, we are building the future of retail brokerage operations!</p>\n<p>As an Asset Movements Operations Specialist, you will play a central role in executing daily financial transactions with precision and resolving customer requests. In this position, you will be accountable for high-priority wire, check, and journal processing while identifying operational inefficiencies. You will collaborate with project and operations teams to launch and scale Robinhood's electronic financial products. Your analytical skills will be key in mitigating money movement risks and safeguarding customer and firm assets. This is an exciting opportunity to help build our brokerage infrastructure and grow your career with us!</p>\n<p><strong>This role is based in our Denver, CO or Westlake, TX office , with in-person attendance expected at least 3 days per week (Wednesday, Thursday and Friday). </strong></p>\n<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams. </p>\n<h2><strong>What you’ll do</strong></h2>\n<ul>\n<li>Process high-priority transactions, including wires, checks, journals, and bank-linking, ensuring accuracy and timely completion.</li>\n<li>Evaluate and manage money movement risks from both a customer and firm perspective to mitigate financial losses.</li>\n<li>Collaborate with project and operations teams to test, launch, and scale retail brokerage products and operational systems.</li>\n<li>Develop and document operational processes and procedures to improve efficiency and maintain compliance standards.</li>\n<li>Serve as a subject matter expert in asset movements, collaborating with Customer Experience, Clearing, Fraud, and Financial Crimes teams to resolve complex customer issues.</li>\n</ul>\n<h2><strong>What you bring</strong></h2>\n<ul>\n<li>A Bachelor's degree in finance, accounting, business, or a related field (or equivalent practical experience), along with 4+ years of experience in brokerage operations or financial services.</li>\n<li>Active FINRA Series 7 license; an active FINRA Series 24 license is preferred.</li>\n<li>Strong analytical and problem-solving skills, with a demonstrated ability to identify process inefficiencies, propose concrete solutions, and manage operational risk.</li>\n<li>Excellent communication and interpersonal skills, with the ability to explain complex operational and compliance concepts clearly.</li>\n<li>Exceptional attention to detail, deep knowledge of banking operation standards, and advanced familiarity with securities industry compliance policies.</li>\n</ul>\n<h2><strong>What we offer</strong></h2>\n<ul>\n<li>Challenging, high-impact work to grow your career</li>\n<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>\n<li>Top Tier benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>\n<li>Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not</li>\n<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more</li>\n<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>\n<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>\n<li>Exceptional office experience with catered meals, events, and comfortable workspaces.</li>\n</ul><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>\n<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>\n<p>Base Pay Range:</p>Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)$81,000—$95,000 USDZone 2 (Denver, CO; Westlake, TX; Chicago, IL)$71,000—$84,000 USDZone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)$63,000—$74,000 USD<p>Click <a href=\"https://careers.robinhood.com/benefits\">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>\n<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>\n<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>\n<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>\n<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the <a href=\"https://careers.robinhood.com/applicantprivacypolicy\">Privacy Policy</a> for your country of application.</p>",
-    "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8318663?t=gh_src=&gh_jid=8318663",
-    "postedAt": "2026-11-13T00:24:09.000Z",
-    "firstSeenAt": "2026-11-13T05:02:55.337Z",
-    "lastSeenAt": "2026-12-16T05:02:14.758Z",
-    "closedAt": "2026-12-18T05:03:14.892Z",
-    "source": "greenhouse"
-  },
-  {
     "id": "greenhouse:8324648",
     "slug": "robinhood-senior-payroll-tax-specialist-8324648",
     "company": "robinhood",
@@ -2058,8 +1980,6 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8327450?t=gh_src=&gh_jid=8327450",
     "postedAt": "2026-10-27T16:30:29.000Z",
     "firstSeenAt": "2026-11-02T12:53:10.345Z",
-    "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2951,6 +2871,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -2967,6 +2889,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
     "postedAt": "2026-12-01T08:00:34.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3156,7 +3080,7 @@
     "postedAt": "2026-11-20T17:39:11.000Z",
     "firstSeenAt": "2026-11-21T05:03:24.558Z",
     "lastSeenAt": "2026-12-31T05:01:57.000Z",
-    "missedRuns": 1,
+    "closedAt": "2027-01-02T05:01:36.000Z",
     "source": "greenhouse"
   },
   {
@@ -3225,6 +3149,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3266,6 +3192,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3283,6 +3211,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3322,6 +3252,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3357,6 +3289,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3397,6 +3331,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
     "postedAt": "2026-12-01T08:00:34.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3414,6 +3350,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3432,6 +3370,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3449,6 +3389,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
     "postedAt": "2026-12-01T08:00:35.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3466,6 +3408,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
     "postedAt": "2026-12-01T08:00:34.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -3579,6 +3523,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
     "postedAt": "2026-12-01T17:30:00.000Z",
     "firstSeenAt": "2026-12-02T05:04:20.449Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
@@ -4638,6 +4584,8 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
     "postedAt": "2026-12-11T23:52:12.000Z",
     "firstSeenAt": "2026-12-12T05:04:03.352Z",
+    "lastSeenAt": "2027-01-01T05:01:39.000Z",
+    "missedRuns": 1,
     "source": "greenhouse"
   },
   {
